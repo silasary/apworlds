@@ -2,43 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-11-28T12:16:35.152879+00:00</updated>
+  <updated>2026-11-28T18:18:55.496104+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/gjgfuj/SlotLock/releases/tag/slotlockv0.11.6</id>
-    <title>SlotLock v0.11.6</title>
-    <updated>2026-11-23T23:31:05+00:00</updated>
-    <author>
-      <name>Sandra (TheSandromatic)</name>
-    </author>
-    <content>* Fixed issue with version display in the title bar of the SlotLock Client.&#13;
-* Adding SlotLock Guide by @HiroShoti in https://github.com/gjgfuj/SlotLock/pull/8&#13;
-&#13;
-## New Contributors&#13;
-* @HiroShoti made their first contribution in https://github.com/gjgfuj/SlotLock/pull/8&#13;
-&#13;
-**Full Changelog**: https://github.com/gjgfuj/SlotLock/compare/slotlockv0.11.5...slotlockv0.11.6</content>
-    <link href="https://github.com/gjgfuj/SlotLock/releases/tag/slotlockv0.11.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/DeDeDeK/KARchipelago/releases/tag/v1.3.1</id>
-    <title>Kirby Air Ride v1.3.1</title>
-    <updated>2026-11-24T01:11:00+00:00</updated>
-    <author>
-      <name>DeDeDK</name>
-    </author>
-    <content>- Fix nebula belt crash&#13;
-&#13;
-## What's Changed&#13;
-* Bump version to v1.3.1 by @DeDeDeK in https://github.com/DeDeDeK/KARchipelago/pull/59&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/DeDeDeK/KARchipelago/compare/v1.3.0...v1.3.1</content>
-    <link href="https://github.com/DeDeDeK/KARchipelago/releases/tag/v1.3.1"/>
-  </entry>
   <entry>
     <id>https://github.com/studkid/RiftArchipelago/releases/tag/v1.0.1-beta</id>
     <title>Rift of the Necrodancer v1.0.1b0</title>
@@ -1857,5 +1825,75 @@ No&#13;
 - **Archipelago Shop Layout** - The shop has went under a big visual overhaul. Items are now displayed in their AP item type colour, and prices are off to the side, and your total points is much clearer to see in it's new header. Purchased items go grey.&#13;
 - **Weapon Buff names** - Item buffs have been shortened to be simply "Shotgun +25% Reserve Ammo" instead of "Weapon Buff - Shotgun - +25% Reserve Ammo".</content>
     <link href="https://github.com/captpurpleheart/ts2-archipelago/releases/tag/v1.3.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0</id>
+    <title>Paper Mario v0.7.0</title>
+    <updated>2026-11-28T13:34:01+00:00</updated>
+    <author>
+      <name>icebound777</name>
+    </author>
+    <content>## Bugfixes/Corrections&#13;
+&#13;
+* Shop prices&#13;
+  * Fix `Coin Bag` items, which give 10 coins, being sold for anywhere from 10 to 30 coins. Now they always cost exactly 10 coins.&#13;
+* Item check flags&#13;
+  * Fix `Boo's Mansion - BM Super Boots Room In Big Chest` triggering as checked when opening the chest itself. The check is intended to only trigger once the boo ring minigame has concluded.&#13;
+&#13;
+## Other&#13;
+&#13;
+* New `Paper Mario Client`&#13;
+  * Implements the [emu_loader](https://github.com/Killklli/EmuLoader/) library into a new custom client, which allows this apworld to support many different emulators now.&#13;
+  * Continuing to support the generic bizhawk client as well, if you prefer using that client instead&#13;
+  * The setup guide has been updated with information on this.&#13;
+  * Note that this new client currently cannot auto-connect, unlike the bizhawk client. So the user will be prompted for their archipelago slot name on every connect.&#13;
+* New `client_start` world setting (host.yaml)&#13;
+  * `true`: When using Archipelago's `Open Patch` functionality, then patch the ROM and open the Paper Mario Client&#13;
+  * `false` When using Archipelago's `Open Patch` functionality, only patch the ROM, but do not open the Paper Mario Client. This is intended for those who want to use a different client, like the generic bizhawk one.&#13;
+* Item receiving&#13;
+  * Slightly sped up item receiving, so reconnecting into an async session now only takes "long" instead of "almost forever" to receive all new items. This is going to be sped up further in future releases.&#13;
+* YAML options&#13;
+  * The description for `Random Text` now explains that it turns the text into gibberish, instead of shuffling dialogue.</content>
+    <link href="https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.6</id>
+    <title>Here Comes Niko! v0.8.6</title>
+    <updated>2026-11-28T15:17:33+00:00</updated>
+    <author>
+      <name>nieli</name>
+    </author>
+    <content>## Installation&#13;
+- Updated Linux installation guide&#13;
+## Logic&#13;
+- Added 'Tadpole HQ Textbox' to "Achievement - Bottled Up"&#13;
+- Added 'Gary's Garden Textbox' as access requirement to Gary's Garden via Tadpole HQ&#13;
+- Added logic to "Bathhouse - Handsome Frog (Chatsanity)"&#13;
+- Added 'Parasol Repair' (precise) to "Hairball City - Above Tree Near Gabi"&#13;
+- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 1"&#13;
+- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 2"&#13;
+- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 3"&#13;
+- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 4"&#13;
+- Fixed "Chatsanity - Mom Gull (TT)" using Turbine Town instead of Public Pool access as logic &#13;
+## Installation&#13;
+1. Double click the apworld or open ArchipelagoLauncher and `Install APWorld`&#13;
+2. Open ArchipelagoLauncher &#13;
+3. `Generate Template Options` to get the yaml or use the one under the release&#13;
+&#13;
+## Playing&#13;
+1. Setup your yaml and put it in `...\Archipelago\Players`&#13;
+2. Click `Generate` on the ArchipelagoLauncher&#13;
+3. `...\Archipelago\output` should have a AP_XXX.zip&#13;
+4. Host locally via `Host` on the ArchipelagoLauncher OR Upload the zip to the [website](https://archipelago.gg/uploads)&#13;
+5. Follow the Install instructions for the [Mod](https://github.com/niieli/NikoArchipelagoMod?tab=readme-ov-file#installation)&#13;
+&#13;
+## What's Changed&#13;
+* Add Tadpole HQ Textbox to "Achievement - Bottled Up" by @LuxIsACatGirl in https://github.com/niieli/Niko-Archipelago/pull/5&#13;
+* Update Rules to Add textbox to all options for Gary's Garden Access  by @LuxIsACatGirl in https://github.com/niieli/Niko-Archipelago/pull/6&#13;
+* Add 'Parasol Repair' (precise) to "Hairball City - Above Tree Neat Gabi" by @LuxIsACatGirl in https://github.com/niieli/Niko-Archipelago/pull/7&#13;
+&#13;
+&#13;
+**Full Changelog**: https://github.com/niieli/Niko-Archipelago/compare/0.8.5...0.8.6</content>
+    <link href="https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.6"/>
   </entry>
 </feed>

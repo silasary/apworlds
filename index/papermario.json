@@ -127,6 +127,21 @@
       "version_simple": "0.6.9",
       "world_version": "0.6.9"
     },
+    "0.7.0": {
+      "created_at": "2026-11-28T13:34:01Z",
+      "description": "## Bugfixes/Corrections\r\n\r\n* Shop prices\r\n  * Fix `Coin Bag` items, which give 10 coins, being sold for anywhere from 10 to 30 coins. Now they always cost exactly 10 coins.\r\n* Item check flags\r\n  * Fix `Boo's Mansion - BM Super Boots Room In Big Chest` triggering as checked when opening the chest itself. The check is intended to only trigger once the boo ring minigame has concluded.\r\n\r\n## Other\r\n\r\n* New `Paper Mario Client`\r\n  * Implements the [emu_loader](https://github.com/Killklli/EmuLoader/) library into a new custom client, which allows this apworld to support many different emulators now.\r\n  * Continuing to support the generic bizhawk client as well, if you prefer using that client instead\r\n  * The setup guide has been updated with information on this.\r\n  * Note that this new client currently cannot auto-connect, unlike the bizhawk client. So the user will be prompted for their archipelago slot name on every connect.\r\n* New `client_start` world setting (host.yaml)\r\n  * `true`: When using Archipelago's `Open Patch` functionality, then patch the ROM and open the Paper Mario Client\r\n  * `false` When using Archipelago's `Open Patch` functionality, only patch the ROM, but do not open the Paper Mario Client. This is intended for those who want to use a different client, like the generic bizhawk one.\r\n* Item receiving\r\n  * Slightly sped up item receiving, so reconnecting into an async session now only takes \"long\" instead of \"almost forever\" to receive all new items. This is going to be sped up further in future releases.\r\n* YAML options\r\n  * The description for `Random Text` now explains that it turns the text into gibberish, instead of shuffling dialogue.",
+      "download_url": "https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld",
+      "has_manifest": true,
+      "hash_sha256": "59feea9cc2bfbff25cabac2e8cec8b9505ca8873c0b623b18b384917a8938ca2",
+      "html_url": "https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 2864646,
+      "source_url": "https://api.github.com/repos/icebound777/PMR_APWorld",
+      "tag": "0.7.0",
+      "title": "v0.7.0 - New client supporting many emulators",
+      "version_simple": "0.7.0",
+      "world_version": "0.7.0"
+    },
     "v0.1.5": {
       "created_at": "2024-04-03T23:02:45Z",
       "description": "",
