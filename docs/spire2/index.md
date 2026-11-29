@@ -4,13 +4,17 @@
 
 
 ## Downloads
-- <a href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.4/spire2.apworld">Latest Version (1.4.2.post2)</a>
+- <a href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.5/spire2.apworld">Latest Version (1.4.3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Setup Guide
+
+A very small test world for Slay the Spire II.
+
+- <a href="setup_en">English by Kirbyfanner, Platano Bailando, Lyxn, Terairk</a>
 
 ## Other Documentation files
 - <a href="hinting_en">hinting_en</a>

@@ -2,59 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-11-29T00:17:31.929589+00:00</updated>
+  <updated>2026-11-29T06:15:40.715261+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.5</id>
-    <title>Monster Hunter Rise v0.5.5</title>
-    <updated>2026-11-24T16:17:48+00:00</updated>
-    <author>
-      <name>SolomonW</name>
-    </author>
-    <author>
-      <name>LittleLudroth</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/LittleLudroth/MHRise-APWorld/compare/v0.5.4...v0.5.5</content>
-    <link href="https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Alchav/Archipelago/releases/tag/spicy-1.0.5</id>
-    <title>SM64: Spicy Mycena 64 v1.0.5</title>
-    <updated>2026-11-24T16:40:03+00:00</updated>
-    <author>
-      <name>Alchav</name>
-    </author>
-    <content>## apworld&#13;
-&#13;
-- Universal Tracker: Signs can reveal shuffled entrance destinations without adding them to glitch logic. Traversing an entrance still marks it as discovered. Requires a client that reports hinted entrances separately.&#13;
-- Jolly Roger Bay: Logic fix for the highest coin in the Vertical Coin Line.&#13;
-- Hazy Maze Cave: The hangable ceiling leading to the Pit Islands now logically require Triple Jump or Signs in addition to their existing requirements. &#13;
-- Wet-Dry World: logic fix for Pedestal 10-Coin Block.&#13;
-- Tower of the Wing Cap: Wing Cap classification fix.&#13;
-- Removed `Hazy Maze Cave - Trigger 1-Ups` which did nothing.&#13;
-- Generation speed improvements, especially for seeds with many coin-count checks and enabled tricks.&#13;
-- Added description for the Accessibility option, which fixes WebHost option-page generation. #29 &#13;
-&#13;
-## sm64ex&#13;
-&#13;
-- Disabled attract-mode demos on the title and game-over screens.&#13;
-- The client now retries unconfirmed location checks, including after reconnecting. Loading saved coins also rechecks individual coin locations and per-course coin thresholds.&#13;
-- The client now retries saving your collected coins if the server doesn’t respond, reducing the chance that coins reappear uncollected after you restart.</content>
-    <link href="https://github.com/Alchav/Archipelago/releases/tag/spicy-1.0.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Alchav/Archipelago/releases/tag/spicy-1.0.6</id>
-    <title>SM64: Spicy Mycena 64 v1.0.6</title>
-    <updated>2026-11-24T17:25:45+00:00</updated>
-    <author>
-      <name>Alchav</name>
-    </author>
-    <content>Fixed the logic for the Igloo Ice Block 1-Up</content>
-    <link href="https://github.com/Alchav/Archipelago/releases/tag/spicy-1.0.6"/>
-  </entry>
   <entry>
     <id>https://github.com/MuratDev41/gravity-circuit-ap/releases/tag/v1.1.1</id>
     <title>Gravity Circuit (MuratDev's Implementation) v1.1.1</title>
@@ -378,9 +330,16 @@ Tested in singleplayer on the beta branch.&#13;
 [Setup Guide](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/setup_en.md)&#13;
 [Game Info](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/en_Dark%20Souls%20Remastered.md)&#13;
 &#13;
+### 2026-11-28 - v0.3.2.1 Client hotfix - updated `dsr-Windows-x64.zip`. Compatible with all 0.3.x generated apworlds.&#13;
+* Fix - incoming weapon upgrades not working when steps set to 0 and base &amp; max non-zero.&#13;
+* Fix - Attempt to set pause hook to not be on by default&#13;
+&#13;
 ### Version update -&gt; 0.3.2. **Client is compatible with all 0.3.x generated apworlds**. &#13;
 * Client and Apworld updated.&#13;
 **Make sure your host generates with a v0.3.x apworld.**.&#13;
+&#13;
+&#13;
+&#13;
 &#13;
 ### Features&#13;
 * NG+ / End Credits prevention - DSAP will now prevent you linking the flame or triggering the Dark Lord cutscene upon leaving the arena after killing Gwyn, if either 1) killing him does not complete your goal, or 2) Auto-Release is off &amp; you have checks left in your game. If you have goaled and your game is released (either automatically or through !release), or if all checks were completed, then you are allowed to finish your game. At that point, entering the Kiln outside of his arena will trigger the Dark Lord cutscene; if you are in his arena upon meeting the conditions, you can instead Link the Flame.&#13;
@@ -1817,5 +1776,115 @@ Same apworld &amp; yaml.</content>
 &gt; The existing work around for dying while roaming on islands, or in any ambush sequences are still in place. This change only affects boss battles.&#13;
 - **Black Screen Hold Fix** - The black screen hold upon reloading a save after returning to title has been fixed. This was due to the "Easier Fish" option's code persisting into the title screen after a session, which overlapped the loading data, causing the hold. oops.</content>
     <link href="https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.5</id>
+    <title>Slay the Spire II v1.4.3</title>
+    <updated>2026-11-29T00:44:37+00:00</updated>
+    <author>
+      <name>Kirbyfanner</name>
+    </author>
+    <author>
+      <name>Platano Bailando</name>
+    </author>
+    <author>
+      <name>Lyxn</name>
+    </author>
+    <author>
+      <name>MartyredG</name>
+    </author>
+    <author>
+      <name>Terairk</name>
+    </author>
+    <content>&gt; [!NOTE]
+&gt; **Steam Workshop situation**
+&gt; Should now be on the steam workshop. You can either use Mod Launch Manager by Snowline (highly recommended) to have both local and workshop copies or you delete the local one before using the workshop.
+Check in game in the top right for the version or use Mod Launch Manager by Snowline to know the exact version. 
+
+&gt; [!IMPORTANT]
+&gt; **Support's the game's beta branch v0.114.0 . Main branch is supported but I don't test on there as I only really have time to test for one branch but it should work.** 
+
+## Setup
+
+For installation (including manual), YAML configuration, generation and connection instructions, see
+[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).
+
+Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.16+** separately.
+
+The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder)
+
+# Version Information
+
+- **Archipelago Mod:** 2.2.5
+- **APWorld:** 1.4.3
+- **Slay the Spire II main branch:** v0.111.1
+- **Slay the Spire II beta branch:** v0.114.0
+
+# Changelist
+
+1) AP shop checks are priced by the item they hold (progression, useful or filler), in any slot. Relic and potion slots no longer have their own prices, and the sale card no longer halves a check. Shop gold in logic is lowered to match.
+2) The AP reward menu sorts rewards by importance: gold, Ancient relics, relics, bonus items, rare card rewards, card rewards, potions, then wax relics.
+3) Campfire Sanity rest sites always offer Do Nothing, so you're no longer forced to rest or get a trap. This is to enable a certain feature in an upcoming update. 
+4) Traps hit harder: Weak, Frail and Vulnerable Traps give 3 stacks, Dazed Trap adds 4 Dazed, Sloth Trap limits you to 4 cards a turn, and No Draw and Tangled Traps last two turns.
+5) With the Choose the Ancient mod and Chaos or True Chaos, each Ancient now offers its own relics, and the one you pick matches its preview.
+6) Extra Progressive Ancients in Anytime mode offer True Chaos relic choices instead of showing as unavailable. Only relevant for !getitem or starting inventory.
+
+Also to note:
+Megacrit has made a new scanner process for approval which means new versions of the mod may take 15 mins to several hours (depending on the backlog) for updates to appear on the steam workshop.
+
+### Version compatibility
+
+Seeds generated with APWorld 1.4.2 still connect, and their shop checks and traps use the new prices and strengths. Generate with 1.4.3 for the new shop gold logic and option text. This mod needs STS2-RitsuLib 0.6.16 or newer.
+
+Everyone in a multiplayer lobby should use the same mod version and game branch.
+
+Tested in singleplayer and two-player multiplayer on the beta branch.
+
+## Known Issues/Limitations
+
+- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.
+- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.
+</content>
+    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PinkSwitch/Archipelago/releases/tag/cvdos3.1.1</id>
+    <title>Castlevania: Dawn of Sorrow v3.1.1</title>
+    <updated>2026-11-29T00:52:21+00:00</updated>
+    <author>
+      <name>Pink Switch</name>
+    </author>
+    <content># Castlevania: Dawn of Sorrow Archipelago Version 3.1.1 #&#13;
+## New Settings ##&#13;
+N/A&#13;
+## Changes ##&#13;
+N/A&#13;
+## Fixes ##&#13;
+* Fixed the Dark Chapel Post-Dmitrii Room check checking the Malphas seal instead of the dimitrii seal&#13;
+* Fixed Traps appearing as filler items instead of progression items&#13;
+* FIxed a few enemies appearing near the eastern garden gate not being in logic for soulsanity&#13;
+* Fixed Random Weapon Attributes using the wrong display name&#13;
+* Fixed the connection from the condemned tower door to the top floor of the tower not expecting movement&#13;
+## Known Issues ##&#13;
+* None so Far</content>
+    <link href="https://github.com/PinkSwitch/Archipelago/releases/tag/cvdos3.1.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PinkSwitch/Archipelago/releases/tag/cvpor2.0.1</id>
+    <title>Castlevania: Portrait of Ruin v2.0.1</title>
+    <updated>2026-11-29T01:51:58+00:00</updated>
+    <author>
+      <name>Pink Switch</name>
+    </author>
+    <content># Castlevania: Portrait of Ruin Archipelago Version 2.0.1 #&#13;
+## New Settings ##&#13;
+N/A&#13;
+## Changes ##&#13;
+* Brauner Portraits 1-4 have been renamed to Gallery Left/Right Inner/Outer portraits (respectively)&#13;
+## Fixes ##&#13;
+* Fixed The Gambler being incompletable if you sell any of the cards&#13;
+## Known Issues ##&#13;
+* None so Far</content>
+    <link href="https://github.com/PinkSwitch/Archipelago/releases/tag/cvpor2.0.1"/>
   </entry>
 </feed>

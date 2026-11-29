@@ -6,13 +6,17 @@ castle and Brauner&#x27;s magical portraits with two characters and put a stop t
 
 
 ## Downloads
-- <a href="https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0/cv_por.apworld">Latest Version (2.0.0)</a>
+- <a href="https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0.1/cv_por.apworld">Latest Version (2.0.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Portrait of Ruin randomizerand connecting to an Archipelago server.
+
+- <a href="setup_en">English by Pink Switch</a>
 
 ## Other Documentation files
-- <a href="en_Castlevania Portrait of Ruin">en_Castlevania Portrait of Ruin</a>
+- <a href="en_Castlevania_Portrait_of_Ruin">en_Castlevania_Portrait_of_Ruin</a>

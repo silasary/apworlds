@@ -1,9 +1,12 @@
 # Castlevania: Portrait of Ruin
 
 ## Latest
-- <a href="https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0/cv_por.apworld">Latest Version (2.0.0)</a>
+- <a href="https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0.1/cv_por.apworld">Latest Version (2.0.1)</a>
 
 ## All Versions
+
+#### v2.0.1
+- <a href="https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0.1/cv_por.apworld">https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0.1/cv_por.apworld</a>
 
 #### v2.0.0
 - <a href="https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0/cv_por.apworld">https://github.com/PinkSwitch/Archipelago/releases/download/cvpor2.0/cv_por.apworld</a>
