@@ -6,10 +6,15 @@ for one of its passwords.
 
 
 ## Downloads
-- <a href="https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.3/bubblebobble.apworld">Latest Version (1.2.3)</a>
+- <a href="https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.4/bubblebobble.apworld">Latest Version (1.2.4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up Bubble Bobble for MultiWorld.
+
+- <a href="setup_en">English by Sensokaeru</a>
 

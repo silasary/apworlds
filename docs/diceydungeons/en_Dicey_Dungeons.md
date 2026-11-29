@@ -11,7 +11,9 @@ Your pool of items (equipment) which you can acquire throughout your runs has be
 
 ## What characters are supported?
 
-The Warrior, Thief, Robot, and Inventor are the only characters supported by this mod. Other characters may be present based on your settings, but playing their Episodes will not benefit you.
+All characters (Warrior, Thief, Robot, Inventor, Witch, and the Sixth Character) are now supported by this mod.
+
+The Finale is not yet supported though.
 
 ## What is the goal of Dicey Dungeons when randomized?
 
@@ -51,7 +53,8 @@ If the folder is incorrect, please correct it in the "diceydungeons_options" sec
 
 ## I'm playing with "Upgrade equipment" set to "all equipment", why is some not upgraded?
 1. If you're seeing a "LOCKED" item (requiring dice rolls to unlock) in a Shop and it is showing you the normal equipment instead of upgraded, this is a known issue, and likely due to base game code (will not be fixed).
-1. In "Finders Keepers" episode for the Thief, stolen equipment is not upgraded. This is a known limitation, fix is not currently planned but may be completed someday.
+1. In "Finders Keepers" episode for the Thief, and "Losers Weepers" for the Jester, stolen equipment is not upgraded. This is a known limitation, fix is not currently planned but may be completed someday.
+1. For Jester, level up rewards which are not booster packs will not be upgraded. This also is a known limitation, fix is not currently planned.
 1. If none of the above, it is probably a bug, feel free to report it to the discord!
 
 ## If I'm playing with "Use equipment from any character" enabled, what equipment should I exclude?
@@ -87,6 +90,14 @@ These items are listed below, grouped by the character that they are for (if not
 - Harvest Scythe
 - Lunasa
 - Spring Equinox
+
+### Jester
+- Call for Backup Inventor
+- Call for Backup Inventor?
+- Call for Backup Warrior
+- Call for Backup Warrior?
+- Call for Backup Witch
+- Kapow
 
 
 ## Special Thanks

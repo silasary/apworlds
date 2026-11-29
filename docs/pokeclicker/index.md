@@ -7,12 +7,16 @@ the player must manually refrain from using these gathered items until the track
 
 
 ## Downloads
-- <a href="https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.1.2-Faster/pokeclicker.apworld">Latest Version (2.0.0.post2)</a>
+- <a href="https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.0/pokeclicker.apworld">Latest Version (2.0.0.post3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 - <a href="en_Pokeclicker">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up manual game integration for Archipelago multiworld games.
+
+- <a href="setup_en">English by Unknown</a>
 
