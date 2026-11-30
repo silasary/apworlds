@@ -1,0 +1,67 @@
+{
+  "authors": [
+    "dmwever, benyoung32"
+  ],
+  "game": "Insaniquarium Deluxe",
+  "github": "https://github.com/benyoung32/Archipelago",
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "setup_guide_url": "https://github.com/benyoung32/Archipelago/blob/insaniquarium/worlds/insaniquarium/docs/setup_en.md",
+  "sheet_disclosure": [
+    "Moderate",
+    "https://discord.com/channels/731205301247803413/1573567314475884605/1573570848403628033"
+  ],
+  "sheet_stability": "Unstable",
+  "versions": {
+    "release-insaniquarium-v0.1.0": {
+      "created_at": "2026-11-07T23:40:10Z",
+      "description": "\ufeff# Insaniquarium Deluxe APWorld v0.1.0\r\n\r\nArchipelago world integration for **Insaniquarium Deluxe** (PopCap / Steam).\r\n\r\n## Requirements\r\n- **Archipelago**: [v0.6.7 or newer](https://github.com/ArchipelagoMW/Archipelago/releases)\r\n- **Game**: *Insaniquarium Deluxe* English PC release (Steam / PopCap)\r\n- **APFish**: [Latest Version](https://github.com/benyoung32/WinFish)\r\n---\r\n\r\n## Installation & Setup\r\n\r\n### For Players & Multiworld Hosts:\r\n1. Download **insaniquarium.apworld** from the Assets below.\r\n2. Install the .apworld:\r\n   - **Launcher**: Double-click insaniquarium.apworld to automatically install it into your Archipelago Launcher.\r\n   - **Manual**: Place insaniquarium.apworld into your Archipelago custom_worlds/ directory (e.g. C:\\ProgramData\\Archipelago\\custom_worlds).\r\n3. Download **Insaniquarium.yaml** and place it in your Archipelago Players/ folder.\r\n4. Customize your options (starting tank, egg pieces per level, goal, and trap rates) before generating.\r\n\r\n### Playing:\r\n1. Generate your multiworld game.\r\n2. The generator will produce your .apinsani patch file.\r\n3. Use the Import button inside the Insaniquarium profile menu to load the provided patch file and input the connection info for your Archipelago server.\r\n\r\n---\r\n\r\n## Features & Options\r\n- **Starting Tank**: Choose between starting in Tank 1, 2, 3, 4, or random.\r\n- **Egg Checks**: Configurable egg piece checks (1, 2, or all 3 per level).\r\n- **Goal Selection**: Defeat Cyrax, Complete All 4 Tanks, or Full 100% Completion.\r\n- **Traps**: Optional Alien Attack and Famine traps.\r\n\r\n---\r\n\r\n## Release Assets\r\n- **insaniquarium.apworld**: Archipelago game world package.\r\n- **Insaniquarium.yaml**: Player configuration YAML template.\r\n- **insaniquarium-source-v0.1.0.zip**: Source code of the Insaniquarium Deluxe world.\r\n",
+      "download_url": "https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.1.0/insaniquarium.apworld",
+      "has_manifest": true,
+      "hash_sha256": "c0463af3dd517ac487224f5d14a930600b4aaf70bd6a7e9f7c1373983151231b",
+      "html_url": "https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.1.0",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 13062,
+      "source_url": "https://api.github.com/repos/benyoung32/Archipelago",
+      "tag": "release-insaniquarium-v0.1.0",
+      "title": "Insaniquarium Deluxe v0.1.0",
+      "version_simple": "0.1.0",
+      "world_version": "0.1.0"
+    },
+    "release-insaniquarium-v0.2.0": {
+      "created_at": "2026-11-14T04:05:24Z",
+      "description": "\ufeff# Insaniquarium Deluxe APWorld v0.2.0\r\n\r\nArchipelago world integration for **Insaniquarium Deluxe**\r\n# Setup Guide\r\n\r\n## Required Software\r\n\r\n- **Insaniquarium Deluxe** (Disk or Steam version)\r\n- **Archipelago**: Version `0.6.7` or newer\r\n- **Insaniquarium Client**: Download from [Github repository](https://github.com/benyoung32/WinFish) or provided `winfish-source` folder\r\n\r\n## Installation\r\n\r\n1. Download and install the provided `insaniquarium.apworld` from the file below\r\n2. Download the modified client from the files below or from the [Github repository](https://github.com/benyoung32/WinFish)\r\n3. Copy the data asset folders (data, properties, fishsongs...) and `bass.dll` from your copy of Insaniquarium Deluxe into the decompilation's root directory\r\n\r\n## Generating\r\n\r\n1. Download `Insaniquarium Deluxe.yaml`\r\n2. Edit your desired options, save, and move the yaml file in your Players folder\r\n3. Generate using the Archipelago Launcher interface\r\n4. Inside the AP output file you will receive an `.apinsani` patch file containing the information needed by the client\r\n\r\n## Playing\r\n\r\n1. Launch **Insaniquarium Deluxe.exe** from inside the `winfish-source` after copying in the necessary asset folders\r\n2. From the main menu, go to the profile selection screen\r\n3. Click the **Import** button\r\n4. Select your generated `.apinsani` patch file\r\n5. Enter your Archipelago connection information:\r\n   - **Server / Host**: Host address and port (e.g., `archipelago.gg:38281` or `localhost:38281`)\r\n   - **Slot Name**: The player name specified in your configuration YAML (`name: Player1`).\r\n   - **Password**: Password for the room (leave blank if none)\r\n---\r\n\r\n---\r\n\r\n## What's New in v0.2.0\r\n\r\n### Fixes\r\n\r\n- **Pet Slot Upgrades** Pet slot upgrades should now work properly\r\n- **Cyrax** Cyrax is now available with a new button in the tank select screen after completing all 4 tanks\r\n- **Include locations** Settings that include/exclude certain location checks should now work properly  \r\n\r\n### New Checks & Logic\r\n\r\n- **Challenge Mode Checks**: Added 4 new location checks for completing each tank's Challenge Mode (`Challenge 1 Complete` through `Challenge 4 Complete`)\r\n- **Alien Defeat Checks**: Added 7 new location checks for defeating each alien in the game with `aliensanity` enabled\r\n\r\n### New YAML Options\r\n\r\n- **`upgrade_availability`**: Choose when received weapon/food/slot upgrades are available in-level (`always`, `free` upon receiving, or `normal_price`)\r\n- **`starting_pet_slots`**: Choose how many pet slots to start with\r\n- **`pet_slot_items`**: Choose how many pet slots are distributed in the item pool\r\n- **`bonus_pet_locations`**: Choose how many bonus pets are location checks (0 to 4, default 4). Setting to 0 disables bonus pet locations\r\n- **`aliensanity`**: Choose if first time alien defeats are locations\r\n### Modular Victory Conditions\r\n\r\n- Completing all 4 Adventure Tanks is now always a base victory requirement\r\n- **`cyrax_required`**: Choose whether defeating Cyrax in Tank 5 is required to win (default: `true`)\r\n- **`time_trial_required`**: Choose whether all 4 Time Trials must be completed to win (default: `false`). Automatically ensures Time Trial checks are included in the pool\r\n- **`challenge_mode_required`**: Choose whether all 4 Challenge Mode tanks must be completed to win (default: `false`)\r\n\r\n### Planned Features\r\n\r\n  - **Death Link** - Every time `n` fish are killed, a death link is triggered. Receive death links either activate a trap or kill all fish in the tank\r\n  - **Alien randomization** - Make the alien pool chosen for each level random\r\n  - **Alien Difficulty** - Scale how often/numerous alien waves are\r\n---\r\n\r\n## Release Assets\r\n- **`insaniquarium.apworld`**: Archipelago game world package\r\n- **`Insaniquarium.yaml`**: Player configuration YAML template\r\n- **`insaniquarium-source-v0.2.0.zip`**: Source code of the Insaniquarium Deluxe world\r\n- **`winfish-source-v0.2.0.zip`**: Source code of the WinFish Archipelago client\r\n",
+      "download_url": "https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.2.0/insaniquarium.apworld",
+      "has_manifest": true,
+      "hash_sha256": "71c2fa90ff72c7b9fee7597496d0442d4cec92ba61616b9160324aad2763886e",
+      "html_url": "https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.2.0",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 16476,
+      "source_url": "https://api.github.com/repos/benyoung32/Archipelago",
+      "tag": "release-insaniquarium-v0.2.0",
+      "title": "Insaniquarium Deluxe v0.2.0",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
+    },
+    "release-insaniquarium-v0.3.0": {
+      "created_at": "2026-11-21T04:58:42Z",
+      "description": "\ufeffArchipelago world integration for **Insaniquarium Deluxe**\r\n## Required Software\r\n\r\n- **Insaniquarium Deluxe** (Disk or Steam version)\r\n- **Archipelago**: Version `0.6.7` or newer\r\n- **Insaniquarium Client**: Download from [Github repository](https://github.com/benyoung32/WinFish) or provided `winfish-source` folder. This is a modified version of the WinFish decompilation project. It only includes the code, assets from your copy of the game are needed to run it\r\n\r\n## Installation\r\n\r\n1. Download the provided `insaniquarium.apworld` from the file below and install into the Archipelago Launcher\r\n2. Download the modified client from the files below or from the [Github repository](https://github.com/benyoung32/WinFish)\r\n3. Copy the data asset folders (data, properties, fishsongs...) and `bass.dll` from your copy of Insaniquarium Deluxe into the clients's root directory\r\n\r\n## Generating\r\n\r\n1. Download `Insaniquarium Deluxe.yaml`\r\n2. Edit your desired options, save, and move the yaml file in your Players folder\r\n3. Generate APWorld using the Archipelago Launcher\r\n\r\n## Playing\r\n\r\n1. Launch **Insaniquarium Deluxe.exe** from inside the `winfish-source` zip after copying in the necessary asset folders\r\n2. From the main menu, go to the profile selection screen\r\n3. Click the `NEW CONNECTION` button\r\n4. Enter your Archipelago connection information:\r\n   - **Server / Host**: Host address and port (e.g., `archipelago.gg:38281` or `localhost:38281`)\r\n   - **Slot Name**: The player name specified in your configuration YAML (`name: Player1`).\r\n   - **Password**: Password for the room (leave blank if none)\r\n---\r\n\r\n---\r\n\r\n## What's New in v0.3.0\r\n\r\n### Client Updates\r\n\r\n- **Archibald sprite** - The archibald sprite created by discord @bootsowen is now displayed in game, and the hatching screen has been reworked to reflect progress in the Archipelago\r\n- **Simplified Connection Process** - Removed the need to create and import a patch file per save. All option information is now handled by the connection handshake between client and server\r\n- **Bigger windowed mode** - Added a 2x scale option to the pause menu to make the game more playable in windowed mode! Still research to be done for borderless windowed mode  \r\n- **Autofire Setting** - Wrist getting tired? New check box added to the pause menu to enable the rapid fire weapon mode which is typically locked to the max weapon upgrade\r\n- **Info Page** - New GUI page added to the client to track remaining checks, received items, and goal progress\r\n\r\n### Changes\r\n\r\n- **Priority Locations** - Tank completions are now marked as priority to make progression items more likely to show up in exciting places. Aliens are also priority if aliensanity is enabled.\r\n- **Bonus Shell Tickets** - The `bonus shell filler` item no longer just gives shells, it now gives a ticket to start a random tank's bonus round from the tank select. Gotta earn those shells!\r\n- **Bonus Pet Locations** (`bonus_pet_locations`) - Bonus pets are now always included as locations. This option now chooses how many bonus pet locations are allowed as default locations (can hold progression) vs filler only (0-4).\r\n\r\n### New YAML Options\r\n\r\n- **Death Link** (`death_link`) - Toggle Death Link integration. Now your friends can share in the insanity!\r\n- **Death Link Fish Amnesty** (`death_link_amnesty`) - Configures how many fish must die before sending a Death Link\r\n- **Death Link Receive Effect** (`death_link_effect`) - Configures the penalty when receiving a Death Link (kill all fish or activate trap)\r\n- **Alien Randomization** (`alien_randomization`) - Randomizes which tanks each alien appears in. Each tank has 3-4 aliens, and each alien appears in at least 2 tanks. Each level deeper in a tank has more chance to spawn two at once. Good luck with the 1-1 bilaterus ;)\r\n- **Bonus Starting Guppies** (`bonus_starting_guppies`) - Sets the maximum number of bonus starting guppies included in the filler pool (0-10). Each filler item has a 50% chance of being a bonus starting guppy until this limit is reached\r\n\r\n### Planned Features\r\n\r\n- **Tracker integration** - Integrate APWorld with pop tracker\r\n---\r\n\r\n## Release Assets\r\n- **`insaniquarium.apworld`**: Archipelago game world package.\r\n- **`Insaniquarium.yaml`**: Player configuration YAML template.\r\n- **`winfish-source-v0.3.0.zip`**: Source code of the WinFish Archipelago client.\r\n",
+      "download_url": "https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.3.0/insaniquarium.apworld",
+      "has_manifest": true,
+      "hash_sha256": "de0c81c2636c1481bb6f63a12c36c7148011443076a63928af1fc17a5c04cdb9",
+      "html_url": "https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 17307,
+      "source_url": "https://api.github.com/repos/benyoung32/Archipelago",
+      "tag": "release-insaniquarium-v0.3.0",
+      "title": "Insaniquarium Deluxe v0.3.0",
+      "version_simple": "0.3.0",
+      "world_version": "0.3.0"
+    }
+  }
+}
