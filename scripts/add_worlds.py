@@ -319,8 +319,8 @@ for game in games_without_links:
 
 all_names = ",".join(added_worlds)
 print(f"Added worlds: {all_names}")
-if os.environ.get("GITHUB_ENV"):
-    with open(os.environ["GITHUB_ENV"], "a") as f:
+if os.environ.get("GITHUB_OUTPUT"):
+    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
         f.write(f"ADDED_WORLDS={all_names}\n")
 
 if len(spreadsheet_aliases) != num_aliases:
