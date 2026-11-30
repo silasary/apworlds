@@ -1,0 +1,19 @@
+# Pokemon Black 2 and White 2
+
+
+
+
+## Downloads
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld">Latest Version (0.1.4)</a>
+- <a href="downloads.html">View all versions</a>
+
+## Game Information
+
+
+
+## Other Documentation files
+- <a href="changelog">changelog</a>
+- <a href="changes">changes</a>
+- <a href="credits">credits</a>
+- <a href="roadmap">roadmap</a>
+- <a href="setup">setup</a>

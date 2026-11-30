@@ -1,9 +1,12 @@
 # Here Comes Niko!
 
 ## Latest
-- <a href="https://github.com/niieli/Niko-Archipelago/releases/download/0.8.6/hcniko.apworld">Latest Version (0.8.6)</a>
+- <a href="https://github.com/niieli/Niko-Archipelago/releases/download/0.8.7/hcniko.apworld">Latest Version (0.8.7)</a>
 
 ## All Versions
+
+#### v0.8.7
+- <a href="https://github.com/niieli/Niko-Archipelago/releases/download/0.8.7/hcniko.apworld">https://github.com/niieli/Niko-Archipelago/releases/download/0.8.7/hcniko.apworld</a>
 
 #### v0.8.6
 - <a href="https://github.com/niieli/Niko-Archipelago/releases/download/0.8.6/hcniko.apworld">https://github.com/niieli/Niko-Archipelago/releases/download/0.8.6/hcniko.apworld</a>

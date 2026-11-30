@@ -1,0 +1,37 @@
+# Pokemon Black 2 and White 2
+
+## Latest
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld">Latest Version (0.1.4)</a>
+
+## All Versions
+
+#### v0.1.4
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld</a>
+
+#### v0.1.3
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.3/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.3/pokemon_b2w2.apworld</a>
+
+#### v0.1.2
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.2/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.2/pokemon_b2w2.apworld</a>
+
+#### v0.1.1
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.1/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.1/pokemon_b2w2.apworld</a>
+
+#### v0.1.0
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.0/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.0/pokemon_b2w2.apworld</a>
+
+#### v0.0.5
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.5/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.5/pokemon_b2w2.apworld</a>
+
+#### v0.0.4
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.4/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.4/pokemon_b2w2.apworld</a>
+
+#### v0.0.3
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.3/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.3/pokemon_b2w2.apworld</a>
+
+#### v0.0.2
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.2/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.2/pokemon_b2w2.apworld</a>
+
+#### v0.0.1
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.1/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.0.1/pokemon_b2w2.apworld</a>
+

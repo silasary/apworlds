@@ -1,0 +1,40 @@
+# Kingdom Hearts III
+
+## Latest
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.12/kh3.apworld">Latest Version (2.0.0b12)</a>
+
+## All Versions
+
+#### v2.0.0b12
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.12/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.12/kh3.apworld</a>
+
+#### v2.0.0b11
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.11/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.11/kh3.apworld</a>
+
+#### v2.0.0b10
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.10/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.10/kh3.apworld</a>
+
+#### v2.0.0b9
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.9/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.9/kh3.apworld</a>
+
+#### v2.0.0b8
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.8/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.8/kh3.apworld</a>
+
+#### v2.0.0b7
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.7/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.7/kh3.apworld</a>
+
+#### v2.0.0b6
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.6/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.6/kh3.apworld</a>
+
+#### v2.0.0b5
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.5/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.5/kh3.apworld</a>
+
+#### v2.0.0b4
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.4/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.4/kh3.apworld</a>
+
+#### v2.0.0b3
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.3/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.3/kh3.apworld</a>
+
+#### v2.0.0b2
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.2/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.2/kh3.apworld</a>
+
