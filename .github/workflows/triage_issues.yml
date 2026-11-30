@@ -47,7 +47,7 @@ jobs:
         uses: peter-evans/create-pull-request@v8
         with:
             branch: issue-${{ github.event.issue.number }}
-            title: "Triage World Request: ${{ steps.triage.outputs.added_worlds }}"
+            title: "Triage World Request: ${{ steps.triage.outputs.ADDED_WORLDS }}"
             add-paths: 'index/*.json'
             reviewers: silasary
             body: |
