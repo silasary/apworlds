@@ -237,6 +237,7 @@ if args.dark:
     default_flags["after_dark"] = True
 if args.unready:
     default_flags["unready"] = True
+added_worlds = []
 
 queue = list(set(queue))
 for url in queue.copy():
@@ -270,6 +271,7 @@ for url in queue.copy():
         #     print(f"Skipping {world} due to uppercase letters in filename")
         #     continue
         print(f"Added {world} from {github}")
+        added_worlds.append(manifest.get("game", world))
         if manifest.get("game") in ad_games and "after_dark" not in manifest.setdefault("flags", []):
             manifest["flags"].append("after_dark")
             manifest_manager.save_manifest(world=pathlib.Path("index", world + ".json"), manifest=manifest)
@@ -300,3 +302,7 @@ for world in index_manager.files:
 
 for game in games_without_links:
     print(f"{game} is in the spreadsheet, but was not found in the index and did not have a link to a repo")
+
+if os.environ.get("GITHUB_ENV"):
+    with open(os.environ["GITHUB_ENV"], "a") as f:
+        f.write(f"ADDED_WORLDS={','.join(added_worlds)}\n")
