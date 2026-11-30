@@ -1,9 +1,12 @@
 # Wargroove 2
 
 ## Latest
-- <a href="https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.13/wargroove2.apworld">Latest Version (1.1.14)</a>
+- <a href="https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.14/wargroove2.apworld">Latest Version (1.1.14.post2)</a>
 
 ## All Versions
+
+#### v1.1.14.post2
+- <a href="https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.14/wargroove2.apworld">https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.14/wargroove2.apworld</a>
 
 #### v1.1.14
 - <a href="https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.13/wargroove2.apworld">https://github.com/FlySniper/Archipelago/releases/download/wargroove2-1.1.13/wargroove2.apworld</a>

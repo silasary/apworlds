@@ -1,9 +1,12 @@
 # Y2ROLL
 
 ## Latest
-- <a href="https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.6/y2roll.apworld">Latest Version (0.0.6)</a>
+- <a href="https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.7/y2roll.apworld">Latest Version (0.0.7)</a>
 
 ## All Versions
+
+#### v0.0.7
+- <a href="https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.7/y2roll.apworld">https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.7/y2roll.apworld</a>
 
 #### v0.0.6
 - <a href="https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.6/y2roll.apworld">https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.6/y2roll.apworld</a>

@@ -2,279 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-11-29T12:18:59.870855+00:00</updated>
+  <updated>2026-11-30T00:21:54.441949+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.0</id>
-    <title>Manual_FantasyLife_JBtheShadow v1.3.0</title>
-    <updated>2026-11-24T18:29:55+00:00</updated>
-    <author>
-      <name>JBtheShadow</name>
-    </author>
-    <content>## New: Bingo Goal Line Count&#13;
-Added a new option that allows you to set how many lines you need to clear to achieve your bingo goal.&#13;
-Before this the only option available was blackout.&#13;
-&#13;
-## Changes:&#13;
-* Adjustments to bingo goal logic to account for the new option;&#13;
-&#13;
-## Fixes:&#13;
-* Found a bug in one of the rules adding an extra '|' to the skill level location requires;&#13;
-&#13;
-## TODO:&#13;
-- [ ] Same items as previous release;</content>
-    <link href="https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.0-pre3</id>
-    <title>Crash2 v0.5.0rc3</title>
-    <updated>2026-11-24T20:47:23+00:00</updated>
-    <author>
-      <name>Sim10XXX</name>
-    </author>
-    <author>
-      <name>alexdass</name>
-    </author>
-    <content>## Additions:&#13;
-- Unstuck button now does something (will cost you a life / deathlink if you are in an area where you can lose lives)&#13;
-&#13;
-## Bug Fixes:&#13;
-- Fixed incorrect ability lock logic in Hang Eight&#13;
-- Fixed generation error when ability lock is enabled and life sanity is disabled&#13;
-- Fixed no lives trap ending on the gameover screen removing all your reserved lives&#13;
-- Fixed size traps potentially sending Crash into the sky (and also it should drop you when hanging less often)&#13;
-- Made life count checks less likely to fail sending (probably, kinda hard to test)&#13;
-  - If they didn't send, restarting the client and reconnecting should send them for sure&#13;
-- Fixed deathlink in certain areas softlocking the game (where "BONUS" text suddenly appears on screen)&#13;
-- The client no longer sends a deathlink when receiving a deathlink that causes a gameover&#13;
-- Fixed receiving a deathlink at a certain timing during a level loading causing the game to crash&#13;
-- Fixed the demo sending deathlinks and life count checks</content>
-    <link href="https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.0-pre3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Mysteryem/Archipelago-TCS/releases/tag/v2.0.1</id>
-    <title>Lego Star Wars: The Complete Saga v2.0.1</title>
-    <updated>2026-11-24T22:41:34+00:00</updated>
-    <author>
-      <name>Mysteryem</name>
-    </author>
-    <content># Known Issues&#13;
-- The pause screen text for showing goal progress does not get reset properly when closing the client, so the text can stack up if you open and close the client repeatedly&#13;
-&#13;
-# Changes&#13;
-- Locations within chapters now include the short {episode}-{chapter} in the location name in brackets, e.g. "Secret Plans (4-1)" instead of just "Secret Plans"&#13;
-- Locations within gold brick bonuses now include "Gold Brick Bonus" in the location name in brackets&#13;
-- Universal Tracker is now allowed to load even if the logic used in generation does not match the logic of your client, but a warning will be shown in the client that Universal Tracker may not be accurate. If the logic differs a lot, then Universal Tracker won't be allowed to run like before, but there are no two APWorld versions where this can currently happen.&#13;
-&#13;
-# Fixes&#13;
-- Fix UT Deferred Events only working for slot 1&#13;
-- Fix "Darth Vader (3-6)" showing as a possible boss and counting separately from "Anakin Skywalker (3-6)" in the bosses yaml options&#13;
-- The AllowedBosses option's docstring now correctly uses "The Emperor (6-5)" instead of the old "Darth Sidious (6-5)" name&#13;
-&#13;
-# Logic fixes&#13;
-- Fix Negotiations double force field room minikits expecting PROTOCOL_PANEL instead of SHORTIE&#13;
-- Add Normal+ logic for completing Dagobah with `Luke Skywalker (Dagobah)` and a custom character</content>
-    <link href="https://github.com/Mysteryem/Archipelago-TCS/releases/tag/v2.0.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.5</id>
-    <title>The Grinch v1.6.5</title>
-    <updated>2026-11-24T23:24:12+00:00</updated>
-    <author>
-      <name>MarioSpore</name>
-    </author>
-    <author>
-      <name>SomeJakeGuy</name>
-    </author>
-    <content>## Changes&#13;
-- A new `language` option, for those who will play&#13;
-_The Grinch_ in a language that's not English today!&#13;
-  - Switching this will rename each telescope location&#13;
-so it has, in that language, a more proper quotation.&#13;
-- `Dump it to Crumpit` and `Who sent me back?`&#13;
-have both been removed, but they'll some day come back.&#13;
-&#13;
-## Fixes&#13;
-- `deathlink` players rejoice! You're surely find it quite nice&#13;
-that receives do not break after dying only twice.&#13;
-- The rockets are set, and it's time for ignition:&#13;
-Advanced logic's fixed for the Fireworks mission.</content>
-    <link href="https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/jordansds/Archipelago_TWW3_Alt/releases/tag/v0.11.7</id>
-    <title>Total War Warhammer 3 v0.11.7</title>
-    <updated>2026-11-24T23:27:42+00:00</updated>
-    <author>
-      <name>jordansds</name>
-    </author>
-    <content>Added custom length option for game length.&#13;
-&#13;
-Hard logic not implemented on V0.11.X, use V0.10 and rollback TWW3 if you desperately want/need it.&#13;
-&#13;
-Installation instructions can be found [here](https://github.com/jordansds/Archipelago_TWW3_Alt/blob/main/README.md).&#13;
-[FAQ](https://github.com/jordansds/Archipelago_TWW3_Alt/blob/main/FAQ.md).</content>
-    <link href="https://github.com/jordansds/Archipelago_TWW3_Alt/releases/tag/v0.11.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.11</id>
-    <title>HydraUTBridge v0.7.0b11</title>
-    <updated>2026-11-25T01:16:16+00:00</updated>
-    <author>
-      <name>SWCreeperKing</name>
-    </author>
-    <content>## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled&#13;
-&#13;
-Added:&#13;
-- Map Editor: All Locations visible while adding locations&#13;
-&#13;
-Changed:&#13;
-- Godot to 4.8 beta 5&#13;
-- Split hint copy messages into 2, making entrance its own copy&#13;
-&#13;
-Fixed:&#13;
-- (mostly) Custom Assets caching&#13;
-- Playerlist thinking every command is !status&#13;
-- Hint table player sorting (thanks Selene)&#13;
-- (actually this time) New Item popup&#13;
-&#13;
--# Follow the [readme](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md&gt;) for instructions and feature list&#13;
--# [v0.7.0 Release blockers](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2&gt;)</content>
-    <link href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.11"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.1.1-alpha</id>
-    <title>Sonic Unleashed v0.1.1a0</title>
-    <updated>2026-11-25T01:31:24+00:00</updated>
-    <author>
-      <name>TwinklePillar</name>
-    </author>
-    <content># Changelog&#13;
-- Changed medal texture to the Archipelago logo&#13;
-- Shoes now disappear after collecting their location&#13;
-- Added Death Link&#13;
-- Added Trap Link&#13;
-  - The only accepted traps at the moment are the 3 implemented traps&#13;
-- Added Ring Link&#13;
-- Added an option to make goal Eggmanland or Egg Dragoon&#13;
-- Massively expanded the amount of location groups&#13;
-&#13;
-## Bug Fixes&#13;
-- Fixed the black screen bug&#13;
-- `Tip Top Tea 7 - Videotape #24` now requires Stomp and Air Boost&#13;
-- Fixed UT erroneously saying shops were in logic if `include_day` was off (requires regen)&#13;
-- Fixed item count validation when changing `medal_items`&#13;
-- Fixed Eggmanland (Stage) logic requiring Stomp instead of Wall Jump&#13;
-- Wentos media are now considered Apotos Hub locations&#13;
-- Countries on the World Map no longer appear if you don't have access to them&#13;
-&#13;
-Compatible with v0.1.0-alpha</content>
-    <link href="https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.1.1-alpha"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.4</id>
-    <title>Slay the Spire II v1.4.2.post2</title>
-    <updated>2026-11-25T04:10:58+00:00</updated>
-    <author>
-      <name>Kirbyfanner</name>
-    </author>
-    <author>
-      <name>Platano Bailando</name>
-    </author>
-    <author>
-      <name>Lyxn</name>
-    </author>
-    <author>
-      <name>MartyredG</name>
-    </author>
-    <author>
-      <name>Terairk</name>
-    </author>
-    <content>&gt; [!WARNING]&#13;
-&gt; Steam workshop's update process is down currently as of 25/11/2026 due to a malware wave. So this includes many many mods including RitsuLib and us, as such there is no current workshop release for our dependencies and our mod. So you must download RitsuLib and this mod manually. https://github.com/BAKAOLC/STS2-RitsuLib/releases. Download the variant pack version and install it manually like you would this mod.&#13;
-&#13;
-&gt; [!IMPORTANT]&#13;
-&gt; **Play on the game's beta branch.** Main-branch support is on thin ice but supported none the less: the mod still runs there, but it's largely untested and new game features might not be supported on it.&#13;
-&#13;
-## Setup&#13;
-&#13;
-For installation, YAML configuration, generation and connection instructions, see&#13;
-[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).&#13;
-&#13;
-Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.16+** separately. https://github.com/BAKAOLC/STS2-RitsuLib/releases. Download the variant pack version and install it manually like you would this mod.&#13;
-&#13;
-The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder), and the mod's **Mod Website &amp; YAML Builder** button opens it. [sts2ap.net](https://sts2ap.net/#/builder) gets the new options later.&#13;
-&#13;
-# Version Information&#13;
-&#13;
-- **Archipelago Mod:** 2.2.4&#13;
-- **APWorld:** 1.4.2&#13;
-- **Slay the Spire II main branch:** v0.111.1&#13;
-- **Slay the Spire II beta branch:** v0.114.0&#13;
-&#13;
-# Changelist&#13;
-&#13;
-1) Character relics can now spawn in treasure chests (bypassing base game behaviour for fun's sake).&#13;
-2) Support for v0.114.0 on the beta branch.&#13;
-3) Re-added the Back button to the character select screen.&#13;
-4) The Archipelago button on the top bar now shows its keybind in keyboard-only mode, like the Deck and Map buttons.&#13;
-&#13;
-### Version compatibility&#13;
-&#13;
-The APWorld is still 1.4.2, so seeds generated for 2.2.3 work with this mod. This mod needs STS2-RitsuLib 0.6.16 or newer.&#13;
-&#13;
-Everyone in a multiplayer lobby should use the same mod version and game branch.&#13;
-&#13;
-Tested in singleplayer on the beta branch.&#13;
-&#13;
-## Known Issues/Limitations&#13;
-&#13;
-- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.&#13;
-- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.&#13;
-&#13;
-</content>
-    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/tathxo/DSAP/releases/tag/v0.3.2</id>
-    <title>Dark Souls Remastered v0.3.2</title>
-    <updated>2026-11-25T10:26:10+00:00</updated>
-    <author>
-      <name>Noka</name>
-    </author>
-    <author>
-      <name>ArsonAssassin</name>
-    </author>
-    <content># Version 0.3.2 - Stability&#13;
-[Setup Guide](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/setup_en.md)&#13;
-[Game Info](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/en_Dark%20Souls%20Remastered.md)&#13;
-&#13;
-### 2026-11-28 - v0.3.2.1 Client hotfix - updated `dsr-Windows-x64.zip`. Compatible with all 0.3.x generated apworlds.&#13;
-* Fix - incoming weapon upgrades not working when steps set to 0 and base &amp; max non-zero.&#13;
-* Fix - Attempt to set pause hook to not be on by default&#13;
-&#13;
-### Version update -&gt; 0.3.2. **Client is compatible with all 0.3.x generated apworlds**. &#13;
-* Client and Apworld updated.&#13;
-**Make sure your host generates with a v0.3.x apworld.**.&#13;
-&#13;
-&#13;
-&#13;
-&#13;
-### Features&#13;
-* NG+ / End Credits prevention - DSAP will now prevent you linking the flame or triggering the Dark Lord cutscene upon leaving the arena after killing Gwyn, if either 1) killing him does not complete your goal, or 2) Auto-Release is off &amp; you have checks left in your game. If you have goaled and your game is released (either automatically or through !release), or if all checks were completed, then you are allowed to finish your game. At that point, entering the Kiln outside of his arena will trigger the Dark Lord cutscene; if you are in his arena upon meeting the conditions, you can instead Link the Flame.&#13;
-* Key Item safety - Upon detection of being in-game, DSAP now scans player's inventory to ensure they have all key items they ought to have received, to recover from rare issues like items being lost due to crashes.&#13;
-&#13;
-### Fixes&#13;
-* Fog walls should now no longer fail to unlock - Event locking has been completely reworked&#13;
-* Maintenance/protection: Added monitoring to report on if the hooks DSAP places in the game get removed by the game's code-checking processes, and print a message and attempt to replace them when so.&#13;
-* Domhnall's Gwyndolin armor set locations were erroneously not being created for O+S goal when Catacombs (and Gwyndolin) locations were created.&#13;
-* Resolved UT hook errors and potential bugs with yamlless support&#13;
-* Fail harder and more explicitly in the invalid case of player running DSAP on top of HPR's item randomizer</content>
-    <link href="https://github.com/tathxo/DSAP/releases/tag/v0.3.2"/>
-  </entry>
   <entry>
     <id>https://github.com/NyanMC/build-a-jetpack/releases/tag/0.3.1</id>
     <title>Build a Jetpack v0.3.1</title>
@@ -569,6 +301,19 @@ The Glover AP Logic Builder has been updated to reflect the changes.&#13;
 &#13;
 **Full Changelog**: https://github.com/Smg065/GloverArchipelago/compare/v1.1.0...v1.1.1</content>
     <link href="https://github.com/Smg065/GloverArchipelago/releases/tag/v1.1.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/jordansds/Archipelago_TWW3_Alt/releases/tag/v0.11.8</id>
+    <title>Total War Warhammer 3 v0.11.8</title>
+    <updated>2026-11-26T23:48:50+00:00</updated>
+    <author>
+      <name>jordansds</name>
+    </author>
+    <content>Improved YAML descriptions, changed battlesanity scaling.&#13;
+&#13;
+Installation instructions can be found [here](https://github.com/jordansds/Archipelago_TWW3_Alt/blob/main/README.md).&#13;
+[FAQ](https://github.com/jordansds/Archipelago_TWW3_Alt/blob/main/FAQ.md).</content>
+    <link href="https://github.com/jordansds/Archipelago_TWW3_Alt/releases/tag/v0.11.8"/>
   </entry>
   <entry>
     <id>https://github.com/WolfBoi008/One-More-Night/releases/tag/3.2.2</id>
@@ -1833,5 +1578,206 @@ N/A&#13;
 &#13;
 **Full Changelog**: https://github.com/lepideble/factorio-apworld/compare/platformer-0.5.2...platformer-0.5.3</content>
     <link href="https://github.com/lepideble/factorio-apworld/releases/tag/platformer-0.5.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.1</id>
+    <title>Final Fantasy Resonance v0.32.1</title>
+    <updated>2026-11-29T12:20:58+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is v0.32.0 with a hotfix for locations dropping off the Map screen, and fast travel refused them even after you'd walked around in them. Thanks to the tester who reported it. Only the mod changed, so you can keep your seed.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.63.1, build `a6a858dc`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.32.1, build `e0989726`, same as v0.32.0) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`. The mod logs `version 0.63.1 (build a6a858dc)` to `UE4SS.log` when it loads.&#13;
+- No new seed needed. The apworld's build is the same as v0.32.0's (`e0989726`), so a v0.32.0 seed works as it is. You can swap in the new apworld or keep the old one.&#13;
+- If the capital already went missing on your save, walk into it from the world map and stand there for a couple of seconds. It comes back on the Map screen and works for fast travel again.&#13;
+&#13;
+### What's changed since v0.32.0&#13;
+&#13;
+- Fast travel counts Grandshelt's capital and castle once you walk in. The game uses one shared id for the capital's three maps (and another for the castle's two), and the walk-in rule from v0.32.0 didn't know about it. So it never counted the capital as walked in, and it cleared the capital's visited mark even while you stood in it. Lake Dorr had the same setup and is covered too.&#13;
+- A place you walk into for the first time gets its visited mark back, in case the old build took it away.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- Walk into Grandshelt's capital, leave, and open the Map screen. The capital should be there, and fast travel should go to it. Same for the castle.&#13;
+- Your log should have `fast travel: map 2010 walked in`, `2011` and `2017`. On a save that had lost the capital you'll also see `fast travel: maps ... marked visited again`.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+Same as v0.32.0, see its [release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.0).&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14</id>
+    <title>Wargroove 2 v1.1.14.post2</title>
+    <updated>2026-11-29T17:29:54+00:00</updated>
+    <author>
+      <name>Fly Hyping</name>
+    </author>
+    <author>
+      <name>Magnemania</name>
+    </author>
+    <author>
+      <name>Akblabla</name>
+    </author>
+    <author>
+      <name>Luminary Lytra</name>
+    </author>
+    <content># Wargroove 2 - 1.1.14 Map Fixes&#13;
+- Fixed Precarious Cliffs giving the player a victory when they route the enemy.&#13;
+- Removed cringe dialogue from Terrible Tributaries.</content>
+    <link href="https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14"/>
+  </entry>
+  <entry>
+    <id>https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.7</id>
+    <title>Y2ROLL v0.0.7</title>
+    <updated>2026-11-29T18:01:04+00:00</updated>
+    <author>
+      <name>josephwhite</name>
+    </author>
+    <content>Both&#13;
+- Added KnockbackLink.&#13;
+&#13;
+Client&#13;
+- Upgraded GodotAP.&#13;
+&#13;
+Apworld&#13;
+- Changed TrapWeights from OptionDict to OptionCounter to support webhost.&#13;
+&#13;
+**Full Changelog**: https://github.com/josephwhite/Y2ROLL-mods/compare/0.0.6...0.0.7</content>
+    <link href="https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.2</id>
+    <title>The Legend of Zelda: Four Swords Adventures v0.1.2</title>
+    <updated>2026-11-29T20:13:06+00:00</updated>
+    <author>
+      <name>Drogings</name>
+    </author>
+    <content>* Combined all Key and Moon Pearl items into their respective level's Key and Moon Pearl items&#13;
+* The Client will remember what Doors and Gates were opened&#13;
+* Added Big Chests as locations&#13;
+* Added 3 new traps&#13;
+* Added Option to disable traps&#13;
+* Added a trick rule&#13;
+* Remade Key and Moon Pearl logic for the new system&#13;
+* Fixed some logic&#13;
+* Fire Trap now sets all 4 Links on fire&#13;
+* Fixed issue when Fire Trap is received during a transition&#13;
+* Fixed wrong Royal Jewel color in the notifications for Red and Purple&#13;
+* Fixed Duplicate Ticket message when the Client is restarted</content>
+    <link href="https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.7</id>
+    <title>The Grinch v1.6.7</title>
+    <updated>2026-11-29T22:49:40+00:00</updated>
+    <author>
+      <name>MarioSpore</name>
+    </author>
+    <author>
+      <name>SomeJakeGuy</name>
+    </author>
+    <content>## Bugfixes&#13;
+- Major catastrophic bug that prevents goaling due to random bizhawk disconnects if you are in specific cutscenes.</content>
+    <link href="https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/tag/v1.4.0</id>
+    <title>Nubby's Number Factory v1.4.0</title>
+    <updated>2026-11-29T22:50:08+00:00</updated>
+    <author>
+      <name>SsL2727</name>
+    </author>
+    <content>**Update all three:** the apworld, the patcher (run it on your game), and optionally the PopTracker pack. Close the game first.
+
+## Downloads
+- `NNF_AP_Patcher.exe` - run it and click **Back up + Patch**. Replaces the old "download a pre-patched data.win" step. Works on both current Steam builds and updates an older Archipelago patch in place.
+- `nubbys_number_factory.apworld` - replace the one in `custom_worlds` and restart the Launcher.
+- `nnf_poptracker_pack.zip` - PopTracker pack (unchanged).
+- `PatchApItemLockV30_MASTER.csx` - patch source, for building it yourself.
+
+## Fixes
+**Checks not sending**
+- Players who had never opened Nubby Trials sent no checks at all while still receiving items.
+- Reconnecting after the archipelago.gg room changed port (it does this when the room wakes from idle) wiped your save and replayed items. Rooms are now matched by seed and slot, and an already-split save is merged back automatically on connect.
+- Checks detected while disconnected were lost; they're now kept until the server confirms them.
+- Points checks stalled: progress toward the next points goal was thrown away at every game over.
+- An AP shop purchase was lost if you left the shop right after buying, or reconnected.
+
+**Crashes**
+- Normal Shop crash ("DoConv illegal undefined/null use at scr_GiveItem") when the only unlocked Normal Shop items can't appear in rounds 1-10 (e.g. only E-Block).
+- Crash on boot or autosave ("Attempting to read from outside the buffer") after a save failed to write, e.g. on a full disk.
+
+**Generation (new seeds only)**
+- Zone and feature unlocks now have real logic, so they can't be placed behind what they unlock, and can no longer be cut from small seeds.
+- Solo seeds with 0 starting supervisors now start with one (the game was unplayable otherwise).
+
+**Other**
+- `/resync` no longer doubles permanent bonuses or re-fires traps.
+- "Reach Round 20/40/60" is awarded even while the next zone is locked.
+- Removed debug logging that grew without limit.
+
+Existing rooms keep working with the new client; the generation fixes apply to newly generated seeds.
+</content>
+    <link href="https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/tag/v1.4.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0</id>
+    <title>Metroid: Samus Returns v0.4.0</title>
+    <updated>2026-11-29T23:59:43+00:00</updated>
+    <author>
+      <name>lil David</name>
+    </author>
+    <content>## Logic changes&#13;
+* Added combat logic&#13;
+  * This adds E-tanks as expected items to navigate.&#13;
+    * In general, the requirements go up as you go further into the game, starting at 1 in Area 2 and going up to 5 in Area 8.&#13;
+    * The area-wide combat requirements are based on the number of E-tanks and don't depend on your suits&#13;
+  * It also adds more specific energy requirements for boss fights&#13;
+    * These do depend on what suits you have&#13;
+  * This is affected by a new combat_logic option. Normal is the new logic, minimal is the way it was before with only ammo required for bosses, and no logic removes ammo requirements. Logic still always expects the items needed to defeat the bosses hitless.&#13;
+* Added a new Damage Runs trick&#13;
+  * This covers running through thorns, fleech swarms, and purple chozo seal liquid&#13;
+    * Some thorns and purple liquid dips were originally covered by Damage Boost. All instances of that have been moved to this one so there are now appropriate energy requirements.&#13;
+    * Many thorns were not originally covered, so this trick can now account for sequence breaking the Lightning Armor requirement in a whole bunch of new places.&#13;
+    * Heated rooms and lava dives are not included.&#13;
+    * The levels on this trick set the amount of energy expected to do these if enabled.&#13;
+* Miscellaneous adjustments to some other rules&#13;
+&#13;
+## Game changes&#13;
+* Fixed starting inventory items not appearing in the spoiler in the credits&#13;
+&#13;
+## Client changes&#13;
+* Updated the death link handling to send the game as little data as possible, hopefully reducing the risk of the connection breaking while the game is paused&#13;
+* Fixed the client spamming hints at the AP server&#13;
+&#13;
+## Universal Tracker changes&#13;
+* Adjusted display for missile damage and escape logic rule explanations&#13;
+&#13;
+**Full Changelog**: https://github.com/lilDavid/AP-SamusReturns/compare/0.3.2...0.4.0</content>
+    <link href="https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0"/>
+  </entry>
+  <entry>
+    <id>https://files.fourisland.com/releases/lingo2-archipelago/apworld/v9.5.1/lingo2.apworld</id>
+    <title>Lingo 2 v9.5.1</title>
+    <updated>2026-11-30T00:15:30.342429+00:00</updated>
+    <author>
+      <name>hatkirby</name>
+    </author>
+    <content/>
+    <link href="https://files.fourisland.com/releases/lingo2-archipelago/apworld/v9.5.1/lingo2.apworld"/>
   </entry>
 </feed>

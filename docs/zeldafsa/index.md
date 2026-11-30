@@ -1,13 +1,14 @@
 # The Legend of Zelda: Four Swords Adventures
 
-
+The Legend of Zelda: Four Swords Adventures follows Link as he splits into four colored copies of himself
+to rescue Princess Zelda and the Shrine Maidens from the wind mage Vaati and the true mastermind, Ganon.
 
 
 ## Downloads
-- <a href="https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.0/ZeldaFSA.apworld">Latest Version (0.1.0)</a>
+- <a href="https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.2/ZeldaFSA.apworld">Latest Version (0.1.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
 

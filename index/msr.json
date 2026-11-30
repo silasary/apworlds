@@ -3,18 +3,24 @@
     "lil David"
   ],
   "description": "Metroid: Samus Returns is a complete reimagining of the Game Boy title Metroid II: Return of\nSamus. In the randomizer, you must locate power-ups and collect Metroid DNA scattered across\nSR388. Additionally, the hazardous liquid throughout the planet is drained from the start so\nyou can explore the areas freely, and the Chozo seals provide hints instead.",
-  "flags": [],
+  "flags": [
+    "supports_deathlink"
+  ],
   "game": "Metroid: Samus Returns",
   "github": "https://github.com/lilDavid/AP-SamusReturns",
   "license": "GPL-3.0",
   "manifest_fields": [
     "authors",
+    "flags",
     "minimum_ap_version",
+    "repo_url",
+    "tracker",
     "world_version"
   ],
   "setup_guide_url": "https://github.com/lilDavid/AP-SamusReturns/blob/main/src/msr/docs/setup_en.md",
   "sheet_disclosure": "Unknown",
   "sheet_stability": "Unstable",
+  "tracker": "https://github.com/LuigiXRules/Metroid-Samus-Returns-Poptracker-Pack",
   "tutorials": [
     [
       "Multiworld Setup Guide",
@@ -162,6 +168,21 @@
       "title": "0.3.2",
       "version_simple": "0.3.2",
       "world_version": "0.3.2"
+    },
+    "0.4.0": {
+      "created_at": "2026-11-29T23:59:43Z",
+      "description": "## Logic changes\r\n* Added combat logic\r\n  * This adds E-tanks as expected items to navigate.\r\n    * In general, the requirements go up as you go further into the game, starting at 1 in Area 2 and going up to 5 in Area 8.\r\n    * The area-wide combat requirements are based on the number of E-tanks and don't depend on your suits\r\n  * It also adds more specific energy requirements for boss fights\r\n    * These do depend on what suits you have\r\n  * This is affected by a new combat_logic option. Normal is the new logic, minimal is the way it was before with only ammo required for bosses, and no logic removes ammo requirements. Logic still always expects the items needed to defeat the bosses hitless.\r\n* Added a new Damage Runs trick\r\n  * This covers running through thorns, fleech swarms, and purple chozo seal liquid\r\n    * Some thorns and purple liquid dips were originally covered by Damage Boost. All instances of that have been moved to this one so there are now appropriate energy requirements.\r\n    * Many thorns were not originally covered, so this trick can now account for sequence breaking the Lightning Armor requirement in a whole bunch of new places.\r\n    * Heated rooms and lava dives are not included.\r\n    * The levels on this trick set the amount of energy expected to do these if enabled.\r\n* Miscellaneous adjustments to some other rules\r\n\r\n## Game changes\r\n* Fixed starting inventory items not appearing in the spoiler in the credits\r\n\r\n## Client changes\r\n* Updated the death link handling to send the game as little data as possible, hopefully reducing the risk of the connection breaking while the game is paused\r\n* Fixed the client spamming hints at the AP server\r\n\r\n## Universal Tracker changes\r\n* Adjusted display for missile damage and escape logic rule explanations\r\n\r\n**Full Changelog**: https://github.com/lilDavid/AP-SamusReturns/compare/0.3.2...0.4.0",
+      "download_url": "https://github.com/lilDavid/AP-SamusReturns/releases/download/0.4.0/msr.apworld",
+      "has_manifest": true,
+      "hash_sha256": "b92ed056861555babb9c2ad8e0038d76b19b0341007aec2aa8cfff4f3a73d293",
+      "html_url": "https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 33992473,
+      "source_url": "https://api.github.com/repos/lilDavid/AP-SamusReturns",
+      "tag": "0.4.0",
+      "title": "0.4.0",
+      "version_simple": "0.4.0",
+      "world_version": "0.4.0"
     }
   }
 }

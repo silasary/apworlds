@@ -119,6 +119,22 @@
       "title": "0.32.0",
       "version_simple": "0.32.0",
       "world_version": "0.32.0"
+    },
+    "0.32.1": {
+      "created_at": "2026-11-29T12:20:58Z",
+      "description": "This is v0.32.0 with a hotfix for locations dropping off the Map screen, and fast travel refused them even after you'd walked around in them. Thanks to the tester who reported it. Only the mod changed, so you can keep your seed.\r\n\r\n### Downloads\r\n\r\n| File | Description |\r\n|---|---|\r\n| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.63.1, build `a6a858dc`) |\r\n| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.32.1, build `e0989726`, same as v0.32.0) |\r\n| `Final Fantasy Resonance.yaml` | Template player YAML with default options |\r\n\r\n### Install and upgrade\r\n\r\n- Replace the whole `FFRArchipelago` folder in `ue4ss\\Mods`. The mod logs `version 0.63.1 (build a6a858dc)` to `UE4SS.log` when it loads.\r\n- No new seed needed. The apworld's build is the same as v0.32.0's (`e0989726`), so a v0.32.0 seed works as it is. You can swap in the new apworld or keep the old one.\r\n- If the capital already went missing on your save, walk into it from the world map and stand there for a couple of seconds. It comes back on the Map screen and works for fast travel again.\r\n\r\n### What's changed since v0.32.0\r\n\r\n- Fast travel counts Grandshelt's capital and castle once you walk in. The game uses one shared id for the capital's three maps (and another for the castle's two), and the walk-in rule from v0.32.0 didn't know about it. So it never counted the capital as walked in, and it cleared the capital's visited mark even while you stood in it. Lake Dorr had the same setup and is covered too.\r\n- A place you walk into for the first time gets its visited mark back, in case the old build took it away.\r\n\r\n### Please test\r\n\r\n- Walk into Grandshelt's capital, leave, and open the Map screen. The capital should be there, and fast travel should go to it. Same for the castle.\r\n- Your log should have `fast travel: map 2010 walked in`, `2011` and `2017`. On a save that had lost the capital you'll also see `fast travel: maps ... marked visited again`.\r\n\r\n### Known issues\r\n\r\nSame as v0.32.0, see its [release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.0).\r\n\r\nMost of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.",
+      "download_url": "https://github.com/wrjones104/ffresonance-archipelago/releases/download/0.32.1/ff_resonance.apworld",
+      "has_manifest": true,
+      "hash_sha256": "ab5f298b3e775ca7743f85133d2659cb1ec1d0f4b98f5ecf05e002246bf7da8e",
+      "html_url": "https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.1",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 73276,
+      "source_url": "https://api.github.com/repos/wrjones104/ffresonance-archipelago",
+      "tag": "0.32.1",
+      "title": "0.32.1 - Map/Fast Travel Bugfix",
+      "version_simple": "0.32.1",
+      "world_version": "0.32.1"
     }
   }
 }
