@@ -27,9 +27,17 @@ class IndexManager:
             if not manifest:
                 continue
             self.files.append(file)
-            if game := manifest.get("game"):
-                self.manifests_by_game[game] = manifest
             self.manifests_by_filename[file.stem] = manifest
+            if game := manifest.get("game"):
+                if game in self.manifests_by_game:
+                    if "obsolete" in manifest.get("_filename", ""):
+                        continue
+                    if "obsolete" in self.manifests_by_game[game].get("_filename", ""):
+                        self.manifests_by_game[game] = manifest
+                        continue
+                    print(f"Warning: Duplicate game entry for {game}: {manifest['_filename']}; {self.manifests_by_game[game]['_filename']}")
+                else:
+                    self.manifests_by_game[game] = manifest
 
     def load_manifest(self, file_path: pathlib.Path, github_url: str = "", default_flags=None) -> dict:
         try:
