@@ -5,14 +5,18 @@ Locate the Infant Metroids to lure out the SA-X, set the self destruct, and esca
 
 
 ## Downloads
-- <a href="https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.0/metroidfusion.apworld">Latest Version (1.23.0)</a>
+- <a href="https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.1/metroidfusion.apworld">Latest Version (1.23.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Metroid Fusion">English</a>
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up Metroid Fusion for Archipelago on your computer.
+
+- <a href="multiworld_en">English by Rosalie</a>
 
 ## Other Documentation files
-- <a href="multiworld_en">multiworld_en</a>
+- <a href="en_Metroid_Fusion">en_Metroid_Fusion</a>
 - <a href="rom_changes">rom_changes</a>

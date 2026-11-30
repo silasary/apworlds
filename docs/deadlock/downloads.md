@@ -1,9 +1,12 @@
 # Deadlock
 
 ## Latest
-- <a href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.1/deadlock.apworld">Latest Version (1.2.1)</a>
+- <a href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.2/deadlock.apworld">Latest Version (1.2.2)</a>
 
 ## All Versions
+
+#### v1.2.2
+- <a href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.2/deadlock.apworld">https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.2/deadlock.apworld</a>
 
 #### v1.2.1
 - <a href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.1/deadlock.apworld">https://github.com/ArchipelagoBrad/deadlockipelago/releases/download/1.2.1/deadlock.apworld</a>

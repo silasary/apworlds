@@ -2,183 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-11-30T12:17:53.058793+00:00</updated>
+  <updated>2026-11-30T18:18:56.159129+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/tag/v1.5.39</id>
-    <title>Muse Dash v1.5.39</title>
-    <updated>2026-11-27T10:54:09+00:00</updated>
-    <author>
-      <name>DeamonHunter</name>
-    </author>
-    <content># Changes&#13;
-- Updated to SO FUNKIN' MUSE&#13;
-&#13;
-# Installation&#13;
-## Melonloader&#13;
-*Melonloader is required to play with this mod.  However reinstalling it is not required on update.*&#13;
-&#13;
-&gt; You can find Muse Dash's folder by finding the game in your steam library, right clicking it and choosing *Manage→Browse Local Files*.&#13;
-&#13;
-### Windows&#13;
-1. Download `MelonLoader.Installer.exe` from https://github.com/LavaGang/MelonLoader/releases/latest and run it.&#13;
-2. Select Muse Dash in the list of games.&#13;
-   - If Muse Dash does not appear, click add game manually then browse to `MuseDash.exe`.&#13;
-3. Click install. &#13;
-    - If the latest version is not working: **Untick Latest and select 0.7.2**&#13;
-&#13;
-### Linux&#13;
-1. Navigate to Muse Dash on steam, open properties and add the following to Launch Options: `WINEDLLOVERRIDES="version=n,b" %command%`&#13;
-2. Download `MelonLoader.Installer.Linux` from https://github.com/LavaGang/MelonLoader/releases/latest and run it.&#13;
-   - You may need to give it permissions to execute.&#13;
-3. Select Muse Dash in the list of games.&#13;
-    - If Muse Dash does not appear, click add game manually then browse to `MuseDash.exe`.&#13;
-4. Click install. On first run, melonloader may install dotnet 6 in order to run.&#13;
-    - If the latest version is not working: **Untick Latest and select 0.7.2**&#13;
-    &#13;
-### Mod Install&#13;
-1.Download `ArchipelagoMuseDash.zip`.&#13;
-2. Head to the Muse Dash folder and open up `/mods/`. If this folder does not exist, run the game and it should appear.&#13;
-3. Extract the contents of the .zip file into mods. Ensure the files are not in a subfolder, this mod is not setup for that yet.&#13;
-4. Run the game. If a new button appears on the start screen the mod was installed correctly.&#13;
-</content>
-    <link href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/tag/v1.5.39"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.9</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.9</title>
-    <updated>2026-11-27T11:13:48+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Fixed
-
-- **Servers work on the TF2 update of 26 November 2026.** Windows, Linux and
-  Docker servers start and play again, and the community missions that need
-  SigMod load at their first wave instead of staying on wave 0.
-- **Servers no longer hang with defender bots.** A server could stop answering
-  in the middle of a wave once a defender bot joined.
-- **A crash is fixed** that could stop a server while a bot was searching for
-  its way across a map.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* chore(deps): pins for TF2 11278981 by @m-this in https://github.com/m-this/tf2-archipelago/pull/268
-
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.8...v1.18.9
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/MTc4ZGM4Mzk4Njg4NTcwZjVlM2QzYmE1OTRiZmNkMzA6MTc5NTc3ODc4Mg==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/M2JiMWM2ZDAzZWI0NWUxODZlNWJmODU2NjQwOGY4NjE6MTc5NTc3ODc4NA==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.9"/>
-  </entry>
   <entry>
     <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.10</id>
     <title>Team Fortress 2 Mann vs Machine v1.18.10.post2</title>
@@ -1723,5 +1551,102 @@ Two fixes from a tester's run. Replace `NierAutomataAP.exe` (or the `.apworld`).
   * Fix issue where getting sent multiple `Magical Seeds` at the same time would result in only receiving the first one.&#13;
   * Fix issue where using `send` or `getitem` commands to get more copies of a multi-key item (like `Fortress Key`, `Ruins Key`, `Magical Seed` etc.) than exist in the game would result in permanent error messages on the client side.</content>
     <link href="https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.0</id>
+    <title>Final Fantasy Resonance v0.33.0</title>
+    <updated>2026-11-30T14:31:45+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This one is mostly about the stuff around the game. Scaling has real controls now: enemies and bosses each get their own switch and strength, plus a Custom mode with sliders. Archipelago saves are marked on the Load and Save screens, a new game opens with a welcome window that sums up your seed, and side quests are on by default. Adrastea at Mobliz Shipyard is a boss check now, and the client can show Universal Tracker's tab if you have it installed. Please send feedback with the template in the [Playtester guide](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/playtester_guide.md).&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.0, build `ccc8887b`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.0, build `f487fd9c`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from the same release. The mod logs `version 0.64.0 (build ccc8887b)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.0 (build f487fd9c)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods` (there's a new script in it, `cards.lua`), and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed. Adrastea is a new location, side quests are on by default, and some boss logic changed. The template yaml asks for world 0.33.0.&#13;
+- Your old scaling settings carry over. If you only ever set one strength, bosses use it too.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### What's changed since v0.32.0&#13;
+&#13;
+v0.32.1's fix for Grandshelt's capital and castle on the Map screen is in here too.&#13;
+&#13;
+**Scaling controls.** The **Settings** tab of the **Archipelago** entry in the main menu has:&#13;
+&#13;
+- **AP: Enemy scaling** and **AP: Boss scaling**, on or off. A kind you turn off keeps the game's own levels and stats.&#13;
+- **AP: Enemy strength** and **AP: Boss strength**, each Casual, Normal or Expert. So you can have easy hallway fights and Expert bosses, or the other way round.&#13;
+- **AP: Custom scaling** (off by default). Turn it on and the strengths swap for six sliders: level, HP and power (Attack and Intelligence) for enemies, and the same three for bosses. They start at whatever your strengths were. Each slider is the value from party level 25 up, and below that it ramps in the same way the presets do.&#13;
+- The rows change as soon as you flip Custom. You don't need to leave the page.&#13;
+- The Seed tab says what's scaling and how, and the log's `scale:` and `battle: won` lines name the curve you're on, so reports are easy to compare.&#13;
+&#13;
+**Save slot cards.** On the Load and Save screens, an Archipelago save's card has a gold line under the place name: "Archipelago: &lt;your slot&gt; on &lt;server&gt;". That way you can tell your seeds' saves apart. Saves from before this build get their line the first time you load them with the client connected. Save another game over a slot and its line goes away. `ffrap_cards` in the UE4SS console lists what the mod knows, and `ffrap_cards off` hides the lines.&#13;
+&#13;
+**Welcome window.** About a second after a new Archipelago game puts you at the start, the game's own dialog opens with your seed's settings. It shows your goal and what the tower needs (party members, Visions, Crystal Fragments), what's shuffled or in its usual place (party members, Visions, key items), and which optional checks are on (radar, Aileen's forge, side quests). `ffrap_welcome` opens it again any time.&#13;
+&#13;
+**Adrastea.** Mobliz Shipyard's third lift starts the Adrastea fight now. It's a story boss check with an item and a Crystal Fragment. Its logic wants a heal, or Lightning, or Water. You stay in the shipyard after the win. The shipyard's Magic Pot no longer counts as the Adrastea win by mistake.&#13;
+&#13;
+**Logic.**&#13;
+&#13;
+- Side quests are on by default (`include_side_quests`).&#13;
+- The later bosses (tiers C and D) have their own rules from the game data: Double Action, Triple Action, absorbs and counters. Sephiroth's last phase is weak to Light.&#13;
+- Three story skills the open start used to skip are back: Lid's Enterprise Airstrike at level 30, Fina's Holy at 40 and Rain's The Power Within at 43. They show in the Level Up screen at those levels, and the logic knows about them.&#13;
+&#13;
+**Client.** If you have Universal Tracker (`tracker.apworld`) installed, the Final Fantasy Resonance Client gets UT's **Tracker** tab in the same window. Without UT it works as before.&#13;
+&#13;
+**Other fixes.**&#13;
+&#13;
+- Lid doesn't talk about the radar while you're flying anymore.&#13;
+- The **New Game (Archipelago)** label on the title follows the client within a few seconds. You don't have to back out to the title to refresh it.&#13;
+- Grandshelt's capital and castle stay on the Map screen and count for fast travel once you walk in (from v0.32.1).&#13;
+- A bit more trimming of the mod's loop for the stutter some of you saw.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- **Scaling.** Try different strengths for enemies and bosses, turn one kind off, and try Custom. Tell me what you used and how it felt. The `scale:` and `battle: won` lines in `UE4SS.log` help a lot.&#13;
+- **Save cards.** Do the gold lines show on the right saves, and stay right when you scroll and save over slots?&#13;
+- **The welcome window** on a new seed: does it match your yaml, and does it fit on your screen?&#13;
+- **Adrastea:** walk up to the shipyard's third lift. The fight should start, and the check should go out after the win.&#13;
+- **Side quests**, now that they're on by default: any quest that won't start or won't send its check.&#13;
+- **The stutter**, especially on laptops. Send the `perf:` lines from `UE4SS.log`, or run `ffrap_perf` right when it happens.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- A story boss win shows no item pop-up. That's expected: the check goes out and the item comes in the feed.&#13;
+- A Progressive Radar received while flying turns the radar on, but its treasures only dig after a map change.&#13;
+- When two checks come at once (a chest right after a boss win), the second pop-up can show the game's own item. The check is still sent.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
+- Not done yet: espers other than Siren come the vanilla way, and the Chamber of Arms and the Arena are untouched.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.2</id>
+    <title>Deadlock v1.2.2</title>
+    <updated>2026-11-30T14:44:15+00:00</updated>
+    <author>
+      <name>ArchipelagoBrad</name>
+    </author>
+    <content>- Added Note that the APWorld is Maintenance only now in the ReadMe.&#13;
+&gt; Repository's ReadMe only change. Not included in download/APWorld.&#13;
+- Changed Rate Limit Message in the world itself.&#13;
+&gt; Rate limit is now data based (100GB/min, 250GB/hour). So request count message no longer applied. Rate limit should be unlikely to hit due to this but not guaranteed. &#13;
+- Added Notes to Self Hosting Sections&#13;
+&gt; Warning that self hosting was in Beta and that it is most likely not needed due to the above rate limit changes.&#13;
+</content>
+    <link href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.2"/>
   </entry>
 </feed>
