@@ -37,6 +37,7 @@ jobs:
             cmd: yq -i '.apworld_manager.github_token = "${{ secrets.GITHUB_TOKEN }}"' Archipelago/host.yaml
 
       - name: Triage World Request
+        id: triage
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: |
@@ -46,7 +47,7 @@ jobs:
         uses: peter-evans/create-pull-request@v8
         with:
             branch: issue-${{ github.event.issue.number }}
-            title: Triage World Request
+            title: "Triage World Request: ${{ steps.triage.outputs.added_worlds }}"
             add-paths: 'index/*.json'
             reviewers: silasary
             body: |
