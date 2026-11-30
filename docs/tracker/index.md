@@ -4,12 +4,12 @@
 
 
 ## Downloads
-- <a href="https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.8/tracker.apworld">Latest Version (0.3.8)</a>
+- <a href="https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.9/tracker.apworld">Latest Version (0.3.9)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
 
 ## Other Documentation files
 - <a href="apworld-integration">apworld-integration</a>

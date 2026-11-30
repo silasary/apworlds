@@ -1,9 +1,12 @@
 # Animal Crossing
 
 ## Latest
-- <a href="https://github.com/randomouscrap98/AP_ACGC_PC/releases/download/v0.7.0-rc3/animal_crossing.apworld">Latest Version (0.7.0rc3)</a>
+- <a href="https://github.com/randomouscrap98/AP_ACGC_PC/releases/download/v0.7.0-rc4/animal_crossing.apworld">Latest Version (0.7.0rc4)</a>
 
 ## All Versions
+
+#### v0.7.0rc4
+- <a href="https://github.com/randomouscrap98/AP_ACGC_PC/releases/download/v0.7.0-rc4/animal_crossing.apworld">https://github.com/randomouscrap98/AP_ACGC_PC/releases/download/v0.7.0-rc4/animal_crossing.apworld</a>
 
 #### v0.7.0rc3
 - <a href="https://github.com/randomouscrap98/AP_ACGC_PC/releases/download/v0.7.0-rc3/animal_crossing.apworld">https://github.com/randomouscrap98/AP_ACGC_PC/releases/download/v0.7.0-rc3/animal_crossing.apworld</a>

@@ -1,9 +1,12 @@
 # Universal Tracker
 
 ## Latest
-- <a href="https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.8/tracker.apworld">Latest Version (0.3.8)</a>
+- <a href="https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.9/tracker.apworld">Latest Version (0.3.9)</a>
 
 ## All Versions
+
+#### v0.3.9
+- <a href="https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.9/tracker.apworld">https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.9/tracker.apworld</a>
 
 #### v0.3.8
 - <a href="https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.8/tracker.apworld">https://github.com/FarisTheAncient/Archipelago/releases/download/Tracker_v0.3.8/tracker.apworld</a>

@@ -11,9 +11,13 @@ to Gnorc Gnexus to torch Gnasty and save the world of dragons.
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Spyro the Dragon">English</a>
 
-## Setup Guide
+
+### Spyro the Dragon Multiworld Setup Guide
+
+A guide to setting up Spyro the Dragon in Archipelago
+
+- <a href="guide_en">English by gamefreq0</a>
 
 ## Other Documentation files
-- <a href="guide_en">guide_en</a>
+- <a href="en_Spyro_the_Dragon">en_Spyro_the_Dragon</a>

@@ -9,7 +9,7 @@ partners you meet along the way.
 
 
 ## Downloads
-- <a href="https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld">Latest Version (0.7.0)</a>
+- <a href="https://github.com/icebound777/PMR_APWorld/releases/download/0.7.1/papermario.apworld">Latest Version (0.7.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

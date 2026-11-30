@@ -1,9 +1,12 @@
 # Paper Mario
 
 ## Latest
-- <a href="https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld">Latest Version (0.7.0)</a>
+- <a href="https://github.com/icebound777/PMR_APWorld/releases/download/0.7.1/papermario.apworld">Latest Version (0.7.1)</a>
 
 ## All Versions
+
+#### v0.7.1
+- <a href="https://github.com/icebound777/PMR_APWorld/releases/download/0.7.1/papermario.apworld">https://github.com/icebound777/PMR_APWorld/releases/download/0.7.1/papermario.apworld</a>
 
 #### v0.7.0
 - <a href="https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld">https://github.com/icebound777/PMR_APWorld/releases/download/0.7.0/papermario.apworld</a>

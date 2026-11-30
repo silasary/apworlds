@@ -177,6 +177,21 @@
       "title": "v0.6.3 - fixes from testers' runs, chat messages in game, fast start",
       "version_simple": "0.6.3",
       "world_version": "0.6.3"
+    },
+    "v0.6.4": {
+      "created_at": "2026-11-30T09:26:45Z",
+      "description": "## NieR:Automata for Archipelago - v0.6.4\n\nTwo fixes from a tester's run. Replace `NierAutomataAP.exe` (or the `.apworld`). The mod is the same as v0.6.3. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)\n\n### Fixed\n- **Softlock: an area Pass could be placed in the Resistance Camp warehouse.** `Chest: Resistance Camp #8`, `#10`, `#11` and `AP Item: Resistance Camp #2` are in the warehouse (the crate room), which is closed early in the story, but they counted as reachable from chapter 2. They now only count from chapter 5 (Pascal's Village).\n- **Chests that did not count.** 8 chests listed with no contents in the game files were skipped: 3 in the Abandoned Factory, 3 in the Forest Zone, 1 in the Amusement Park theater, 1 in the Flooded City. They are now checks.\n\n### Seeds already generated\n- A seed keeps the logic it was generated with. If a Pass is stuck in the warehouse in your current game, the host can type in the server console: `/send <player> Desert Pass` (or the Pass you need).\n- The 8 new chests are added at the end of the list: existing location names and ids do not change. They are only checks in seeds generated with this version.\n\n### Numbers (default settings)\n137 / 334 / 424 / 490 / 492 checks for `story_progress` / `ending_a` / `ending_b` / `ending_cd` / `ending_e`. A real generation with `ending_e` gives 493 locations (492 checks + the goal).\n\n### How it was tested\n- The 32 chest positions listed with no contents were visited in the running game: a chest object is present at 8 of them, absent at the other 24. Two more, inside a factory room that was not loaded, could not be checked and stay skipped.\n- 375 automated tests.\n\n### Not proven\n- **When the warehouse opens**: not checked in game. The chapter comes from the tester's report (he could not enter before coming back from Pascal's Village).\n- **Opening one of the 8 new chests sends its check**: the chests are there, but none was opened during the tests.\n- Linux / Proton still not tested by the author.\n\n### Files\n- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).\n- `nier_automata.apworld`: Archipelago world + client.\n- `dinput8.dll`: the mod (unchanged since v0.6.3), for a manual install or Linux.\n- `NieR Automata.yaml`: settings template.\n",
+      "download_url": "https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.4/nier_automata.apworld",
+      "has_manifest": true,
+      "hash_sha256": "e7efabe506c34c406a844c8ea3144cf2090be3a92166e0f69bcca0536d4709f0",
+      "html_url": "https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.4",
+      "minimum_ap_version": "0.6.4",
+      "size": 1182875,
+      "source_url": "https://api.github.com/repos/ToRaNek/NierAutomataAP",
+      "tag": "v0.6.4",
+      "title": "v0.6.4 - warehouse softlock fixed, 8 missing chests added",
+      "version_simple": "0.6.4",
+      "world_version": "0.6.4"
     }
   }
 }
