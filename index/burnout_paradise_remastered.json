@@ -1,12 +1,16 @@
 {
   "authors": [
-    "FyreDay"
+    "FyreDay",
+    "Schaackii"
   ],
   "flags": [
     "unready"
   ],
   "game": "Burnout Paradise Remastered",
-  "github": "https://github.com/FyreDay/Archipelago-BurnoutParadiseRemastered",
+  "github": [
+    "https://github.com/FyreDay/Archipelago-BurnoutParadiseRemastered",
+    "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered"
+  ],
   "license": null,
   "manifest_fields": [
     "authors",
@@ -45,6 +49,97 @@
       "title": "pre-v0.1.1",
       "version_simple": "0.1.1",
       "world_version": "0.1.1"
+    },
+    "pre-v0.2.0": {
+      "created_at": "2026-10-03T18:00:44Z",
+      "description": "# Added\r\n- Location renaming/specifying\r\n- Support for all DLC cars (now up to 138 Cars)\r\n- Additional liveries as unlocks \r\n- Randomizable Starter Car\r\n- Intro Cutscene Skip\r\n- Deathlink + Amnesty\r\n- More trackable locations (Road rules, Drive-thrus, Bike Events, Takedown types)",
+      "download_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/download/pre-v0.2.0/burnout_paradise_remastered.apworld",
+      "has_manifest": true,
+      "hash_sha256": "d92efb23440238151ca1e3e79ba836f98b9e7d0746522812cab195881e798322",
+      "html_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/pre-v0.2.0",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 35377,
+      "source_url": "https://api.github.com/repos/DanielSchaack/Archipelago-BurnoutParadiseRemastered",
+      "tag": "pre-v0.2.0",
+      "title": "pre-v0.2.0",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
+    },
+    "v1.0.0": {
+      "created_at": "2026-10-25T13:35:43Z",
+      "description": "# Burnout Paradise Remastered Full Release - v1.0.0\r\n\r\n# As this release has major Logic and Options adjustments, expect potential errors. Please feel free to report any abnormalities.\r\n\r\n[AP-World](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.0) | [Mod](https://github.com/DanielSchaack/bpr-apclient/releases/tag/v1.0.0) | [Readme/Install Guide](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/blob/master/worlds/burnout_paradise_remastered/docs/en_Burnout%20Paradise%20Remastered.md)\r\n\r\n- Added a built-in Location Tracker. Use F1 to open it. Car Takedowns and individual Locations like Events are not tracked. For such use Universal Tracker\r\n- Added a Win-Condition Tracker to the Archipelago Window (F2)\r\n- Added a built-in Config Manager. Use F3 to open it.\r\n- Added a Quick-Travel Menu for Junkyards as Jump Points if you visited them before\r\n  - Instead of visiting them, you can add this ability as items\r\n  - Use F4 to open it\r\n\r\n- Added the Option to choose the Amount of Events added per Type\r\n- Added the Option to choose the Amount of Cars added per Type\r\n- Added new Win Conditions in Addition to the License Goal\r\n  - Find x out of all Paradise Cars\r\n  - Complete x out of each included Event Type\r\n- Added the Option to Start with a higher Difficulty per Event Type\r\n- Added the Option to Keep Events Finished on License Upgrade\r\n- Added the Option to NOT cache Breakables\r\n\r\n- Added All Big Surf Island Events\r\n- Added All Bike Events\r\n- Added All Drive-Thrus as Locations\r\n- Added All Road Rules for Time and Showtime as Locations\r\n- Added All Road Rules for both Day and Night with Bikes\r\n- Added Unique Car Wins as Locations\r\n  - Either each car has its own win location, or the cars win location are grouped by boost type\r\n- Added the Option to Group Event Locations by their Event Type instead of each Event having their own Location\r\n- Added the Option to Swap your Car to the one You just Received\r\n- Added new Filler Items",
+      "download_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/download/v1.0.0/burnout_paradise_remastered.apworld",
+      "has_manifest": true,
+      "hash_sha256": "55b56c658b5c0c67e470aeab6f6d98a19e149f964cdfc51a076f013d832a88eb",
+      "html_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 58135,
+      "source_url": "https://api.github.com/repos/DanielSchaack/Archipelago-BurnoutParadiseRemastered",
+      "tag": "v1.0.0",
+      "title": "v1.0.0",
+      "version_simple": "1.0.0",
+      "world_version": "1.0.0"
+    },
+    "v1.0.2": {
+      "created_at": "2026-10-25T20:05:06Z",
+      "description": "# Burnout Paradise Remastered Hotfix Release - v1.0.2\r\n\r\n[AP-World](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.2) | [Mod](https://github.com/DanielSchaack/bpr-apclient/releases/tag/v1.0.1) | [Readme/Install Guide](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/blob/master/worlds/burnout_paradise_remastered/docs/en_Burnout%20Paradise%20Remastered.md)\r\n\r\n- Fixed road rules sending again on reboot\r\n- Fixed Online Cars counting as Paradise Cars. Already wrongly classified cars won't be fixed by hot replacing your client.\r\n- Fixed Tracker displaying one too little burning route totals\r\n- Fixed certain Events and Burning Routes not showing up when obtained\r\n- Fixed always wrecking without getting the chance to drive away while deathlink is enabled\r\n- Fixed Burning Route Cars being added twice to the AP world\r\n\r\n\r\n(And don't mind the v1.0.2 on the AP World, the 1.0.1 Release Build failed due to a dependency)",
+      "download_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/download/v1.0.2/burnout_paradise_remastered.apworld",
+      "has_manifest": true,
+      "hash_sha256": "c88a7d6cd1e1a4b8ac283da694288711495869ef276b7eab79ae0cac01754065",
+      "html_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.2",
+      "minimum_ap_version": "0.6.7",
+      "size": 59483,
+      "source_url": "https://api.github.com/repos/DanielSchaack/Archipelago-BurnoutParadiseRemastered",
+      "tag": "v1.0.2",
+      "title": "v1.0.2",
+      "version_simple": "1.0.2",
+      "world_version": "1.0.2"
+    },
+    "v1.0.4": {
+      "created_at": "2026-10-31T19:01:16Z",
+      "description": "# Burnout Paradise Remastered APWorld and Client Release - v1.0.4\r\n\r\n# Please feel free to report any abnormalities.\r\n\r\n[AP-World](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.4) | [Mod](https://github.com/DanielSchaack/bpr-apclient/releases/tag/v1.0.4) | [Readme/Install Guide](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/blob/master/worlds/burnout_paradise_remastered/docs/en_Burnout%20Paradise%20Remastered.md)\r\n\r\n- Fixed event based logic counting duplicate cars/events as new events\r\n- Fixed grouped unique car wins not including burning cars\r\n- Fixed even more off by one's in the tracker\r\n- Fixed a bug where completing bike events would mark car events as finished if the option `finished Events stay finished` was enabled \r\n\r\n(Note: AP World bumped from 1.0.2 -> 1.0.4, Client bumped from 1.0.3 -> 1.0.4)",
+      "download_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/download/v1.0.4/burnout_paradise_remastered.apworld",
+      "has_manifest": true,
+      "hash_sha256": "a864fe4b1c0d754a2e2bee18e849feff6945bfde498c9a5d3454a049e4949f1a",
+      "html_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.4",
+      "minimum_ap_version": "0.6.7",
+      "size": 59493,
+      "source_url": "https://api.github.com/repos/DanielSchaack/Archipelago-BurnoutParadiseRemastered",
+      "tag": "v1.0.4",
+      "title": "v1.0.4",
+      "version_simple": "1.0.4",
+      "world_version": "1.0.4"
+    },
+    "v1.0.5": {
+      "created_at": "2026-11-12T20:53:56Z",
+      "description": "# Burnout Paradise Remastered AP World Release - v1.0.5\r\n\r\nThis release should enable this AP World to be added to indexes like the Ionium Index. No content nor options have been touched. \r\n\r\n[AP-World](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.5) | [Mod](https://github.com/DanielSchaack/bpr-apclient/releases/tag/v1.0.5) | [Readme/Install Guide](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/blob/master/worlds/burnout_paradise_remastered/docs/en_Burnout%20Paradise%20Remastered.md)\r\n\r\n- Added an explicit OptionError when too many items were included while not enough locations were created\r\n\r\n(Note: AP World bumped from 1.0.4 -> 1.0.5, the client stayed at 1.0.5 and isn't updated)",
+      "download_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/download/v1.0.5/burnout_paradise_remastered.apworld",
+      "has_manifest": true,
+      "hash_sha256": "209c1947d8aeb3a6f89e00150dac969f4779ae10423331d26507a713b6628377",
+      "html_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.5",
+      "minimum_ap_version": "0.6.7",
+      "size": 59692,
+      "source_url": "https://api.github.com/repos/DanielSchaack/Archipelago-BurnoutParadiseRemastered",
+      "tag": "v1.0.5",
+      "title": "v1.0.5",
+      "version_simple": "1.0.5",
+      "world_version": "1.0.5"
+    },
+    "v1.0.8": {
+      "created_at": "2026-11-21T17:18:49Z",
+      "description": "# Burnout Paradise Remastered Release - v1.0.8\r\n\r\n# Please feel free to report any abnormalities.\r\n\r\n[AP-World](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.8) | [Mod](https://github.com/DanielSchaack/bpr-apclient/releases/tag/v1.0.8) | [Readme/Install Guide](https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/blob/master/worlds/burnout_paradise_remastered/docs/en_Burnout%20Paradise%20Remastered.md)\r\n\r\n- Added a new trap - Boost Depletion\r\n- The difficulty level of events is now configurable in the F3 config manager\r\n  - Note: Slot data takes precedence when logging into an AP World and resets to a higher difficulty if the difficulty was manually reduced\r\n- Connection Errors now also provide an error message in the F2 Archipelago Window\r\n- Added more info to the description of starting_event_amount\r\n  - Randomly chooses X of all included events and/or Burning Cars to be available right when you start.\r\n- Fixed Burning Cars not having a location when unique_car_wins is set to each having their own\r\n\r\n(Note: AP World bumped from 1.0.5 -> 1.0.8 to match the client version, the client bumped from 1.0.7 -> 1.0.8)",
+      "download_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/download/v1.0.8/burnout_paradise_remastered.apworld",
+      "has_manifest": true,
+      "hash_sha256": "6b372182ae7d77791ada14dd70ed85b3334535f25d0c956b38801206ba35c3c7",
+      "html_url": "https://github.com/DanielSchaack/Archipelago-BurnoutParadiseRemastered/releases/tag/v1.0.8",
+      "minimum_ap_version": "0.6.7",
+      "size": 59627,
+      "source_url": "https://api.github.com/repos/DanielSchaack/Archipelago-BurnoutParadiseRemastered",
+      "tag": "v1.0.8",
+      "title": "v1.0.8",
+      "version_simple": "1.0.8",
+      "world_version": "1.0.8"
     }
   }
 }
