@@ -100,4 +100,8 @@ def write_yaml_file(file_path: pathlib.Path, data: dict) -> None:
     json_path = file_path.with_suffix(".json")
     if json_path.exists():
         json_path.unlink()
-    file_path.write_text(yaml.dump(data, sort_keys=True))
+    for key, value in list(data.items()):
+        if isinstance(value, tuple) and hasattr(value, "_fields"):
+            # Convert namedtuples into normal lists
+            data[key] = list(value)
+    file_path.write_text(yaml.safe_dump(data, sort_keys=True))

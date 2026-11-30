@@ -1,5 +1,6 @@
 import argparse
 import csv
+import json
 import os
 import pathlib
 import re
@@ -213,6 +214,13 @@ sheet_to_manifest_mapping = {
     "Stability": ("sheet_stability", False),
 }
 
+spreadsheet_aliases = {}
+with open("scripts/spreadsheet_aliases.json") as f:
+    data = json.load(f)
+    if data and "aliases" in data:
+        spreadsheet_aliases = data["aliases"]
+num_aliases = len(spreadsheet_aliases)
+
 
 def update_manifest_with_sheet_data(manifest: dict) -> None:
     info = game_info.get(manifest.get("game"))
@@ -247,9 +255,12 @@ for url in queue.copy():
     repositories = RepositoryManager()
     github = url.strip()
     github = github.split("/releases", 1)[0]
+    game_name_filter = None
     if m := filtered_url.match(github):
         github_url, game_name_filter = m.groups()
         manifest = index_manager.manifests_by_game.get(game_name_filter)
+        if not manifest and game_name_filter in spreadsheet_aliases:
+            manifest = index_manager.manifests_by_game.get(spreadsheet_aliases[game_name_filter])
         if not manifest:
             found = False
         elif isinstance(manifest_url := manifest.get("github"), str) and manifest_url == github_url:  # noqa: SIM114
@@ -271,7 +282,7 @@ for url in queue.copy():
         #     print(f"Skipping {world} due to uppercase letters in filename")
         #     continue
         print(f"Added {world} from {github}")
-        added_worlds.append(manifest.get("game", world))
+        added_worlds.append(manifest.get("game", world) or "")
         if manifest.get("game") in ad_games and "after_dark" not in manifest.setdefault("flags", []):
             manifest["flags"].append("after_dark")
             manifest_manager.save_manifest(world=pathlib.Path("index", world + ".json"), manifest=manifest)
@@ -281,6 +292,9 @@ for url in queue.copy():
         update_manifest_with_sheet_data(manifest)
     if not manifests:
         failed.append(github)
+    if game_name_filter and len(manifests) == 1 and (manifest := next(iter(manifests.values()))) and manifest.get("game") and manifest.get("game") != game_name_filter:
+        print(f"Spreadsheet mismatch: \"{game_name_filter}\": \"{manifest.get('game')}\"")
+        spreadsheet_aliases.setdefault(game_name_filter, manifest.get("game"))
 
     print(f"Finished {github}")
     queue.remove(url)
@@ -303,6 +317,12 @@ for world in index_manager.files:
 for game in games_without_links:
     print(f"{game} is in the spreadsheet, but was not found in the index and did not have a link to a repo")
 
+all_names = ",".join(added_worlds)
+print(f"Added worlds: {all_names}")
 if os.environ.get("GITHUB_ENV"):
     with open(os.environ["GITHUB_ENV"], "a") as f:
-        f.write(f"ADDED_WORLDS={','.join(added_worlds)}\n")
+        f.write(f"ADDED_WORLDS={all_names}\n")
+
+if len(spreadsheet_aliases) != num_aliases:
+    with open("scripts/spreadsheet_aliases.json", "w") as f:
+        json.dump({"aliases": spreadsheet_aliases}, f, indent=2, sort_keys=True)
