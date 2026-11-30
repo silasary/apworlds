@@ -35,7 +35,19 @@ class IndexManager:
                     if "obsolete" in self.manifests_by_game[game].get("_filename", ""):
                         self.manifests_by_game[game] = manifest
                         continue
-                    print(f"Warning: Duplicate game entry for {game}: {manifest['_filename']}; {self.manifests_by_game[game]['_filename']}")
+                    a = self.manifests_by_game[game]
+                    b = manifest
+                    print(f"Warning: Duplicate game entry for {game}: {a['_filename']}; {b['_filename']}")
+                    at = max([v["created_at"] for v in a.get("versions", {}).values()], default="")
+                    bt = max([v["created_at"] for v in b.get("versions", {}).values()], default="")
+                    if bt > at:
+                        self.manifests_by_game[game] = b
+                        # a["upgrades_into"] = os.path.basename(b["_filename"])
+                        print(f"Picked {b['_filename']} as the latest for {game}")
+                    else:
+                        self.manifests_by_game[game] = a
+                        # b["upgrades_into"] = os.path.basename(a["_filename"])
+                        print(f"Picked {a['_filename']} as the latest for {game}")
                 else:
                     self.manifests_by_game[game] = manifest
 

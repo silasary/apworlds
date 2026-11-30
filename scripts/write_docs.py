@@ -60,10 +60,23 @@ def write_docs(world_stem: str, versions: list[dict[str, Any]], manifest: dict[s
     def stem(file: str) -> str:
         return Path(file).stem
 
-    tutorials = [Tutorial(*t) for t in manifest.get("tutorials", [])]
+    def unpack_tutorial(t: list) -> Tutorial | None:
+        length = len(t)
+        missing = len(Tutorial._fields) - length
+        if missing > 0:
+            return None
+        return Tutorial(*t)
+
+    tutorials = [unpack_tutorial(t) for t in manifest.get("tutorials", [])]
+    tutorials = [t for t in tutorials if t is not None]
     tutorial_files = {stem(t.file_name) for t in tutorials}
     setup_guides = [langfile(f, False) for f in pages if f.startswith("setup_") if f not in tutorial_files]
-    game_infos = [langfile(f, True) for f in pages if f.endswith(f"_{manifest.get('game','')}")]
+
+    def is_game_info(file: str) -> bool:
+        game = manifest.get("game", "") or world_stem
+        return file.endswith((f"_{game}", f"_{secure_filename(game)}"))
+
+    game_infos = [langfile(f, True) for f in pages if is_game_info(f)]
 
     other_files = sorted(set(pages) - {i["file"] for i in setup_guides} - {i["file"] for i in game_infos} - tutorial_files - {"en_Manual_UltimateMarvelVsCapcom3_ManualTeam"})
 
