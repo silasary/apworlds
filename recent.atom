@@ -2,280 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-11-30T18:18:56.159129+00:00</updated>
+  <updated>2026-12-01T00:28:12.677988+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.10</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.10.post2</title>
-    <updated>2026-11-27T11:49:02+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Fixed
-
-- **Seeds generate again with weapon slots per class.** With "weapon slots
-  per class" on and class unlocks or weapon slots set to useful instead of
-  progression, generation failed with "No more spots to place" items.
-- **A Docker server now tells you which address to join.** `make up` and the
-  admin container's log print the `connect` line players type, and warn when
-  `TF2AP_JOIN_HOST` is still the loopback default that only works on the host
-  itself. The released `compose.yaml` says where the control panel is and what
-  to give players.
-- **A Docker server on a LAN no longer loses its RCON port when the container
-  is on a second network.** The game server binds to the address of its own
-  Compose network instead of whichever one its hostname resolved to that boot.
-- **The debug bundle says whether Steam gave the server an address.** For a
-  server played over Steam, the summary now names the relay address srcds got,
-  or says it got none, which is why nobody could join.
-- **The server restart after a long time in a settings page now says why.**
-  When SourceMod updates its gamedata while a settings page is open, the
-  launcher waits and restarts the server once you apply or cancel. It now
-  shows a notice with the reason instead of restarting for no visible cause.
-- **The launcher says why the server is not on your multiworld.** A wrong
-  room address, a wrong slot name or a refused connection used to leave the
-  Missions page empty with no reason. The Missions page now shows the reason,
-  and a refusal that stops the server is shown as a notice.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* fix(apworld): per-class slots generate with useful slots or classes by @m-this in https://github.com/m-this/tf2-archipelago/pull/270
-* fix(docker): say which address to join, bind srcds to its Compose network by @m-this in https://github.com/m-this/tf2-archipelago/pull/271
-* fix(bridge): say why the bridge is not on the room by @m-this in https://github.com/m-this/tf2-archipelago/pull/272
-* fix(launcher): say why the server restarts after a long settings window by @m-this in https://github.com/m-this/tf2-archipelago/pull/273
-* fix(debugbundle): say whether Steam gave the server a relay address by @m-this in https://github.com/m-this/tf2-archipelago/pull/274
-* fix(web): say why the Missions page is empty by @m-this in https://github.com/m-this/tf2-archipelago/pull/275
-
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.9...v1.18.10
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/ZWYzMTA3YWM4MjdiOTFjOWVkZGNmN2MzMDU4NDBmNDk6MTc5NTc4MDQ4OQ==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/NTliMmFmOGY0ZTFkMGMyYzczYTMyODEzYWUwODdkNWQ6MTc5NTc4MDQ5MQ==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.10"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.0</id>
-    <title>Final Fantasy Resonance v0.32.0</title>
-    <updated>2026-11-27T11:52:56+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content># v0.32.0 (apworld 0.32.0, mod 0.63.0): public playtest, fifth build&#13;
-&#13;
-The big change this time is the start. New Game (Archipelago) no longer plays the prologue and reloads. You start on foot next to your starting continent's main town, right away, and it works with autosave off too. There's also a bigger item pool, Aileen's forge as an optional set of locations, a pile of logic and key item fixes, and fast travel now only goes to places you've actually walked into. I also spent a couple of rounds on a stutter some of you reported. Please send feedback with the template in the [Playtester guide](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/playtester_guide.md).&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.63.0, build `2a1d876c`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.32.0, build `e0989726`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from the same release. The mod logs `version 0.63.0 (build 2a1d876c)` to `UE4SS.log` when it loads, and the client prints `world version 0.32.0 (build e0989726)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed. The pool, the logic and the locations changed, and the template yaml now asks for world 0.32.0.&#13;
-- Start the client and connect it before you pick **New Game (Archipelago)** on the title screen. Without it the entry says "connect the client" and opens Load Game instead.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### What's changed since v0.31.0&#13;
-&#13;
-**A new start.** **New Game (Archipelago)** now builds the seed's game directly. There's no opening, no Archwitch Fina section, and no reload into the open world. You land on foot next to your starting continent's main town with your starting party at level 1. If the seed starts with the airship, it's parked right there next to you. This used to depend on the game's first autosave, so with autosave off the seed played the prologue and chapter 1 with Rain at level 55. That's gone.&#13;
-&#13;
-- You can't walk until the mod has put you at the town (a second or two), so you can't wander off mid-move and freeze.&#13;
-- The client now writes a heartbeat file while it's connected. With no live client, the title entry reads **New Game (Archipelago: connect the client)** and opens Load Game with a notice, so you can't start a seed by accident on an old seed's settings.&#13;
-- Active Time Chats from the skipped story don't pop up at the start.&#13;
-&#13;
-**Item pool.**&#13;
-&#13;
-- 2 Ribbons and 13 accessories that used to be enemy-only are in the pool now.&#13;
-- New `extra_magicite` option (0 to 30, default 9): Magicite added on top of what the chests, shinies and bosses hold, split between Shards, Magicite and Crysts.&#13;
-- New `early_healing_vision` option (on by default, needs `shuffle_visions`): one vision that can cast Cure or Esuna goes early in your own world.&#13;
-- The Proofs of Victory are out of the pool. The Colosseum gives each one at its rank clear anyway.&#13;
-&#13;
-**Aileen's forge.** New `include_aileens_forge` option (off by default). The forge on the airship deck becomes eight locations: your first forged weapon, your second, and so on. It opens after Forger of Wills, each weapon costs one Adamantite, and eight Adamantite go in the pool. You still get the weapon you pick.&#13;
-&#13;
-**Key items.**&#13;
-&#13;
-- With `shuffle_key_items` on, the squad leader in Zoldaad Castle no longer hands you the Throne Room Key, and the man by Sian's inn no longer gives the Cabin Key.&#13;
-- With it off, the Dungeon Key is given when you walk into Zoldaad Dungeon (its soldier never shows up in an open world seed), and the locations behind each key are in logic behind the game's own giver.&#13;
-&#13;
-**Logic fixes.**&#13;
-&#13;
-- The Abandoned Cabin's chest needs the Cabin Key, and two Zoldaad Castle chests need the Throne Room Key.&#13;
-- Token Legacy and Errand's End need the Throne Room Key. Beyond the Blue needs a party of 4.&#13;
-- Two shinies on Zoldaad's south-west tip and the Dirnado Far-SW Headland shiny need the airship.&#13;
-&#13;
-**Fast travel.**&#13;
-&#13;
-- Fast travel only goes to places you've walked into. A quest scene that carries you somewhere (The Tide from the Sky drops you in Grandport, the Ayaka quest runs through Zoldaad) doesn't count until you walk in yourself. Existing saves keep the places they already had.&#13;
-- Places on locked continents aren't fast travel targets.&#13;
-- The airship counts as visited when the seed starts with it, so it isn't grey on the Map screen.&#13;
-&#13;
-**Things that stayed stuck after a fast travel out are fixed.** Fast travelling out of a dungeon used to leave things the way you left them, because in the base game you always walk out the way that resets them.&#13;
-&#13;
-- Tower of Mysidia: taking the lift up and fast travelling out left the lift at the top for good, so you could never get back up.&#13;
-- The lifts in the Wind Shrine, Water Shrine, Gronoa Shrine and Sanctissimus Shrine go back to where they were on your first visit.&#13;
-- The rafts in Cave of Waters and the Water Shrine too.&#13;
-- Kolobos Ruins: the floor that falls under you is put back, as Rain's "elbow grease" scene does, so the way in isn't blocked.&#13;
-&#13;
-**The airship.** On a seed where the airship is an item, it now shows up where you started the seed, not wherever the game felt like putting it (one came up near Zoldaad on a Dirnado start).&#13;
-&#13;
-**Other fixes.**&#13;
-&#13;
-- The first vision Moogle you talk to no longer plays Grandport's Moogle scene and leaves you out of bounds. Grandport Harbor has its vision Moogle now, so a Lanzelt start can upgrade visions.&#13;
-- Reloading the Archipelago game's save no longer gives you every early item a second time.&#13;
-- The two names in a two-reward pop-up don't touch anymore.&#13;
-- The radar goes quiet once everything it can find is dug, like in the base game, until your next Progressive Radar.&#13;
-- Lid's "we already found Mysidia" line on the airship is gone.&#13;
-- The Seed tab on the Archipelago page says `Start: on foot on &lt;continent&gt;, next to your airship`.&#13;
-&#13;
-**The stutter.** A few of you felt a steady stutter, like a heartbeat. The mod's loop runs twice a second, and some of its steps did a lot of work at once. I split the slow steps across ticks and took out the worst ones: a full search of the talk event table every second for two rows, and a hook that retried every second until you opened the Quests screen. On my desktop the slow ticks went from 13 to 60 every 2 minutes down to about 5. The log now gets `perf:` lines every 2 minutes, and `ffrap_perf` in the console writes them right away.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **The stutter, especially on slower PCs and laptops.** Play for 10 minutes or so, towns included, and send the `perf:` lines from `UE4SS.log`. If you feel a stutter, run `ffrap_perf` right then and tell me.&#13;
-- **The new start.** Start a fresh seed with autosave on and off. You should land next to your continent's town with no opening, and with the airship next to you if the seed starts with it. Also try the title with the client closed.&#13;
-- **Fast travel.** A place a scene took you to shouldn't be a fast travel target until you walk in. Tell me if the Map screen still shows or travels to such a place.&#13;
-- **Lifts and rafts.** In the shrines above, ride a lift or raft, fast travel out, and come back in by the door. Everything should be where it was on your first visit.&#13;
-- **Story boss pop-ups.** When you beat a story boss, what did the item pop-up say? On my last run the mod didn't write into it, though the item still came in the feed.&#13;
-- **`include_aileens_forge`**, if you turn it on: each forged weapon should send one check, in order.&#13;
-- **`shuffle_key_items: false`**: walk into Zoldaad Dungeon, and the Dungeon Key should be in your bag with the cells open.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- A story boss's item pop-up can show the game's stand-in item instead of the Archipelago item. The check still goes out and the item comes in the feed.&#13;
-- The radar: Lid can say it stopped finding treasure while some are still left. A Progressive Radar received while flying turns the radar on, but its treasures only dig after a map change.&#13;
-- The "connect the client" label on the title only updates when the title screen is made again (quit to the title once).&#13;
-- Mobliz Shipyard's last lift still doesn't come up, so two chests and two shards there stay out of reach.&#13;
-- When two checks come at once (a chest right after a boss win), the second pop-up can show the game's own item. The check is still sent.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
-- Not done yet: espers other than Siren come the vanilla way, and the Chamber of Arms and the Arena are untouched.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.2</id>
-    <title>MONOMOON v0.1.2</title>
-    <updated>2026-11-27T11:58:30+00:00</updated>
-    <author>
-      <name>chickentuna</name>
-    </author>
-    <content/>
-    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.2"/>
-  </entry>
   <entry>
     <id>https://github.com/bbernardoni/Archipelago.TOEM/releases/tag/2.2.0</id>
     <title>TOEM: A Photo Adventure v2.2.0</title>
@@ -1648,5 +1379,64 @@ Most of this project's code and docs were written with Claude and tested by hand
 &gt; Warning that self hosting was in Beta and that it is most likely not needed due to the above rate limit changes.&#13;
 </content>
     <link href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.53</id>
+    <title>Mental Omega v1.53.0</title>
+    <updated>2026-11-30T18:12:45+00:00</updated>
+    <author>
+      <name>Mental Omega Randomizer contributors</name>
+    </author>
+    <content>- Fix Shopmode UI breaking and not working properly</content>
+    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.53"/>
+  </entry>
+  <entry>
+    <id>https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.2</id>
+    <title>Metroid Fusion v1.23.2</title>
+    <updated>2026-11-30T19:26:10+00:00</updated>
+    <author>
+      <name>StalledStorm</name>
+    </author>
+    <content>## Fixed&#13;
+&#13;
+* You should now be able to use missiles correctly, instead of being stopped at multiples of 256.</content>
+    <link href="https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.3</id>
+    <title>Outer Wilds v1.4.3</title>
+    <updated>2026-11-30T19:59:22+00:00</updated>
+    <author>
+      <name>IxrecsRandomizers</name>
+    </author>
+    <content>For installation instructions [see the README](https://github.com/Ixrec/OuterWildsArchipelagoRandomizer#installation).&#13;
+&#13;
+- @RS-Mind fixed a rare bug that would inconsistently prevent the game from loading HN1's cores, FQ's Lost Strings, and other planets with a "cloud layer" you have to fly through, making a large portion of those mods unplayable when it happened.&#13;
+- @msyverw fixed the logic around Deep Bramble spawn and Interstellar Warp Drive. Most importantly, the logic is now aware that you can warp back to Timber Hearth Village using only IWD; it used to incorrectly believe Launch Codes was also required.&#13;
+- Option improvements intended to reduce the need for `random`/weights/triggers, and reduce the risk of conflicts if you do need that complexity:&#13;
+	- Added `required_friends: "max"` to automatically calculate the maximum friend count for a Song of the Universe goal.&#13;
+	- `spawn: random_non_vanilla` is now finally capable of choosing `deep_bramble` if `enable_fc_mod: true`.&#13;
+	- `early_key_item: any` will now do nothing on `spawn: vanilla` instead of placing an additional early item.&#13;
+- The ship log that lets you put a marker on The Stranger is now auto-revealed when playing a slot which enabled the story mod that requires visting it, not just slots that enabled the DLC&#13;
+- In-game tracker's AP Inventory Mode now shows the Stranger Light Modulator entry if the slot enabled a story mod that uses it, not just if the slot enabled DLC&#13;
+- Fixed an exception being thrown when receiving a death link on the main menu&#13;
+</content>
+    <link href="https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7</id>
+    <title>Pokemon Crystal v6.0.7</title>
+    <updated>2026-11-30T22:08:15+00:00</updated>
+    <author>
+      <name>gerbiljames</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+## Bug Fixes&#13;
+- Fix the Waterfall HM item ball not respecting coloured item balls&#13;
+- Fix Pokemon request locations being included when set to only randomize the request species&#13;
+&#13;
+_This release is backwards compatible down to 6.0.0._</content>
+    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7"/>
   </entry>
 </feed>

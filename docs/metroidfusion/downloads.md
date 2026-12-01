@@ -1,9 +1,12 @@
 # Metroid Fusion
 
 ## Latest
-- <a href="https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.1/metroidfusion.apworld">Latest Version (1.23.1)</a>
+- <a href="https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.2/metroidfusion.apworld">Latest Version (1.23.2)</a>
 
 ## All Versions
+
+#### v1.23.2
+- <a href="https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.2/metroidfusion.apworld">https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.2/metroidfusion.apworld</a>
 
 #### v1.23.1
 - <a href="https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.1/metroidfusion.apworld">https://github.com/StalledStorm/ArchipelagoMine/releases/download/v1.23.1/metroidfusion.apworld</a>

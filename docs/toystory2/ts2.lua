@@ -1,7 +1,7 @@
 -- ============================================================================
 -- Toy Story 2 (PS1) Archipelago - ALL-IN-ONE BizHawk script
 -- ----------------------------------------------------------------------------
--- CONNECTOR VERSION: 3.4.0   <-- must match the .apworld release.
+-- CONNECTOR VERSION: 3.4.1   <-- must match the .apworld release.
 --   If a player reports odd behaviour (e.g. checks sending early), have them
 --   confirm this line. It is also printed in the BizHawk Lua console on load and
 --   again when settings are received, so they can read it back without opening
@@ -28,7 +28,7 @@
 -- Single source of truth for the connector release version (see header). Bump this
 -- in lockstep with the .apworld release. Global so it stays in scope across the
 -- Part 1 / Part 2 do...end blocks without consuming a local slot.
-TS2_VERSION = "3.4.0"
+TS2_VERSION = "3.4.1"
 -- Free-text build tag, printed beside the version on load. NOT parsed anywhere:
 -- the client and the title screen only ever read TS2_VERSION, so a hotfix can
 -- be told apart in a player's console without tripping the version check.
@@ -5435,6 +5435,8 @@ music_shown = nil   -- the track the "Now Playing" line names
 
 function music_skip(step)
     local kind = music_kind()
+    -- 3.4.1: Bombs Away's song is the level's own even mid-fight
+    if kind ~= "level" and TS2X and TS2X.music_direct_level and TS2X.music_direct_level() then kind = "level" end
     if kind == "level" then
         local nt = (music_current + step) % 22
         if TS2X then pcall(TS2X.music_set_level, nt) end; music_current = nt; music_shown = nt
@@ -7532,12 +7534,81 @@ TS2X = (function()
         if mm.read_u32_le(MHOOK) == MHOOK_NEW then mm.write_u32_le(MHOOK, MHOOK_ORIG) end   -- first
         if mstub_ok() then for a = MTABLE, MSTUB + #MCODE * 4 - 1, 4 do mm.write_u32_le(a, 0) end end
     end
+    -- 3.4.1: the boss levels start their fight music with their OWN load of the
+    -- stage number, then a direct play. Slime Time, Toy Barn Encounter and Zurg
+    -- also run the per-frame music routine (which the level site above
+    -- rewrites), so they only played the original song for a moment; Bombs Away
+    -- doesn't run it at all, so it always played its own song and Skip Song did
+    -- nothing there. Each fight's load gets the same rewrite as the level site.
+    -- { load of the stage number, its play call } per level, checked in place.
+    local BOSS_PLAY = { [3] = { 0x0D15E0, 0x0D15E8 }, [6] = { 0x0D16E0, 0x0D16E4 },
+                        [9] = { 0x0D1D6C, 0x0D1D70 }, [12] = { 0x0D1AD4, 0x0D1AD8 } }
+    local PLAY_JAL = 0x0C020B48                      -- jal 0x80082D20, the song player
+    local function boss_play_ok(level)
+        local p = BOSS_PLAY[level]
+        if not p or mm.read_u32_le(p[1] - 4) ~= 0x3C04800A or mm.read_u32_le(p[2]) ~= PLAY_JAL then return nil end
+        local w = mm.read_u32_le(p[1])
+        if w ~= LEVEL_ORIG and (w & 0xFFFFFF00) ~= LEVEL_SET then return nil end
+        return p[1], w
+    end
+    local function write_boss_play(level, track)
+        local a, w = boss_play_ok(level)
+        if not a then return end
+        local new = track and (LEVEL_SET | track) or LEVEL_ORIG
+        if w ~= new then mm.write_u32_le(a, new) end
+    end
+    -- Skip Song in Bombs Away: nothing there asks for the song again once the
+    -- fight's has started, so the new one is played once from a small stub that
+    -- the HUD's two calls are pointed at for a frame (like the jump scare's), then
+    -- put back. The stub plays the song (once, flag at 0x8000F4FC) and carries on
+    -- into the HUD routine with its arguments intact.
+    local MP_STUB, MP_DONE, MP_JAL = 0x00F400, 0x00F4FC, 0x0C003D00
+    local function mp_code(track)
+        return { 0x27BDFFD8, 0xAFBF0010, 0xAFA40014, 0xAFA50018, 0xAFA6001C, 0xAFA70020,
+                 0x3C088001, 0x8D09F4FC, 0x00000000, 0x15200007, 0x00000000,
+                 0x24040000 | track, PLAY_JAL, 0x00000000,
+                 0x24090001, 0x3C088001, 0xAD09F4FC,
+                 0x8FBF0010, 0x8FA40014, 0x8FA50018, 0x8FA6001C, 0x8FA70020,
+                 0x0801D3E0, 0x27BD0028 }
+    end
+    local mp = { track = nil, armed = false, frames = 0 }
+    local function mp_unhook()
+        for _, a in ipairs(JS_CALLS) do
+            if mm.read_u32_le(a) == MP_JAL then mm.write_u32_le(a, JS_JAL_HUD) end
+        end
+        mp.armed = false
+    end
+    local function mp_tick(level)
+        if not mp.track then if mp.armed then mp_unhook() end; return end
+        if not in_level(level) then mp_unhook(); mp.track = nil; return end
+        if not mp.armed then
+            if js.hooked then return end                 -- a jump scare has the HUD calls
+            for i, w in ipairs(mp_code(mp.track)) do mm.write_u32_le(MP_STUB + (i - 1) * 4, w) end
+            mm.write_u32_le(MP_DONE, 0)
+            for _, a in ipairs(JS_CALLS) do
+                if mm.read_u32_le(a) == JS_JAL_HUD then mm.write_u32_le(a, MP_JAL) end
+            end
+            mp.armed, mp.frames = true, 0
+        else
+            mp.frames = mp.frames + 1
+            if mm.read_u32_le(MP_DONE) ~= 0 or mp.frames > 30 then mp_unhook(); mp.track = nil end
+        end
+    end
+    -- true where Skip Song has to play the song itself (Bombs Away, fight on)
+    function M.music_direct_level()
+        local level = mm.read_u8(LEVEL_ADDR)
+        return level == 6 and boss_play_ok(6) ~= nil
+    end
     -- what the mode makes of a track. pick(nat) is supplied by ts2.lua's music code.
     function M.music_enter_level(level_track, boss, mini)
         want.level, want.boss, want.mini = level_track, boss or 15, mini or 16
         M.music_assert()
     end
-    function M.music_set_level(track) want.level = track; M.music_assert() end
+    function M.music_set_level(track)
+        want.level = track; M.music_assert()
+        -- Bombs Away: once its fight song is on (0x800D20C8 set), play the new one
+        if M.music_direct_level() and mm.read_u32_le(0x0D20C8) ~= 0 then mp.track = track end
+    end
     -- 3.3.0: Skip Song during a miniboss fight or a minigame
     function M.music_set_special(kind, track)
         if kind == "boss" or kind == "mini" then want[kind] = track; M.music_assert() end
@@ -7555,9 +7626,11 @@ TS2X = (function()
         local level = mm.read_u8(LEVEL_ADDR)
         if in_level(level) then
             write_level_site(want.level); write_site("boss", want.boss); write_site("mini", want.mini)
+            write_boss_play(level, want.level)
         else
             write_level_site(nil); write_site("boss", 15); write_site("mini", 16)
         end
+        mp_tick(level)
         -- The level select redirect: one read a frame, the full check every 30.
         M.mfr = (M.mfr or 0) + 1
         if want.menu and want.menu ~= 19 then
@@ -7571,6 +7644,7 @@ TS2X = (function()
     function M.music_restore()
         want = { level = nil, boss = 15, mini = 16, menu = 19 }
         write_level_site(nil); write_site("boss", 15); write_site("mini", 16); menu_remove()
+        write_boss_play(mm.read_u8(LEVEL_ADDR), nil); mp.track = nil; mp_unhook()
     end
 
     -- ======================================================================

@@ -711,6 +711,21 @@
       "title": "v1.4.2",
       "version_simple": "1.4.2",
       "world_version": "1.4.2"
+    },
+    "v1.4.3": {
+      "created_at": "2026-11-30T19:59:22Z",
+      "description": "For installation instructions [see the README](https://github.com/Ixrec/OuterWildsArchipelagoRandomizer#installation).\r\n\r\n- @RS-Mind fixed a rare bug that would inconsistently prevent the game from loading HN1's cores, FQ's Lost Strings, and other planets with a \"cloud layer\" you have to fly through, making a large portion of those mods unplayable when it happened.\r\n- @msyverw fixed the logic around Deep Bramble spawn and Interstellar Warp Drive. Most importantly, the logic is now aware that you can warp back to Timber Hearth Village using only IWD; it used to incorrectly believe Launch Codes was also required.\r\n- Option improvements intended to reduce the need for `random`/weights/triggers, and reduce the risk of conflicts if you do need that complexity:\r\n\t- Added `required_friends: \"max\"` to automatically calculate the maximum friend count for a Song of the Universe goal.\r\n\t- `spawn: random_non_vanilla` is now finally capable of choosing `deep_bramble` if `enable_fc_mod: true`.\r\n\t- `early_key_item: any` will now do nothing on `spawn: vanilla` instead of placing an additional early item.\r\n- The ship log that lets you put a marker on The Stranger is now auto-revealed when playing a slot which enabled the story mod that requires visting it, not just slots that enabled the DLC\r\n- In-game tracker's AP Inventory Mode now shows the Stranger Light Modulator entry if the slot enabled a story mod that uses it, not just if the slot enabled DLC\r\n- Fixed an exception being thrown when receiving a death link on the main menu\r\n",
+      "download_url": "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/download/v1.4.3/outer_wilds.apworld",
+      "has_manifest": true,
+      "hash_sha256": "a39206d64178325ef5fdd8cd1deb4bb1bdb35522233c2b67f7b19269c1e50023",
+      "html_url": "https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 97822,
+      "source_url": "https://api.github.com/repos/IxrecsRandomizers/OuterWildsArchipelagoRandomizer",
+      "tag": "v1.4.3",
+      "title": "v1.4.3",
+      "version_simple": "1.4.3",
+      "world_version": "1.4.3"
     }
   }
 }
