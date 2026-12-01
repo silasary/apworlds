@@ -4,7 +4,7 @@
 
 
 ## Downloads
-- <a href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.5/spire2.apworld">Latest Version (1.4.3)</a>
+- <a href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/download/2.2.7/spire2.apworld">Latest Version (1.4.3.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

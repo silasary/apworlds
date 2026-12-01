@@ -2,79 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-01T00:28:12.677988+00:00</updated>
+  <updated>2026-12-01T06:17:44.102316+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/bbernardoni/Archipelago.TOEM/releases/tag/2.2.0</id>
-    <title>TOEM: A Photo Adventure v2.2.0</title>
-    <updated>2026-11-27T13:42:05+00:00</updated>
-    <author>
-      <name>DrTChops</name>
-    </author>
-    <author>
-      <name>0xDEAFC0DE</name>
-    </author>
-    <author>
-      <name>Shellshe</name>
-    </author>
-    <content>Changes:&#13;
-&#13;
-- NOTE: New mod install instructions. The mod is now fully contained in one dll file now. The other dlls can now be removed.&#13;
-- NOTE: Only tested on the Steam release. I think it should work for the Epic and GoG versions but there might be some weirdness with the new save system. If you test one of these versions, let me know if it works or not.&#13;
-- Overhauled save system&#13;
-    - Vanilla save is now left untouched&#13;
-    - A new save is made for each seed allowing for playing multiple concurrent worlds&#13;
-    - New options menu to view / delete AP saves&#13;
-- Implemented new native looking UI for connecting, AP Options, and AP console&#13;
-    - AP console now displays colored text&#13;
-- Restored vanilla game cursor behavior with an option to force unlock it again if preferred&#13;
-- Reworked item get screen to show the actual item or ap logo as well as colored text based on classification&#13;
-- Added new "Force basto gate open" option which removes the requirement of the water popper attachment for exploring Basto&#13;
-- Reworked ER behavior to avoid early BKs in a new region due to missing item&#13;
-- Revamped docs&#13;
-- Bugfix: Sandwich location missing honk requirement&#13;
-- Bugfix: Broken dreams bad OOL rule&#13;
-- Bugfix: Prevent pausing while on the ski lift or raft&#13;
-- Bugfix: Fix when an entrance is randomized to the ski lift or raft in the same scene&#13;
-&#13;
-Randomizer details: https://github.com/bbernardoni/Archipelago/blob/toem/worlds/toem/docs/en_TOEM_A_Photo_Adventure.md&#13;
-Setup guide: https://github.com/bbernardoni/Archipelago/blob/toem/worlds/toem/docs/setup_en.md</content>
-    <link href="https://github.com/bbernardoni/Archipelago.TOEM/releases/tag/2.2.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Wouter17/Spirit-Archipelago/releases/tag/0.1.6</id>
-    <title>Spirit Island v0.1.6</title>
-    <updated>2026-11-27T17:12:59+00:00</updated>
-    <author>
-      <name>Wouter17</name>
-    </author>
-    <content>## V0.1.6&#13;
-_This release and all future releases require Python version 3.12 minimum._&#13;
-&#13;
-### Client &amp; APworld&#13;
-- Added version control for communication protocol&#13;
-&#13;
-### Client&#13;
-- Added return cards from discard if they have item and `prioritisedShuffle` is enabled&#13;
-- Fix: incorrect version mismatch trigger&#13;
-- Fix: duplicated adjustment values&#13;
-- Fix(?): goal completion on connect&#13;
-&#13;
-### APworld&#13;
-- Added support for any order (adversary/spirit/level) in goals&#13;
-- Added Universal Tracker support&#13;
-- Fix: Stranded aspect associated with wrong spirit&#13;
-- Fix: aspects in logic when spirit is locked&#13;
-- Fix: nondeterminism in item and location submission order&#13;
-&#13;
----&#13;
-&#13;
-**Full Changelog**: https://github.com/Wouter17/Spirit-Archipelago/compare/0.1.5...0.1.6</content>
-    <link href="https://github.com/Wouter17/Spirit-Archipelago/releases/tag/0.1.6"/>
-  </entry>
   <entry>
     <id>https://github.com/m-this/tf2-archipelago/releases/tag/nightly</id>
     <title>Team Fortress 2 Mann vs Machine v1.18.11</title>
@@ -585,7 +517,7 @@ Same apworld &amp; yaml.</content>
       <name>Witchybun (Mod Support)</name>
     </author>
     <author>
-      <name>Noa (Entrance Randomizer)</name>
+      <name>Exempt-Medic (Proofreading)</name>
     </author>
     <content>## Apworld&#13;
 - Fixed an issue where the region where you are expected to meet Leah and Elliott was inside their house&#13;
@@ -1438,5 +1370,118 @@ Most of this project's code and docs were written with Claude and tested by hand
 &#13;
 _This release is backwards compatible down to 6.0.0._</content>
     <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.7</id>
+    <title>Slay the Spire II v1.4.3.post2</title>
+    <updated>2026-12-01T01:03:55+00:00</updated>
+    <author>
+      <name>Kirbyfanner</name>
+    </author>
+    <author>
+      <name>Platano Bailando</name>
+    </author>
+    <author>
+      <name>Lyxn</name>
+    </author>
+    <author>
+      <name>MartyredG</name>
+    </author>
+    <author>
+      <name>Terairk</name>
+    </author>
+    <content>&gt; [!IMPORTANT]
+&gt; **Supports the game's beta branch v0.114.0. Main branch is supported but I don't test on there as I only really have time to test for one branch but it should work.**
+
+## Setup
+
+For installation (including manual), YAML configuration, generation and connection instructions, see
+[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).
+
+Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.16+** separately.
+
+The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder)
+
+# Version Information
+
+- **Archipelago Mod:** 2.2.7
+- **APWorld:** 1.4.3
+- **Slay the Spire II main branch:** v0.111.1
+- **Slay the Spire II beta branch:** v0.114.0
+
+# Changelist
+
+Since 2.2.5 (2.2.6 was a Workshop-only update):
+
+1) Fixed connecting to rooms on some hosts, such as trackz.dev, sitting at "Downloading game data" for 3 minutes before logging in.
+2) With Ancient Relic Location set to Start of Act, Act 2 and Act 3 checkpoints now save and load even if you don't have that act's Progressive Ancient yet. To claim an Ancient you passed, load the boss checkpoint before that act.
+3) Trash Heap, Colorful Philosophers and Reflections are now in their acts' event pools on every save, and Darv can be the Act 2 or Act 3 Ancient.
+4) New saves no longer get scripted runs: Act 1 and the bosses are random from the first run, and a save's first run no longer has the set fights, events and first chest.
+
+Also to note:
+Megacrit's scanner means new versions of the mod may take 15 mins to several hours (depending on the backlog) to appear on the Steam Workshop.
+
+### Version compatibility
+
+The APWorld hasn't changed, so seeds generated with APWorld 1.4.3 work as before. This mod needs STS2-RitsuLib 0.6.16 or newer.
+
+Everyone in a multiplayer lobby should use the same mod version and game branch.
+
+Tested in singleplayer and two-player multiplayer on the beta branch.
+
+## Known Issues/Limitations
+
+- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.
+- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.
+</content>
+    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.5</id>
+    <title>Homura-Hime v0.4.5</title>
+    <updated>2026-12-01T03:06:48+00:00</updated>
+    <author>
+      <name>Kevin Anderson</name>
+    </author>
+    <content>Gameplay release: handing a quest item over early now finishes the quest properly (the Elevator Lever, Nurikabe's Shoe and Hat, etc.), a player who got stuck at the Level 2 Area 1 elevator is freed, the Climax no longer freezes the game when its results screen closes, and the Elevator Lever can be left to the story when Chapter 2 comes first. See README for installation instructions.
+
+APWorld release: the Skip Early Macguffin checks option now covers the elevator lever handoff in chapter 2 if chapter 2 is randomized to be your first mission.
+
+**Update the plugin and the .apworld together.** Seeds from 0.4.x still play with this plugin (the new Elevator Lever rule only applies to seeds generated with this world; an older seed keeps the Lever as an item), and saves and server records are not touched.
+
+### New:
+
+**Quest items handed over early finish the quest:**
+
+- The multiworld can send you a quest item long before the story asks for it. Handing it over before the quest has got that far used to lose the hand-over: the NPC took the item, but the quest waited for ever (the Level 2 Area 1 elevator never worked). The quest now goes on to its hand-in step, the steps it skips are settled, and the quest finishes on the spot. This covers the Elevator Lever (Level 2 Area 1), Nurikabe's Shoe (Level 2 Area 4) and Nurikabe's Hat (Level 3 Area 5), and any other NPC that is built the same way.
+- The locations of the fights that you skip this way are checked at the hand-in: the Shoe's and the Hat's own fights (B04 and B05), with the hand-over itself.
+- **If you were stuck at the elevator** (the guard took the Lever, but the elevator did nothing): talk to the guard again and the quest goes on.
+
+**Tournament counter in Level 4 Area 4:**
+
+- Handing the Inugami Certificate to a stall no longer necessarily skips the tournament. The tournament is played first while its three Tournament Reward locations are open, and the hand-over is kept until the quest reaches it.
+- If a quest has already gone past the tournament without it being played (an early hand-over on an older version), talking to the service counter puts it back: a message says the tournament is open again, and the next talk is the sign-up.
+
+**Skip Early Macguffin Checks now covers the Elevator Lever too:**
+
+- When Chapter 2 is the first world you play, the Elevator Lever is left to the story: it is not an item, its hand-over is not a location, and the logic counts on the elevator from the start of the chapter. (With Chapter 1 first, the Pretty Little Flower is left to the story, as in 0.4.4.)
+
+### Fixes:
+
+- **The game no longer freezes after the Climax's results screen.** When the Climax is cleared before Chapter 5, the hub's clear-reward step waited for a reward panel that the Climax never has, and the player could not move. The step is now skipped for worlds without a reward (the Climax and the Finale).
+- **The festival stalls of Level 4 Area 4 checked the wrong NPC's items.** All four stalls looked up the item list of Ann instead of their own. Each one now uses its own.
+- An NPC's item check can no longer leave a dialog half-way and lock the player's input if it fails; the game's own answer is used.
+
+### Changes:
+
+- The option's description, the world's guide and the sample YAML describe the Lever rule.
+- New tests for the hand-in events, the mission rules, the tournament rule, the reward rule and the Lever's world option (with Chapter 2 first, and with another world first).
+
+### Known issues:
+
+- A key item that a quest uses up (the Pretty Little Flower is taken by the house NPC) is given back by the repair after the next reload or batch of items. It does no harm, but is not vanilla behavior.
+- After the quest is put back on the tournament, the first talk to the service counter only brings the sign-up counter back; talk to her a second time to sign up.
+</content>
+    <link href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.5"/>
   </entry>
 </feed>

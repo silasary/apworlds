@@ -1,9 +1,12 @@
 # Homura-Hime
 
 ## Latest
-- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.4/homura_hime.apworld">Latest Version (0.4.4)</a>
+- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.5/homura_hime.apworld">Latest Version (0.4.5)</a>
 
 ## All Versions
+
+#### v0.4.5
+- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.5/homura_hime.apworld">https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.5/homura_hime.apworld</a>
 
 #### v0.4.4
 - <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.4/homura_hime.apworld">https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.4/homura_hime.apworld</a>

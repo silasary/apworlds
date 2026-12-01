@@ -9,6 +9,7 @@ befriend villagers, and uncover dark secrets.
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Stardew_Valley">English</a>
 
 
 ### Multiworld Setup Guide
@@ -22,5 +23,3 @@ Un guide pour configurer Stardew Valley sur Archipelago
 
 - <a href="setup_fr">Français by Eindall</a>
 
-## Other Documentation files
-- <a href="en_Stardew_Valley">en_Stardew_Valley</a>

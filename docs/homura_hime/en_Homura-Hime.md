@@ -111,13 +111,13 @@ skills become ordinary useful items.
 
 ## What does "Skip Early Macguffin Checks" do?
 
-The first thing Chapter 1 asks of you is the Pretty Little Flower, which the story hands over at the very start of
-Level 1 Area 1. With `skip_early_macguffin_checks` on (the default) and Chapter 1 as the first world you play, the
-Flower is left to the story: it is not an item of the multiworld, its hand-over is not a location, and you simply
-get it the way the base game gives it. The logic counts on it from the start of the chapter. If another world comes
-first (a randomized order, or a freeform key setup that starts elsewhere) the option does nothing and the Flower is
-shuffled like the other key items. Turn it off to shuffle the Flower and make its hand-over a check even when
-Chapter 1 is first.
+The first world you play starts with a key item that the story hands over at its very start: the Pretty Little
+Flower in Level 1 Area 1 for Chapter 1, the Elevator Lever in Level 2 Area 1 for Chapter 2. With
+`skip_early_macguffin_checks` on (the default), that item is left to the story: it is not an item of the multiworld,
+its hand-over is not a location, and you simply get it the way the base game gives it. The logic counts on it from
+the start of the chapter. Only the item of the world you start in is skipped: with Chapter 1 first, the Lever is
+shuffled as usual, and when another world comes first (a randomized order, or a freeform key setup that starts
+elsewhere) neither is skipped. Turn the option off to shuffle them all and make their hand-overs checks.
 
 ## What are the Soul Cores?
 

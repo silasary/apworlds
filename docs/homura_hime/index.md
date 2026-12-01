@@ -5,12 +5,16 @@ and tuned around parries, combos and Blessed Shots.
 
 
 ## Downloads
-- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.4/homura_hime.apworld">Latest Version (0.4.4)</a>
+- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.5/homura_hime.apworld">Latest Version (0.4.5)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 - <a href="en_Homura-Hime">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+How to set up the Homura-Hime randomizer plugin and connect to an Archipelago server.
+
+- <a href="setup_en">English by Kevin Anderson</a>
 
