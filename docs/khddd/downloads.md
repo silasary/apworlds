@@ -1,9 +1,12 @@
 # Kingdom Hearts Dream Drop Distance
 
 ## Latest
-- <a href="https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.1/khddd.apworld">Latest Version (0.0.7.post4)</a>
+- <a href="https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.2/khddd.apworld">Latest Version (0.0.7.post5)</a>
 
 ## All Versions
+
+#### v0.0.7.post5
+- <a href="https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.2/khddd.apworld">https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.2/khddd.apworld</a>
 
 #### v0.0.7.post4
 - <a href="https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.1/khddd.apworld">https://github.com/LuxMake/Archipelago-KHDDD/releases/download/0.7.1/khddd.apworld</a>

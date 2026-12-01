@@ -2,210 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-01T12:25:36.574819+00:00</updated>
+  <updated>2026-12-01T18:18:50.483970+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.2</id>
-    <title>Nine Sols v0.7.2</title>
-    <updated>2026-11-27T21:32:24+00:00</updated>
-    <author>
-      <name>IxrecsRandomizers</name>
-    </author>
-    <content>For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).&#13;
-&#13;
-- Entrances in Universal Tracker. Most map pages, including the world map, now have little diamonds for every entrance in addition to the usual squares for locations.&#13;
-- Deferred Entrances. If you aren't familiar with this feature, it means that now whenever UT connects to an ER slot of 9S, entrances that you logically can reach will treat everything on the other side as "out of logic" until you actually pass through that entrance in-game. This avoids "spoiling" where each entrance goes, and is often a more natural way to explore an ER slot with a tracker.&#13;
-	- As a quick reminder: Universal Tracker keeps many of its settings in AP's host.yaml file. If you'd rather see all the locations in logic rather than which entrances you haven't tried yet, simply change `enforce_deferred_entrances` to `"off"`.&#13;
-- Fixed an ER softlock in Greenhouse where the 2nd waterfall hack was unavailable despite the waterfall still blocking your path. This happened because ER can automatically force open Yinglong Canal's right door, which was tied to the same save data flag as that waterfall hack. Now when ER forces that door open it will also forcibly remove the waterfall.&#13;
-- Added several missing logical connections &amp; requirements that only matter in ER:&#13;
-	- ED (Passages) when arriving from the top elevator&#13;
-	- Abandoned Mines when arriving from the right door&#13;
-	- Peach Blossom Village when arriving from the right portal&#13;
-	- Falling off the top right of ED (Living Area) to reach the elevator descending inside the eastern building&#13;
-	- The BR vault now logically requires going through the BR "gauntlet", even if ER allows you to defeat Yanlao and reach the vault door first&#13;
-- `medium` logic:&#13;
-	- The climb from "Sky Tower - Upper Checkpoint Platform" to "Stowaway" can now use bow hover underneath the long red rope&#13;
-</content>
-    <link href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/KuroLynx/AEMinecraft/releases/tag/v0.7.0-rc.6</id>
-    <title>AEMinecraft v0.7.0rc6</title>
-    <updated>2026-11-27T23:55:26+00:00</updated>
-    <author>
-      <name>KuroLynx</name>
-    </author>
-    <author>
-      <name>EDGN</name>
-    </author>
-    <content>## AEMinecraft v0.7.0-rc.6
-
-**Pre-release.** Sixth and last test build of v0.7.0. Stay on v0.6.2 if you want a stable game.
-
-This RC only lists what changed since the **[v0.7.0-rc.5 release notes](https://github.com/KuroLynx/AEMinecraft/releases/tag/v0.7.0-rc.5)**. For everything new in v0.7.0, see the **[v0.7.0-rc.1 release notes](https://github.com/KuroLynx/AEMinecraft/releases/tag/v0.7.0-rc.1)**.
-
-This RC brings the quality-of-life features promised in rc.5, plus fixes from the 2026-11-03 player report. Thanks again to everyone who reported.
-
-### New on the advancement screen
-
-- **Why is this tile this colour?** Hover any Archipelago tile to see its logic as a checklist:
-  - **Requires:** the items the route needs, green when you have them and red when you don't. Requirements are grouped under the item they are for.
-  - **Alternatives:** under "One of:", and listed only once when shared.
-  - **Green tiles** show the route they use. **Yellow tiles** show their glitch route first, under "With glitches:". **Red tiles** show every route.
-  - **No unlocks needed:** the tile shows "TODO:" with the advancement's own criteria as a checklist.
-  - **An unreached parent advancement** shows as one line.
-  - **Long descriptions** scroll.
-- **Hint badge:**
-  - **Badge:** a location of yours that holds a hinted item gets a small diamond in its tile's top-right corner. It is in the item's classification colour, with "!" when the location is in logic and "?" when it is not yet. A hint the receiver marked priority gets a gold outline, and one marked avoid is drawn faded.
-  - **Tooltip:** hover the diamond to see the item and who it is for, such as "Elytra for Helper".
-- **Hint alerts:** *(It was easy to miss the moment a hinted location became doable; the toast plays once so it does not spam, and the chat line comes back on join so you still see what is waiting after a reconnect.)*
-  - **Toast:** when a hinted location of yours comes into logic, a toast plays with a sound. It shows the advancement's icon and name, and long names scroll. Up to 5 toasts stack, newest on top, and they leave after 10 s. Each location toasts once per player.
-  - **Chat line:** the alert also prints a chat line. Click it to open the advancement screen on that tile, centred, with a pulsing outline. On every join, the chat line is printed again for each available hinted location.
-  - **Settings:** pick which hints alert in the Archipelago options screen: progression + useful (default), progression only, all, or off. Priority hints always alert, and avoid / not-needed hints never do.
-- **Tracker tabs are a grid.**
-  - **Layout:** the Archipelago tabs (mob kills, bosses, unlocks, structures) are now sectioned grids, alphabetical within each section. The Knowledge tab is split by category.
-  - **Search:** a search box dims tiles that don't match and scrolls to the first match, also when you switch tabs.
-- **Archipelago tabs come first**, before the vanilla and BACAP tabs.
-- **Collected but not in logic:** a blue (collected) tile whose location you could not have reached yet is drawn half red (or yellow for glitch) and half blue, split diagonally. A release or collect no longer hides that a check was out of logic. Goal tiles do this too, in red only. *(After a release or collect every tile turned blue, which hid which checks you could not have done yet.)*
-- **New item colours everywhere** (tiles, toasts, chat): trap = dark red, progression = dark purple, filler = dark aqua. Useful stays blue. *(The old aqua, pink and red were too bright on tile badges and bars, and hard to read.)*
-
-### Locations
-
-- **BACAP-retitled vanilla advancements are checked under their BACAP name.** For example, "Incandescent!" instead of "With Our Powers Combined!", so the check matches the tile you see. This covers about 30 advancements, depending on the Minecraft version. *(The check had the vanilla name while the tile in game showed the BACAP name, so a hint or a check name pointed at a tile you could not find.)*
-- **Same-title BACAP advancements:** the BACAP advancements whose title matches a vanilla one now read with a "(BACAP)" suffix, such as "Over-Overkill (BACAP)", instead of a raw id. *(Two locations had the same name, so one of them fell back to an unreadable id.)*
-- **`challenge_sanity: frames`** now follows the tab an advancement shows on in game. BACAP moves "How Did We Get Here?" into its Super Challenges tab, so it is no longer a check there. *(Frames is meant to follow the tab you see in game, but "How Did We Get Here?" stayed a check after BACAP moved it into Super Challenges.)*
-- **Removed BACAP checks:** "Edge of the Jungle" (all BACAP packs) and, on BACAP for 1.21.1, "Captain Etho". Neither can be earned. *(They can never be earned, so a seed could lock progression behind a check nobody can reach.)*
-
-### Options
-
-- **`structure_unlock`** accepts group names ("Village", "Ruined Portal"...). With grouped structures, locking any member locks its whole group, so "Nether" now also locks the Overworld ruined portals that share the item. *("Village" was rejected, and "Village Plains" locked only one village while the single group item opened all five.)*
-
-### Logic fixes
-
-- **Parent chaining:** an advancement whose rule implies its parent's is now only in logic once its parent is. *(A tile now shows its unreached parent as one requirement instead of repeating the parent's whole route, and logic follows the in-game order.)*
-- **Nether start:** *(The mod grants entering the Nether on the start teleport, but the logic did not know, and fully locked Nether-start seeds could fail to generate.)*
-  - the start teleport counts as entering the Nether, the same way the mod grants it;
-  - Entity Unlock: Hoglin is placed at Advancement: Nether.
-- **And make it double!** needs the allay duplication (jukebox + disc), not just an amethyst shard.
-- **Battle of the Bands** needs a raid and a goat horn. *(Its only criterion is an "impossible" trigger that BACAP grants when you blow a goat horn near the raiders of an active raid, so the logic fell back to its parent "Ram" and asked only for a goat horn.)*
-- **Chestful of Cobblestone** needs a chest and a stack of cobblestone. *(It had the rule of another advancement (MOAR Tools) by mistake.)*
-- **Pyrotechnic** reads the firework: star, shape ingredient, twinkle and trail.
-- **Noteworthy** reads the instrument from the block under the note block.
-- **Name tags and renamed items** (Toast, I'll be back, This name sounds cooler) need an anvil.
-- **Cobwebs** are found only in structures (mineshafts, strongholds, trial chambers, camps, igloo, mansion), not lying around. String, wool, banners, beds and bows no longer come free from a water bucket.
-- **Mega Mushroom** is no longer free in the Overworld. *(Mushroom stems were taken for wood, which made it free.)*
-- **Dungeons and Spawners** and other container-loot criteria need Knowledge: Chest. *(The mod blocks opening chests without Knowledge: Chest, but the logic did not ask for it.)*
-- **Enchanted books** come from the loot tables that really roll them, read from the game files. A sure single-enchantment roll counts as reliable: a bastion's Soul Speed, an ancient city's Swift Sneak, the ominous vault's Wind Burst. Bartering is no longer an "any book" source.
-- **Silk Touch:** glass, stained glass and panes come only from structures that place them (Translucence). *(Glass counted as mined from nowhere, so Translucence was in logic far too early.)*
-- **Blocks that worldgen places count as a source of themselves**, recipe or not: smooth basalt from geodes (Rock Collection), badlands terracotta, coarse dirt, moss, leaf litter, mangrove roots...
-- **Recipe criteria** cost the recipe and the crafting lock, not a whole other route to the item (The Lie).
-- **Flying Colors** asks for a banner of the shield's colour.
-- **Speed:** a BACAP slot with every lock on now builds its logic in about 8-10 s, instead of about 2 min. *(Once leather and string became reliable items, building the logic of a BACAP slot took about 2 minutes per slot.)*
-
-### Mod fixes
-
-- **Locked structures** spawn none of their mobs, including their spawn overrides. Deep dungeons lock with dungeons.
-- **The dimension lock** also stops players in vehicles and thrown ender pearls.
-- **The goal remembers boss kills** across restarts. *(Boss kills were kept only in memory, so a restart forgot them.)*
-- **The Bosses goal tile** goes blue, not gray, when a boss kill is only checked (release, collect, another world).
-- **The pickup lock message** only shows when there is room for the item.
-- **The logic report button** now also works on Advancements Reloaded, Better Advancements and Paginated Advancements.
-- **Progressive tiles list every hinted copy.** A progressive unlock tile shows one location line per hinted copy, and "Hold to hint" stays while a copy is neither received nor hinted. *(The tile showed only the first hinted copy, so hinting the next one looked like it did nothing.)*
-- **Hinting again works right away.** The 30 s wait between two holds on the same tile is gone; a hold now waits only for the answer to the last one. *(The wait was invisible: a second hold within 30 s did nothing at all.)*
-- **The advancement screen stays open after a hint.** The tab refreshes in place when the hint arrives, keeping the selected tab and scroll position.
-- **Tile tooltips stay on screen.** A long description shows as many lines as fit and scrolls the rest. *(A tile low in the tab drew its description above itself, off the top of the screen.)*
-- **The tracker search box** draws behind tile tooltips instead of over them.
-- **Advancements Reloaded** now gets the same advancement-screen features as the vanilla screen: *(Several of these only existed on the vanilla screen, so a hidden check had no tile at all on Advancements Reloaded.)*
-  - hidden advancements that are checks show their tile, badge and tooltip before they are done;
-  - long tile descriptions widen to fit and scroll past 10 lines;
-  - the Archipelago tabs come first, and a late Archipelago tab always gets a slot;
-  - tracker tabs use the sectioned grid and the Archipelago tab shows its logo;
-  - hovering a hint badge no longer breaks hold-to-hint or the report pick;
-  - a hint chat link centres the tile like on the vanilla screen;
-  - tile tooltips stay on screen there too.
-- **Sleeping room:** a server survives the AP room going to sleep. The game keeps playing offline and reconnects on the next join, instead of kicking everyone.
-- **`/aem connect &lt;address&gt; &lt;port&gt; &lt;slot&gt; [password]`** replaces the old single-address form, which broke on the ":". It is operator-only and saved to the world.
-- **`/aem structures`** lists the placements being written apart from the unlocked structures still waiting for a player to come near. `/aem structures waiting` lists those, nearest first. *(Unlocked structures waiting for a player were counted as being written, which looked like stuck generation.)*
-
-### Upgrading from rc.5
-
-- **Replace both the apworld and the mod jar.** Your YAMLs keep working.
-- **Some location names changed** (BACAP-retitled and same-title advancements). Finish games generated with rc.5 on rc.5.
-- **Expect different seeds** from the same YAML. Parent chaining, the removed BACAP checks and the logic fixes all move items.
-</content>
-    <link href="https://github.com/KuroLynx/AEMinecraft/releases/tag/v0.7.0-rc.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.1</id>
-    <title>shapez 2 v1.1.1</title>
-    <updated>2026-11-28T00:20:38+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## apworld&#13;
-&#13;
-- Removed all buildings, space platforms, and mechanics from being put onto operator level locations&#13;
-- Removed operator levels from satisfying the minimum location count requirement&#13;
-- Added `Surprise Out-Of-Logic Item` option with the parameters `Amount` and `Cost per item`&#13;
-- Added `Include platform capacity` to `Item Pool Modifiers`&#13;
-&#13;
-### Is this version compatible with tracking older multiworld slots?&#13;
-Yes, back to 1.1.0&#13;
-&#13;
-## Client mod&#13;
-&#13;
-- Updated item and location names to match the official 1.2.0 names&#13;
-- Fixed `Fluid Miner + Extension` not being unlocked upon receiving&#13;
-- Fixed UI-related crashes during item receiving&#13;
-- Fixed crashes after reconnecting if new items were received while offline&#13;
-- Split the `connect` command into a variant with a password (`connectpassword`) and without a password (`connect`)&#13;
-- Tweaked `connect` command processing to allow more special characters&#13;
-&#13;
-### Is this version compatible with older multiworld slots and save files?&#13;
-No&#13;
-</content>
-    <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/captpurpleheart/ts2-archipelago/releases/tag/v1.3.0</id>
-    <title>TimeSplitters 2 v1.3.0</title>
-    <updated>2026-11-28T02:47:27+00:00</updated>
-    <author>
-      <name>CaptPurpleHeart</name>
-    </author>
-    <content>This update adds a new sanity mode and some QoL features!&#13;
-## New Options&#13;
-- **Charactersanity** - This adds 70 "Kill X" Locations, where killing any unique character in Arcade League becomes it's own check, it's location in "Extra Locations", which is renamed from "Milestone Locations".&#13;
-- **Weapons Start with Full Reserve Ammo** - Weapons you start with, and pick up mid-match will start with their full reserve ammo.&#13;
-- **Preferences Category** - You can set the in-game control preferences in the YAML, such as auto aim, auto lookahead and inverse look.&#13;
-&#13;
-## Other Changes/Fixes&#13;
-- **Archipelago Shop Layout** - The shop has went under a big visual overhaul. Items are now displayed in their AP item type colour, and prices are off to the side, and your total points is much clearer to see in it's new header. Purchased items go grey.&#13;
-- **Weapon Buff names** - Item buffs have been shortened to be simply "Shotgun +25% Reserve Ammo" instead of "Weapon Buff - Shotgun - +25% Reserve Ammo".</content>
-    <link href="https://github.com/captpurpleheart/ts2-archipelago/releases/tag/v1.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.3</id>
-    <title>Pokemon Black 2 and White 2 v0.1.3</title>
-    <updated>2026-11-28T10:50:06+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Fixed Castelia City Studio Castelia and Mistralton Cargo Service Worker location labels
-- Fixed Mistralton Cargo Service Worker not giving his item under some circumstances
-- Fixed Mistralton City and Celestial Tower 1F Professor Juniper checks
-- Fixed trainer line-of-sight crash when Blind Trainers is off
-- Removed Plasma Card requirement from the Plasma Frigate password machine in both versions
-- Fixed Route 21 Plasma Frigate softlock and flag collisions
-- Sanitised special characters in multiworld item and player names during patching
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.3"/>
-  </entry>
   <entry>
     <id>https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0</id>
     <title>Paper Mario v0.7.0</title>
@@ -1345,5 +1146,88 @@ APWorld release: the Skip Early Macguffin checks option now covers the elevator 
 &#13;
 **Full Changelog**: https://github.com/narramoment/Archipelago/compare/1.2.0...1.2.1</content>
     <link href="https://github.com/narramoment/Archipelago/releases/tag/1.2.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3</id>
+    <title>The Legend of Zelda: Four Swords Adventures v0.1.3</title>
+    <updated>2026-12-01T16:28:53+00:00</updated>
+    <author>
+      <name>Drogings</name>
+    </author>
+    <content>* Combined all Key and Moon Pearl items into their respective level's Key and Moon Pearl items&#13;
+* The Client will remember what Doors and Gates were opened&#13;
+* Added Big Chests as locations&#13;
+* Added 3 new traps&#13;
+* Added Option to disable traps&#13;
+* Added a trick rule&#13;
+* Remade Key and Moon Pearl logic for the new system&#13;
+* Fixed some logic&#13;
+* Fire Trap now sets all 4 Links on fire&#13;
+* Fixed issue when Fire Trap is received during a transition&#13;
+* Fixed wrong Royal Jewel color in the notifications for Red and Purple&#13;
+* Fixed Duplicate Ticket message when the Client is restarted</content>
+    <link href="https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.13</id>
+    <title>Kingdom Hearts III v2.0.0b13</title>
+    <updated>2026-12-01T17:11:15+00:00</updated>
+    <author>
+      <name>Codex</name>
+    </author>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>Logic: Fixes a frozen ingredient (010)</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.13"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Arrcival/ArchipelagoDK/releases/tag/v2.1.4</id>
+    <title>Dome Keeper v2.1.4</title>
+    <updated>2026-12-01T17:36:14+00:00</updated>
+    <author>
+      <name>Arrcival</name>
+    </author>
+    <content/>
+    <link href="https://github.com/Arrcival/ArchipelagoDK/releases/tag/v2.1.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.0.2-beta</id>
+    <title>Puyo Puyo Tetris v0.0.2b0</title>
+    <updated>2026-12-01T17:45:25+00:00</updated>
+    <author>
+      <name>dragonchem</name>
+    </author>
+    <content>First pass of the UI for the setup and tracker page, including the following fixes:&#13;
+- If star 2 is unlocked, game no longer automatically sends star 1&#13;
+- Disconnect no longer leaves client soft-locked&#13;
+- Connect page is styled like PPT menus&#13;
+- Tracker page, just as a whole&#13;
+&#13;
+</content>
+    <link href="https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.0.2-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Ishigh1/Oracle-of-Seasons-apworld/releases/tag/oos-26.2.5</id>
+    <title>The Legend of Zelda - Oracle of Seasons v26.2.5</title>
+    <updated>2026-12-01T18:01:01+00:00</updated>
+    <author>
+      <name>Dinopony</name>
+    </author>
+    <author>
+      <name>Ishigh</name>
+    </author>
+    <content># Useful links&#13;
+[Setup Guide](https://github.com/Ishigh1/Oracle-of-Seasons-apworld/blob/master/docs/oos_setup_en.md)&#13;
+[FAQ](https://github.com/Ishigh1/Oracle-of-Seasons-apworld/blob/master/docs/en_The%20Legend%20of%20Zelda%20-%20Oracle%20of%20Seasons.md)&#13;
+[Poptracker Pack](https://github.com/OmegaZeron/Oracle-of-Seasons-AP-Poptracker-Pack/releases/latest)&#13;
+[Poptracker Pack Guide](https://github.com/OmegaZeron/Oracle-of-Seasons-AP-Poptracker-Pack/blob/main/README.md)&#13;
+&#13;
+## ⏫ Miscellaneous Improvements&#13;
+- Implemented a new text compression algorithm to allow for more varied text about foreign items&#13;
+&#13;
+## 🧠 Logic&#13;
+- Fixed trampoline in D7 not requiring a feather</content>
+    <link href="https://github.com/Ishigh1/Oracle-of-Seasons-apworld/releases/tag/oos-26.2.5"/>
   </entry>
 </feed>
