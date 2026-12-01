@@ -1,9 +1,12 @@
 # Five Nights at Freddy&#x27;s Pentalogy
 
 ## Latest
-- <a href="https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld">Latest Version (0.1.2.post3)</a>
+- <a href="https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld">Latest Version (0.1.2.post4)</a>
 
 ## All Versions
+
+#### v0.1.2.post4
+- <a href="https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld">https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld</a>
 
 #### v0.1.2.post3
 - <a href="https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld">https://github.com/EmpressMango/Archipelago-FNaFP/releases/download/V0.1.2/fnafp.apworld</a>
