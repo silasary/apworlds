@@ -1,9 +1,12 @@
 # Crash Bandicoot N. Sane Trilogy
 
 ## Latest
-- <a href="https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld">Latest Version (1.1.0)</a>
+- <a href="https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld">Latest Version (1.1.0.post2)</a>
 
 ## All Versions
+
+#### v1.1.0.post2
+- <a href="https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld">https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld</a>
 
 #### v1.1.0
 - <a href="https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld">https://github.com/randomcodegen/CrashNST-AP/releases/download/1.1.0/crash_nst.apworld</a>

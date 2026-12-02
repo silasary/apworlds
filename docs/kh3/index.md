@@ -1,18 +1,23 @@
 # Kingdom Hearts III
 
-
+Kingdom Hearts III support using a Garden of Assemblage hub, generated KH3
+pak artifacts, and a KH3 runtime bridge for check reporting and item
+delivery.
 
 
 ## Downloads
-- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.13/kh3.apworld">Latest Version (2.0.0b13)</a>
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.14/kh3.apworld">Latest Version (2.0.0b14)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 - <a href="en_Kingdom_Hearts_III">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
+### Quick Setup Guide
+
+The normal install, patch, connection, and Save Manager workflow for Kingdom Hearts III.
+
+- <a href="setup_en">English by Codex, Aesais</a>
 
 ## Other Documentation files
 - <a href="equipment-and-minigame-pools">equipment-and-minigame-pools</a>
