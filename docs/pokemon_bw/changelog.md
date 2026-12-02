@@ -1,6 +1,16 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 0.4.7
+
+- Fixed the Cobalion goal condition resetting when rebattling the elite 4 or talking to the legendaries guy in Accumula Town
+- Fixed patch files sometimes not containing the plugin options and text plando lines
+- Fixed the season lady freezing the game when calling her with the APhone
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 0.4.0
+However, UT might be inaccurate when tracking worlds generated before 0.4.6
+
 ## 0.4.6
 
 - Fixed unnecessarily repeated calculation of sphere distances

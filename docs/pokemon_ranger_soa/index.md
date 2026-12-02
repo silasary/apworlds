@@ -4,16 +4,20 @@
 
 
 ## Downloads
-- <a href="https://github.com/WCutePy/ArchipelagoAlmia/releases/download/ranger_v0.1.0/pokemon_ranger_soa.apworld">Latest Version (0.1.0)</a>
+- <a href="https://github.com/WCutePy/ArchipelagoAlmia/releases/download/ranger-v0.1.1/pokemon_ranger_soa.apworld">Latest Version (0.1.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to playing Pokémon Ranger: Shadows of Almia with Archipelago.
+
+- <a href="setup_en">English by WCutePy</a>
 
 ## Other Documentation files
-- <a href="ROM changes">ROM changes</a>
+- <a href="ROM_changes">ROM_changes</a>
 - <a href="commands_en">commands_en</a>
 - <a href="dev_notes">dev_notes</a>
 - <a href="en_PokemonRangerSoA">en_PokemonRangerSoA</a>

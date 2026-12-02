@@ -2,101 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-01T18:18:50.483970+00:00</updated>
+  <updated>2026-12-02T00:21:15.858369+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0</id>
-    <title>Paper Mario v0.7.0</title>
-    <updated>2026-11-28T13:34:01+00:00</updated>
-    <author>
-      <name>icebound777</name>
-    </author>
-    <content>## Bugfixes/Corrections&#13;
-&#13;
-* Shop prices&#13;
-  * Fix `Coin Bag` items, which give 10 coins, being sold for anywhere from 10 to 30 coins. Now they always cost exactly 10 coins.&#13;
-* Item check flags&#13;
-  * Fix `Boo's Mansion - BM Super Boots Room In Big Chest` triggering as checked when opening the chest itself. The check is intended to only trigger once the boo ring minigame has concluded.&#13;
-&#13;
-## Other&#13;
-&#13;
-* New `Paper Mario Client`&#13;
-  * Implements the [emu_loader](https://github.com/Killklli/EmuLoader/) library into a new custom client, which allows this apworld to support many different emulators now.&#13;
-  * Continuing to support the generic bizhawk client as well, if you prefer using that client instead&#13;
-  * The setup guide has been updated with information on this.&#13;
-  * Note that this new client currently cannot auto-connect, unlike the bizhawk client. So the user will be prompted for their archipelago slot name on every connect.&#13;
-* New `client_start` world setting (host.yaml)&#13;
-  * `true`: When using Archipelago's `Open Patch` functionality, then patch the ROM and open the Paper Mario Client&#13;
-  * `false` When using Archipelago's `Open Patch` functionality, only patch the ROM, but do not open the Paper Mario Client. This is intended for those who want to use a different client, like the generic bizhawk one.&#13;
-* Item receiving&#13;
-  * Slightly sped up item receiving, so reconnecting into an async session now only takes "long" instead of "almost forever" to receive all new items. This is going to be sped up further in future releases.&#13;
-* YAML options&#13;
-  * The description for `Random Text` now explains that it turns the text into gibberish, instead of shuffling dialogue.</content>
-    <link href="https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.6</id>
-    <title>Here Comes Niko! v0.8.6</title>
-    <updated>2026-11-28T15:17:33+00:00</updated>
-    <author>
-      <name>nieli</name>
-    </author>
-    <content>## Installation&#13;
-- Updated Linux installation guide&#13;
-## Logic&#13;
-- Added 'Tadpole HQ Textbox' to "Achievement - Bottled Up"&#13;
-- Added 'Gary's Garden Textbox' as access requirement to Gary's Garden via Tadpole HQ&#13;
-- Added logic to "Bathhouse - Handsome Frog (Chatsanity)"&#13;
-- Added 'Parasol Repair' (precise) to "Hairball City - Above Tree Near Gabi"&#13;
-- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 1"&#13;
-- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 2"&#13;
-- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 3"&#13;
-- Added 'Swim Course' to "Salmon Creek Forest - Apple on Second Rock Cluster Near Front Of Train 4"&#13;
-- Fixed "Chatsanity - Mom Gull (TT)" using Turbine Town instead of Public Pool access as logic &#13;
-## Installation&#13;
-1. Double click the apworld or open ArchipelagoLauncher and `Install APWorld`&#13;
-2. Open ArchipelagoLauncher &#13;
-3. `Generate Template Options` to get the yaml or use the one under the release&#13;
-&#13;
-## Playing&#13;
-1. Setup your yaml and put it in `...\Archipelago\Players`&#13;
-2. Click `Generate` on the ArchipelagoLauncher&#13;
-3. `...\Archipelago\output` should have a AP_XXX.zip&#13;
-4. Host locally via `Host` on the ArchipelagoLauncher OR Upload the zip to the [website](https://archipelago.gg/uploads)&#13;
-5. Follow the Install instructions for the [Mod](https://github.com/niieli/NikoArchipelagoMod?tab=readme-ov-file#installation)&#13;
-&#13;
-## What's Changed&#13;
-* Add Tadpole HQ Textbox to "Achievement - Bottled Up" by @LuxIsACatGirl in https://github.com/niieli/Niko-Archipelago/pull/5&#13;
-* Update Rules to Add textbox to all options for Gary's Garden Access  by @LuxIsACatGirl in https://github.com/niieli/Niko-Archipelago/pull/6&#13;
-* Add 'Parasol Repair' (precise) to "Hairball City - Above Tree Neat Gabi" by @LuxIsACatGirl in https://github.com/niieli/Niko-Archipelago/pull/7&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/niieli/Niko-Archipelago/compare/0.8.5...0.8.6</content>
-    <link href="https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.0-beta</id>
-    <title>Dicey Dungeons v0.8.0b0</title>
-    <updated>2026-11-28T17:42:08+00:00</updated>
-    <author>
-      <name>Fylcoast</name>
-    </author>
-    <content>## What's Changed&#13;
-* Play as the Jester!&#13;
-&#13;
-Known jank with the Jester, largely caused by using a Deck rather than Equipment or Spellbook (which surprisingly led to a lot of issues):&#13;
-* Boosterpacks (items with commas in them) can only spawn in chests for Jester. Regardless of any equipment availability settings, they will still only spawn this way (they break otherwise).&#13;
-* AP items will only remove from the Jester's deck by activating a card while the AP item card is also visible. Then it will be deleted from your Deck, and new card(s) drawn in to replace. This is the only way I found to remove them reliably.&#13;
-* The Losers Weepers episode of Jester will not respond to the "Upgrade equipment" option (much like Thief's Finders Keepers).&#13;
-* Non-Boosterpack level up rewards also do not respond to the "Upgrade equipment" option. Upgrading works differently for the Deck rather than Equipment, sadly. Did not find a way to make it work.&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/Fylcoast/AP_diceydungeons/compare/v0.7.0-beta...v0.8.0-beta</content>
-    <link href="https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.0-beta"/>
-  </entry>
   <entry>
     <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.3</id>
     <title>NieR:Automata v0.6.3</title>
@@ -225,6 +135,55 @@ Same apworld &amp; yaml.</content>
 &gt; The existing work around for dying while roaming on islands, or in any ambush sequences are still in place. This change only affects boss battles.&#13;
 - **Black Screen Hold Fix** - The black screen hold upon reloading a save after returning to title has been fixed. This was due to the "Easier Fish" option's code persisting into the title screen after a session, which overlapped the loading data, causing the hold. oops.</content>
     <link href="https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.0</id>
+    <title>Pizza Tower v4.0.0</title>
+    <updated>2026-11-28T22:33:40+00:00</updated>
+    <author>
+      <name>Skizzers</name>
+    </author>
+    <author>
+      <name>Mitchell</name>
+    </author>
+    <author>
+      <name>Whimsidayo</name>
+    </author>
+    <content># Pizza Tower Archipelago v4.0.0&#13;
+[Setup](&lt;https://github.com/unsafetyskizzers/Archipelago/blob/pizza_ap/worlds/pizza_tower/docs/setup_en.md&gt;) | [Mod Page](&lt;https://gamebanana.com/mods/598236&gt;)&#13;
+&#13;
+This is a major update for both the game mod and APWorld. Games generated on older versions will not work with this update!&#13;
+This is effectively 1.4.0 when going by our previous versioning system. We've adjusted our approach a bit to make things easier for us and for players.&#13;
+&#13;
+Changes:&#13;
+- Added a new in-game Archipelago options menu: this menu features the DeathLink, RingLink, Music Rando and Enemy Rando options, which have now been removed from the YAML.&#13;
+- Added DamageLink: whenever you take damage, anyone else with DamageLink enabled will take damage, too. The opposite is true as well. This can be toggled in the new in-game Archipelago menu.&#13;
+- Added weights for Enemy Rando to the in-game menu. You can change the frequency at which elite enemies will appear here as well.&#13;
+- Added a slider to adjust the length of text pop-ups to the in-game menu.&#13;
+- Reworked level/boss gate shuffle: level/boss shuffle is now listed under a single option called "Shuffle Hub Gates". With this option, you can now make levels appear where bosses are, and vice-versa.&#13;
+- The Tutorial is now included with the level shuffle.&#13;
+- Added Hub Gate Plando, which allows users to manually place levels/bosses.&#13;
+- Added Secret Complete Checks, which award a check when a secret is completed manually. (Contrast with the existing Secret Checks, which only award a check when a secret is entered.)&#13;
+- Added a new Goblin Captain trap.&#13;
+- Reworked Timer Trap: now starts at 30 seconds and will attempt to randomly place war terminals throughout the level. (Previous behavior: spawns a 2-minute war timer with no way to increase it)&#13;
+- Granny Traps can now show unique text based on the game they came from.&#13;
+- Ghost Trap will no longer activate during bosses.&#13;
+- Primo Burgs and Cross Buffs will now wait until the player is in a level to activate.&#13;
+- The length of a received Cross Buff is now extended when one is already active.&#13;
+- The "Fairly Random" option now has a seperate pool of early levels to choose from for when Move Rando, Transfo Rando or neither are active. It now also controls whether to place movement items early when both Move Rando and Transfo Rando are enabled. These movement items will now be based on which levels have been placed early.&#13;
+- The default Toppin count and boss gate costs have been adjusted to 10/25/40/55/70% of 100 total Toppins. (Previously 11/27/48/69/91% of 95 total Toppins)&#13;
+&#13;
+Bugfixes:&#13;
+- Fixed an issue where the game could not connect to multiworlds with an extremely large amount of players.&#13;
+- The game now automatically exits back to the main menu when it detects a player changing slots or the connected multiworld through the text client.&#13;
+- Fixed Snotty not dying properly.&#13;
+- Riding a weenie mount onto a banana peel will no longer destroy the weenie.&#13;
+- Flying enemies coming out of Fun Farm haybales will no longer stay invincible.&#13;
+- Fixed an issue where reconnecting to the server would incorrectly grant the player a boss key.&#13;
+- The Toppin cost of boss gates will now be limited if "Shuffle Boss Keys" is set to false.&#13;
+- Fixed starting outfits being erroneously added to the item pool.&#13;
+- Added key validation for filler and trap weights.</content>
+    <link href="https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.0"/>
   </entry>
   <entry>
     <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.4</id>
@@ -1148,6 +1107,43 @@ APWorld release: the Skip Early Macguffin checks option now covers the elevator 
     <link href="https://github.com/narramoment/Archipelago/releases/tag/1.2.1"/>
   </entry>
   <entry>
+    <id>https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.1.0</id>
+    <title>Crash Bandicoot N. Sane Trilogy v1.1.0</title>
+    <updated>2026-12-01T14:43:57+00:00</updated>
+    <author>
+      <name>Rando</name>
+    </author>
+    <content>## New Features&#13;
+- Start as Coco with both characters available, or start with one character and find the other as an item&#13;
+  - Some levels will require either Crash or Coco unlocked to enter&#13;
+- Secret Endings as a goal condition&#13;
+- Optionally add&#13;
+  - Crystal requirements to Crash 2 and 3 bosses&#13;
+  - Relic requirements to Crash 3 secret entrances&#13;
+  - Key checks in Sunset Vista and Jaws of Darkness&#13;
+- The console stays open when the game loses focus and hides server details by default&#13;
+  - Change the visibility setting with `/privacy on` or `/privacy off`&#13;
+- The HUD now shows hub totals for CB1 Islands, CB2 floors and CB3 pathways&#13;
+- F2 shows campaign inventory&#13;
+&#13;
+## Bugfixes&#13;
+- Completed checks count toward the possible total even if they were out of logic&#13;
+- Level and boss clears report even with autosave off&#13;
+- Fixed a bug with missed gem, crystal, and relic checks&#13;
+- Relics now follow level-clear logic&#13;
+- Updated crate and Box Gem logic mainly for Crash 3&#13;
+- New seeds store less slot data&#13;
+&#13;
+## Compatability and game-engine fixes&#13;
+- Updated `dinput8.dll` to reduce stutter from repeated controller scans.&#13;
+It refreshes the controller list when devices connect or disconnect.&#13;
+- Full support for [Special K](https://www.special-k.info/)&#13;
+&#13;
+**The 1.1.0 client supports existing seeds generated with APWorld 1.0.4 through 1.0.8**&#13;
+**New 1.1.0 seeds require client 1.1.0 or later**</content>
+    <link href="https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.1.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3</id>
     <title>The Legend of Zelda: Four Swords Adventures v0.1.3</title>
     <updated>2026-12-01T16:28:53+00:00</updated>
@@ -1229,5 +1225,47 @@ APWorld release: the Skip Early Macguffin checks option now covers the elevator 
 ## 🧠 Logic&#13;
 - Fixed trampoline in D7 not requiring a feather</content>
     <link href="https://github.com/Ishigh1/Oracle-of-Seasons-apworld/releases/tag/oos-26.2.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.1</id>
+    <title>Pokemon Ranger Shadows of Almia v0.1.1</title>
+    <updated>2026-12-01T19:15:08+00:00</updated>
+    <author>
+      <name>WCutePy</name>
+    </author>
+    <content>This should now be more playable, but still possible to have issues past mission 9, as this is still quite untested.&#13;
+Some edits were made to be more enjoyable and not require spamming textboxes at all time.&#13;
+&#13;
+## Changelog:&#13;
+- Auto scroll text option&#13;
+- Set auto scroll speeds through client&#13;
+- Randomized event mons respect the blacklist&#13;
+- Browser map correctly displays catchable areas for Pokémon up till the target mission.&#13;
+- Browser can optionally be sorted in national dex order&#13;
+- Agility no longer a field move item (prevents potential softlock agility tutorial)&#13;
+- Fly can be excluded from field move items&#13;
+- Toggle deathlink&#13;
+&#13;
+## Bugfix:&#13;
+- Game reboot properly resyncs all gotten field move stages instead of only the last&#13;
+- Randomized event mons can no longer place a Wailord&#13;
+- Event assignment now properly uses place_locked_item&#13;
+- Snover no longer given as free mon when partner rando is off&#13;
+- Ship only accessible from mission 8 onwards&#13;
+- Ship entrance check added to client&#13;
+- Elevate check added to client&#13;
+- Cranidos overworld randomized&#13;
+- Eletabuzz and Magmar in wheel randomized&#13;
+- Potential gamecrash in Perill cliffs after defeating Cranidos&#13;
+- Capped max HP to the games limit&#13;
+- Fixed level up calculations&#13;
+- Hill Overview Pueltown now always randomized&#13;
+- Traps no longer wrongfully turned off&#13;
+&#13;
+## Known bugs&#13;
+- Partner shows up during the kricketot scene (and is available to swap with while having said partner)&#13;
+- Some maps have glitchy sprites (from too many unique mons, please report these on the discord)&#13;
+- Free mon can be a bit weird / buggy</content>
+    <link href="https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.1"/>
   </entry>
 </feed>

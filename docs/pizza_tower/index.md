@@ -6,12 +6,16 @@ Wario Land 4-inspired platformer!
 
 
 ## Downloads
-- <a href="https://github.com/unsafetyskizzers/Archipelago/releases/download/1.3.3/pizza_tower.apworld">Latest Version (1.3.3)</a>
+- <a href="https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.0/pizza_tower.apworld">Latest Version (4.0.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Pizza Tower">English</a>
+- <a href="en_Pizza_Tower">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### MultiWorld Setup Guide
+
+A guide to setting up Pizza Tower for Archipelago.
+
+- <a href="setup_en">English by Skizzers</a>
 

@@ -158,7 +158,7 @@ resulted in that not really being followed, so it was changed to "whatever I wan
     - Rock Smash rocks
     - Something with the badge gates
     - Something needed to cross quicksand in relic castle
-    - Massive ocean that connects
+    - Massive ocean that connects route 18, Liberty Island, and Undella Town
 
 ### Stuff that would be nice to have in 1.0.0
 
@@ -217,13 +217,26 @@ resulted in that not really being followed, so it was changed to "whatever I wan
     - Types
     - Berry fields
     - Spinning puzzles
+    - Ingo&Emmet fights
+    - More Relic Castle floors and maze rooms
+    - Enable encounters on more maps
+    - Enable seasonal encounter splits on more maps
   - BW2 maps backport
-    - More encounter maps+slots
-    - More Visitsanity locations
-    - More connections for Door Shuffle
-    - More static encounters
-    - Altered logic in some places
+    - Can add extra content to other options:
+      - More encounter maps+slots
+      - More Visitsanity locations
+      - More connections for Door Shuffle
+      - More static encounters
+      - Altered logic in some places
     - Requires BW2 ROM while patching
+    - Once again a ToggleSet:
+      - South west maps (Aspertia City, Route 19, ...)
+      - North east maps (Humilau City, Route 23, ...)
+      - Isolated maps (Lentimas Town, Nature Preserve, ...)
+      - Other adjacent maps (Castelia Sewers, Clay Tunnel, ...)
+      - Visual overhaul of some unchanged maps
+    - Some extra original content
+      - Extra Alder fight in his house
   - Free fly destination
   - Trainer randomization (i.e. what trainer you're actually battling against)
     - With plando capabilities

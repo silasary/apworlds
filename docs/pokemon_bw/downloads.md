@@ -1,9 +1,12 @@
 # Pokemon Black and White
 
 ## Latest
-- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.6/pokemon_bw.apworld">Latest Version (0.4.6)</a>
+- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.7/pokemon_bw.apworld">Latest Version (0.4.7)</a>
 
 ## All Versions
+
+#### v0.4.7
+- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.7/pokemon_bw.apworld">https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.7/pokemon_bw.apworld</a>
 
 #### v0.4.6
 - <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.6/pokemon_bw.apworld">https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.6/pokemon_bw.apworld</a>
