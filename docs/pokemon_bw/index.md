@@ -9,21 +9,25 @@ while still using the well-known grid-based movement mechanics and battle UI.
 
 
 ## Downloads
-- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.6/pokemon_bw.apworld">Latest Version (0.4.6)</a>
+- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.7/pokemon_bw.apworld">Latest Version (0.4.7)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Pokemon Black and White">English</a>
+- <a href="en_Pokemon_Black_and_White">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to playing Pokémon Black and White with Archipelago:
+
+- <a href="setup_en">English by BlastSlimey</a>
 
 ## Other Documentation files
 - <a href="TODO">TODO</a>
 - <a href="changelog">changelog</a>
 - <a href="credits">credits</a>
-- <a href="options guides">options guides</a>
-- <a href="plando lists">plando lists</a>
+- <a href="options_guides">options_guides</a>
+- <a href="plando_lists">plando_lists</a>
 - <a href="roadblocks">roadblocks</a>
 - <a href="roadmap">roadmap</a>
-- <a href="rom changes">rom changes</a>
+- <a href="rom_changes">rom_changes</a>

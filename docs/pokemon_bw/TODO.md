@@ -9,17 +9,16 @@ apworld
 - ranger/breeder location group
 - post badge gates location group
 - progressive power modifier "resets" halfway through
+- snippet disassembler for script disassembler
+- rare encounters threshold for logic, default at 8
 
 rom
 - trainer flags setzen lassen wo es in den scripts fehlt und dann besiegte trainer IDs ins datastorage
 - give national dex at start, will be turned into an item later on like running shoes
 - make liberty garden grunts not disappearing
 - make dragonspiral grunt trainers not disappear
-- remove reshiram/zekrom shiny lock
 - remove time requirement of tubeline bridge bikers
 - remove once-per-day access to the riches
-- remove victini shiny lock
-- apphone seasons lady freezes the game in varying ways
 - ap menu only adds one master ball to bag when free, text box closes without button press and takes weirdly long
 
 both
