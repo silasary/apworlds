@@ -95,6 +95,22 @@
       "title": "0.2.3",
       "version_simple": "0.2.2",
       "world_version": "0.2.2.post2"
+    },
+    "v0.3.0": {
+      "created_at": "2026-12-01T20:47:06Z",
+      "description": "### Warning: incompatible with games generated from previous versions, and requires Archipelago 0.6.8 to work.\r\n### Important changes:\r\n- Each area and dungeon is now blocked until receiving an item to access it (either separate items or progressive unlocks depending on the `progressive_areas` option). The previous locks (valley bridges, water level for Trial of Aether) are now always opened.\r\n- Filia is now an item instead of getting her in Dusk Approach.\r\n- The bridges that lead to the right of the Koro Valley Nest are always built (without needing Branching Out and Lyhamn level).\r\n- The north of Scala Moor is now opened without needing to go south and fight the Moss Cow boss.\r\n### New options:\r\n- `spawn_melee`, `spawn_range`, `spawn_aspect`: starting weapons/aspect.\r\n- `weave_goal`: number of nests/spires required for the goal.\r\n- `master_keys`: one dungeon key opens everything.\r\n- `spawn_relics`: start with all relics, or add items for them.\r\n- `chest_hints`: when chest hints on the map appear (always, after the chest is seen, or never).\r\n- `progressive_areas`: change which items are used for unlocking areas (progressive unlocks, progressive with areas and dungeon separated, or one item per area).\r\n### Other changes:\r\n- Display a message for hints.\r\n- Add a game option to share exp between weapons.\r\n- The superboss in Forked Road is reduced to level 20 and its chest isn't excluded anymore (and has a hint before the fight).\r\n- Chests on side quest areas (not main quests or side dungeons) are excluded without the quest option.\r\n- The amount of gem items has been balanced (and the pool of gems is random).\r\n- A lot of refactoring in the client code for map states ~~that will definitely not cause any issues~~.\r\n- Check compatibility between the AP World and client versions, and verify that you are connected to the right multiworld using the seed.\r\n- Remove a few long cutscenes and sequences (ex: Siver Peak cutscene, Filia learning to weave orbs, preview content messages).\r\n### Bugfix:\r\n- Fix game datapackages failing to update.\r\n- Fix two vanilla issues with chests (a chest in Eternal Spring not appearing before finishing the quest, and the superboss chest overlapping on the map with another one).\r\n- (Hopefully) fix some fights sometimes not appearing in Branching Out, Fervor of Youth and Quick Quickwood Query.\r\n- Fix the first key chest in Trial of Cryo being opened when finishing the dungeon.\r\n- The relic chests aren't used anymore due to softlocks.\r\n- Fix too many enemies being sometimes there in a few places (Silver Peak 2, Free the Fish quest, Moss Cow boss).\r\n- Fix Filia not weaving orbs from the aether frog enemies if you skipped the weave tutorial fight in the Trial\r\n",
+      "download_url": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.0/alabaster_dawn.apworld",
+      "has_manifest": true,
+      "hash_sha256": "39f7fb98f7d49df5bb95452055e1dbe9e7613913135038d8fc9ea69591b23d78",
+      "html_url": "https://github.com/Satisha10/AlabasterDawnAPClient/releases/tag/v0.3.0",
+      "minimum_ap_version": "0.6.8",
+      "size": 32652,
+      "source_url": "https://api.github.com/repos/Satisha10/AlabasterDawnAPClient",
+      "tag": "v0.3.0",
+      "title": "0.3.0",
+      "version_simple": "0.3.0",
+      "world_version": "0.3.0"
     }
-  }
+  },
+  "webworld_theme": "grass"
 }

@@ -2,7 +2,7 @@
   "authors": [
     "Hallstead"
   ],
-  "description": "Manual games allow you to set custom check locations and custom item names that will be rolled into a multiworld.\nThis allows any variety of game -- PC, console, board games, Microsoft Word memes... really anything -- to be part of a multiworld randomizer.\nThe key component to including these games is some level of manual restriction. Since the items are not actually withheld from the player,\nthe player must manually refrain from using these gathered items until the tracker shows that they have been acquired or sent.",
+  "description": "APQuest is a minimal 8bit-era inspired adventure game with grid-like movement.\nGood games don't need more than six checks.",
   "flags": [
     "unready"
   ],
@@ -17,12 +17,12 @@
   "tutorials": [
     [
       "Multiworld Setup Guide",
-      "A guide to setting up manual game integration for Archipelago multiworld games.",
+      "A guide to setting up Pokeclicker for MultiWorld.",
       "English",
       "setup_en.md",
       "setup/en",
       [
-        "Unknown"
+        "Hallstead"
       ]
     ]
   ],
@@ -116,6 +116,22 @@
       "title": "Apworld-v0.2.0",
       "version_simple": "2.0.0",
       "world_version": "2.0.0.post3"
+    },
+    "Apworld-v0.2.1": {
+      "created_at": "2026-11-24T05:43:38Z",
+      "description": "# Fast Generation\r\n\r\nThe code has finished its overhaul to now use exclusively Rule Builder objects.\r\nIs it instant...no, but generating all locations no longer takes minutes of wait time.\r\n\r\nFeatures:\r\n- Fast Generation (Rule Builder revamp)\r\n- Attack logic has been improved.\r\n- Event Calendar has been added to the game to handle Seasonal Events when Scripts are disabled.",
+      "download_url": "https://github.com/Hallstead/AP-Pokeclicker/releases/download/Apworld-v0.2.1/pokeclicker.apworld",
+      "has_manifest": true,
+      "hash_sha256": "bd3acfe71156da19373424a204c247c95ddd757e7a9256a5dfcc0f07603c5e73",
+      "html_url": "https://github.com/Hallstead/AP-Pokeclicker/releases/tag/Apworld-v0.2.1",
+      "minimum_ap_version": "0.6.8",
+      "size": 132562,
+      "source_url": "https://api.github.com/repos/Hallstead/AP-Pokeclicker",
+      "tag": "Apworld-v0.2.1",
+      "title": "Apworld-v0.2.1",
+      "version_simple": "2.0.0",
+      "world_version": "2.0.0.post4"
     }
-  }
+  },
+  "webworld_theme": "grassFlowers"
 }
