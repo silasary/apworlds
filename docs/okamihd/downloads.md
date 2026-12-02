@@ -1,9 +1,12 @@
 # Okami HD
 
 ## Latest
-- <a href="https://github.com/Amapelago/world/releases/download/0.5.5/okamihd.apworld">Latest Version (0.5.5)</a>
+- <a href="https://github.com/Amapelago/world/releases/download/0.5.6/okamihd.apworld">Latest Version (0.5.6)</a>
 
 ## All Versions
+
+#### v0.5.6
+- <a href="https://github.com/Amapelago/world/releases/download/0.5.6/okamihd.apworld">https://github.com/Amapelago/world/releases/download/0.5.6/okamihd.apworld</a>
 
 #### v0.5.5
 - <a href="https://github.com/Amapelago/world/releases/download/0.5.5/okamihd.apworld">https://github.com/Amapelago/world/releases/download/0.5.5/okamihd.apworld</a>

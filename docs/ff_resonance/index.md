@@ -7,10 +7,11 @@ or gil are shuffled, and party members, visions and key items can be added to th
 
 
 ## Downloads
-- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/0.33.0/ff_resonance.apworld">Latest Version (0.33.0)</a>
+- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/0.33.1/ff_resonance.apworld">Latest Version (0.33.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Final_Fantasy_Resonance">English</a>
 
 
 ### Multiworld Setup Guide
@@ -19,5 +20,3 @@ Setting up Final Fantasy Resonance for Archipelago.
 
 - <a href="setup_en">English by wrjones104</a>
 
-## Other Documentation files
-- <a href="en_Final_Fantasy_Resonance">en_Final_Fantasy_Resonance</a>

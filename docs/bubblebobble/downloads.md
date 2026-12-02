@@ -1,9 +1,12 @@
 # Bubble Bobble
 
 ## Latest
-- <a href="https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.5/bubblebobble.apworld">Latest Version (1.2.5)</a>
+- <a href="https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.6/bubblebobble.apworld">Latest Version (1.2.6)</a>
 
 ## All Versions
+
+#### v1.2.6
+- <a href="https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.6/bubblebobble.apworld">https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.6/bubblebobble.apworld</a>
 
 #### v1.2.5
 - <a href="https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.5/bubblebobble.apworld">https://github.com/sensokaeru/bubblebobbleAP/releases/download/v1.2.5/bubblebobble.apworld</a>

@@ -36,4 +36,3 @@ The mod and Apworld for this game are still in development. We don't recommend u
 ## Connecting to the game
 1. When opening the game, you should see a window to connect to the archipelago server.
 2. Make sure you connect BEFORE starting or loading a save, or you game might not get properly randomized.
-

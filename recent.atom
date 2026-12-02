@@ -2,140 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-02T12:19:26.122788+00:00</updated>
+  <updated>2026-12-02T18:23:11.434615+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.0</id>
-    <title>Pizza Tower v4.0.0</title>
-    <updated>2026-11-28T22:33:40+00:00</updated>
-    <author>
-      <name>Skizzers</name>
-    </author>
-    <author>
-      <name>Mitchell</name>
-    </author>
-    <author>
-      <name>Whimsidayo</name>
-    </author>
-    <content># Pizza Tower Archipelago v4.0.0&#13;
-[Setup](&lt;https://github.com/unsafetyskizzers/Archipelago/blob/pizza_ap/worlds/pizza_tower/docs/setup_en.md&gt;) | [Mod Page](&lt;https://gamebanana.com/mods/598236&gt;)&#13;
-&#13;
-This is a major update for both the game mod and APWorld. Games generated on older versions will not work with this update!&#13;
-This is effectively 1.4.0 when going by our previous versioning system. We've adjusted our approach a bit to make things easier for us and for players.&#13;
-&#13;
-Changes:&#13;
-- Added a new in-game Archipelago options menu: this menu features the DeathLink, RingLink, Music Rando and Enemy Rando options, which have now been removed from the YAML.&#13;
-- Added DamageLink: whenever you take damage, anyone else with DamageLink enabled will take damage, too. The opposite is true as well. This can be toggled in the new in-game Archipelago menu.&#13;
-- Added weights for Enemy Rando to the in-game menu. You can change the frequency at which elite enemies will appear here as well.&#13;
-- Added a slider to adjust the length of text pop-ups to the in-game menu.&#13;
-- Reworked level/boss gate shuffle: level/boss shuffle is now listed under a single option called "Shuffle Hub Gates". With this option, you can now make levels appear where bosses are, and vice-versa.&#13;
-- The Tutorial is now included with the level shuffle.&#13;
-- Added Hub Gate Plando, which allows users to manually place levels/bosses.&#13;
-- Added Secret Complete Checks, which award a check when a secret is completed manually. (Contrast with the existing Secret Checks, which only award a check when a secret is entered.)&#13;
-- Added a new Goblin Captain trap.&#13;
-- Reworked Timer Trap: now starts at 30 seconds and will attempt to randomly place war terminals throughout the level. (Previous behavior: spawns a 2-minute war timer with no way to increase it)&#13;
-- Granny Traps can now show unique text based on the game they came from.&#13;
-- Ghost Trap will no longer activate during bosses.&#13;
-- Primo Burgs and Cross Buffs will now wait until the player is in a level to activate.&#13;
-- The length of a received Cross Buff is now extended when one is already active.&#13;
-- The "Fairly Random" option now has a seperate pool of early levels to choose from for when Move Rando, Transfo Rando or neither are active. It now also controls whether to place movement items early when both Move Rando and Transfo Rando are enabled. These movement items will now be based on which levels have been placed early.&#13;
-- The default Toppin count and boss gate costs have been adjusted to 10/25/40/55/70% of 100 total Toppins. (Previously 11/27/48/69/91% of 95 total Toppins)&#13;
-&#13;
-Bugfixes:&#13;
-- Fixed an issue where the game could not connect to multiworlds with an extremely large amount of players.&#13;
-- The game now automatically exits back to the main menu when it detects a player changing slots or the connected multiworld through the text client.&#13;
-- Fixed Snotty not dying properly.&#13;
-- Riding a weenie mount onto a banana peel will no longer destroy the weenie.&#13;
-- Flying enemies coming out of Fun Farm haybales will no longer stay invincible.&#13;
-- Fixed an issue where reconnecting to the server would incorrectly grant the player a boss key.&#13;
-- The Toppin cost of boss gates will now be limited if "Shuffle Boss Keys" is set to false.&#13;
-- Fixed starting outfits being erroneously added to the item pool.&#13;
-- Added key validation for filler and trap weights.</content>
-    <link href="https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.4</id>
-    <title>MONOMOON v0.1.3</title>
-    <updated>2026-11-28T23:35:51+00:00</updated>
-    <author>
-      <name>chickentuna</name>
-    </author>
-    <content/>
-    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.5</id>
-    <title>Slay the Spire II v1.4.3</title>
-    <updated>2026-11-29T00:44:37+00:00</updated>
-    <author>
-      <name>Kirbyfanner</name>
-    </author>
-    <author>
-      <name>Platano Bailando</name>
-    </author>
-    <author>
-      <name>Lyxn</name>
-    </author>
-    <author>
-      <name>MartyredG</name>
-    </author>
-    <author>
-      <name>Terairk</name>
-    </author>
-    <content>&gt; [!NOTE]
-&gt; **Steam Workshop situation**
-&gt; Should now be on the steam workshop. You can either use Mod Launch Manager by Snowline (highly recommended) to have both local and workshop copies or you delete the local one before using the workshop.
-Check in game in the top right for the version or use Mod Launch Manager by Snowline to know the exact version. 
-
-&gt; [!IMPORTANT]
-&gt; **Support's the game's beta branch v0.114.0 . Main branch is supported but I don't test on there as I only really have time to test for one branch but it should work.** 
-
-## Setup
-
-For installation (including manual), YAML configuration, generation and connection instructions, see
-[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).
-
-Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.16+** separately.
-
-The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder)
-
-# Version Information
-
-- **Archipelago Mod:** 2.2.5
-- **APWorld:** 1.4.3
-- **Slay the Spire II main branch:** v0.111.1
-- **Slay the Spire II beta branch:** v0.114.0
-
-# Changelist
-
-1) AP shop checks are priced by the item they hold (progression, useful or filler), in any slot. Relic and potion slots no longer have their own prices, and the sale card no longer halves a check. Shop gold in logic is lowered to match.
-2) The AP reward menu sorts rewards by importance: gold, Ancient relics, relics, bonus items, rare card rewards, card rewards, potions, then wax relics.
-3) Campfire Sanity rest sites always offer Do Nothing, so you're no longer forced to rest or get a trap. This is to enable a certain feature in an upcoming update. 
-4) Traps hit harder: Weak, Frail and Vulnerable Traps give 3 stacks, Dazed Trap adds 4 Dazed, Sloth Trap limits you to 4 cards a turn, and No Draw and Tangled Traps last two turns.
-5) With the Choose the Ancient mod and Chaos or True Chaos, each Ancient now offers its own relics, and the one you pick matches its preview.
-6) Extra Progressive Ancients in Anytime mode offer True Chaos relic choices instead of showing as unavailable. Only relevant for !getitem or starting inventory.
-
-Also to note:
-Megacrit has made a new scanner process for approval which means new versions of the mod may take 15 mins to several hours (depending on the backlog) for updates to appear on the steam workshop.
-
-### Version compatibility
-
-Seeds generated with APWorld 1.4.2 still connect, and their shop checks and traps use the new prices and strengths. Generate with 1.4.3 for the new shop gold logic and option text. This mod needs STS2-RitsuLib 0.6.16 or newer.
-
-Everyone in a multiplayer lobby should use the same mod version and game branch.
-
-Tested in singleplayer and two-player multiplayer on the beta branch.
-
-## Known Issues/Limitations
-
-- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.
-- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.
-</content>
-    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.5"/>
-  </entry>
   <entry>
     <id>https://github.com/PinkSwitch/Archipelago/releases/tag/cvdos3.1.1</id>
     <title>Castlevania: Dawn of Sorrow v3.1.1</title>
@@ -1277,5 +1148,140 @@ It refreshes the controller list when devices connect or disconnect.&#13;
     </author>
     <content>Fixes an issue where the Save Manager can remove saves on a second client launch.</content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.14"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.5</id>
+    <title>NieR:Automata v0.6.5</title>
+    <updated>2026-12-02T12:13:39+00:00</updated>
+    <author>
+      <name>ToRaNek</name>
+    </author>
+    <content>## NieR:Automata for Archipelago - v0.6.5
+
+Fixes from a tester's run. Replace all four files: the mod (`dinput8.dll`) changed. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
+
+### Fixed
+- **AP Items out of bounds.** Each AP Item was dropped 1.5 m to the side of one of the game's own collection points, which often put it inside a crate, a rock, or outside the playable area. They are now placed on the collection point itself (30 cm off).
+- **Found hints stayed on the client map.** A hint is removed once its check is done.
+- **The mod silently did not start on some PCs.** Windows reserves ranges of ports at boot (Hyper-V, WSL, Docker) and the mod's port can fall in one: no signs, no coloured messages, slow client, and no error. The mod now takes another port and tells the client which one (`mod_port` file next to its key).
+
+### Security
+- The client and the mod now prove to each other that they know the mod's key, and the key itself is no longer sent over the local connection. The client only contacts the port the mod announced.
+- With a `dinput8.dll` from v0.6.4 or older, the client still sends the key the old way, because those mods understand nothing else. Install the new `dinput8.dll` to get the new handshake.
+
+### How it was tested
+- AP Items: real client connected to a local server, 5 desert spots, each AP Item was 0.30 m from the collection point and was picked up from it.
+- Port: on a PC where Windows had reserved the usual port, the mod listened on another one and the real client found it.
+- Handshake, against the real mod: right key accepted, wrong key refused (new and old handshake), the mod's proof checked by hand, a client using the old handshake still accepted.
+- 381 automated tests.
+
+### Not proven
+- AP Items: only 5 of the 174 spots were tried. If one is still unreachable, report its name.
+- Hints on the map: automated test only, the map itself was not opened.
+- Linux / Proton still not tested by the author.
+
+### Not done yet (asked by testers)
+Tracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.
+
+### Files
+- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
+- `nier_automata.apworld`: Archipelago world + client.
+- `dinput8.dll`: the mod, for a manual install or Linux.
+- `NieR Automata.yaml`: settings template.
+</content>
+    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Amapelago/world/releases/tag/0.5.6</id>
+    <title>Okami HD v0.5.6</title>
+    <updated>2026-12-02T12:50:05+00:00</updated>
+    <author>
+      <name>Axertin</name>
+    </author>
+    <author>
+      <name>Ragmoa</name>
+    </author>
+    <content>- Add Power slash and either sunrise or mist warp  to early items when generating for multiple worlds.&#13;
+- Logically require blooming the Shinshu Field Tree to start the Hasugami sequence</content>
+    <link href="https://github.com/Amapelago/world/releases/tag/0.5.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.1</id>
+    <title>Final Fantasy Resonance v0.33.1</title>
+    <updated>2026-12-02T13:38:17+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is a tester build on the way to v0.34.0. It's a big one: shopsanity, a lot more bosses (and you can see them on the map now), and optional checks for the Arena, the Chamber of Arms, the espers and the merchant ships. Every new option is off by default, so turn on what you want to test. Item pop-ups now show the Archipelago item from the first frame, with no flash of the game's own text.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.1, build `01b5f417`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.1, build `269df588`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from this release together. The mod logs `version 0.64.1 (build 01b5f417)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.1 (build 269df588)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods` (there's a new script in it, `shops.lua`), and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed. Location names changed, there are new locations and options, and the template yaml asks for world 0.33.1.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### What's changed since v0.33.0&#13;
+&#13;
+**Shopsanity (`include_shops`).** Every slot of the shops you can reach in the open world is a location: about 530 of them, in the towns, on the airship and at the Colosseum. Each slot shows the Archipelago item it holds, in its item color, at the slot's own price. Another player's item reads like "Rat's Clump of Hair", and long names shrink to fit the row. Buying it sends the check, and the slot leaves the list right away. Once you leave, the slot sells its own item again. Under the hood each slot sells a cheap consumable that the mod takes back, so gear never asks "Equip now?" and you never get a stat comparison. The Colosseum's shops need Arena rank 1 in logic.&#13;
+&#13;
+**More boss checks.** Each one holds an item and a Crystal Fragment.&#13;
+&#13;
+- New story bosses: Wave Lopros (Cave of Waters), Alluvion (Water Shrine), the Emperor of Zoldaad, Byblos, and Dante on the Crystal Tower walkway.&#13;
+- `arena_ranks` (0 to 4): the first clears of the Colosseum's Arena ranks are boss checks, and so is each battle's first-time reward in those ranks.&#13;
+- `include_chamber_of_arms`: the first awakening at each Chamber of Arms pedestal whose base weapon a location holds. The awakened weapons go into the pool.&#13;
+- `include_espers`: Ramuh, Titan, Ifrit, Shiva and Odin's Shadow. Titan's rock needs the Gaia Hammer, which becomes a key item.&#13;
+- `final_boss_fragments` goes up to 68 now, and it's lowered to what your seed actually has.&#13;
+&#13;
+**Bosses on the map.** Every story boss stands where its fight starts, drawn with its battle sprite, and you walk into it to fight. Bosses show from further away (Ignis is visible before you reach him), and Adrastea's fight starts where you stand. Sanctissimus's four steles are marked read when you arrive, so you can walk straight into those fights.&#13;
+&#13;
+**Other new checks.**&#13;
+&#13;
+- `include_merchant_ships`: what you buy from merchant ships 1 to 4. They need the Airship, and cost 35,000 to 60,000 gil (logic doesn't count gil).&#13;
+- Lid's three Mechabo quests are side quest checks. Each needs a continent where its hunted monster lives.&#13;
+- The three Adamantite chests (Rugged Mountain Path, and two in the Oblivion Palace) are locations, and their Adamantite is in the pool.&#13;
+&#13;
+**Pop-ups.** Item pop-ups (chests, shinies, quests, gifts, Arena and Chamber of Arms wins, merchant ships) show "You found:" and the colored name from the first frame. If one ever breaks, `ffrap_popup instant off` in the UE4SS console goes back to the old way. A quest reward on a black screen uses the right font now.&#13;
+&#13;
+**Names and logic.**&#13;
+&#13;
+- Location names drop the continent, like "Town of Duggle - East-Central Street Chest". World map shinies and radar treasures keep it in the middle: "World Map Shiny - Gronoa - North Bluff NW of Gaberada". Visions no longer say "(Vision)".&#13;
+- A few renames: "Mysidia - Magiapolis - Potion Factory Chest", and the Dilmagia shipyard's locations say "Dilmagia Shipyard" so they don't get mixed up with Mobliz.&#13;
+- Ifrit and Shiva need the Airship, Ever Blooming needs Byblos, and the Pharm shiny on the islet ESE of Dragon's Maw needs both Dragon's Maw bosses.&#13;
+- `priority_story_bosses` sits next to `priority_bosses` in the yaml.&#13;
+&#13;
+**Other fixes.**&#13;
+&#13;
+- A Progressive Radar received while flying shows its treasures right away. You don't need a map change anymore.&#13;
+- The welcome window lists the new options.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- **Shops:** buy slots in a few towns, the airship and the Colosseum. Does each purchase send its check and leave the list? Do any names, prices or hover boxes look wrong?&#13;
+- **Pop-ups:** does any pop-up still flash "You obtained the following:" or show a "0" line?&#13;
+- **Bosses:** Behemoth on the Crystal Tower walkway (does the fight start, and does the walkway take you on after?). Do the boss sprites look right and stand on the floor?&#13;
+- **Arena, Chamber of Arms, espers, merchant ships:** turn them on. Does the win or the purchase show the Archipelago item, and do the check and fragment go out?&#13;
+- **Logic:** Tell me about any late-game boss that felt out of reach when logic said go.&#13;
+- **Stutter:** if you feel it, run `ffrap_perf` in the UE4SS console right then and send the `perf:` lines.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
+- Not in yet: Bahamut, merchant ship 5 (a radar part), and the Chamber of Arms pedestals whose base weapon no location holds (the Bow's among them).&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.1"/>
   </entry>
 </feed>

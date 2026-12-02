@@ -141,5 +141,3 @@ Feel free to review the logic currently merged, or suggest changes to the struct
 
 If you need help or have questions, you can contact me in
 the [Dedicated Archipelago therad](https://discord.com/channels/731205301247803413/1196620860405067848).
-
-

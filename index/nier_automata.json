@@ -194,6 +194,21 @@
       "title": "v0.6.4 - warehouse softlock fixed, 8 missing chests added",
       "version_simple": "0.6.4",
       "world_version": "0.6.4"
+    },
+    "v0.6.5": {
+      "created_at": "2026-12-02T12:13:39Z",
+      "description": "## NieR:Automata for Archipelago - v0.6.5\n\nFixes from a tester's run. Replace all four files: the mod (`dinput8.dll`) changed. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)\n\n### Fixed\n- **AP Items out of bounds.** Each AP Item was dropped 1.5 m to the side of one of the game's own collection points, which often put it inside a crate, a rock, or outside the playable area. They are now placed on the collection point itself (30 cm off).\n- **Found hints stayed on the client map.** A hint is removed once its check is done.\n- **The mod silently did not start on some PCs.** Windows reserves ranges of ports at boot (Hyper-V, WSL, Docker) and the mod's port can fall in one: no signs, no coloured messages, slow client, and no error. The mod now takes another port and tells the client which one (`mod_port` file next to its key).\n\n### Security\n- The client and the mod now prove to each other that they know the mod's key, and the key itself is no longer sent over the local connection. The client only contacts the port the mod announced.\n- With a `dinput8.dll` from v0.6.4 or older, the client still sends the key the old way, because those mods understand nothing else. Install the new `dinput8.dll` to get the new handshake.\n\n### How it was tested\n- AP Items: real client connected to a local server, 5 desert spots, each AP Item was 0.30 m from the collection point and was picked up from it.\n- Port: on a PC where Windows had reserved the usual port, the mod listened on another one and the real client found it.\n- Handshake, against the real mod: right key accepted, wrong key refused (new and old handshake), the mod's proof checked by hand, a client using the old handshake still accepted.\n- 381 automated tests.\n\n### Not proven\n- AP Items: only 5 of the 174 spots were tried. If one is still unreachable, report its name.\n- Hints on the map: automated test only, the map itself was not opened.\n- Linux / Proton still not tested by the author.\n\n### Not done yet (asked by testers)\nTracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.\n\n### Files\n- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).\n- `nier_automata.apworld`: Archipelago world + client.\n- `dinput8.dll`: the mod, for a manual install or Linux.\n- `NieR Automata.yaml`: settings template.\n",
+      "download_url": "https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.5/nier_automata.apworld",
+      "has_manifest": true,
+      "hash_sha256": "544c82dd200717f0b5eecbd3aa41fa00ea1b105789a4b1b62c9800679e6e0286",
+      "html_url": "https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.5",
+      "minimum_ap_version": "0.6.4",
+      "size": 1183818,
+      "source_url": "https://api.github.com/repos/ToRaNek/NierAutomataAP",
+      "tag": "v0.6.5",
+      "title": "v0.6.5 - AP Items reachable, mod port and handshake",
+      "version_simple": "0.6.5",
+      "world_version": "0.6.5"
     }
   }
 }
