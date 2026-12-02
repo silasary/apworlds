@@ -1,6 +1,17 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 1.1.2
+
+- Added the `Complexity Growth Gradient` option
+- Fixed the `.spz2scenario` pseudo-patch files not being accepted by the launcher
+  - Part of the fix is a new `shapez 2 Scenario Installer` launcher component being added which just redirects to `Open Patch`
+- Fixed generation failures on Linux systems due to default host.yaml settings
+- Changed some item classifications
+
+### Is this version compatible with tracking older multiworld slots?
+Yes, back to 1.1.0
+
 ## 1.1.1
 
 - Removed all buildings, space platforms, and mechanics from being put onto operator level locations

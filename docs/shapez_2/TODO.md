@@ -10,7 +10,6 @@
 - shape splitter to make vanilla-like milestones possible
 - option for additional platform floors
 - linear upgrades adjustments
-- various complexity growth gradients
 - scout hints for progression items of other players
 - item descriptions
 - datapackage settings
@@ -18,6 +17,7 @@
 - secret code option, effect TBD
 - add new 1.0 stuff
 - add manufacturer mode
+- more randomness in starting asteroids
 
 ### Technical stuff
 
