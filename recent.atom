@@ -2,85 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-03T12:19:25.337962+00:00</updated>
+  <updated>2026-12-03T18:25:57.015026+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/lepideble/factorio-apworld/releases/tag/platformer-0.5.3</id>
-    <title>Factorio: Platformer v0.5.3</title>
-    <updated>2026-11-29T10:28:39+00:00</updated>
-    <author>
-      <name>lepideble</name>
-    </author>
-    <content>## Fixes&#13;
-* Don't send free samples for recycling recipes by @lepideble in https://github.com/lepideble/factorio-apworld/pull/93&#13;
-&#13;
-**Full Changelog**: https://github.com/lepideble/factorio-apworld/compare/platformer-0.5.2...platformer-0.5.3</content>
-    <link href="https://github.com/lepideble/factorio-apworld/releases/tag/platformer-0.5.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.1</id>
-    <title>Final Fantasy Resonance v0.32.1</title>
-    <updated>2026-11-29T12:20:58+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is v0.32.0 with a hotfix for locations dropping off the Map screen, and fast travel refused them even after you'd walked around in them. Thanks to the tester who reported it. Only the mod changed, so you can keep your seed.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.63.1, build `a6a858dc`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.32.1, build `e0989726`, same as v0.32.0) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`. The mod logs `version 0.63.1 (build a6a858dc)` to `UE4SS.log` when it loads.&#13;
-- No new seed needed. The apworld's build is the same as v0.32.0's (`e0989726`), so a v0.32.0 seed works as it is. You can swap in the new apworld or keep the old one.&#13;
-- If the capital already went missing on your save, walk into it from the world map and stand there for a couple of seconds. It comes back on the Map screen and works for fast travel again.&#13;
-&#13;
-### What's changed since v0.32.0&#13;
-&#13;
-- Fast travel counts Grandshelt's capital and castle once you walk in. The game uses one shared id for the capital's three maps (and another for the castle's two), and the walk-in rule from v0.32.0 didn't know about it. So it never counted the capital as walked in, and it cleared the capital's visited mark even while you stood in it. Lake Dorr had the same setup and is covered too.&#13;
-- A place you walk into for the first time gets its visited mark back, in case the old build took it away.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- Walk into Grandshelt's capital, leave, and open the Map screen. The capital should be there, and fast travel should go to it. Same for the castle.&#13;
-- Your log should have `fast travel: map 2010 walked in`, `2011` and `2017`. On a save that had lost the capital you'll also see `fast travel: maps ... marked visited again`.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-Same as v0.32.0, see its [release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.0).&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.32.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14</id>
-    <title>Wargroove 2 v1.1.14.post2</title>
-    <updated>2026-11-29T17:29:54+00:00</updated>
-    <author>
-      <name>Fly Hyping</name>
-    </author>
-    <author>
-      <name>Magnemania</name>
-    </author>
-    <author>
-      <name>Akblabla</name>
-    </author>
-    <author>
-      <name>Luminary Lytra</name>
-    </author>
-    <content># Wargroove 2 - 1.1.14 Map Fixes&#13;
-- Fixed Precarious Cliffs giving the player a victory when they route the enemy.&#13;
-- Removed cringe dialogue from Terrible Tributaries.</content>
-    <link href="https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14"/>
-  </entry>
   <entry>
     <id>https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.15.0</id>
     <title>Paper Mario The Thousand Year Door v0.15.0</title>
@@ -1308,6 +1234,40 @@ Tracker page in the client, a NieR icon in the Archipelago launcher, a look at r
     <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6"/>
   </entry>
   <entry>
+    <id>https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4</id>
+    <title>Librarian Tidy Up the Arcane Library v3.0.4</title>
+    <updated>2026-12-03T01:37:38+00:00</updated>
+    <author>
+      <name>Str8UpWHITE64</name>
+    </author>
+    <content># Librarian-AP 3.0.4&#13;
+&#13;
+A fix release with one new feature. The Recall Stone now tidies loose books back to their own spots, the library stays black until its locked books are hidden, and the stalls and stutters from 3.0.3 are fixed.&#13;
+&#13;
+**Seeds:** seeds made with 3.0.3 keep working with 3.0.4, so there is no need to restart a run in progress.&#13;
+&#13;
+## Install / upgrade&#13;
+&#13;
+Download `Librarian-AP_v3.0.4.zip` and `librarian.apworld`. Merge the zip's `Librarian/` folder over the game folder, and replace `librarian.apworld` in `custom_worlds/`.&#13;
+&#13;
+The zip carries a fresh `ap_config.json`, so merging replaces your saved server and slot. Back up `Librarian/Binaries/Win64/Mods/Librarian-AP/Scripts/ap_config.json` first if you want them back, or just type them in again.&#13;
+&#13;
+## New&#13;
+&#13;
+- **The Recall Stone sends loose books home.** Before the last 20 books, you can use the Recall Stone at any time: it sends every loose, unlocked book back to its own spot instead of bringing books to you. A book whose spot is inside a bookcase lands on the floor in front of it. Shelved books and locked books are not touched. With 20 or fewer books left to shelve, the stone works as in the base game. Use it when a book is stuck somewhere you can't reach, or when the floor is a mess.&#13;
+- **The server box starts with `archipelago.gg:`.** Add your room's port, for example `archipelago.gg:38281`. &#13;
+## Fixes&#13;
+&#13;
+- Locked books are hidden much sooner during the New Game opening. Before, hiding could wait until the opening had finished.&#13;
+- **Putting a stack down no longer freezes the game.** 3.0.3 checked every put-down for books buried in the floor and moved them, which could stall the game for a long time, most of all on stairs and near walls. That check is gone. If a book ends up stuck in the floor or a wall, use the Recall Stone to send it home.&#13;
+- The mod's memory use no longer grows while you play. Before, it grew by about 4 MB a minute, around 500 MB over two hours.&#13;
+- Small stutters with nothing happening are much reduced. Before, the game hitched for a moment about once a minute, with smaller hitches in between.&#13;
+- Butterfingers on or next to stairs now lays the dropped books on the steps or on open floor near you. Before, it could find no floor at all and put the books at your feet.&#13;
+- New Game after Back to Title (another seed, or a run whose save is missing) holds you in the pause menu again until the locked books are hidden. In 3.0.3 you could walk around while they were still being hidden.&#13;
+- Back to Title chosen within a second of opening the pause menu for the first time is no longer missed. Before, after the next Continue you could walk around for about a second before the locked books were hidden.</content>
+    <link href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4"/>
+  </entry>
+  <entry>
     <id>https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02</id>
     <title>Northgard v2026.12.2</title>
     <updated>2026-12-03T04:08:17+00:00</updated>
@@ -1386,5 +1346,56 @@ These are cheeseandcereal's designs from ToyStory2AP, ported to the PS1 version.
 Thanks to @cheeseandcereal for ToyStory2AP, for maintaining ToyStory2Fix, for the designs ported above and for the detailed reports. ToyStory2Fix is by RibShark and AndetSTK (with DxWrapper by Elisha Riedlinger and ThirteenAG's Ultimate ASI Loader), and dgVoodoo2 is by Dege.&#13;
 </content>
     <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0-beta3</id>
+    <title>Age Of Empires II: Definitive Edition v0.3.0b3</title>
+    <updated>2026-12-03T16:59:29+00:00</updated>
+    <author>
+      <name>dmwever</name>
+    </author>
+    <content># 0.3.0 Beta 3&#13;
+&#13;
+Third pre-release of 0.3.0 - The Tech Tree Update.&#13;
+&#13;
+## Changed in Beta 3&#13;
+&#13;
+- **Two victory objectives.** Every scenario now lists `+ Victory (Location)`, which ticks when the Victory location is checked, and `+ Beat Scenario (in-game)`, which ticks when you win. Only beating the scenario offers Declare Victory in the APavilion and marks the scenario Completed.&#13;
+&#13;
+## Bugfixes&#13;
+&#13;
+- Collected Victory no longer wins the scenario.&#13;
+- A scenario could fail to be marked Completed, so the goal never released and the next scenario stayed locked. A won scenario now stays Completed.&#13;
+- Attila 6 and Joan 5 now show their victory objectives. Attila 6's AP objectives are grouped under their own header, as in the other scenarios.&#13;
+- The client's log file is written correctly on Windows.&#13;
+&#13;
+## Upgrading from 0.3.0-beta2&#13;
+Update **both** halves: `age.2.files.zip` and `age2de.apworld`. Run `/install full` and enable the **Ageipelago** mod under Local in the Mod Center.&#13;
+&#13;
+**Full Changelog**: https://github.com/dmwever/Ageipelago/compare/v0.3.0-beta2...v0.3.0-beta3</content>
+    <link href="https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0-beta3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3</id>
+    <title>shapez 2 v1.1.3</title>
+    <updated>2026-12-03T17:18:12+00:00</updated>
+    <author>
+      <name>BlastSlimey</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+## apworld&#13;
+- Fixed generation failures resulting from not enough complexity&#13;
+- Fixed incorrect information in the description of the `Complexity Growth Gradient` option&#13;
+- Added a `Operator lines` parameter to `Complexity Growth Gradient`&#13;
+- Made the starting asteroids generate in random patterns&#13;
+- Changed the displayed name of the manual-like client to reduce confusion&#13;
+&#13;
+### Is this version compatible with tracking older multiworld slots?&#13;
+Yes, back to 1.1.0&#13;
+&#13;
+## Client mod&#13;
+No changes, see 1.1.2 for downloading it outside of the Steam workshop</content>
+    <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3"/>
   </entry>
 </feed>

@@ -478,6 +478,21 @@
       "title": "",
       "version_simple": "3.0.3",
       "world_version": "3.0.3"
+    },
+    "3.0.4": {
+      "created_at": "2026-12-03T01:37:38Z",
+      "description": "# Librarian-AP 3.0.4\r\n\r\nA fix release with one new feature. The Recall Stone now tidies loose books back to their own spots, the library stays black until its locked books are hidden, and the stalls and stutters from 3.0.3 are fixed.\r\n\r\n**Seeds:** seeds made with 3.0.3 keep working with 3.0.4, so there is no need to restart a run in progress.\r\n\r\n## Install / upgrade\r\n\r\nDownload `Librarian-AP_v3.0.4.zip` and `librarian.apworld`. Merge the zip's `Librarian/` folder over the game folder, and replace `librarian.apworld` in `custom_worlds/`.\r\n\r\nThe zip carries a fresh `ap_config.json`, so merging replaces your saved server and slot. Back up `Librarian/Binaries/Win64/Mods/Librarian-AP/Scripts/ap_config.json` first if you want them back, or just type them in again.\r\n\r\n## New\r\n\r\n- **The Recall Stone sends loose books home.** Before the last 20 books, you can use the Recall Stone at any time: it sends every loose, unlocked book back to its own spot instead of bringing books to you. A book whose spot is inside a bookcase lands on the floor in front of it. Shelved books and locked books are not touched. With 20 or fewer books left to shelve, the stone works as in the base game. Use it when a book is stuck somewhere you can't reach, or when the floor is a mess.\r\n- **The server box starts with `archipelago.gg:`.** Add your room's port, for example `archipelago.gg:38281`. \r\n## Fixes\r\n\r\n- Locked books are hidden much sooner during the New Game opening. Before, hiding could wait until the opening had finished.\r\n- **Putting a stack down no longer freezes the game.** 3.0.3 checked every put-down for books buried in the floor and moved them, which could stall the game for a long time, most of all on stairs and near walls. That check is gone. If a book ends up stuck in the floor or a wall, use the Recall Stone to send it home.\r\n- The mod's memory use no longer grows while you play. Before, it grew by about 4 MB a minute, around 500 MB over two hours.\r\n- Small stutters with nothing happening are much reduced. Before, the game hitched for a moment about once a minute, with smaller hitches in between.\r\n- Butterfingers on or next to stairs now lays the dropped books on the steps or on open floor near you. Before, it could find no floor at all and put the books at your feet.\r\n- New Game after Back to Title (another seed, or a run whose save is missing) holds you in the pause menu again until the locked books are hidden. In 3.0.3 you could walk around while they were still being hidden.\r\n- Back to Title chosen within a second of opening the pause menu for the first time is no longer missed. Before, after the next Continue you could walk around for about a second before the locked books were hidden.",
+      "download_url": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld",
+      "has_manifest": true,
+      "hash_sha256": "8f562c72f1fa68f44fa15051843e7faf16a66bdaa920570e979ef9e7bf9ca9df",
+      "html_url": "https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4",
+      "minimum_ap_version": "0.6.4",
+      "size": 91274,
+      "source_url": "https://api.github.com/repos/Str8UpWHITE64/Librarian-AP",
+      "tag": "3.0.4",
+      "title": "Librarian-AP v3.0.4",
+      "version_simple": "3.0.4",
+      "world_version": "3.0.4"
     }
   }
 }

@@ -1,9 +1,12 @@
 # Postal 2
 
 ## Latest
-- <a href="https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.1/postal2.apworld">Latest Version (1.1.1)</a>
+- <a href="https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.2/postal2.apworld">Latest Version (1.1.2)</a>
 
 ## All Versions
+
+#### v1.1.2
+- <a href="https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.2/postal2.apworld">https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.2/postal2.apworld</a>
 
 #### v1.1.1
 - <a href="https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.1/postal2.apworld">https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.1/postal2.apworld</a>

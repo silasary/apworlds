@@ -4,14 +4,13 @@
 
 
 ## Downloads
-- <a href="https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.1/postal2.apworld">Latest Version (1.1.1)</a>
+- <a href="https://github.com/SmashUniverse64/postal2-archipelago/releases/download/1.1.2/postal2.apworld">Latest Version (1.1.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Postal_2">English</a>
 
 ## Setup Guide
 - <a href="setup_en">English</a>
 
 
-## Other Documentation files
-- <a href="en_Postal_2">en_Postal_2</a>

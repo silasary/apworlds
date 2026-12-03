@@ -1,6 +1,17 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 1.1.3
+
+- Fixed generation failures resulting from not enough complexity
+- Fixed incorrect information in the description of the `Complexity Growth Gradient` option
+- Added a `Operator lines` parameter to `Complexity Growth Gradient`
+- Made the starting asteroids generate in random patterns
+- Changed the displayed name of the manual-like client to reduce confusion
+
+### Is this version compatible with tracking older multiworld slots?
+Yes, back to 1.1.0
+
 ## 1.1.2
 
 - Added the `Complexity Growth Gradient` option

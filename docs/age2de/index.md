@@ -5,12 +5,12 @@ ages and the various battles, conquests, and wars of history.
 
 
 ## Downloads
-- <a href="https://github.com/dmwever/Ageipelago/releases/download/v0.3.0-beta2/age2de.apworld">Latest Version (0.3.0b2)</a>
+- <a href="https://github.com/dmwever/Ageipelago/releases/download/v0.3.0-beta3/age2de.apworld">Latest Version (0.3.0b3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
 
 ## Other Documentation files
 - <a href="0001-defeat-rules-live-in-per-player-logic">0001-defeat-rules-live-in-per-player-logic</a>
