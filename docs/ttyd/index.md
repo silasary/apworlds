@@ -7,13 +7,17 @@ Battles play out on a stage with timed button presses and a live audience cheeri
 
 
 ## Downloads
-- <a href="https://github.com/jamesbrq/ArchipelagoTTYD/releases/download/v0.14.1/ttyd.apworld">Latest Version (0.14.1)</a>
+- <a href="https://github.com/jamesbrq/ArchipelagoTTYD/releases/download/v0.15.0/ttyd.apworld">Latest Version (0.15.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Setup Guide
+
+A guide to setting up Paper Mario: The Thousand-Year Door for Archipelago.
+
+- <a href="setup_en">English by jamesbrq</a>
 
 ## Other Documentation files
-- <a href="en_Paper Mario The Thousand-Year Door">en_Paper Mario The Thousand-Year Door</a>
+- <a href="en_Paper_Mario_The_Thousand-Year_Door">en_Paper_Mario_The_Thousand-Year_Door</a>

@@ -2,55 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-03T00:23:25.958710+00:00</updated>
+  <updated>2026-12-03T06:18:43.388279+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0-alpha.1</id>
-    <title>Wand And Order v0.1.0a1</title>
-    <updated>2026-11-29T03:30:19+00:00</updated>
-    <author>
-      <name>SW_CreeperKing</name>
-    </author>
-    <content># USE IN NON TESTING SYNC/ASYNCS IS AT YOUR OWN RISK&#13;
-- Initial public test version</content>
-    <link href="https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0-alpha.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0-alpha.2</id>
-    <title>Wand And Order v0.1.0a2</title>
-    <updated>2026-11-29T08:11:39+00:00</updated>
-    <author>
-      <name>SW_CreeperKing</name>
-    </author>
-    <content>- [Client] Fixed not sending Cleaning Floor Dirt checks&#13;
-- [Client] Made visible 2 of the 4 custom map settings (no abilities and random item spawn positions)</content>
-    <link href="https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0-alpha.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0</id>
-    <title>Wand And Order v0.1.0</title>
-    <updated>2026-11-29T08:11:39+00:00</updated>
-    <author>
-      <name>SW_CreeperKing</name>
-    </author>
-    <content>- Initial Release&#13;
-&#13;
-- Goal:&#13;
-  - Send All Locations&#13;
-- Checks:&#13;
-  - Completing Shelf Rows&#13;
-  - Cleaning Spider Webs&#13;
-  - Cleaning Dirt&#13;
-  - Cleaning Paintings&#13;
-  - Watering Bushes&#13;
-- Both Maps playable via yaml options&#13;
-- Local Fill filler items&#13;
-- Start with a random tarot card section</content>
-    <link href="https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0"/>
-  </entry>
   <entry>
     <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.52</id>
     <title>Mental Omega v1.52.0</title>
@@ -136,6 +92,60 @@ Most of this project's code and docs were written with Claude and tested by hand
 - Fixed Precarious Cliffs giving the player a victory when they route the enemy.&#13;
 - Removed cringe dialogue from Terrible Tributaries.</content>
     <link href="https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.14"/>
+  </entry>
+  <entry>
+    <id>https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.15.0</id>
+    <title>Paper Mario The Thousand Year Door v0.15.0</title>
+    <updated>2026-11-29T17:52:32+00:00</updated>
+    <author>
+      <name>jamesbrq</name>
+    </author>
+    <content># EU and JP Compatibility&#13;
+EU and JP versions of the game can now be used to generate with archipelago and on the website.&#13;
+JP and EU are known to be more buggy and unstable than the US version of the game. Some compatibility patches were made on both versions, but stability will still not be up to par with US.&#13;
+&#13;
+# Settings Changes&#13;
+Console mode was removed as an option in the yaml and website. The randomizer is now fully console compatible without any special treatment. The settings required in dolphin have also changed, namely that the 'Emulated Memory Size Override' setting is now set to False, amongst others. Archipelago will set these for you on boot if you let the client launch the game for you. This only works on windows. You can review the settings in the setup doc: [Setup](https://github.com/jamesbrq/ArchipelagoTTYD/blob/main/docs/setup_en.md)&#13;
+&#13;
+# Mod Changes&#13;
+The mod was migrated from [TTYDAP](https://github.com/jamesbrq/TTYDAP) to [TTYDAP-Decomp](https://github.com/jamesbrq/TTYDAP-Decomp). All PRs will be accepted there, and TTYDAP will remain up for archival purposes.&#13;
+&#13;
+# New Settings&#13;
+- **Faster Mario:** Mario walks and runs 1.5 times as fast. Logic doesn't account for this.&#13;
+- **Tattle Keeps Turn:** tattling in battle doesn't use up the partner's turn.&#13;
+- **Keep Coins When Fleeing:** running from a battle no longer drops coins.&#13;
+- **Bump Attack in the Pit:** Bump Attack and First Attack also skip weak enemies' battles in the Pit of 100 Trials.&#13;
+- **Tube Mode Without Paper Mode:** Tube Mode works without Paper Mode, and logic follows it.&#13;
+- **Mario Colors**: Choose colors for Mario's Hat and Pants separately. You can choose preset colors or any RGB color value. They will show in multiplayer.&#13;
+&#13;
+# Changes&#13;
+- experience_multiplier was renamed to experience_percentage. Old yamls will throw an error if they try to generate with the old option.&#13;
+- The stars in the Required Crystal Stars option are now chosen at random instead of in order from left to right.&#13;
+- Updated Limit Chapter Logic to cover troubles and recipes that require items in out of logic chapters.&#13;
+- Multiplayer has been reduced to 24 players visible at a time down from 32.&#13;
+&#13;
+# Fixes&#13;
+- Generation will no longer fail if a progression item is plando'd into high cost dazzle items or if they are made priority locations.&#13;
+- Various issues related to tattles being made available in the trash can earlier than they should have been.&#13;
+- Bosses will no longer stack health after a game over.&#13;
+- Doopliss' transformations and his partners are now scaled.&#13;
+- Wizzerd clones now share the HP of the main body, so they cannot be distinguishable.&#13;
+- Fixed various crashes related to random enemies being swapped in the overworld&#13;
+- Fixed issues where random enemies in the pit used the AI of the original enemy instead of their own.&#13;
+- Goombella's text now plays in battles instead of "No Messages English" if it were to appear.&#13;
+- Various fixes in ch.3 related to the champion fight and bribing,&#13;
+- Fixed an issue where the cannon in fahr outpost could become inaccessible if the story order was done incorrectly&#13;
+- Mario no longer teleports arcoss the room in petal meadows containing the koops check if he enters from the left.&#13;
+- Fixed an issue where the player could receive a free routing slip from it's own trouble by talking to the puni elder.&#13;
+- Fixed misc. issues in the great tree regarding punio and the puni's&#13;
+- Fixed a textbox issue in twilight town where the shop lady's textbox could stay open forever.&#13;
+- Triple dip no longer appears as a save block in battle.&#13;
+- Badge descriptions now show the correct FP costs when they are randomized&#13;
+- Fixed various mirror mode inconsistencies in battle and in ch,3&#13;
+- Various fixes for both the in-game tracker and in-game run timer.&#13;
+- Deathlink will no longer crash you if received right when a battle was starting.&#13;
+- Various other fixes in both the mod and apworld</content>
+    <link href="https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.15.0"/>
   </entry>
   <entry>
     <id>https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.7</id>
@@ -810,7 +820,7 @@ APWorld release: the Skip Early Macguffin checks option now covers the elevator 
   </entry>
   <entry>
     <id>https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3</id>
-    <title>The Legend of Zelda: Four Swords Adventures v0.1.3</title>
+    <title>The Legend of Zelda: Four Swords Adventures v0.1.3.post2</title>
     <updated>2026-12-01T16:28:53+00:00</updated>
     <author>
       <name>Drogings</name>
@@ -1308,5 +1318,29 @@ Tracker page in the client, a NieR icon in the Archipelago launcher, a look at r
 - `NieR Automata.yaml`: settings template.
 </content>
     <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02</id>
+    <title>Northgard v2026.12.2</title>
+    <updated>2026-12-03T04:08:17+00:00</updated>
+    <author>
+      <name>Chakraa</name>
+    </author>
+    <content>### Added
+- New "Extra Wave Pick" item. Once you have it, every wave reward screen lets you take one more card.
+
+### Changed
+- While a realm still has objectives you haven't done, its maps get extra objective spots, mixing portals and the other objectives. You should be able to clear a realm in about two visits instead of coming back over and over.
+- AP Perk Cards is now just a number from 1 to 6 (how many cards on each wave screen are AP cards), 2 by default. Your old YAMLs with minimum/half/maximum still work.
+- One-card objective rewards lost the "- Card 1" at the end of their names. Same checks, shorter names.
+
+### Fixed
+- Befriend objectives (like Befriend the Giants) now count in co-op no matter who in the group makes friends. If a guest did it, it used to stay stuck at 0/1 with no check. A map that's already stuck needs a fresh start.
+
+If you play co-op, everyone needs to update. Seeds you already generated keep working.
+
+**Full Changelog**: https://github.com/ChakraaThePanda/Archipelago-Northgard/compare/2026.11.13.2...2026.12.02
+</content>
+    <link href="https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02"/>
   </entry>
 </feed>

@@ -5,7 +5,7 @@ to rescue Princess Zelda and the Shrine Maidens from the wind mage Vaati and the
 
 
 ## Downloads
-- <a href="https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.3/ZeldaFSA.apworld">Latest Version (0.1.3)</a>
+- <a href="https://github.com/Drogebot/Archipelago-zfsa/releases/download/v0.1.3/ZeldaFSA.apworld">Latest Version (0.1.3.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

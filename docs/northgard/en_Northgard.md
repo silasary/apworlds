@@ -52,21 +52,22 @@ Chapter's battle. The exact count per Chapter is set by the "Items per Chapter" 
 
 Locations:
 - Completing each realm (Vanaheim is the goal, not a location).
-- Every objective a realm can have: its portals, the Wyvern, the Nidavellir Beacon, the
-  Pillar of God and the Befriend objectives. Maps favour objectives holding a progression
-  item first, then the ones you haven't done yet.
+- Every objective a realm can have, portals included. While a realm still has objectives to do, its
+  maps get extra objective spots, mixing portals and other objectives, so each realm can be
+  cleared in about two visits. Objectives holding a progression item come first, then the
+  ones you haven't done yet.
 - Some of the cards on perk screens (after a wave or an objective). These show the
   Archipelago logo, and hovering one shows which item it holds. Picking it sends that item
   instead of giving the perk; on later visits that card is a normal perk again. The "AP Perk
-  Cards" option sets how many cards are Archipelago cards. Portal rewards always have one.
+  Cards" option sets how many cards on each wave screen are Archipelago cards (1 to 6).
+  Objective rewards always have one.
   Objective rewards never offer a perk someone in your group already has.
 
 Items:
 - The 5 realms.
-- Bonus items: Military, Economy, Special, Clan and Objective Bonus, one bonus per realm (for
-  example "Muspelheim Bonus"), and Building Unlock. At the start of every run each one becomes a
-  random perk or building that fits your clan and that you don't have yet. They show in the
-  game's Bonuses tab and last the whole run.
+- Bonus items, in themed categories (for example "Military Bonus", "Muspelheim Bonus" or
+  "Building Unlock"). In every run, each one becomes a random perk or building that fits your
+  clan and that you don't have yet. They show in the game's Bonuses tab and last the whole run.
 
 ### Both modes
 

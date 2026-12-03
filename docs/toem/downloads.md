@@ -1,9 +1,12 @@
 # TOEM: A Photo Adventure
 
 ## Latest
-- <a href="https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.0/toem.apworld">Latest Version (2.2.0)</a>
+- <a href="https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.1/toem.apworld">Latest Version (2.2.0.post2)</a>
 
 ## All Versions
+
+#### v2.2.0.post2
+- <a href="https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.1/toem.apworld">https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.1/toem.apworld</a>
 
 #### v2.2.0
 - <a href="https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.0/toem.apworld">https://github.com/bbernardoni/Archipelago.TOEM/releases/download/2.2.0/toem.apworld</a>
