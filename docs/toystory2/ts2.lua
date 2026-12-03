@@ -1,7 +1,7 @@
 -- ============================================================================
 -- Toy Story 2 (PS1) Archipelago - ALL-IN-ONE BizHawk script
 -- ----------------------------------------------------------------------------
--- CONNECTOR VERSION: 3.4.1   <-- must match the .apworld release.
+-- CONNECTOR VERSION: 4.0.0   <-- must match the .apworld release.
 --   If a player reports odd behaviour (e.g. checks sending early), have them
 --   confirm this line. It is also printed in the BizHawk Lua console on load and
 --   again when settings are received, so they can read it back without opening
@@ -28,7 +28,7 @@
 -- Single source of truth for the connector release version (see header). Bump this
 -- in lockstep with the .apworld release. Global so it stays in scope across the
 -- Part 1 / Part 2 do...end blocks without consuming a local slot.
-TS2_VERSION = "3.4.1"
+TS2_VERSION = "4.0.0"
 -- Free-text build tag, printed beside the version on load. NOT parsed anywhere:
 -- the client and the title screen only ever read TS2_VERSION, so a hotfix can
 -- be told apart in a player's console without tripping the version check.
@@ -803,7 +803,9 @@ LEVEL_LIVE_ADDR    = 0x1FEC24
 -- 0x1FEC28-0x1FEC2B: spin meter mirror (3.1.2, lua -> game HUD), SPIN_MIRROR_ADDR.
 CHALLENGE_ADDR     = 0x1FEC25
 BATTERY_CAP_COUNT_ADDR = 0x1FEC26
--- free: 0x1FEC2C - 0x1FEC3F
+-- 0x1FEC2C remembered shortcuts bits 0-7, 0x1FEC2D-0x1FEC32 sound traps / Eject
+-- Buzz / Buzz Quip / Jump Scare queues, 0x1FEC33 shortcuts bits 8-13 (4.0.0).
+-- free: 0x1FEC34 - 0x1FEC3F
 -- Potato Head reward (3.0.0). Same shape as the missing toy reward above, in
 -- its own buffer: Potato Head and a missing-toy owner share every Potato level,
 -- so one buffer cannot describe both. Sited above the 2.3.0 top in the same
@@ -1079,8 +1081,45 @@ function get_gate(n)
 end
 function get_ap_tokens()        return mainmemory.read_u8(SHARED_TOKENS) end
 function get_tickets()          return mainmemory.read_u8(SHARED_TICKETS) end
-function get_laser_level()      return mainmemory.read_u8(SHARED_LASER_LEVEL) end
-function get_spin_level()       return mainmemory.read_u8(0x1FFFEC) end  -- SHARED_SPIN_LEVEL
+-- 4.0.0: Progressive Laser and Spin have 4 levels. The client writes the raw
+-- count (0-4). Level 1 is the laser/spin WITHOUT charging; 2-4 are what 1-3 were
+-- before (2 = the game's normal charge). get_laser_level()/get_spin_level() give
+-- the old 0-3 scale everything else in this script was written for, so 1 and 2
+-- both read as 1; laser_raw()/spin_raw() say whether it's the no-charge level.
+function laser_raw()            return math.min(mainmemory.read_u8(SHARED_LASER_LEVEL), 4) end
+function spin_raw()             return math.min(mainmemory.read_u8(0x1FFFEC), 4) end  -- SHARED_SPIN_LEVEL
+function get_laser_level()      local r = laser_raw(); return (r <= 1) and r or (r - 1) end
+function get_spin_level()       local r = spin_raw();  return (r <= 1) and r or (r - 1) end
+-- No charging (level 1). The game counts a charge up while the button is held
+-- and caps it (laser 64, spin 60); only a full charge fires the big move, and
+-- the glow and sound start at 13. Capping it at 0 instead stops all of that and
+-- nothing else (tested on the real game: the quick laser and quick spin still
+-- fire every time, and the spin meter stays hidden). Two instructions each, in
+-- the main game code, identical in every level. For the slti the opcode half of
+-- the word is not ours to check -- the laser levels rewrite it (LASER_PROG) --
+-- so only its number is touched, and only when it holds one of our two values.
+NOCHARGE = {
+    laser = { {0x04A634, 0x0040, 0x0001},                -- slti v0,a0,0x40 -> 1 (number only)
+              {0x04A63C, 0x24020040, 0x24020000} },      -- addiu v0,zero,0x40 -> 0
+    spin  = { {0x04AD1C, 0x003D, 0x0001},                -- slti v0,v0,0x3D -> 1 (number only)
+              {0x04AD24, 0x2402003C, 0x24020000} },      -- addiu v0,zero,0x3C -> 0
+}
+function nocharge_patch(which, on)
+    for _, p in ipairs(NOCHARGE[which]) do
+        local want = on and p[3] or p[2]
+        if p[2] <= 0xFFFF then
+            local cur = mainmemory.read_u16_le(p[1])
+            if cur ~= want and (cur == p[2] or cur == p[3]) then mainmemory.write_u16_le(p[1], want) end
+        else
+            local cur = mainmemory.read_u32_le(p[1])
+            if cur ~= want and (cur == p[2] or cur == p[3]) then mainmemory.write_u32_le(p[1], want) end
+        end
+    end
+end
+if event and event.onexit then
+    event.onexit(function() pcall(nocharge_patch, "laser", false); pcall(nocharge_patch, "spin", false) end,
+                 "ts2_nocharge")
+end
 -- Progressive Spin level 3 ("super spin") + Dizzy Buzz trap state. Globals (not
 -- local) to stay clear of the main-chunk 200-local limit.
 SPIN_SUPER       = 0xFFFFFED2   -- written every frame while super spin is ON
@@ -1344,6 +1383,8 @@ buzz_invince_frames = 0      -- Invincible Buzz filler: player i-frames remainin
 INVINCE_BUZZ_FRAMES = 900    -- 15 seconds @ 60fps
 full_health_frames  = 0      -- QOL: assert full health for a window after level entry
 ngo_armed           = true   -- QOL Never Game Over: one-shot guard (re-armed when HP>0)
+ngo_prev_anim       = 0      -- 4.0.0: last frame's death/exit byte (0x0A136E)
+ngo_last_lives      = 255    -- 4.0.0: lives on the last frame before a death began
 local INVINCE_DURATION   = 30 * 60
 local COIN_LEVELS_SET    = COIN_LEVEL_IDS
 -- Cutscene trap state machine (consolidated into one table to stay under Lua's
@@ -2222,6 +2263,13 @@ end
 
 function write_level_name(hover_id,use_locked)
     local d=LEVEL_NAME_DATA[hover_id]; if not d then return end
+    -- 4.0.0: with the card status on screen (TS2Q) every card keeps its real
+    -- name; "locked", the gate counts and the goal shorthand are all said
+    -- under the token icons instead. The clearing below still wipes any label
+    -- an earlier frame (or an older ts2.lua in a savestate) left behind.
+    if TS2Q and TS2Q.cards_on() then
+        use_locked=false
+    else
     local prev=GATE_BEFORE[hover_id]
     if prev and gate_label_fills_slot(prev) then
         mainmemory.write_u8(d.start, 0x00)   -- yield our first byte to its terminator
@@ -2256,6 +2304,7 @@ function write_level_name(hover_id,use_locked)
             write_label(hover_id, boss_gate_label(hover_id)); return
         end
     end
+    end -- not TS2Q.cards_on()
     local bytes=use_locked and d.locked or d.original
     -- Restore the real name, clearing the FULL label width so a previously shown
     -- "##/## tokens" / goal label leaves no stale tail (e.g. "Slime Time" picking up
@@ -2770,17 +2819,21 @@ function check_token_collection(level_id,hover_id)
     -- Immediately re-zero the in-game token byte (it was zeroed on level entry).
     -- Leaving it set after an in-level pickup can pop the game's "Save Screen",
     -- which has softlocked players on coin levels. The check is preserved in the
-    -- shared byte above; per-level dedup lives in token_checks_sent. The map
-    -- restores the byte to 1 on return for Open-mode access control. Boss hovers
+    -- shared byte above; per-level dedup lives in token_checks_sent. (4.0.0:
+    -- the map keeps it at 0 too; it no longer needs a 1 there.) Boss hovers
     -- are left alone (their byte drives separate boss/unlock logic).
     if not BOSS_HOVER_IDS[hover_id] then
         mainmemory.write_u8(addr, 0)
     end
 end
 
+-- 4.0.0: regular levels' bytes are 0 now, not 1. The 1 was only ever there so
+-- the map's "last card you may scroll to" (the first level with no token)
+-- reached every card; TS2Q answers that question itself now, and the 1 showed
+-- a Pizza Planet token icon on every card.
 function set_all_token_addresses()
     for hover_id,addr in pairs(TOKEN_ADDR) do
-        mainmemory.write_u8(addr, BOSS_HOVER_IDS[hover_id] and 128 or 1)
+        mainmemory.write_u8(addr, BOSS_HOVER_IDS[hover_id] and 128 or 0)
     end
 end
 
@@ -2856,8 +2909,8 @@ function apply_linear_area(tickets)
     local data=AREA_LEVELS[area]
     local tokens=get_ap_tokens()
     if not data then return end
-    for _,h in ipairs(data.regular or {}) do
-        local a=TOKEN_ADDR[h]; if a then mainmemory.write_u8(a,1) end
+    for _,h in ipairs(data.regular or {}) do     -- 4.0.0: 0, see set_all_token_addresses
+        local a=TOKEN_ADDR[h]; if a then mainmemory.write_u8(a,0) end
     end
     for _,h in ipairs(data.boss or {}) do
         local a=TOKEN_ADDR[h]; if a then mainmemory.write_u8(a,128) end
@@ -3538,6 +3591,9 @@ end
 function update_moves()
     local input=mainmemory.read_u8(A.INPUT)
     local LASER_LEVEL=get_laser_level()
+    -- 4.0.0: level 1 of each can't charge (see NOCHARGE).
+    nocharge_patch("laser", laser_raw()==1)
+    nocharge_patch("spin",  spin_raw()==1)
     local HAS_SPIN    =is_move_unlocked(BITS.SPIN)
     local HAS_STOMP   =is_move_unlocked(BITS.STOMP)
     local HAS_DBL_JUMP=is_move_unlocked(BITS.DBL_JUMP)
@@ -3557,6 +3613,7 @@ function update_moves()
     if not HAS_ROPE  then rope_restored=false end
 
     -- Laser
+    local laser_shut = false
     if LASER_LEVEL==0 then
         local disc_ammo=mainmemory.read_u8(0x0A15C4)
         local visor_1=mainmemory.read_u8(0x0A11F4)
@@ -3564,13 +3621,9 @@ function update_moves()
         local hook_ready=mainmemory.read_u8(0x0BEA20)
         local using_hook=visor_1~=0 and visor_2~=0 and hook_ready~=255
         if not (disc_ammo>0 or using_hook) then
-            -- Read-modify-write the CURRENT byte, never the copy taken at the top
-            -- of update_moves: several blocks in this function write A.INPUT, and
-            -- stamping down a stale copy silently undoes the others' work.
-            local cur = mainmemory.read_u8(A.INPUT)
-            if (cur & LZ.SQUARE_BIT) == 0 then
-                pad_write(A.INPUT, cur | LZ.SQUARE_BIT)
-            end
+            -- 4.0.0: the gun's own code refuses to start a shot (TS2Q's laser
+            -- gate) instead of holding Square down in the pad byte.
+            laser_shut = true
             mainmemory.write_u32_le(A.LASER_PROG,LZ.PROG_DEFAULT)
             mainmemory.write_u32_le(A.LASER_SUPER,0)
             mainmemory.write_u8(0x0A10E0,0)
@@ -3606,6 +3659,8 @@ function update_moves()
             mainmemory.write_u8(A.LASER_UI,0)
         end
     end
+
+    if TS2Q then TS2Q.laser_shut(laser_shut) end
 
     -- Re-read input after potential laser modification
     input=mainmemory.read_u8(A.INPUT)
@@ -4364,10 +4419,21 @@ function update_traps(level)
     -- QOL: Never Game Over. In a playable level, if Buzz is out of lives and his
     -- health hits 0, boot him to the map (0x0A135E=1) with 5 lives and full
     -- health instead of a game over. One-shot per drain (re-armed when HP>0).
+    -- 4.0.0 (#40): a death that doesn't empty the health first -- falling off
+    -- the elevator in The Evil Emperor Zurg costs a life at once -- never reads
+    -- health 0, so it is caught when the death animation starts (0x0A136E turns
+    -- 2) instead. The lives are taken from the frame BEFORE it started, in case
+    -- the game takes the life on the same frame, so a death on any other life
+    -- still respawns normally. A DeathLink kill has its own rescue above.
     if is_never_game_over() and level>=1 and level<=15 then
         local ngo_lives  = mainmemory.read_u8(A.BUZZ_LIVES)
         local ngo_health = hp_read()
-        if ngo_lives==0 and ngo_health==0 then
+        local ngo_anim   = mainmemory.read_u8(0x0A136E)
+        local ngo_fall   = ngo_anim==2 and ngo_prev_anim~=2 and ngo_last_lives==0
+                           and DEATH_PHASE==0
+        ngo_prev_anim = ngo_anim
+        if ngo_anim~=2 then ngo_last_lives = ngo_lives end
+        if (ngo_lives==0 and ngo_health==0) or ngo_fall then
             if ngo_armed then
                 ngo_armed = false
                 mainmemory.write_u8(0x0A135E, 1)
@@ -5710,7 +5776,11 @@ function on_level_change(new_level, prev_level)
     --   new_level==38   -- ITS defeat screen, not another boss's
     --   buzz_moved      -- the level was actually played
     -- Runs BEFORE reset_boss_detection(), which clears buzz_moved's companions.
-    if prev_level==6 and new_level==38 and buzz_moved then
+    -- 4.0.0: with Quick Loads the results screen is skipped (TS2Q) and the boss
+    -- goes straight to the map; the level's result (0x0A136E) is still 1, the
+    -- game's "completed", there (a pause-menu exit is 5, a game over 2-4).
+    local won_to_map = new_level==MAP_LEVEL_ID and mainmemory.read_u8(0x0A136E)==1
+    if prev_level==6 and (new_level==38 or won_to_map) and buzz_moved then
         local d = mainmemory.read_u8(SHARED_BOSS_DEFEATS)
         if (d & (1<<0))==0 then
             mainmemory.write_u8(SHARED_BOSS_DEFEATS, d|(1<<0))
@@ -5726,7 +5796,7 @@ function on_level_change(new_level, prev_level)
     -- screens are 35/38/41/44 for levels 3/6/9/12 (each is the boss level + 32,
     -- confirmed for Bombs Away's 6 -> 38). Pairing the boss level with ITS screen
     -- means a wrong guess could only ever fail to fire, never fire falsely.
-    if prev_level==9 and new_level==41 and buzz_moved then
+    if prev_level==9 and (new_level==41 or won_to_map) and buzz_moved then
         local d = mainmemory.read_u8(SHARED_BOSS_DEFEATS)
         if (d & (1<<2))==0 then
             mainmemory.write_u8(SHARED_BOSS_DEFEATS, d|(1<<2))
@@ -5813,7 +5883,7 @@ function on_level_change(new_level, prev_level)
     -- Open-mode access control, but that makes the Hamm bit read as "collected"
     -- the instant a level loads. Zero the incoming level's token byte (and our
     -- published shared byte + per-level sent tracking) so detection only fires
-    -- on genuine in-level collection. The map restores the byte to 1 on return.
+    -- on genuine in-level collection. (4.0.0: the map keeps regular bytes at 0.)
     if new_level>=1 and new_level<=15 then
         local hv=LEVEL_TO_HOVER[new_level]
         if hv then
@@ -6185,7 +6255,9 @@ function update_map(input, hovered)
 
         if x_now and must_block then
             block_x(input)
-            if (not unlocked) and not lock_flash then
+            -- 4.0.0: not with the card status on screen (TS2Q): it already
+            -- says all of it, all the time.
+            if (not unlocked) and not lock_flash and not (TS2Q and TS2Q.cards_on()) then
                 start_lock_flash(hovered, get_lock_msg_type(hovered))
                 -- Repaint now that a flash is active: write_level_name suppresses the
                 -- (possibly buffer-spilling) goal shorthand while lock_flash is set, so
@@ -6204,6 +6276,10 @@ function update_map(input, hovered)
         if was_flashing and not lock_flash then write_all_level_names() end
         if unlocked then lock_flash=nil; mainmemory.write_u8(A.LOCKED_MSG,0) end
     end
+
+    -- 4.0.0: the card status (TS2Q), now that the unlocks above are settled,
+    -- and each card's token icons: the tokens you've actually got there.
+    if TS2Q then pcall(TS2Q.token_icons); pcall(TS2Q.card_tick, MAP_LEVEL_ID) end
 
     -- Music skip on map
     update_music()
@@ -6423,6 +6499,9 @@ function qs_update(level)
                 ts2_debug("quick load: started after a cutscene")
             elseif prev == MAP_LEVEL_ID and (QS_COIN[level] or QS_BOSS[level]) then qs_start("enter")
             elseif QS_COIN[prev] and level == 0 then qs_start("leave")
+            -- 4.0.0: with the recap skipped (TS2Q) a coin level goes straight to
+            -- the map; its load is the same +4 the 0 -> map leg always was.
+            elseif QS_COIN[prev] and level == MAP_LEVEL_ID then qs_start("map")
             elseif QS_WIN_BOSS[prev] and QS_VICTORY[level] then qs_start("victory")
             elseif QS_WIN_BOSS[prev] and level == MAP_LEVEL_ID then qs_start("boss_menu") end
         end
@@ -6469,7 +6548,7 @@ function qs_update(level)
         -- the level change to the map is the proof this press was taken
         if climbed >= 4 and qs.pulses < 40 then qs_press() end
     elseif qs.phase == "map" then
-        if climbed >= 4 then qs_restore("level select ready") end
+        if climbed >= 4 or (climbed >= 1 and qs.still >= QS_STILL) then qs_restore("level select ready") end
     elseif qs.phase == "boss_menu" then
         -- straight to the level select: no button, just its +6
         if climbed >= 6 or (climbed >= 1 and qs.still >= QS_STILL) then qs_restore("level select ready") end
@@ -7078,7 +7157,21 @@ TS2X = (function()
         [2] = { shift = 0, rope = 0x0D5C38, rope_obj = 0x0BB3C4,
             sig = { { 0x0D5518, 0xAC305C38 }, { 0x0D552C, 0x8CA55C38 } },
             parts = { { bit = 1 } } },
+        -- 4.0.0, the PC version's two (same bits, same server key):
+        -- Al's Space Land's arcade cup. Buzz in the cabinet's box makes the
+        -- level write the cup's push state -1 (0x0A871E) and its "fallen" flag
+        -- 1 (0x0D43F4); the cup then slides off. Restored by those two writes.
+        [8] = { shift = 7, width = 1, kind = "cup", push = 0x0A871E, fallen = 0x0D43F4,
+            sig = { { 0x0D3778, 0x8C4243F4 }, { 0x0D382C, 0xA422871E } } },
+        -- Al's Penthouse's six cannons. Fuses s32[6] at 0x0D5B40: 0 intact, 60
+        -- down to 1 after the button's stomped, -1 blown (and bit i set in
+        -- 0x0D5B1C). Restored with fuse 1 (it blows on the level's next tick)
+        -- and its arrow hidden, as the stomp does.
+        [11] = { shift = 8, width = 6, kind = "cannons", fuse = 0x0D5B40, blown = 0x0D5B1C,
+            markers = { 9, 7, 8, 4, 6, 5 },
+            sig = { { 0x0D3118, 0x26105B40 }, { 0x0D3154, 0x8C425B1C } } },
     }
+    local SHORTCUTS_HI = 0x1FEC33          -- bits 8-13 (4.0.0); SHORTCUTS holds 0-7
     local sc_bits, sc_gen, sc_frame = 0, nil, 0
     local function ram_ptr(v)
         if v >= 0x80010000 and v < 0x80200000 then return v - 0x80000000 end
@@ -7136,20 +7229,38 @@ TS2X = (function()
     end
     local function sc_game_bits(L)
         if L.rope then return mm.read_s32_le(L.rope) ~= 0 and 1 or 0 end
+        if L.kind == "cup" then return mm.read_u32_le(L.fallen) ~= 0 and 1 or 0 end
+        if L.kind == "cannons" then return mm.read_u32_le(L.blown) & 0x3F end
         return mm.read_u32_le(L.mask) & 7
+    end
+    local function sc_restore_kind(L, missing)
+        if L.kind == "cup" then
+            mm.write_s16_le(L.push, -1)
+            mm.write_u32_le(L.fallen, 1)
+            dbg("shortcut restored: Al's Space Land cup")
+        else
+            for i = 0, 5 do
+                local a = L.fuse + i * 4
+                if missing & (1 << i) ~= 0 and mm.read_s32_le(a) == 0 then
+                    mm.write_s32_le(a, 1)
+                    hide_marker(L.markers[i + 1])
+                end
+            end
+            dbg(string.format("shortcut restored: Al's Penthouse cannons 0x%02X", missing))
+        end
     end
     local function shortcuts_tick(level, live)
         if not feature2(1) then return end
         local gen = mm.read_u8(CONN_GEN)
         if sc_gen == nil then sc_gen = gen
         elseif gen ~= sc_gen then                     -- a (new) connection: the client restores the seed's set
-            sc_gen = gen; sc_bits = 0; mm.write_u8(SHORTCUTS, 0)
+            sc_gen = gen; sc_bits = 0; mm.write_u8(SHORTCUTS, 0); mm.write_u8(SHORTCUTS_HI, 0)
         end
-        sc_bits = sc_bits | (mm.read_u8(SHORTCUTS) & 0x7F)
+        sc_bits = sc_bits | mm.read_u8(SHORTCUTS) | ((mm.read_u8(SHORTCUTS_HI) & 0x3F) << 8)
         local L = SC[level]
         if L and live and mm.read_u8(LEVEL_ADDR) == level and sc_loaded(L) then
             local have = sc_game_bits(L)
-            local want = (sc_bits >> L.shift) & 7
+            local want = (sc_bits >> L.shift) & ((1 << (L.width or 3)) - 1)
             if L.rope then want = want & 1 end
             if have & ~want ~= 0 then                 -- opened one in the game: remember it
                 sc_bits = sc_bits | ((have & ~want) << L.shift)
@@ -7161,6 +7272,8 @@ TS2X = (function()
                 if L.rope then
                     local obj = ram_ptr(mm.read_u32_le(L.rope_obj))
                     if obj then mm.write_s32_le(obj + 0x10, 2); mm.write_s32_le(L.rope, 2); dbg("shortcut restored: rope") end
+                elseif L.kind then
+                    sc_restore_kind(L, missing)
                 else
                     mm.write_u32_le(L.mask, mm.read_u32_le(L.mask) | missing)
                     for _, p in ipairs(L.parts) do if missing & p.bit ~= 0 then dress(p) end end
@@ -7168,12 +7281,13 @@ TS2X = (function()
                 end
             end
             sc_frame = sc_frame + 1
-            if not L.rope and sc_frame % 30 == 0 then            -- keep the look in place
+            if not L.rope and not L.kind and sc_frame % 30 == 0 then   -- keep the look in place
                 local h = sc_game_bits(L)
                 for _, p in ipairs(L.parts) do if want & h & p.bit ~= 0 then dress(p) end end
             end
         end
-        if mm.read_u8(SHORTCUTS) ~= sc_bits then mm.write_u8(SHORTCUTS, sc_bits) end
+        if mm.read_u8(SHORTCUTS) ~= sc_bits & 0xFF then mm.write_u8(SHORTCUTS, sc_bits & 0xFF) end
+        if mm.read_u8(SHORTCUTS_HI) ~= (sc_bits >> 8) & 0x3F then mm.write_u8(SHORTCUTS_HI, (sc_bits >> 8) & 0x3F) end
     end
 
     -- ======================================================================
@@ -7841,6 +7955,11 @@ TS2S = (function()
         if i < 32 then return (mask.lo >> i) & 1 == 1 end
         return (mask.hi >> (i - 32)) & 1 == 1
     end
+    -- Is soul i (0-based, souls.py order) still missing? (TS2Q's card status)
+    function M.soul_missing(i)
+        local mask = state()
+        return missing(mask, i)
+    end
     -- How many Final Showdown souls are still missing (Level Select label).
     function M.tfs_missing()
         local mask, tfs = state()
@@ -7968,6 +8087,602 @@ TS2S = (function()
     return M
 end)()
 
+-- ============================================================
+-- 4.0.0 (TS2Q): the PC version's QOL, ported (QOL_FROM_PC_PLAN.md)
+-- ============================================================
+--   * Level Select: every card can be browsed (the PPT counter shows your AP
+--     tokens; the map no longer jumps ahead by itself), and the card you're on
+--     says whether it's open and, if not, why.
+--   * RANDOMIZER HINTS under the pause menu: Rex's hiding spot (Hide 'n Seek)
+--     and the Star Command Missions table, both from the client.
+--   * Quick Loads skip the recap after a coin level and a boss's results.
+--   * No laser: the gun's own code refuses to start a shot (update_moves says
+--     when), instead of holding Square down.
+-- Every patch is re-asserted every frame and only ever written over the exact
+-- vanilla word or our own, like the rest of the script. Globals only (the main
+-- chunk is at its 200-local ceiling).
+TS2Q = (function()
+    local mm = mainmemory
+    local M = {}
+    local function u32(a) return mm.read_u32_le(a) end
+    local function dbg(s) if ts2_debug then pcall(ts2_debug, s) end end
+    local function in_level(l) return l >= 1 and l <= 15 end
+
+    -- A code patch: words at addr, vanilla words, ours. Only touched when the
+    -- site holds one of the two (another game version is left alone, once
+    -- logged). loose[i]: that word's low half is a live number (the map's token
+    -- count), so only its top half is matched.
+    local function patch_set(p, on)
+        for i = 1, #p.vanilla do
+            local a = p.addr + (i - 1) * 4
+            local cur, want = u32(a), on and p.ours[i] or p.vanilla[i]
+            if cur ~= want then
+                local ok = cur == p.vanilla[i] or cur == p.ours[i]
+                    or (p.loose and p.loose[i] and (cur & 0xFFFF0000) == (p.ours[i] & 0xFFFF0000))
+                if not ok then
+                    if not p.warned then p.warned = true; dbg(string.format("%s: unexpected word %08X at %06X, left alone", p.name, cur, a)) end
+                    return false
+                end
+                mm.write_u32_le(a, want)
+            end
+        end
+        return true
+    end
+
+    -- ── LEVEL SELECT: the token count ──────────────────────────────────────
+    -- ComputeTokenProgress (0x80073458) returns (tokens << 16) | (need for the
+    -- next card << 8) | the last card you may scroll to, the last card being
+    -- the first map-order level with no token -- which is why the token bytes
+    -- are forced to 1 on the map. While not in a level its first words become
+    --     0x0A1540 |= 0x20         (the level's tokens "at entry" nonzero, so
+    --                               the map doesn't jump ahead after a level's
+    --                               first token; bits 0-4 are the token icons)
+    --     return (AP tokens << 16) | 14
+    -- so every card can be browsed and the counter is right from the first
+    -- frame. Not in a level: there it checks for 50 tokens, left to the game.
+    local MAP = { name = "map", addr = 0x073458,
+        vanilla = { 0x00003021, 0x00002821, 0x3C08800C, 0x25081617, 0x3C07800A, 0x24E7DEF8, 0x8CE20000, 0x00000000 },
+        ours    = { 0x3C01800A, 0x8C231540, 0x00000000, 0x34630020, 0xAC231540, 0x3C020000, 0x03E00008, 0x3442000E },
+        loose   = { [6] = true } }
+
+    -- ── QUICK LOADS: the exits ─────────────────────────────────────────────
+    -- Toy2 Run, after a level ends with result 1 (0x0A136E):
+    --   0x07B0EC  jal 0x8007BC74 (screen 4, the recap)         -- coin levels
+    --   0x07B17C  jal 0x800412F0 (the boss's results: level + 32, and it asks
+    --                             for the save prompt, gp+0x744)
+    -- Run then marks and plays the boss's movie, offers the save only if
+    -- asked, and goes to the map. The PC plugin skips the same two. A nop only
+    -- while you're IN a level of that kind, with Quick Loads on and no Cutscene
+    -- Trap waiting (then the screens show, as on PC). Never Prospector.
+    local RECAP = { name = "recap skip", addr = 0x07B0EC, vanilla = { 0x0C01EF1D }, ours = { 0x00000000 } }
+    local BOSSRES = { name = "results skip", addr = 0x07B17C, vanilla = { 0x0C0104BC }, ours = { 0x00000000 } }
+    local COIN = { [1]=true, [2]=true, [4]=true, [5]=true, [7]=true, [8]=true, [10]=true, [11]=true, [13]=true, [14]=true }
+    local WIN_BOSS = { [3]=true, [6]=true, [9]=true, [12]=true }
+
+    -- ── NO LASER ───────────────────────────────────────────────────────────
+    -- The gun routine (0x8004A4C8) starts a shot when the fire action is
+    -- pressed; 0x04A528 "beqz v0, +0x11" skips the start otherwise. "b +0x11"
+    -- means a shot never starts: no wind-up, no laser, no charge. update_moves
+    -- asks for it (no laser, and no discs or hook out); outside a level it's off.
+    local LASER = { name = "laser gate", addr = 0x04A528, vanilla = { 0x10400011 }, ours = { 0x10000011 } }
+    local laser_want = false
+    function M.laser_shut(on) laser_want = on and true or false end
+
+    -- ── LETTERING ──────────────────────────────────────────────────────────
+    -- The game's menu lettering, measured off its pause menu (560x240
+    -- picture): capitals 6 rows tall, a dark outline, yellow (248,200,0) and
+    -- orange (248,112,0) for the selected row. A 5x6 font, the outer columns
+    -- doubled.
+    local FONT = {
+        [32]="..............................", [33]="..#....#....#....#.........#..",
+        [34]=".#.#..#.#.....................", [35]=".#.#.#####.#.#.#####.#.#..#.#.",
+        [36]="..#...#####.#...###...#.#..#..", [37]="##...##..#...#...#...#......##",
+        [38]=".##..#..#.#.#...#...#.#.#.##.#", [39]="..#....#...#..................",
+        [40]="...#...#...#....#.....#.....#.", [41]=".#.....#.....#....#...#...#...",
+        [42]=".....#.#.#.###.#####.###......", [43]=".......#..#####..#....#.......",
+        [44]="................##....#...#...", [45]="...........###................",
+        [46]=".....................##...##..", [47]="....#...#...#...#...#....#....",
+        [48]=".###.#...##..###.#.###..#.###.", [49]="..#...##....#....#....#...###.",
+        [50]=".###.#...#....#...#...#..#####", [51]="####.....#.###.....#....#####.",
+        [52]="...#...##..#.#.#..#.#####...#.", [53]="######....####.....##...#.###.",
+        [54]=".###.#....####.#...##...#.###.", [55]="#####....#...#...#...#....#...",
+        [56]=".###.#...#.###.#...##...#.###.", [57]=".###.#...#.####....#....#.###.",
+        [58]="......##........##...##.......", [59]="......##........##....#...#...",
+        [60]="...#...#...#...#.....#......#.", [61]=".....#####.....#####..........",
+        [62]=".#.....#.....#.....#...#..#...", [63]=".###.#...#....#...#...#....#..",
+        [64]=".###.#...##.####.#.##.###.###.", [65]=".###.#...#######...##...##...#",
+        [66]="####.#...#####.#...##...#####.", [67]=".###.#...##....#....#...#.###.",
+        [68]="####.#...##...##...##...#####.", [69]="######....####.#....#....#####",
+        [70]="######....####.#....#....#....", [71]=".###.#...##....#.####...#.####",
+        [72]="#...##...#######...##...##...#", [73]="#####..#....#....#....#..#####",
+        [74]="..###...#....#....#.#..#..##..", [75]="#...##..#.#.#..##...#.#..#...#",
+        [76]="#....#....#....#....#....#####", [77]="#...###.###.#.##...##...##...#",
+        [78]="#...###..##.#.##..###...##...#", [79]=".###.#...##...##...##...#.###.",
+        [80]="####.#...#####.#....#....#....", [81]=".###.#...##...##.#.##..#..##.#",
+        [82]="####.#...#####.#.#..#..#.#...#", [83]=".#####.....###.....#....#####.",
+        [84]="#####..#....#....#....#....#..", [85]="#...##...##...##...##...#.###.",
+        [86]="#...##...##...##...#.#.#...#..", [87]="#...##...##...##.#.###.###...#",
+        [88]="#...#.#.#...#...#.#.#...##...#", [89]="#...##...#.#.#...#....#....#..",
+        [90]="#####....#...#...#...#...#####", [91]=".###..#....#....#....#....###.",
+        [92]="#.....#.....#.....#.....#....#", [93]=".###....#....#....#....#..###.",
+        [94]="..#...#.#.#...#...............", [95]=".........................#####",
+        [96]=".#.....#......................", [123]="...#...#...#.....#....#.....#.",
+        [124]="..#....#....#....#....#....#..", [125]=".#.....#.....#...#....#...#...",
+        [126]="......#...#.#.#...#...........",
+    }
+    local CELL_W, CELL_H, GLYPH_W, ADV = 10, 8, 8, 11
+    local COLS = { {0,1,2}, {2,3}, {3,4}, {4,5}, {5,6,7} }   -- font column -> picture columns
+    local COLOURS = {   -- top rows, lower rows (the game shades the lower part)
+        { "\248\200\0\255",  "\240\192\0\255" },    -- 1 yellow
+        { "\248\112\0\255",  "\240\104\0\255" },    -- 2 orange
+        { "\72\224\72\255",  "\56\200\56\255" },    -- 3 green
+        { "\248\72\56\255",  "\232\56\40\255" },    -- 4 red
+        { "\144\144\144\255", "\120\120\120\255" }, -- 5 grey
+    }
+    local YELLOW, ORANGE, GREEN, RED, GREY = 1, 2, 3, 4, 5
+    local OUTLINE, CLEAR = "\0\8\0\255", "\0\0\0\0"
+    local function png_bytes(w, h, rows)
+        local crc_t = {}
+        for i = 0, 255 do
+            local c = i
+            for _ = 1, 8 do c = (c & 1) ~= 0 and (0xEDB88320 ~ (c >> 1)) or (c >> 1) end
+            crc_t[i] = c
+        end
+        local function crc(s)
+            local c = 0xFFFFFFFF
+            for i = 1, #s do c = crc_t[(c ~ s:byte(i)) & 0xFF] ~ (c >> 8) end
+            return c ~ 0xFFFFFFFF
+        end
+        local function be32(n) return string.char((n >> 24) & 255, (n >> 16) & 255, (n >> 8) & 255, n & 255) end
+        local function chunk(t, d) return be32(#d) .. t .. d .. be32(crc(t .. d)) end
+        local raw = table.concat(rows)
+        local a, b = 1, 0
+        for i = 1, #raw do a = (a + raw:byte(i)) % 65521; b = (b + a) % 65521 end
+        local z, pos = { "\120\1" }, 1
+        while pos <= #raw do            -- stored (uncompressed) deflate blocks
+            local n = math.min(65535, #raw - pos + 1)
+            local last = (pos + n > #raw) and 1 or 0
+            z[#z + 1] = string.char(last, n & 255, n >> 8, (~n) & 255, ((~n) >> 8) & 255) .. raw:sub(pos, pos + n - 1)
+            pos = pos + n
+        end
+        z[#z + 1] = be32((b << 16) | a)
+        return "\137PNG\r\n\26\n" .. chunk("IHDR", be32(w) .. be32(h) .. "\8\6\0\0\0")
+            .. chunk("IDAT", table.concat(z)) .. chunk("IEND", "")
+    end
+    -- One letter, one colour: CELL_H rows of CELL_W pixels (RGBA strings),
+    -- built on first use.
+    local glyphs = {}
+    local function glyph(code, colour)
+        local key = code * 8 + colour
+        local g = glyphs[key]
+        if g then return g end
+        local bits = FONT[code] or FONT[63]
+        local on = {}
+        for y = 0, 5 do
+            for x = 0, 4 do
+                if bits:sub(y * 5 + x + 1, y * 5 + x + 1) == "#" then
+                    for _, c in ipairs(COLS[x + 1]) do on[(y + 1) * 100 + (c + 1)] = true end
+                end
+            end
+        end
+        local col = COLOURS[colour] or COLOURS[1]
+        g = {}
+        for y = 0, CELL_H - 1 do
+            local r = {}
+            for x = 0, CELL_W - 1 do
+                local px = CLEAR
+                if on[y * 100 + x] then
+                    px = (y >= 4) and col[2] or col[1]
+                else
+                    for dy = -1, 1 do
+                        for dx = -1, 1 do if on[(y + dy) * 100 + (x + dx)] then px = OUTLINE end end
+                    end
+                end
+                r[#r + 1] = px
+            end
+            g[y] = table.concat(r)
+        end
+        glyphs[key] = g
+        return g
+    end
+    -- A line of text as ONE picture: letters adv columns apart, each word in
+    -- the colour paint(word) gives (or the line's colour). BizHawk draws a
+    -- picture per call and a call per letter made the Final Showdown card and
+    -- the missions table chug; a call per line doesn't. Each different line
+    -- gets its own file in the temp folder (ts2_qol_<n>.png), written once and
+    -- never rewritten while it may be on screen: BizHawk keeps a picture open
+    -- once drawn, and letting go of them (gui.clearImageCache) in the middle of
+    -- a frame dropped the lines already drawn that frame -- the Final Showdown
+    -- card blinked whenever one of its lines changed. The numbering starts over
+    -- (with one clear) only past FILES_MAX different lines, and at load.
+    local DIR = (os.getenv("TEMP") or os.getenv("TMP") or "."):gsub("\\", "/")
+    local FILES_MAX = 400
+    local files, file_n, write_failed = {}, 0, false
+    pcall(gui.clearImageCache)
+    local function line_png(s, colour, adv, paint)
+        s = s:upper()
+        local n = #s
+        local colours = {}
+        for i = 1, n do colours[i] = colour end
+        if paint then
+            for pos, word in s:gmatch("()(%S+)") do
+                local c = paint(word:lower())
+                if c then for i = pos, pos + #word - 1 do colours[i] = c end end
+            end
+        end
+        local w = (n - 1) * adv + CELL_W
+        local gap = string.rep(CLEAR, adv - CELL_W)
+        local blank = string.rep(CLEAR, CELL_W)
+        local rows = {}
+        for y = 0, CELL_H - 1 do
+            local r = { "\0" }
+            for i = 1, n do
+                local c = s:byte(i)
+                r[#r + 1] = (c > 32 and c < 127) and glyph(c, colours[i])[y] or blank
+                if i < n then r[#r + 1] = gap end
+            end
+            rows[#rows + 1] = table.concat(r)
+        end
+        return png_bytes(w, CELL_H, rows)
+    end
+    local function font_ready() return not write_failed end
+    local function text_w(s, adv) return (#s - 1) * (adv or ADV) + GLYPH_W end
+    local drawn = false
+    -- Draw s at x, y. (slot: which line on screen it is; only names it.)
+    local function draw(slot, x, y, s, colour, adv, paint)
+        adv = math.max(adv or ADV, CELL_W)
+        if s == "" then return end
+        local key = s .. "|" .. tostring(colour) .. "|" .. adv .. "|" .. (paint and "p" or "")
+        local path = files[key]
+        if not path then
+            if file_n >= FILES_MAX then          -- rare: start the numbering over
+                pcall(gui.clearImageCache)
+                files, file_n = {}, 0
+            end
+            local data = line_png(s, colour or YELLOW, adv, paint)
+            local ok, err
+            for _ = 1, 5 do                       -- a number still held open elsewhere: the next one
+                file_n = file_n + 1
+                path = DIR .. "/ts2_qol_" .. file_n .. ".png"
+                ok, err = pcall(function()
+                    local f = assert(io.open(path, "wb"))
+                    f:write(data); f:close()
+                end)
+                if ok then break end
+            end
+            if not ok then
+                if not write_failed then dbg("qol text: could not write " .. path .. ": " .. tostring(err)) end
+                write_failed = true
+                return
+            end
+            files[key] = path
+        end
+        drawn = true
+        gui.drawImage(path, x - 1, y - 1)
+    end
+    local function draw_centred(slot, y, s, colour)
+        draw(slot, (client.bufferwidth() - text_w(s)) // 2, y, s, colour)
+    end
+    local function clear() if drawn then pcall(gui.clearGraphics); drawn = false end end
+
+    -- ── LEVEL SELECT: the card you're on ───────────────────────────────────
+    -- Under the token icons: OPEN (green) or LOCKED (red), and why. The same
+    -- answers the name labels and the X popup give, all at once.
+    local CARD_Y = 58
+    local BOSS_SOUL = { [3] = 54, [6] = 55, [9] = 56, [12] = 57 }   -- TS2S's soul number (0-based)
+    local function plural(n, one, many) return n .. " " .. (n == 1 and one or many) end
+    local function area_of(h)          -- the first Linear area (tickets) that holds a card
+        for a = 0, 4 do
+            for _, x in ipairs(AREA_UNLOCKED[a] or {}) do if x == h then return a end end
+            local d = AREA_LEVELS[a]
+            if d then for _, x in ipairs(d.boss or {}) do if x == h then return a end end end
+        end
+        return 4
+    end
+    local function card_lines(h)
+        local open = is_level_unlocked(h)
+        local linear = get_game_mode() == 1
+        local why = {}
+        if open then
+            local lv = HOVER_TO_LEVEL[h]
+            if h == 21 and TS2S and TS2S.tfs_missing() > 0 then
+                why[1] = "fight needs " .. plural(TS2S.tfs_missing(), "soul", "souls")
+            elseif lv and BOSS_SOUL[lv] and TS2S and TS2S.soul_missing and TS2S.soul_missing(BOSS_SOUL[lv]) then
+                why[1] = "fight needs its soul"
+            else
+                why[1] = "ready to enter"
+            end
+            return true, why
+        end
+        if not linear then
+            if h == 21 then
+                why = build_lock_msgs(21, "goal")
+            else
+                why[1] = "level unlock needed"
+            end
+            return false, why
+        end
+        -- LINEAR: tickets open the areas, tokens the boss gates and the end.
+        local tickets, tokens = get_tickets(), get_ap_tokens()
+        if h == 21 then
+            local miss = get_gate(5) - tokens
+            if miss > 0 then why[#why + 1] = plural(miss, "token", "tokens") .. " needed" end
+            if tickets < 4 then why[#why + 1] = tickets .. "/4 tickets" end
+            if missions_blocked() then why[#why + 1] = missions_msg() end
+            if TS2S and TS2S.tfs_missing() > 0 then why[#why + 1] = "missing " .. plural(TS2S.tfs_missing(), "soul", "souls") end
+        else
+            local need = area_of(h)
+            if tickets < need then
+                why[#why + 1] = tickets .. "/" .. need .. " tickets"
+            elseif BOSS_GATE[h] then
+                local miss = get_gate(BOSS_GATE[h]) - tokens
+                if miss > 0 then why[#why + 1] = plural(miss, "token", "tokens") .. " needed" end
+            end
+        end
+        if #why == 0 then why[1] = "locked" end
+        return false, why
+    end
+    -- Each regular card's token byte = the token checks you have in that level
+    -- (the client's 0x00F670, hover 7-21), so the map shows them as icons like
+    -- the vanilla game. Bosses keep what the map code gives them. Every map
+    -- frame: a pickup elsewhere (co-op, !collect) shows up too.
+    local TOKEN_ICONS = 0x00F670
+    function M.token_icons()
+        if mm.read_u8(0x00F600) ~= 0xC7 then return end   -- the hints block's tag (below)
+        for h, addr in pairs(TOKEN_ADDR) do
+            if not BOSS_HOVER_IDS[h] then
+                local want = mm.read_u8(TOKEN_ICONS + h - 7) & 0x1F
+                if mm.read_u8(addr) ~= want then mm.write_u8(addr, want) end
+            end
+        end
+    end
+    local map_frames = 0
+    -- Called from the END of update_map, not from M.tick: the client rewrites
+    -- the unlock bits twice a second and update_map's reconcile puts the
+    -- game's own answer back. Read before that (as M.tick ran), the Final
+    -- Showdown said OPEN for one frame each time -- the card blinked.
+    function M.card_tick(level)
+        if level ~= MAP_LEVEL_ID or not SETTINGS_SEEN or qs.phase then map_frames = 0; return end
+        map_frames = map_frames + 1
+        if map_frames < 30 then return end
+        local h = mm.read_u8(A.HOVER)
+        if h < 7 or h > 21 or not font_ready() then return end
+        local open, why = card_lines(h)
+        draw_centred("card0", CARD_Y, open and "open" or "locked", open and GREEN or RED)
+        for i, s in ipairs(why) do draw_centred("card" .. i, CARD_Y + i * 10, s, YELLOW) end
+    end
+
+    -- ── RANDOMIZER HINTS (pause menu) ──────────────────────────────────────
+    -- The pause menu (handler 0x800742C4): page 0x0A1624 (0 = main), cursor
+    -- 0x0A1564 (3 = EXIT LEVEL), buttons now 0x0A1480 / last frame 0x0A11E4,
+    -- up 0x10, down 0x40, cancel 0x1000, jump 0x4000. Down on EXIT LEVEL does
+    -- nothing in the game, so our row sits under the box and Down selects it.
+    -- While ours is selected the handler's four reads of the buttons become
+    -- "no buttons" (the game's menu neither moves nor acts) and the two stores
+    -- that light the game's selected row are skipped (no game row lit; the
+    -- cursor stays on EXIT LEVEL). Leaving ours, the game's menu stays deaf 8
+    -- frames more: it runs on its own beat, and the Up that brought us back
+    -- would reach it too and move it on to VOLUME CONTROL.
+    local PAUSE, PAGE, CURSOR, BTN = 0x0A10F4, 0x0A1624, 0x0A1564, 0x0A1480
+    local MUTE = { name = "pause input", sites = { 0x0742C8, 0x074328, 0x0743A8, 0x074414 },
+        vanilla = { 0x94421480, 0x94421480, 0x94421480, 0x94631480 },
+        ours    = { 0x00001021, 0x00001021, 0x00001021, 0x00001821 } }
+    local LIGHT = { name = "row light", sites = { 0x07545C, 0x075460 },
+        vanilla = { 0xAC510000, 0xAC510010 }, ours = { 0x00000000, 0x00000000 } }
+    local function sites_set(p, on)
+        for i, a in ipairs(p.sites) do
+            local cur, want = u32(a), on and p.ours[i] or p.vanilla[i]
+            if cur ~= want then
+                if cur ~= p.vanilla[i] and cur ~= p.ours[i] then
+                    if not p.warned then p.warned = true; dbg(string.format("%s: unexpected word %08X at %06X, left alone", p.name, cur, a)) end
+                    return
+                end
+                mm.write_u32_le(a, want)
+            end
+        end
+    end
+    -- The client's side (unused kernel memory, zero in every dump; next to the
+    -- Souls and jump scare stubs at 0x8000F000-0x8000F4FF):
+    --   0x00F600  tag 0xC7 (anything else: no client, no hints row)
+    --   0x00F601  bit0 Rex page (Hide 'n Seek), bit1 missions page
+    --   0x00F602  Mission Stars you have (missions done + any sent)
+    --   0x00F603  Mission Stars the goal needs
+    --   0x00F604  15 bytes: 10 levels x 6 missions, 2 bits each
+    --             (0 not in the pool, 1 open, 2 out of logic, 3 done)
+    --   0x00F613  Mission Stars received outside a mission (sent)
+    --   0x00F620  lua -> client: Rex hint wanted for level 1-10 (client clears)
+    --   0x00F621  client -> lua: the level the reply is for
+    --   0x00F622  64 bytes: the reply, NUL padded
+    local HB, HB_TAG = 0x00F600, 0xC7
+    local REX_REQ, REX_LVL, REX_TEXT, REX_TEXT_LEN = 0x00F620, 0x00F621, 0x00F622, 64
+    local LEVELS = { "andy's house", "andy's neighborhood", "construction yard", "alleys and gullies",
+        "al's toy barn", "al's space land", "elevator hop", "al's penthouse",
+        "airport infiltration", "tarmac trouble" }
+    local SHORT = { "andy's house", "andy's nbhd", "constr yard", "alleys", "toy barn",
+        "space land", "elevator hop", "penthouse", "airport", "tarmac" }
+    local LEVEL_INDEX = { [1]=1, [2]=2, [4]=3, [5]=4, [7]=5, [8]=6, [10]=7, [11]=8, [13]=9, [14]=10 }
+    local CELL = { [0] = " -   ", "open ", "ool  ", "done " }
+    local MISSION_PAINT = { open = GREEN, ool = RED, done = GREY, ["-"] = GREY }
+    local function bytes(addr, n)                -- 0-based, whatever BizHawk's own range call returns
+        local t = {}
+        for i = 0, n - 1 do t[i] = mm.read_u8(addr + i) end
+        return t
+    end
+    local function missions_page()
+        local grid = bytes(HB + 4, 15)
+        local rows = { "level        race hamm boss hide toys part" }
+        for li = 0, 9 do
+            local s = SHORT[li + 1] .. string.rep(" ", 13 - #SHORT[li + 1])
+            for ci = 0, 5 do
+                local k = li * 6 + ci
+                s = s .. CELL[((grid[k // 4] or 0) >> ((k % 4) * 2)) & 3]
+            end
+            rows[#rows + 1] = s
+        end
+        local have, need, sent = mm.read_u8(HB + 2), mm.read_u8(HB + 3), mm.read_u8(HB + 0x13)
+        rows[#rows + 1] = ""
+        rows[#rows + 1] = "stars " .. have .. (need > 0 and ("/" .. need) or "") .. (sent > 0 and (" (" .. sent .. " sent)") or "")
+        return rows
+    end
+    local REX_ROWS = { "current level" }
+    for _, n in ipairs(LEVELS) do REX_ROWS[#REX_ROWS + 1] = n end
+    local hm = { sel = false, depth = 0, page = 1, row = 1, reply = nil, waiting = nil, wait_t = 0,
+        prev = 0, hold = 0, last_level = 0, last_cur = -1 }
+    local ROW_Y, LINE = 150, 10
+    local function pages()
+        if mm.read_u8(HB) ~= HB_TAG then return {} end
+        local f, p = mm.read_u8(HB + 1), {}
+        if f & 1 ~= 0 then p[#p + 1] = "rex hint" end
+        if f & 2 ~= 0 then p[#p + 1] = "missions" end
+        return p
+    end
+    local function wrap(s, width)
+        local out, line = {}, ""
+        for word in s:gmatch("%S+") do
+            if #line + #word + 1 > width and #line > 0 then out[#out + 1] = line; line = word
+            else line = (#line > 0) and (line .. " " .. word) or word end
+        end
+        if #line > 0 then out[#out + 1] = line end
+        return out
+    end
+    -- A block of lines centred on a black screen; the spacing fits the widest.
+    local function draw_page(title, rows, sel, adv, paint)
+        local bw, bh = client.bufferwidth(), client.bufferheight()
+        gui.drawRectangle(0, 0, bw, bh, 0xFF000000, 0xFF000000)
+        local widest = #title
+        for _, r in ipairs(rows) do widest = math.max(widest, #r) end
+        adv = math.max(CELL_W, math.min(adv, (bw - 16 - GLYPH_W) // math.max(1, widest - 1)))
+        local y = (bh - (#rows + 2) * LINE) // 2
+        draw("title", (bw - text_w(title, adv)) // 2, y, title, YELLOW, adv)
+        local left = (bw - text_w(string.rep("x", widest), adv)) // 2
+        for i, r in ipairs(rows) do
+            draw("line" .. i, left, y + (i + 1) * LINE, r, (i == sel) and ORANGE or YELLOW, adv,
+                 (i ~= sel) and paint or nil)
+        end
+    end
+    local function ask_rex(level, row)
+        local idx = (row == 1) and LEVEL_INDEX[level] or (row - 1)
+        if not idx then hm.reply, hm.waiting = "rex doesn't hide in this level", nil; return end
+        mm.write_u8(REX_LVL, 0)
+        mm.write_u8(REX_REQ, idx)
+        hm.waiting, hm.wait_t, hm.reply = idx, 0, "asking..."
+    end
+    local function hints_off()
+        sites_set(MUTE, false); sites_set(LIGHT, false)
+        hm.sel, hm.depth, hm.reply, hm.waiting, hm.hold, hm.last_cur = false, 0, nil, nil, 0, -1
+    end
+    local function hints_tick(level)
+        local paused = in_level(level) and mm.read_u8(PAUSE) ~= 0 and mm.read_s16_le(PAGE) == 0
+        local b = mm.read_u16_le(BTN)
+        local edge = b & ~hm.prev
+        hm.prev = b
+        local P = paused and pages() or {}
+        if #P == 0 then hints_off(); return end
+        if hm.waiting then                                        -- the client's answer
+            if mm.read_u8(REX_LVL) == hm.waiting then
+                local t = bytes(REX_TEXT, REX_TEXT_LEN)
+                local s = {}
+                for i = 0, REX_TEXT_LEN - 1 do
+                    local c = t[i] or 0
+                    if c == 0 then break end
+                    s[#s + 1] = string.char(c)
+                end
+                hm.reply, hm.waiting = table.concat(s), nil
+            else
+                hm.wait_t = hm.wait_t + 1
+                if hm.wait_t > 600 then hm.reply, hm.waiting = "no answer from the client", nil end
+            end
+        end
+        local cur = mm.read_s16_le(CURSOR)
+        -- Ours is only reached from EXIT LEVEL with a NEW Down: the cursor must
+        -- already have been on it last frame. The Down that moves the game's
+        -- cursor onto EXIT LEVEL shows up the same frame the cursor gets there,
+        -- and three quick Downs used to skip straight past it into ours.
+        local was_on_exit = hm.last_cur == 3
+        hm.last_cur = cur
+        if not hm.sel then
+            sites_set(LIGHT, false)
+            if hm.hold > 0 then
+                hm.hold = hm.hold - 1
+                sites_set(MUTE, true)
+                if cur ~= 3 then mm.write_s16_le(CURSOR, 3) end
+            else
+                sites_set(MUTE, false)
+                if cur == 3 and was_on_exit and (edge & 0x40) ~= 0 then hm.sel, hm.depth = true, 0 end
+            end
+        else
+            sites_set(MUTE, true)
+            sites_set(LIGHT, true)
+            if hm.depth == 0 then
+                if (edge & 0x10) ~= 0 or (edge & 0x1000) ~= 0 then        -- back to EXIT LEVEL
+                    hm.sel, hm.hold = false, 8
+                    mm.write_s16_le(CURSOR, 3); sites_set(LIGHT, false)
+                elseif (edge & 0x4000) ~= 0 then hm.depth, hm.page = 1, 1 end
+            elseif hm.depth == 1 then                                     -- the list of pages
+                if (edge & 0x10) ~= 0 then hm.page = math.max(1, hm.page - 1) end
+                if (edge & 0x40) ~= 0 then hm.page = math.min(#P, hm.page + 1) end
+                if (edge & 0x1000) ~= 0 then hm.depth = 0 end
+                if (edge & 0x4000) ~= 0 then hm.depth, hm.row, hm.reply, hm.waiting = 2, 1, nil, nil end
+            else                                                          -- a page
+                if P[hm.page] == "rex hint" then
+                    if (edge & 0x10) ~= 0 then hm.row = math.max(1, hm.row - 1); hm.reply, hm.waiting = nil, nil end
+                    if (edge & 0x40) ~= 0 then hm.row = math.min(#REX_ROWS, hm.row + 1); hm.reply, hm.waiting = nil, nil end
+                    if (edge & 0x4000) ~= 0 then ask_rex(level, hm.row) end
+                end
+                if (edge & 0x1000) ~= 0 then hm.depth, hm.reply, hm.waiting = 1, nil, nil end
+            end
+        end
+        hm.page = math.min(hm.page, #P)
+        if not font_ready() then return end
+        if hm.sel and hm.depth == 1 then
+            draw_page("randomizer hints", P, hm.page, ADV)
+        elseif hm.sel and hm.depth == 2 then
+            if P[hm.page] == "missions" then
+                draw_page("missions", missions_page(), 0, GLYPH_W + 2,
+                          function(w) return MISSION_PAINT[w] end)
+            else
+                local rows = {}
+                for i, r in ipairs(REX_ROWS) do rows[i] = r end
+                if hm.reply then
+                    rows[#rows + 1] = ""
+                    for _, l in ipairs(wrap(hm.reply, 30)) do rows[#rows + 1] = l end
+                end
+                draw_page("rex hint", rows, hm.row, ADV)
+            end
+        else
+            draw_centred("row", ROW_Y, "randomizer hints", hm.sel and ORANGE or YELLOW)
+        end
+    end
+
+    -- ── every frame ────────────────────────────────────────────────────────
+    function M.tick(level)
+        clear()
+        -- Level Select token count / browsing. Always (before the client is in
+        -- too): the token bytes no longer open the map on their own.
+        MAP.ours[6] = 0x3C020000 | math.max(0, math.min(99, get_ap_tokens()))
+        patch_set(MAP, not in_level(level))
+        -- Quick Loads' exits.
+        local quick = qs_enabled() and not qs_cutscene_busy()
+        patch_set(RECAP, quick and COIN[level] == true)
+        patch_set(BOSSRES, quick and WIN_BOSS[level] == true)
+        -- No laser.
+        if not in_level(level) then laser_want = false end
+        patch_set(LASER, laser_want)
+        if level ~= MAP_LEVEL_ID then map_frames = 0 end   -- the card: M.card_tick
+        hints_tick(level)
+    end
+    function M.cards_on() return font_ready() end
+    function M.on_exit()
+        pcall(patch_set, MAP, false); pcall(patch_set, RECAP, false)
+        pcall(patch_set, BOSSRES, false); pcall(patch_set, LASER, false)
+        pcall(hints_off); drawn = true; clear()
+    end
+    return M
+end)()
+if event and event.onexit then
+    event.onexit(function() if TS2Q then pcall(TS2Q.on_exit) end end, "ts2_qol")
+end
+
 function ts2_main()
     -- No ROM loaded yet (script started before a game booted): do nothing. The
     -- bundled connector below waits for a ROM; touching mainmemory here would error.
@@ -8090,6 +8805,19 @@ function ts2_main()
             TS2S_ERR = true
             print("[TS2] souls error: " .. tostring(err_s))
             ts2_debug("souls error: " .. tostring(err_s))
+        end
+    end
+
+    -- 4.0.0 (TS2Q): the PC version's QOL -- Level Select cards, the pause
+    -- menu's RANDOMIZER HINTS, Quick Loads' exits, the laser gate. Every frame,
+    -- everywhere (paused too), under pcall like TS2X.
+    if TS2Q then
+        local ok_q, err_q = pcall(TS2Q.tick, level)
+        ts2_ps("qol")
+        if not ok_q and not TS2Q_ERR then
+            TS2Q_ERR = true
+            print("[TS2] qol error: " .. tostring(err_q))
+            ts2_debug("qol error: " .. tostring(err_q))
         end
     end
 
@@ -8470,13 +9198,23 @@ function ts2_check_shared_block()
         print("[TS2] Do NOT play on this build; report it. Traps and checks will misfire.\n")
     end
 end
-ts2_check_shared_block()
+-- 4.0.0: TS2_HOLD. The client's ts2_autostart.lua loads this script on the
+-- first frame of the boot with TS2_HOLD = true, so the connector below is
+-- listening (and the client connected) long before the main menu. While it's
+-- set, nothing of the game side runs, nothing is written to the game's RAM, and
+-- the connector shows the client only zeros and ignores its writes, so the
+-- client can't start before the game is ready. The autostart clears it on the
+-- main menu, and everything starts from there exactly as if the script had
+-- been loaded then.
+if not TS2_HOLD then ts2_check_shared_block(); ts2_shared_checked = true end
 
 ts2_health_beat = 0
 ts2_err_seen    = false
 ts2_err_count   = 0
 
 event.onframestart(function()
+    if TS2_HOLD then return end
+    if not ts2_shared_checked then ts2_shared_checked = true; ts2_check_shared_block() end
     pcall(ts2_watch_frame)
     local prof = not TS2_OFF.profiler
     local tw = os.clock()
@@ -9521,8 +10259,9 @@ request_handlers = {
         local res = {}
         local expected_data = base64.decode(req["expected_data"])
         local actual_data = memory.read_bytes_as_array(req["address"], #expected_data, req["domain"])
+        if TS2_HOLD then actual_data = {} end    -- held: never matches
 
-        local data_is_validated = true
+        local data_is_validated = not TS2_HOLD
         for i, byte in ipairs(actual_data) do
             if byte ~= expected_data[i] then
                 data_is_validated = false
@@ -9559,7 +10298,13 @@ request_handlers = {
         local res = {}
 
         res["type"] = "READ_RESPONSE"
-        res["value"] = base64.encode(memory.read_bytes_as_array(req["address"], req["size"], req["domain"]))
+        if TS2_HOLD then
+            local zeros = {}                     -- held: the client sees nothing yet
+            for i = 1, req["size"] do zeros[i] = 0 end
+            res["value"] = base64.encode(zeros)
+        else
+            res["value"] = base64.encode(memory.read_bytes_as_array(req["address"], req["size"], req["domain"]))
+        end
 
         return res
     end,
@@ -9568,7 +10313,9 @@ request_handlers = {
         local res = {}
 
         res["type"] = "WRITE_RESPONSE"
-        memory.write_bytes_as_array(req["address"], base64.decode(req["value"]), req["domain"])
+        if not TS2_HOLD then                     -- held: the game's RAM is left alone
+            memory.write_bytes_as_array(req["address"], base64.decode(req["value"]), req["domain"])
+        end
 
         return res
     end,
@@ -9718,12 +10465,20 @@ function main ()
         end
 
         if current_state == STATE_NOT_CONNECTED then
-            if emu.framecount() % 30 == 0 then
-                print("Looking for client...")
+            -- 4.0.0: look every 5 frames (a quick non-blocking check), say so
+            -- every 5 seconds.
+            if emu.framecount() % 5 == 0 then
+                if emu.framecount() % 300 == 0 then print("Looking for client...") end
                 local client, timeout = server:accept()
                 if timeout == nil then
                     print("Client connected")
                     current_state = STATE_CONNECTED
+                    -- 4.0.0: a fresh 5 seconds for the client's first message.
+                    -- (The timer only restarted when a message came in, so it
+                    -- had run down while nobody was connected, and a client
+                    -- whose first message came a moment after the accept was
+                    -- dropped at once.)
+                    timeout_timer = 5
                     client_socket = client
                     server:close()
                     server = nil
@@ -9738,6 +10493,9 @@ function main ()
             if timeout_timer <= 0 then
                 print("Client timed out")
                 current_state = STATE_NOT_CONNECTED
+                -- 4.0.0: hang up, so the client notices at once and connects
+                -- again, instead of waiting on a socket nobody reads.
+                pcall(function() client_socket:close() end)
             end
         end
 
@@ -9807,8 +10565,12 @@ else
 
     end
 
-    while true do
-        emu.frameadvance()
+    -- Loaded by ts2_autostart.lua (TS2_EMBEDDED): it keeps the frames going
+    -- itself, so hand back to it.
+    if not TS2_EMBEDDED then
+        while true do
+            emu.frameadvance()
+        end
     end
 end
 

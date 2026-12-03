@@ -1,41 +1,50 @@
 # Toy Story 2 - Setup Guide
 
 This guide walks you through installing and playing the Toy Story 2: Buzz Lightyear
-to the Rescue randomizer for Archipelago.
+to the Rescue randomizer for Archipelago. You can play the **PS1 version** (in the
+BizHawk emulator) or the **PC version**. Both play the same randomizer, and both use
+the same **Toy Story 2 Client**, which sets most things up for you.
 
 ## Required Software
 
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases). Please use
-  version 0.6.7 or later for integrated BizHawk support.
-- A legally obtained copy of **Toy Story 2: Buzz Lightyear to the Rescue** (PS1,
-  NTSC-U, serial `SLUS-00893`) as an ISO or BIN/CUE image. Other regions are **not**
-  supported, and **revision (REV) releases will not work**. The client cannot detect
-  a wrong disc — it will connect and then behave incorrectly — so check this first if
-  things look wrong from the very start.
+For both versions:
+
+- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.7 or later.
+- The latest `toystory2.apworld`.
+- Optional: [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases)
+  for the Tracker and Map tabs and `/explain` (see
+  [Tracking Your Progress](#tracking-your-progress-optional)).
+
+For the **PS1 version**:
+
 - [BizHawk](https://tasvideos.org/BizHawk/ReleaseHistory) 2.10 or later (the latest
   release is recommended). Other emulators are **not** supported.
-- The latest `toystory2.apworld`. Put this in your `Archipelago/custom_worlds`
-  folder.
-- The `ts2.lua` all-in-one game script (distributed alongside the apworld). **Place
-  it in your `Archipelago/data/lua/` folder** — the same folder Archipelago keeps its
-  BizHawk connector and networking library in. This single script does everything, so
-  you do **not** need to load any separate Archipelago BizHawk connector, but it does
-  need to live in `data/lua/` so it can find Archipelago's `socket` library (a native
-  component that can't be embedded in the script).
+- A legally obtained copy of **Toy Story 2: Buzz Lightyear to the Rescue** (PS1,
+  NTSC-U, serial `SLUS-00893`) as a disc image (`.cue`, `.chd`, `.iso`...). Other
+  regions are **not** supported, and **revision (REV) releases will not work**. The
+  client cannot detect a wrong disc: it will connect and then behave incorrectly, so
+  check this first if things look wrong from the very start.
+- You do **not** need to download `ts2.lua` separately any more. It's inside the
+  apworld, and the client keeps the current copy in `Archipelago/data/lua/` for you.
 
-## Configuring BizHawk
+For the **PC version**:
 
-Once you have installed BizHawk, open `EmuHawk.exe` and change the following
-settings:
-
-- Under `Config > Customize`, check the "Run in background" option to prevent
-  disconnecting from the client while you're tabbed out of EmuHawk.
-- Under `Config > Preferred Cores > PSX`, select **Nymashock**.
-- Open any PlayStation game in EmuHawk and go to `Config > Controllers…` to
-  configure your inputs. If you can't click `Controllers…`, it's because you need to
-  load a game first.
-- Consider clearing keybinds in `Config > Hotkeys…` if you don't intend to use them.
-  Select the keybind and press Esc to clear it.
+- A legally obtained copy of the Toy Story 2 PC game, installed (you'll point the
+  client at its `toy2.exe`).
+- Three add-ons in the game's folder. The client downloads and installs all three for
+  you from their official releases, but you can also get them yourself:
+  - [**ToyStory2Fix**](https://github.com/cheeseandcereal/ToyStory2Fix/releases/latest):
+    fixes the game for modern PCs, and loads the Archipelago plugin. (Extract its ZIP
+    into the game's folder.)
+  - [**dgVoodoo2**](https://github.com/dege-diosg/dgVoodoo2/releases): the graphics
+    wrapper the game needs on modern Windows. (From its ZIP, copy `DDraw.dll` and
+    `D3DImm.dll` from `MS\x86`, plus `dgVoodoo.conf` and `dgVoodooCpl.exe`, into the
+    game's folder.)
+  - [**ToyStory2AP**](https://github.com/woodys-workshop/ArchipelagoToyStory2PC/releases),
+    the Archipelago plugin. Use the release with the same version as your apworld (for
+    `toystory2.apworld` 4.0.0, `v4.0.0`): each plugin release is made for one apworld
+    version. (From its ZIP, put `ToyStory2AP.asi` and `ToyStory2AP.ini` in the game's
+    `scripts` folder.)
 
 ## Installing the APWorld
 
@@ -56,91 +65,121 @@ settings:
    `Generate Template Settings`.
 2. Follow the general Archipelago instructions for
    [generating a game](https://archipelago.gg/tutorial/Archipelago/setup/en#generating-a-game).
-3. Open `ArchipelagoLauncher.exe`.
-4. Select **"Toy Story 2 Client"** in the right-side column.
 
-## Connecting to a Server
+The same seed works on either version: the PS1 / PC choice is made in the client, not
+in your YAML.
 
-1. Open EmuHawk.
-2. Open your Toy Story 2 (NTSC-U) ISO or CUE file in EmuHawk and let it boot. Press
-   Start at the first title screen to reach the **title screen after pressing Start**
-   (the main menu). It is safe to sit here — pressing Start does not enter your save
-   (see the important note below about *when* to load the scripts).
-3. In EmuHawk, go to `Tools > Lua Console`. This window must stay open while playing.
-   Be careful to avoid clicking "TAStudio" below it in the menu, as this is known to
-   delete your savefile.
-4. In the Lua Console window, go to `Script > Open Script…`.
-5. Open **`ts2.lua`** from your `Archipelago/data/lua/` folder. That's the only
-   script you need — it includes the BizHawk connector, so there's nothing else to
-   load. **It must be opened from `data/lua/`**; loading it from another location
-   (e.g. your Downloads folder) will fail with a
-   `socket.lua: The specified module could not be found` error, because the script
-   won't be able to locate Archipelago's networking library.
-6. The emulator and client will eventually connect to each other. The Toy Story 2
-   Client window should indicate that it connected and recognized Toy Story 2.
-7. To connect the client to the server, enter your room's address and port (e.g.
-   `archipelago.gg:38281`) into the top text field of the client and click Connect.
+## Playing on PS1 (BizHawk)
 
-You should now be able to receive and send items. You'll need to do these steps
-every time you want to reconnect.
+### First-time BizHawk settings
+
+Open `EmuHawk.exe` once and change these settings:
+
+- Under `Config > Customize`, check "Run in background" so the client stays connected
+  while you're tabbed out of EmuHawk.
+- Under `Config > Preferred Cores > PSX`, select **Nymashock**.
+- Open any PlayStation game and go to `Config > Controllers…` to set up your inputs
+  (`Controllers…` can only be clicked with a game loaded).
+- Consider clearing keybinds in `Config > Hotkeys…` you don't intend to use (select
+  one and press Esc).
+
+### Connecting
+
+1. Open the **Toy Story 2 Client** from the Archipelago Launcher and choose **PS1**.
+2. Type your room's address and port (e.g. `archipelago.gg:38281`) in the box at the
+   top and click Connect.
+3. At `Enter slot name:`, type your slot name (and the room's password, if it asks).
+   The client checks them with the room right away, so a typo is caught here.
+4. The client opens BizHawk with your game. The first time, it asks where BizHawk
+   (`EmuHawk.exe`) and your disc image are, and remembers them in `host.yaml`.
+5. BizHawk fast-forwards through the boot with the sound off, skips the intro, and
+   starts `ts2.lua` on the main menu, which logs you in. Start your save as normal.
+
+`/launch` opens BizHawk again if you close it. If you'd rather open BizHawk yourself,
+set `launch_bizhawk: false` (see [host.yaml settings](#hostyaml-settings)) and follow
+the next section.
+
+### Loading ts2.lua yourself (only if you open BizHawk yourself)
+
+1. Open your Toy Story 2 (NTSC-U) disc image in EmuHawk and press Start at the first
+   title screen to reach the **title screen after pressing Start** (the main menu).
+   It's safe to sit here: pressing Start doesn't enter your save.
+2. Go to `Tools > Lua Console` (it must stay open while playing). Avoid clicking
+   "TAStudio" below it in the menu; it's known to delete your savefile.
+3. `Script > Open Script…` and open **`ts2.lua` from `Archipelago/data/lua/`**. It
+   must be opened from there: from anywhere else it fails with
+   `socket.lua: The specified module could not be found`.
+4. Connect the client to your room as above.
+
+> **Load `ts2.lua` on the title screen after pressing Start.** Your starting items
+> (moves, levels, laser...) are applied when the script first attaches. Loaded
+> mid-level, on the level-select map, or during a cutscene, your starting inventory
+> may not be applied and the game can behave as if you have nothing. (The automatic
+> start always does this for you.)
+
+### Reconnect on the map or title screen, not mid-level
+
+When the client reconnects, it re-syncs your full state (received items, checked
+locations...) back into the game. If that happens **inside a level**, it can collide
+with the level's own state (for example coin counts or checks that look wrong until
+you leave and re-enter). So before reconnecting, reloading `ts2.lua` or restarting
+BizHawk, return to the **level-select map** or the **title screen**. Progress made
+offline is fine; it re-syncs the next time you connect.
 
 ### Checking your connector version
 
-When `ts2.lua` loads, it prints its version to the Lua console:
+When `ts2.lua` loads, it prints its version to the Lua Console, for example
+`[TS2] Archipelago combined script loaded!  (connector v4.0.0)`. If that doesn't match
+the release you installed, BizHawk is running an old copy: reload it from
+`Archipelago/data/lua/`.
 
-```
-[TS2] Archipelago combined script loaded!  (connector v2.1.0)
-```
+## Playing on PC
 
-It prints the version again when the client sends its settings. If that number
-doesn't match the release you installed, EmuHawk is still running an old copy of the
-script — replace it before reporting a bug.
+### Connecting
 
-## IMPORTANT: Load the Script on the Title Screen (After Pressing Start)
+1. Open the **Toy Story 2 Client** from the Archipelago Launcher and choose **PC**.
+2. The first time, a file picker opens: choose the game's `toy2.exe`. The client
+   remembers it in `host.yaml`.
+3. If the game's folder is missing the Archipelago plugin, **ToyStory2Fix** or
+   **dgVoodoo2**, the client offers to download them from their official GitHub
+   releases and install them. Click **Install**. The plugin it installs is always the
+   one made for your apworld's version.
+4. Type your room's address and port in the box at the top and click Connect, then
+   your slot name (and password) at `Enter slot name:`.
+5. The client puts your room into the plugin's `ToyStory2AP.ini` and starts the game,
+   which connects by itself. In the game, **F8** opens the Archipelago chat and
+   commands window.
 
-> **Load the `ts2.lua` script while the game is on the TITLE SCREEN AFTER PRESSING
-> START.**
+`/launch` starts the game again, `/pcgame` chooses a different `toy2.exe`, and
+`/pcparts` installs anything missing and checks for updates.
 
-There are technically two title screens. The first is the initial splash; pressing
-Start there takes you to the **second title screen** (the main menu). Pressing Start
-to reach this menu is safe and does **not** enter your save, so it's the ideal place
-to load the scripts.
+### Updates and your settings
 
-Your starting items (starting moves, starting levels, laser, etc.) are applied when
-the scripts first attach. If the Lua is loaded while the game is on anything other
-than this title screen — for example mid-level, on the level-select map, or during a
-cutscene — your starting inventory may not be applied correctly, and the game can
-behave as if you have nothing.
+- Once a session, the client checks for a newer ToyStory2Fix, and whether the plugin
+  matches your apworld's version (after you update the apworld, say), and **asks before
+  updating**. Your own settings files (`scripts\ToyStory2Fix.ini`, `dsound.ini`,
+  `dgVoodoo.conf`) are never replaced. A plugin update brings that build's own
+  `ToyStory2AP.ini`, with your room put back in.
+- In `ToyStory2AP.ini` the client only ever fills in your room: `Enabled`, `Server`,
+  `Slot` and `Password`, on the lines the plugin already has. Everything else in that
+  file belongs to the plugin; leave it as the plugin shipped it.
+- If a dgVoodoo2 or ToyStory2Fix installed this way doesn't suit you, change its
+  settings with `dgVoodooCpl.exe` (in the game folder) or `scripts\ToyStory2Fix.ini`
+  (resolution, windowed mode and more).
+- Already have a different DirectDraw wrapper (DDrawCompat, cnc-ddraw...) in the game
+  folder? Any `DDraw.dll` there counts, and the client won't install dgVoodoo2 over it.
 
-To avoid this:
+## host.yaml settings
 
-1. Boot the game and press Start to reach the **title screen after pressing Start**
-   (the main menu). Do not start a save yet.
-2. **Only then** load `ts2.lua` in the Lua Console.
-3. Connect the Toy Story 2 Client to the server.
-4. Start your save / enter the game normally.
+The client keeps these in your Archipelago `host.yaml` and asks for any that are
+missing the first time they're needed. You can edit them there any time.
 
-## IMPORTANT: Reconnect on the Map or Title Screen, Not Mid-Level
-
-> **When you need to reconnect or reload the scripts, do it from the level-select
-> map or the title screen — never in the middle of a level.**
-
-When the client reconnects, it re-syncs your full state (received items, checked
-locations, and so on) back into the game. If this happens **while you are inside a
-level**, the re-sync can collide with the level's own in-progress state and cause
-incorrect behavior (for example, mis-set coin counts or checks that look wrong until
-you leave and re-enter).
-
-To re-sync safely:
-
-1. Return to the **level-select map** (or the **title screen**) before reconnecting,
-   reloading the Lua, or restarting BizHawk.
-2. Reconnect the client (or reload `ts2.lua`).
-3. Wait for the client to report that it has connected and re-synced.
-4. Then enter a level as normal.
-
-It is perfectly safe to make progress offline; everything will re-sync the next time
-you connect — just do that connection from the map or title screen.
+| Setting | What it is |
+|---|---|
+| `bizhawkclient_options: emuhawk_path` | BizHawk's `EmuHawk.exe` (PS1) |
+| `toystory2_options: disc_image` | Your Toy Story 2 (NTSC-U) disc image (PS1) |
+| `toystory2_options: launch_bizhawk` | `true` (default): the client opens BizHawk for you. `false`: you open it yourself (PS1) |
+| `toystory2_options: pc_game` | The PC game's `toy2.exe` (PC) |
 
 ## Tracking Your Progress (optional)
 
@@ -157,15 +196,16 @@ own readme for connection details.
 ### Universal Tracker (tabs inside the Toy Story 2 Client)
 
 With Universal Tracker installed, the Toy Story 2 Client gains two extra tabs, both
-inside the same window you already use to connect BizHawk:
+inside the same window you already use:
 
-- **Tracker Page** — a live list of exactly which locations are currently reachable,
+- **Tracker Page**: a live list of exactly which locations are currently reachable,
   computed from this game's own logic and updating as you collect items.
-- **Map** — a visual map view built from the same maps and pin positions as the
+- **Map**: a visual map view built from the same maps and pin positions as the
   PopTracker pack, covering every level plus Level Select and the boss map. It
   follows along as you play, switching to whichever level you're currently in.
 
-Both show what is *reachable*, not what you are holding.
+Both show what is *reachable*, not what you are holding. If Universal Tracker isn't
+installed, the client says so when it opens, with a link to get it.
 
 To install:
 
@@ -174,26 +214,21 @@ To install:
    Use the release that matches your Archipelago version, or it won't load.
 2. Install it the same way you installed the Toy Story 2 apworld (double-click it,
    or drop it in your Archipelago `custom_worlds` folder).
-3. Launch the **Toy Story 2 Client** as usual. When Universal Tracker is present, the
-   tabs appear automatically; connect and play, and they update as you go. If
-   Universal Tracker isn't installed, the client behaves exactly as before, with no
-   extra tabs.
+3. Launch the **Toy Story 2 Client** as usual; the tabs appear automatically.
 
 You do **not** need to keep your `.yaml` file around. This world supports Universal
-Tracker's yaml-less tracking, so the seed's actual options — including your skips
-difficulty, game mode, coinsanity settings, and randomly chosen starting levels — are
-restored from the seed itself and the tracker matches your real game.
+Tracker's yaml-less tracking, so the seed's actual options (skips difficulty, game
+mode, coinsanity settings, randomly chosen starting levels...) are restored from the
+seed itself and the tracker matches your real game.
 
 How coins appear on the map depends on your **Coinsanity Checks Bundle Size**:
 
 - **Size 1** (the default): every coin is its own check, so coins are shown
   individually at their exact positions.
-- **Size 2 and above, or Coinsanity Checks All Coins**: coins are grouped into `Coin Bundle N` checks. A bundle covers
-  several coins at once and has no single position of its own, so each level instead
-  gets one **Coin Bundles** pin, placed where the PopTracker pack draws its coin
-  counter — on both the level map and Level Select.
-
-Whichever mode your seed uses, the other set of pins is hidden automatically.
+- **Size 2 and above, or Coinsanity Checks All Coins**: coins are grouped into
+  `Coin Bundle N` checks. A bundle has no single position of its own, so each level
+  instead gets one **Coin Bundles** pin, placed where the PopTracker pack draws its
+  coin counter, on both the level map and Level Select.
 
 If you'd rather have the tracker in a separate window, you can still launch
 **Universal Tracker** directly from the Archipelago Launcher and connect to your
@@ -202,14 +237,15 @@ slot; both approaches use the same logic.
 ## Star Command Missions (optional)
 
 Star Command Missions add a second goal on top of your normal one. In your YAML you
-switch on the kinds of check you want as missions -- Race, Hamm, Boss, Hidden and
-Missing Toys tokens, and returning Mr. Potato Head's parts -- and the seed picks a
+switch on the kinds of check you want as missions (Race, Hamm, Boss, Hidden and
+Missing Toys tokens, and returning Mr. Potato Head's parts) and the seed picks a
 pool of them at random. Every mission you complete gives you a **Mission Star** on top
 of that check's normal item, and the goal also needs the number of stars you asked for.
+Mission Stars sent to you (with `/send`, or as starting items) count too.
 
 - The **Missions** tab in the Toy Story 2 Client (it only appears when your seed has
-  missions) lists them level by level and
-  shows how many stars you still need. `/missions` prints the same list.
+  missions) lists them level by level and shows how many stars you still need.
+  `/missions` prints the same list.
 - With **Hamm** missions and Hamm's Shop on, Hamm's mission is the most expensive item
   in each shop, and that item *is* the Mission Star.
 - The Final Showdown stays locked until you have the stars, in both Open and Linear
@@ -247,43 +283,74 @@ toward their coin counter as well.
 
 ## Ending a Session
 
-- Toy Story 2 does not automatically save your progress for you. When you're done
-  playing, either save your game to a virtual memory card (recommended) or make a
-  savestate to resume later. When reconnecting later, Archipelago will send you any
-  items you received while you were disconnected — just reconnect from the map or
-  title screen as described above.
+You can stop any time: just close the game (and BizHawk on PS1). When you come back
+and connect again, the server puts everything back, including the items you were sent
+while you were away. On PS1, reconnect from the map or title screen as described
+above.
 
 ## Troubleshooting
 
-- **No starting items / nothing unlocked:** You most likely loaded the Lua off the
-  title screen. Return to the title screen after pressing Start (the main menu),
-  reload `ts2.lua`, and reconnect.
-- **Debug log:** `ts2.lua` keeps a log called `ts2_debug.txt` in a `ts2_debug` folder next
-  to `ts2.lua` (normally `Archipelago/data/lua/ts2_debug/`). If the game freezes mid-level
-  it also saves `ts2_freeze_dump.bin` there. You can delete the whole folder any time. Send both with any crash or bug report. It's on by
-  default; the **Turn Debug Off** option (Debug group) switches it off for a seed.
+### PS1
+
+- **No starting items / nothing unlocked:** `ts2.lua` was loaded off the title
+  screen. Return to the title screen after pressing Start (the main menu), reload
+  `ts2.lua`, and reconnect.
+- **BizHawk didn't open:** check `emuhawk_path` and `disc_image` in `host.yaml`
+  (see [host.yaml settings](#hostyaml-settings)), then type `/launch`.
 - **Client stuck on "Awaiting connection to BizHawk":** the client keeps the right
   `ts2.lua` in `Archipelago/data/lua/` and replaces an older copy there when it starts.
   Open `ts2.lua` from that folder. If the Lua Console shows "Waiting for Python client
   to write settings..." with no version number after it, that copy is from an old
   release.
-- **Coin counts, checks, or unlocks look wrong after reconnecting:** You may have
-  reconnected or reloaded the scripts while inside a level. Return to the map or
-  title screen and reconnect from there; the state will re-sync correctly.
-- **Client says connected but nothing happens:** Make sure `ts2.lua` is loaded and
-  that the Toy Story 2 Client is pointed at the correct game.
-- **`socket.lua: The specified module could not be found` (or similar socket error):**
-  `ts2.lua` was loaded from the wrong place. Move it into your `Archipelago/data/lua/`
-  folder and open it from there. That folder holds Archipelago's `socket` networking
-  library (a native file the script can't carry inside itself), and the script must be
-  loaded from beside it.
-- **Map or tracker tab looks out of date after updating:** Close the Archipelago
+- **`socket.lua: The specified module could not be found`:** `ts2.lua` was loaded from
+  the wrong place. Open it from `Archipelago/data/lua/`.
+- **Coin counts, checks, or unlocks look wrong after reconnecting:** you reconnected
+  or reloaded the script inside a level. Return to the map or title screen and
+  reconnect from there.
+- **Wrong game/version:** this randomizer targets the NTSC-U release (`SLUS-00893`).
+  Other regions are not supported. MAKE SURE YOU DON'T HAVE A REV VERSION! IT WILL
+  NOT WORK!
+- **Debug log:** `ts2.lua` keeps a log called `ts2_debug.txt` in
+  `Archipelago/data/lua/ts2_debug/`. If the game freezes mid-level it also saves
+  `ts2_freeze_dump.bin` there, and each automatic start writes `ts2_boot_log.txt`.
+  Send them with any crash or bug report. The **Turn Debug Off** option (Debug group)
+  switches the debug log off for a seed.
+
+### PC
+
+- **The game plays like the normal game (F8 does nothing):** the Archipelago plugin
+  didn't start. Make sure `scripts\ToyStory2AP.ini` is the one that came with your
+  plugin build (the plugin can stop silently on an INI from a different build), and
+  that ToyStory2Fix is installed (`/pcparts`).
+- **Which plugins loaded:** ToyStory2Fix's loader keeps a log next to `toy2.exe` called
+  `dsound-toy2.log` that lists every plugin it loaded. Send it with any PC bug report.
+- **"Windows won't let me write into..." when installing:** the game is in a folder
+  Windows protects (like Program Files). Move the game to another folder and choose
+  its `toy2.exe` again with `/pcgame`.
+- **Couldn't download from GitHub:** check your internet connection and try `/pcparts`
+  again later. The client also shows each add-on's download page to install it by hand.
+
+### Both
+
+- **Map or tracker tab looks out of date after updating:** close the Archipelago
   client completely and reopen it. Apworlds are loaded at startup, so reconnecting on
   its own keeps using the previously loaded copy.
-- **Old connector behaviour after replacing `ts2.lua`:** Check the version line the
-  script prints in the Lua console when it loads. If it doesn't match the release you
-  installed, EmuHawk is still running the old script — reload it from
-  `Archipelago/data/lua/`.
-- **Wrong game/version:** This randomizer targets the NTSC-U release
-  (`SLUS-00893`). Other regions are not supported. MAKE SURE YOU DON'T HAVE A
-  REV VERSION! IT WILL NOT WORK!
+
+## Credits
+
+The PC version is built on other people's work. None of it ships with the apworld:
+the client downloads each piece, unmodified, from its own official releases.
+
+- **ToyStory2Fix**: originally by RibShark, continued in AndetSTK's fork, and now
+  maintained by cheeseandcereal
+  ([github.com/cheeseandcereal/ToyStory2Fix](https://github.com/cheeseandcereal/ToyStory2Fix)).
+  GPL-3.0. Its plugin loader (`dsound.dll`) is **DxWrapper** by Elisha Riedlinger, and
+  it uses code from ThirteenAG's WidescreenFixesPack.
+- **dgVoodoo2** by Dege ([dege.fw.hu](http://dege.fw.hu/),
+  [github.com/dege-diosg/dgVoodoo2](https://github.com/dege-diosg/dgVoodoo2)). Freeware;
+  the client uses its files unmodified, as Dege's terms ask.
+- **ToyStory2AP**, the PC version's Archipelago plugin, by cheeseandcereal
+  ([github.com/woodys-workshop/ArchipelagoToyStory2PC](https://github.com/woodys-workshop/ArchipelagoToyStory2PC)).
+- The PS1 side runs in [BizHawk](https://github.com/TASEmulators/BizHawk), and the
+  Tracker and Map tabs come from
+  [Universal Tracker](https://github.com/FarisTheAncient/Archipelago).

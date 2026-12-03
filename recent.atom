@@ -2,23 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-03T06:18:43.388279+00:00</updated>
+  <updated>2026-12-03T12:19:25.337962+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.52</id>
-    <title>Mental Omega v1.52.0</title>
-    <updated>2026-11-29T10:09:34+00:00</updated>
-    <author>
-      <name>Mental Omega Randomizer contributors</name>
-    </author>
-    <content>- Fix the launcher auto-updater.&#13;
-- Improve Shop mode responsiveness.&#13;
-- Fix a startup error when loading an existing Final Fortress run.</content>
-    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.52"/>
-  </entry>
   <entry>
     <id>https://github.com/lepideble/factorio-apworld/releases/tag/platformer-0.5.3</id>
     <title>Factorio: Platformer v0.5.3</title>
@@ -1342,5 +1330,61 @@ If you play co-op, everyone needs to update. Seeds you already generated keep wo
 **Full Changelog**: https://github.com/ChakraaThePanda/Archipelago-Northgard/compare/2026.11.13.2...2026.12.02
 </content>
     <link href="https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02"/>
+  </entry>
+  <entry>
+    <id>https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.0</id>
+    <title>Toy Story 2 v4.0.0</title>
+    <updated>2026-12-03T11:48:56+00:00</updated>
+    <author>
+      <name>imklubb</name>
+    </author>
+    <content># PLEASE NOTE, THE SETUP HAS CHANGED!&#13;
+&#13;
+# New: the PC version&#13;
+- Toy Story 2 for PC can now play Archipelago, through **ToyStory2AP**, cheeseandcereal's plugin for the PC game. Choose **PC** when the Toy Story 2 Client opens. The first time, the client asks where `toy2.exe` is (saved as `pc_game` under `toystory2_options` in `host.yaml`), and from then on it starts the game for you once you've connected to your room.&#13;
+- The PC version needs three add-ons in the game's folder: **ToyStory2AP**, **ToyStory2Fix** and **dgVoodoo2**. The client checks for them, offers to install any that are missing, and asks before updating ToyStory2AP or ToyStory2Fix. ToyStory2AP is always the release that matches this apworld (4.0.0); ToyStory2Fix and dgVoodoo2 come from their latest releases. `/pcparts` installs or updates them any time, and `/pcgame` changes where the game is.&#13;
+- On connect, the client fills in only the room's address, your slot name and the password in the plugin's own `ToyStory2AP.ini`. Everything else in that file is left exactly as it is.&#13;
+- PS1 and PC players can share a slot: remembered shortcuts, coins and Rex hints use the same server keys on both.&#13;
+- The setup guide now has a PC section, with links to all three add-ons.&#13;
+&#13;
+# New: the client opens BizHawk for you (PS1)&#13;
+- Choose **PS1** when the Toy Story 2 Client opens and, if BizHawk is already connected, the client asks for your slot name (and the room's password, if it has one), checks them with the room, then opens BizHawk with your game. A wrong name is caught there, before anything opens, and the game logs in as soon as BizHawk is up. It starts `ts2.lua` by itself once the game reaches its main menu. On the way it skips the boot: it runs it at full speed with the sound off, makes the copyright and ESRB screens skippable (like ToyStory2Fix does on PC) and presses Start past them, the logo movies and the Press Start screen, so you're on the menu in a few seconds. The first time you launch it asks where BizHawk (EmuHawk) and your disc image are.&#13;
+- `/launch` opens it again. To turn it off, set `launch_bizhawk: false` under `toystory2_options` in `host.yaml`.&#13;
+- The client keeps `ts2.lua` in Archipelago's `data/lua` folder up to date on its own. No more installing the lua yourself!&#13;
+- If Universal Tracker isn't installed, the client now says so, with a link to get it.&#13;
+&#13;
+# New: the PC version's quality of life, on PS1&#13;
+These are cheeseandcereal's designs from ToyStory2AP, ported to the PS1 version. Thanks for such great ideas!&#13;
+- **The Level Select has been reworked.** Under the token icons it says OPEN or LOCKED and, when it's locked, why: tokens, tickets, a level unlock, goal conditions, Mission Stars or souls. Every level keeps its real name now, and pressing X on a locked card no longer flashes a message, since all of that is already on screen.&#13;
+- **Every level can be browsed**, in Open and Linear. The token counter shows your real Archipelago token count, the map no longer jumps ahead on its own after a level's first token, and each card shows the tokens you've actually collected there, like the vanilla game.&#13;
+- **RANDOMIZER HINTS in the pause menu.** Press Down from EXIT LEVEL. It has two pages:&#13;
+  - **Rex hint** (Hide 'n Seek seeds): pick a level, or the one you're in, and the client tells you where Rex is hiding. It's the same answer as `/hint_rex`, and it's remembered for Universal Tracker too.&#13;
+  - **Missions** (Star Command Missions seeds): a table of every level's missions, in green when OPEN, grey when DONE and red when OOL (out of logic; needs Universal Tracker), with your Mission Stars underneath. The color coding and OOL are currently not implemented in the PC version.&#13;
+- **Two more remembered shortcuts**: the cup on Al's Space Land's arcade cabinet, and Al's Penthouse's six cannons.&#13;
+- **Quick Loads skip more.** The recap after leaving a coin level and a boss's results screen (and its save prompt) are skipped, so you go straight back to the Level Select. The boss's movie still plays, and both screens still show while a Cutscene Trap is waiting. The loading screens are still fast-forwarded as before.&#13;
+- **No laser is handled in the game's code.** Without the laser, Square does nothing at all (no wind-up, no shot) instead of being held down, and the Disc Launcher and the grappling hook still fire. Basically... it's better coded then my way of doing it.&#13;
+&#13;
+# New: a fourth level for Progressive Laser and Progressive Spin&#13;
+- Both now have **4 levels**. The new **level 1** is the laser or spin **without charging**: a tap still fires the normal laser and does the quick spin, but holding the button never charges (no glow, no charged shot, no big spin, and the spin meter stays hidden).&#13;
+- Level 2 is the game's normal charging, level 3 is the old level 2 and level 4 is the old level 3.&#13;
+- With Movesanity on or LITE Weapons there are 4 of each in the item pool (the first is progression, the rest useful). Logic still needs only one.&#13;
+- With Movesanity off or LITE Traversal you start with two of each, so the laser and spin charge exactly as before.&#13;
+&#13;
+# Logic&#13;
+- The following Levels have had corrected logic&#13;
+  - Alleys and Gullies &#13;
+  - Construction Yard&#13;
+&#13;
+# Fixes&#13;
+- **Linear seeds hide souls from the start.** Until the first item arrived, the client didn't send the game its souls (or missions, Challenge, coin bundle or missing toy state), so a Linear seed's first level had every soul's enemies in it. It's sent from the start now.&#13;
+- **Mission Stars from `/send` or a starting item now count.** Before, the Final Showdown only opened for missions you finished yourself, so an admin sending Mission Stars to a player who couldn't finish did nothing. With per-category missions, extra stars fill whichever category is short. `/missions` shows them.&#13;
+- **Items sent while you were offline are delivered.** Lives, Extra Batteries, Invincible Buzz, Buzz Quips and traps that arrived while your client was closed were skipped when you reconnected. Now they're delivered once when you reconnect (and the traps and life items still wait until you're in a level). The client keeps a small record per seed on your computer so nothing is delivered twice.&#13;
+- **Never Game Over now rescues a fall on your last life.** Falling off the elevator in The Evil Emperor Zurg with no lives left ended in a Game Over even with the option on, because the fall takes a life without emptying your health.&#13;
+- **Extra Coin Bundles no longer empty a level's coins.** Getting more Coin Bundles for a level than its pool holds (from `/send` or a starting item) made the level show 0 coins, so Hamm would never pay out. The count now stops at the level's full amount.&#13;
+- **Token gates set too high are lowered instead of failing generation.** If a token gate needs more tokens than your settings have room for, it's lowered to the most that fit, with a warning in the generation output, as the option text always said. One player's settings no longer stop the whole multiworld from generating.&#13;
+&#13;
+Thanks to @cheeseandcereal for ToyStory2AP, for maintaining ToyStory2Fix, for the designs ported above and for the detailed reports. ToyStory2Fix is by RibShark and AndetSTK (with DxWrapper by Elisha Riedlinger and ThirteenAG's Ultimate ASI Loader), and dgVoodoo2 is by Dege.&#13;
+</content>
+    <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.0"/>
   </entry>
 </feed>
