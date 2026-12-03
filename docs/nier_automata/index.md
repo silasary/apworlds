@@ -4,7 +4,7 @@
 
 
 ## Downloads
-- <a href="https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.5/nier_automata.apworld">Latest Version (0.6.5)</a>
+- <a href="https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.6/nier_automata.apworld">Latest Version (0.6.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

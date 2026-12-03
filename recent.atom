@@ -2,51 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-02T18:23:11.434615+00:00</updated>
+  <updated>2026-12-03T00:23:25.958710+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/PinkSwitch/Archipelago/releases/tag/cvdos3.1.1</id>
-    <title>Castlevania: Dawn of Sorrow v3.1.1</title>
-    <updated>2026-11-29T00:52:21+00:00</updated>
-    <author>
-      <name>Pink Switch</name>
-    </author>
-    <content># Castlevania: Dawn of Sorrow Archipelago Version 3.1.1 #&#13;
-## New Settings ##&#13;
-N/A&#13;
-## Changes ##&#13;
-N/A&#13;
-## Fixes ##&#13;
-* Fixed the Dark Chapel Post-Dmitrii Room check checking the Malphas seal instead of the dimitrii seal&#13;
-* Fixed Traps appearing as filler items instead of progression items&#13;
-* FIxed a few enemies appearing near the eastern garden gate not being in logic for soulsanity&#13;
-* Fixed Random Weapon Attributes using the wrong display name&#13;
-* Fixed the connection from the condemned tower door to the top floor of the tower not expecting movement&#13;
-## Known Issues ##&#13;
-* None so Far</content>
-    <link href="https://github.com/PinkSwitch/Archipelago/releases/tag/cvdos3.1.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/PinkSwitch/Archipelago/releases/tag/cvpor2.0.1</id>
-    <title>Castlevania: Portrait of Ruin v2.0.1</title>
-    <updated>2026-11-29T01:51:58+00:00</updated>
-    <author>
-      <name>Pink Switch</name>
-    </author>
-    <content># Castlevania: Portrait of Ruin Archipelago Version 2.0.1 #&#13;
-## New Settings ##&#13;
-N/A&#13;
-## Changes ##&#13;
-* Brauner Portraits 1-4 have been renamed to Gallery Left/Right Inner/Outer portraits (respectively)&#13;
-## Fixes ##&#13;
-* Fixed The Gambler being incompletable if you sell any of the cards&#13;
-## Known Issues ##&#13;
-* None so Far</content>
-    <link href="https://github.com/PinkSwitch/Archipelago/releases/tag/cvpor2.0.1"/>
-  </entry>
   <entry>
     <id>https://github.com/SWCreeperKing/WandNPelago/releases/tag/v0.1.0-alpha.1</id>
     <title>Wand And Order v0.1.0a1</title>
@@ -1283,5 +1243,70 @@ Tracker page in the client, a NieR icon in the Archipelago launcher, a look at r
 &#13;
 Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
     <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta1</id>
+    <title>Crash Team Racing v0.3.0b1</title>
+    <updated>2026-12-02T17:06:38+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord
+
+[Appie's Games](https://discord.com/invite/HxXy4mKQ5E)
+
+CTR Archipelago 0.3.0-beta1 is up for testing. v0.2.4 stays the current stable release. [Full beta1 notes on AP-Pie](https://beta.ap-pie.com/ctr/releases)
+
+- Switch rooms by loading a different Adventure save.
+- Play Solo supports up to four CTR slots in one local multiworld. Added a Trophy Hunt preset.
+- Re-import Lolo Racing GP 2 to restore 16 Relic Races.
+- Export custom track selections to a player YAML. Play Solo keeps separate editions of the same version available.
+- Added more custom AP box placements. Reviewed extra races and pickups on supported custom track builds now apply automatically in new rooms, including CTR and Relic Races on Arabian Heights Day.
+- The tracker shows more check and pad requirements. The spoiler log lists warp pad and boss garage requirements again.
+- Added a DeathLink settings page and an option to disguise traps in the Wumpa Shop.
+- Fixed starting inventory, several rare generation failures, maximized startup and black wedges from distant kart tyres.
+- The in-game updater can offer 0.3.0 stable once it is available.
+
+Use the beta1 client and beta1 APWorld together for new seeds. Finish existing 0.2.x rooms with v0.2.4. The Windows ZIP and Linux x86 tarball both include the matching APWorld and Play Solo runtime. Bring your own clean NTSC-U CTR disc image. [Setup instructions for this build](https://github.com/dowlle/ctr-native-ap/blob/fe8785259f6258516773fb4e64176f29e3cee3ab/SETUP.md)
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6</id>
+    <title>NieR:Automata v0.6.6</title>
+    <updated>2026-12-02T22:02:06+00:00</updated>
+    <author>
+      <name>ToRaNek</name>
+    </author>
+    <content>## NieR:Automata for Archipelago - v0.6.6
+
+Fixes from a tester's run. The mod (`dinput8.dll`) is unchanged since v0.6.5. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
+
+### Fixed
+- **Pod programs could be bought again and again.** A program bought in the Maintenance Shop sends its "Pod Program Found" check and is taken back; the shop then offered it again, for nothing. Programs whose check is done are now removed from the shop, like weapons.
+- **Pod programs bought after the last check were lost.** Once all "Pod Program Found" checks are sent (`pod_program_checks`, 4 by default), a program you get in the game is now left to you, like weapons.
+- **Missing chest on the Goliath corpse in the City Ruins.** Added as "Chest: City Ruins #31". It never holds an important item. Only in newly generated games; existing location ids do not move.
+
+### How it was tested
+- Shop: in game, Maintenance Shop opened with two programs marked as found: both are gone from the buy list, the others are still there.
+- Chest: in game, the chest object was read in memory at its position on the wreck, after the crater.
+- 382 automated tests.
+
+### Not proven
+- Program kept after the last check: automated tests only.
+- The new chest was not opened, so its check was not seen being sent.
+- The total with every setting at its highest (792) is the previous figure plus one, not recomputed.
+- Linux / Proton still not tested by the author.
+
+### Not done yet (asked by testers)
+Tracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.
+
+### Files
+- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
+- `nier_automata.apworld`: Archipelago world + client.
+- `dinput8.dll`: the mod, for a manual install or Linux.
+- `NieR Automata.yaml`: settings template.
+</content>
+    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6"/>
   </entry>
 </feed>

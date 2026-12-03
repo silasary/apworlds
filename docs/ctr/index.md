@@ -7,14 +7,18 @@ power-ups and weapons.
 
 
 ## Downloads
-- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-alpha7/ctr.apworld">Latest Version (0.3.0a7)</a>
+- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-beta1/ctr.apworld">Latest Version (0.3.0b1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Crash Team Racing">English</a>
+- <a href="en_Crash_Team_Racing">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up Crash Team Racing for Archipelago, including single-player, multiworld, and required tools.
+
+- <a href="setup_en">English by Taor, Icebound777</a>
 
 ## Other Documentation files
 - <a href="item-box-count">item-box-count</a>

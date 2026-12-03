@@ -224,6 +224,10 @@ random_without_4_keys refuses a rule of 4 Keys.
 
 ### Custom Tracks
 
+New rooms automatically use verified content for the selected custom track edition. This includes missing crate sets and CTR letters where placements are available, and Relic Races where the exact edition has reviewed targets for its lap count.
+Choose the races with Track Modes, and use Lettersanity and Track Origin Letters to choose how letters play. Older YAML keys `track_fill` and `placed_track_letters` are accepted and ignored for new generation, including explicit on and off values. Existing rooms use their original modes, rules, checks and placements.
+The default is off.
+
 `custom_tracks` is a list of track packages. Use **Export YAML** in Options >
 Custom Tracks for one track, or **Save YAML for a room** on the Play Solo >
 Custom Tracks page for your selections. Entries use `track_key`; older YAMLs

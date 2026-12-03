@@ -7,11 +7,15 @@ the player must manually refrain from using these gathered items until the track
 
 
 ## Downloads
-- <a href="https://github.com/WolfBoi008/One-More-Night/releases/download/3.2.2/manual_onemorenight_wolfboi008.apworld">Latest Version (3.2.2)</a>
+- <a href="https://github.com/WolfBoi008/One-More-Night/releases/download/3.2.3/manual_onemorenight_wolfboi008.apworld">Latest Version (3.2.3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up manual game integration for Archipelago multiworld games.
+
+- <a href="setup_en">English by WolfBoi008</a>
 

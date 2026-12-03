@@ -209,6 +209,21 @@
       "title": "v0.6.5 - AP Items reachable, mod port and handshake",
       "version_simple": "0.6.5",
       "world_version": "0.6.5"
+    },
+    "v0.6.6": {
+      "created_at": "2026-12-02T22:02:06Z",
+      "description": "## NieR:Automata for Archipelago - v0.6.6\n\nFixes from a tester's run. The mod (`dinput8.dll`) is unchanged since v0.6.5. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)\n\n### Fixed\n- **Pod programs could be bought again and again.** A program bought in the Maintenance Shop sends its \"Pod Program Found\" check and is taken back; the shop then offered it again, for nothing. Programs whose check is done are now removed from the shop, like weapons.\n- **Pod programs bought after the last check were lost.** Once all \"Pod Program Found\" checks are sent (`pod_program_checks`, 4 by default), a program you get in the game is now left to you, like weapons.\n- **Missing chest on the Goliath corpse in the City Ruins.** Added as \"Chest: City Ruins #31\". It never holds an important item. Only in newly generated games; existing location ids do not move.\n\n### How it was tested\n- Shop: in game, Maintenance Shop opened with two programs marked as found: both are gone from the buy list, the others are still there.\n- Chest: in game, the chest object was read in memory at its position on the wreck, after the crater.\n- 382 automated tests.\n\n### Not proven\n- Program kept after the last check: automated tests only.\n- The new chest was not opened, so its check was not seen being sent.\n- The total with every setting at its highest (792) is the previous figure plus one, not recomputed.\n- Linux / Proton still not tested by the author.\n\n### Not done yet (asked by testers)\nTracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.\n\n### Files\n- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).\n- `nier_automata.apworld`: Archipelago world + client.\n- `dinput8.dll`: the mod, for a manual install or Linux.\n- `NieR Automata.yaml`: settings template.\n",
+      "download_url": "https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.6/nier_automata.apworld",
+      "has_manifest": true,
+      "hash_sha256": "0124d9ad1376f3ce16fb7fc613b488198d75f88372d4f46f492ba8668950fddc",
+      "html_url": "https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6",
+      "minimum_ap_version": "0.6.4",
+      "size": 1184206,
+      "source_url": "https://api.github.com/repos/ToRaNek/NierAutomataAP",
+      "tag": "v0.6.6",
+      "title": "v0.6.6",
+      "version_simple": "0.6.6",
+      "world_version": "0.6.6"
     }
   }
 }

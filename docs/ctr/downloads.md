@@ -1,9 +1,12 @@
 # Crash Team Racing
 
 ## Latest
-- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-alpha7/ctr.apworld">Latest Version (0.3.0a7)</a>
+- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-beta1/ctr.apworld">Latest Version (0.3.0b1)</a>
 
 ## All Versions
+
+#### v0.3.0b1
+- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-beta1/ctr.apworld">https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-beta1/ctr.apworld</a>
 
 #### v0.3.0a7
 - <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-alpha7/ctr.apworld">https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-alpha7/ctr.apworld</a>
