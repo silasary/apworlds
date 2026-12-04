@@ -1,9 +1,12 @@
 # MONOMOON
 
 ## Latest
-- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.4/monomoon.apworld">Latest Version (0.1.3)</a>
+- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.5/monomoon.apworld">Latest Version (0.1.4)</a>
 
 ## All Versions
+
+#### v0.1.4
+- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.5/monomoon.apworld">https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.5/monomoon.apworld</a>
 
 #### v0.1.3
 - <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.4/monomoon.apworld">https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.4/monomoon.apworld</a>

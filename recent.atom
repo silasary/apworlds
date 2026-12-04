@@ -2,57 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-04T12:20:11.430678+00:00</updated>
+  <updated>2026-12-04T18:21:41.546398+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0</id>
-    <title>Metroid: Samus Returns v0.4.0</title>
-    <updated>2026-11-29T23:59:43+00:00</updated>
-    <author>
-      <name>lil David</name>
-    </author>
-    <content>## Logic changes&#13;
-* Added combat logic&#13;
-  * This adds E-tanks as expected items to navigate.&#13;
-    * In general, the requirements go up as you go further into the game, starting at 1 in Area 2 and going up to 5 in Area 8.&#13;
-    * The area-wide combat requirements are based on the number of E-tanks and don't depend on your suits&#13;
-  * It also adds more specific energy requirements for boss fights&#13;
-    * These do depend on what suits you have&#13;
-  * This is affected by a new combat_logic option. Normal is the new logic, minimal is the way it was before with only ammo required for bosses, and no logic removes ammo requirements. Logic still always expects the items needed to defeat the bosses hitless.&#13;
-* Added a new Damage Runs trick&#13;
-  * This covers running through thorns, fleech swarms, and purple chozo seal liquid&#13;
-    * Some thorns and purple liquid dips were originally covered by Damage Boost. All instances of that have been moved to this one so there are now appropriate energy requirements.&#13;
-    * Many thorns were not originally covered, so this trick can now account for sequence breaking the Lightning Armor requirement in a whole bunch of new places.&#13;
-    * Heated rooms and lava dives are not included.&#13;
-    * The levels on this trick set the amount of energy expected to do these if enabled.&#13;
-* Miscellaneous adjustments to some other rules&#13;
-&#13;
-## Game changes&#13;
-* Fixed starting inventory items not appearing in the spoiler in the credits&#13;
-&#13;
-## Client changes&#13;
-* Updated the death link handling to send the game as little data as possible, hopefully reducing the risk of the connection breaking while the game is paused&#13;
-* Fixed the client spamming hints at the AP server&#13;
-&#13;
-## Universal Tracker changes&#13;
-* Adjusted display for missile damage and escape logic rule explanations&#13;
-&#13;
-**Full Changelog**: https://github.com/lilDavid/AP-SamusReturns/compare/0.3.2...0.4.0</content>
-    <link href="https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0"/>
-  </entry>
-  <entry>
-    <id>https://files.fourisland.com/releases/lingo2-archipelago/apworld/v9.5.1/lingo2.apworld</id>
-    <title>Lingo 2 v9.5.1</title>
-    <updated>2026-11-30T00:15:30.342429+00:00</updated>
-    <author>
-      <name>hatkirby</name>
-    </author>
-    <content/>
-    <link href="https://files.fourisland.com/releases/lingo2-archipelago/apworld/v9.5.1/lingo2.apworld"/>
-  </entry>
   <entry>
     <id>https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.7</id>
     <title>Here Comes Niko! v0.8.7</title>
@@ -1458,5 +1412,34 @@ The options page now has a "Developer's Choice" preset. I've never seen a game a
 - New Map Scrapyard Derby&#13;
 - 11 New Knowledge nodes</content>
     <link href="https://github.com/Matt41321/Archipelago/releases/tag/v0.8.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.5</id>
+    <title>MONOMOON v0.1.4</title>
+    <updated>2026-12-04T13:13:18+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content/>
+    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.1.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.4</id>
+    <title>shapez 2 v1.1.3.post2</title>
+    <updated>2026-12-04T16:54:54+00:00</updated>
+    <author>
+      <name>BlastSlimey</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+## apworld&#13;
+No changes&#13;
+&#13;
+## Client mod&#13;
+- Fixed the `2hapezipelago.connectpassword` command printing the help text instead of connecting&#13;
+- Fixed the `2hapezipelago.help` text being oudated&#13;
+### Is this version compatible with older multiworld slots and save files?&#13;
+Yes, back to 1.1.0</content>
+    <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.4"/>
   </entry>
 </feed>

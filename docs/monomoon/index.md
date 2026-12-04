@@ -1,15 +1,19 @@
 # MONOMOON
 
-
+In MONOMOON, the way forward is reserved for the knowing and the daring.
+Guided by moonlight, you’ll uncover hidden truths and wander through a tiny and mysterious open world.
 
 
 ## Downloads
-- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.4/monomoon.apworld">Latest Version (0.1.3)</a>
+- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.5/monomoon.apworld">Latest Version (0.1.4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
+### Multiworld Setup Guide
+
+How to set up the MONOMOON randomizer.
+
+- <a href="setup_en">English by chickentuna, XuaTheGrate</a>
 
