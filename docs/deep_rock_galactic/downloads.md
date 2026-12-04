@@ -1,9 +1,12 @@
 # Deep Rock Galactic
 
 ## Latest
-- <a href="https://github.com/Cousinit117/Deep-Rock-Galactic-AP/releases/download/0.20/deep_rock_galactic.apworld">Latest Version (0.20.3)</a>
+- <a href="https://github.com/Cousinit117/Deep-Rock-Galactic-AP/releases/download/1.7.0/deep_rock_galactic.apworld">Latest Version (1.7.0)</a>
 
 ## All Versions
+
+#### v1.7.0
+- <a href="https://github.com/Cousinit117/Deep-Rock-Galactic-AP/releases/download/1.7.0/deep_rock_galactic.apworld">https://github.com/Cousinit117/Deep-Rock-Galactic-AP/releases/download/1.7.0/deep_rock_galactic.apworld</a>
 
 #### v0.20.3
 - <a href="https://github.com/Cousinit117/Deep-Rock-Galactic-AP/releases/download/0.20/deep_rock_galactic.apworld">https://github.com/Cousinit117/Deep-Rock-Galactic-AP/releases/download/0.20/deep_rock_galactic.apworld</a>

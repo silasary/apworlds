@@ -2,84 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-03T18:25:57.015026+00:00</updated>
+  <updated>2026-12-04T00:22:11.205583+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.15.0</id>
-    <title>Paper Mario The Thousand Year Door v0.15.0</title>
-    <updated>2026-11-29T17:52:32+00:00</updated>
-    <author>
-      <name>jamesbrq</name>
-    </author>
-    <content># EU and JP Compatibility&#13;
-EU and JP versions of the game can now be used to generate with archipelago and on the website.&#13;
-JP and EU are known to be more buggy and unstable than the US version of the game. Some compatibility patches were made on both versions, but stability will still not be up to par with US.&#13;
-&#13;
-# Settings Changes&#13;
-Console mode was removed as an option in the yaml and website. The randomizer is now fully console compatible without any special treatment. The settings required in dolphin have also changed, namely that the 'Emulated Memory Size Override' setting is now set to False, amongst others. Archipelago will set these for you on boot if you let the client launch the game for you. This only works on windows. You can review the settings in the setup doc: [Setup](https://github.com/jamesbrq/ArchipelagoTTYD/blob/main/docs/setup_en.md)&#13;
-&#13;
-# Mod Changes&#13;
-The mod was migrated from [TTYDAP](https://github.com/jamesbrq/TTYDAP) to [TTYDAP-Decomp](https://github.com/jamesbrq/TTYDAP-Decomp). All PRs will be accepted there, and TTYDAP will remain up for archival purposes.&#13;
-&#13;
-# New Settings&#13;
-- **Faster Mario:** Mario walks and runs 1.5 times as fast. Logic doesn't account for this.&#13;
-- **Tattle Keeps Turn:** tattling in battle doesn't use up the partner's turn.&#13;
-- **Keep Coins When Fleeing:** running from a battle no longer drops coins.&#13;
-- **Bump Attack in the Pit:** Bump Attack and First Attack also skip weak enemies' battles in the Pit of 100 Trials.&#13;
-- **Tube Mode Without Paper Mode:** Tube Mode works without Paper Mode, and logic follows it.&#13;
-- **Mario Colors**: Choose colors for Mario's Hat and Pants separately. You can choose preset colors or any RGB color value. They will show in multiplayer.&#13;
-&#13;
-# Changes&#13;
-- experience_multiplier was renamed to experience_percentage. Old yamls will throw an error if they try to generate with the old option.&#13;
-- The stars in the Required Crystal Stars option are now chosen at random instead of in order from left to right.&#13;
-- Updated Limit Chapter Logic to cover troubles and recipes that require items in out of logic chapters.&#13;
-- Multiplayer has been reduced to 24 players visible at a time down from 32.&#13;
-&#13;
-# Fixes&#13;
-- Generation will no longer fail if a progression item is plando'd into high cost dazzle items or if they are made priority locations.&#13;
-- Various issues related to tattles being made available in the trash can earlier than they should have been.&#13;
-- Bosses will no longer stack health after a game over.&#13;
-- Doopliss' transformations and his partners are now scaled.&#13;
-- Wizzerd clones now share the HP of the main body, so they cannot be distinguishable.&#13;
-- Fixed various crashes related to random enemies being swapped in the overworld&#13;
-- Fixed issues where random enemies in the pit used the AI of the original enemy instead of their own.&#13;
-- Goombella's text now plays in battles instead of "No Messages English" if it were to appear.&#13;
-- Various fixes in ch.3 related to the champion fight and bribing,&#13;
-- Fixed an issue where the cannon in fahr outpost could become inaccessible if the story order was done incorrectly&#13;
-- Mario no longer teleports arcoss the room in petal meadows containing the koops check if he enters from the left.&#13;
-- Fixed an issue where the player could receive a free routing slip from it's own trouble by talking to the puni elder.&#13;
-- Fixed misc. issues in the great tree regarding punio and the puni's&#13;
-- Fixed a textbox issue in twilight town where the shop lady's textbox could stay open forever.&#13;
-- Triple dip no longer appears as a save block in battle.&#13;
-- Badge descriptions now show the correct FP costs when they are randomized&#13;
-- Fixed various mirror mode inconsistencies in battle and in ch,3&#13;
-- Various fixes for both the in-game tracker and in-game run timer.&#13;
-- Deathlink will no longer crash you if received right when a battle was starting.&#13;
-- Various other fixes in both the mod and apworld</content>
-    <link href="https://github.com/jamesbrq/ArchipelagoTTYD/releases/tag/v0.15.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.7</id>
-    <title>Y2ROLL v0.0.7</title>
-    <updated>2026-11-29T18:01:04+00:00</updated>
-    <author>
-      <name>josephwhite</name>
-    </author>
-    <content>Both&#13;
-- Added KnockbackLink.&#13;
-&#13;
-Client&#13;
-- Upgraded GodotAP.&#13;
-&#13;
-Apworld&#13;
-- Changed TrapWeights from OptionDict to OptionCounter to support webhost.&#13;
-&#13;
-**Full Changelog**: https://github.com/josephwhite/Y2ROLL-mods/compare/0.0.6...0.0.7</content>
-    <link href="https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.7"/>
-  </entry>
   <entry>
     <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4</id>
     <title>Pokemon Black 2 and White 2 v0.1.4</title>
@@ -1397,5 +1324,94 @@ Yes, back to 1.1.0&#13;
 ## Client mod&#13;
 No changes, see 1.1.2 for downloading it outside of the Steam workshop</content>
     <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.7</id>
+    <title>NieR:Automata v0.6.7</title>
+    <updated>2026-12-03T18:18:31+00:00</updated>
+    <author>
+      <name>ToRaNek</name>
+    </author>
+    <content>## NieR:Automata for Archipelago - v0.6.7
+
+Fixes from a speedrunner's run. The mod (`dinput8.dll`) is unchanged since v0.6.5. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
+
+### Fixed
+- **Ground Evade could be used without the item, right after a Pod Spin.** The client used to put the lock on and off depending on a "on the ground" state it read every 15 ms, so an evade pressed just as you landed went through. The ground test is now done inside the game's own evade code: no delay left. If you already own Air Dash, an air dash during the Pod Spin is still allowed, on purpose.
+- **Amusement Park theater checks counted before the boss.** The 9 locations inside and under the theater (chests and AP Items of "Amusement Park: Theater" and "Amusement Park: Under the Theater") now belong to chapter 5 in routes A and B. With the default goal (route A, chapter 4) the game has 131 checks instead of 137. Only in newly generated games.
+
+### How it was tested
+- Ground Evade: in game, with the old lock put back, the evade went through after every Pod Spin started in the air. With the new one it never did, with Ground Evade and Air Dash both locked, and with Ground Evade locked alone the air dash still worked. The game code is back to the original bytes once everything is unlocked.
+- Theater: in game, before the boss, the 5 loaded locations are inside the building and the area under the theater is not loaded at all.
+- 384 automated tests.
+
+### Not proven
+- The theater doors were not tested by the author: that they stay shut before the boss comes from the tester's report. One location (the upper room) may in fact be reachable earlier; counting it in chapter 5 is safe either way.
+- The rebuilt launcher was not run by the author.
+- Linux / Proton still not tested by the author.
+
+### Not changed
+- Going out of bounds (Flooded City and the theater chests reachable early with the dash): the logic assumes you stay in bounds.
+
+### Not done yet (asked by testers)
+Tracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.
+
+### Files
+- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
+- `nier_automata.apworld`: Archipelago world + client.
+- `dinput8.dll`: the mod, for a manual install or Linux.
+- `NieR Automata.yaml`: settings template.
+</content>
+    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.0</id>
+    <title>Spyro: A Hero's Tail v2.3.0.post3</title>
+    <updated>2026-12-03T19:48:46+00:00</updated>
+    <author>
+      <name>PhoenixAki</name>
+    </author>
+    <author>
+      <name>mayaxtg</name>
+    </author>
+    <author>
+      <name>ebbeaht</name>
+    </author>
+    <content># Spyro: A Hero's Tail v2.3.0: The Eternal Prerelease Is Over&#13;
+v2.3.0 stayed in prerelease a lot longer than I intended or expected, out of a combination of a few hotfixes being needed, as well as me becoming busier IRL. I've also begun to branch out and work on other randomizers, so AHT isn't getting my full attention since the to-do list is getting pretty small. But I think it's time to release this fully to hopefully get it more playtesting, since a lot of people skip playing prereleases in fear of bugs.&#13;
+&#13;
+[Setup Guide](&lt;https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&amp;-FAQ&gt;)&#13;
+&#13;
+# Changelog (compared to v2.2.2)&#13;
+## Most Notable&#13;
+- AHT AP now supports 31 different tricks via `enabled_tricks`. Each one is an alternative logical path to different regions or locations in the game. View which ones are enabled with client command `/enabled_tricks`.&#13;
+  - This comes with glitched logic on the tracker page. Things that are possible to do, but only through a trick that you don't have enabled, will display as "glitched".&#13;
+  - This also comes with, unsurprisingly, a large number of logic adjustments. Most changes were small in scope to support tricks, but some areas got their logic completely rewritten (Red's Lab being the most impacted).&#13;
+- New option `item_bundles` lets you bundle Dark Gems, Global Lockpicks, or Light Gems together so you receive multiple at a time.&#13;
+- New option `cannon_lock` lets you lock the ability to use cannons behind a "Cannon Unlock" item. Minigame cannons are not affected.&#13;
+  - On a related note, "Turret" minigames have been renamed to "Cannon" now, to be more consistently named.&#13;
+- New option `minigame_checks` replaces `vanilla_minigame_rewards`. It allows you to partially or fully disable each type of minigame.&#13;
+- New option `chest_keys` replaces and is an expansion of `key_rings`. It allows you to choose from now 4 different ways to unlock chests.&#13;
+- Pay careful attention to your YAML. Many options have had their settings altered for various reasons.&#13;
+- More code refactoring than I could ever hope to list here. The most heavily rewritten areas include the generator's code for creating items, the client's code for processing received items, and the generator's code for handling edge cases (`auto_corrections` stuff), but almost everything was touched at least a little bit.&#13;
+## Less Notable&#13;
+- New option `disguise_shop_items` replaces `hide_shop_item_names`. It allows for further hiding of shop item information.&#13;
+- `trap_length` has been expanded slightly to allow for individual customization of each type of trap's length.&#13;
+- Added "Trap" to trap item names to help distinguish them from other items.&#13;
+- Added 11 YAML presets, mostly intended to show off notable features or to minimize/maximize certain types of items.&#13;
+- Condensed the 6 min/max range options for randomized costs into a single option called `random_costs`.&#13;
+- Expanded the "Breath Bombs" filler category so that each type of bomb is individually choosable. They also now use their vanilla game models instead of lockpicks.&#13;
+- DeathLink can now temporarily be disabled in the client using `/toggle_deathlink`.&#13;
+- A number of options that were previously unable to be randomized now can be.&#13;
+- Options Creator is supported again. Previous update(s) introduced some option types that weren't compatible, but I have fixed that now.&#13;
+- In the event a new save file is needed, map icons will now correctly reflect current logic. Similarly, the shop is synced so that already-bought items will appear as bought.&#13;
+- Shop items now properly list in ascending order on the tracker page.&#13;
+## Fixes&#13;
+- Fixed a client bug where if a host sent multiple copies of an item via `/send` or similar, only the first one would get processed.&#13;
+- Fixed a client memory error that would occur if connecting to an AP room that is password protected.&#13;
+- Fixed a niche issue impacting seeds that have no goal and are fixed by `auto_corrections`, in which the client wouldn't get the memo about the fix.&#13;
+- Strengthened the client's logic so the game is not patched if there is a mismatch between versions, and the Dolphin process is properly unhooked when disconnecting.&#13;
+- Fixed the client not properly logging to a .txt file.</content>
+    <link href="https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.0"/>
   </entry>
 </feed>
