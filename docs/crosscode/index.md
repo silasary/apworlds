@@ -7,7 +7,7 @@ gripping sci-fi story.
 
 
 ## Downloads
-- <a href="https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/download/0.10.2/crosscode.apworld">Latest Version (0.10.2)</a>
+- <a href="https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/download/0.10.3/crosscode.apworld">Latest Version (0.10.3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
@@ -15,4 +15,5 @@ gripping sci-fi story.
 
 ## Setup Guide
 - <a href="setup_en">English</a>
+
 

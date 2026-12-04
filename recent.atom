@@ -2,65 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-04T06:16:32.256674+00:00</updated>
+  <updated>2026-12-04T12:20:11.430678+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.7</id>
-    <title>The Grinch v1.6.7</title>
-    <updated>2026-11-29T22:49:40+00:00</updated>
-    <author>
-      <name>MarioSpore</name>
-    </author>
-    <author>
-      <name>SomeJakeGuy</name>
-    </author>
-    <content>## Bugfixes&#13;
-- Major catastrophic bug that prevents goaling due to random bizhawk disconnects if you are in specific cutscenes.</content>
-    <link href="https://github.com/MarioSpore/Grinch-AP/releases/tag/v1.6.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/tag/v1.4.0</id>
-    <title>Nubby's Number Factory v1.4.0</title>
-    <updated>2026-11-29T22:50:08+00:00</updated>
-    <author>
-      <name>SsL2727</name>
-    </author>
-    <content>**Update all three:** the apworld, the patcher (run it on your game), and optionally the PopTracker pack. Close the game first.
-
-## Downloads
-- `NNF_AP_Patcher.exe` - run it and click **Back up + Patch**. Replaces the old "download a pre-patched data.win" step. Works on both current Steam builds and updates an older Archipelago patch in place.
-- `nubbys_number_factory.apworld` - replace the one in `custom_worlds` and restart the Launcher.
-- `nnf_poptracker_pack.zip` - PopTracker pack (unchanged).
-- `PatchApItemLockV30_MASTER.csx` - patch source, for building it yourself.
-
-## Fixes
-**Checks not sending**
-- Players who had never opened Nubby Trials sent no checks at all while still receiving items.
-- Reconnecting after the archipelago.gg room changed port (it does this when the room wakes from idle) wiped your save and replayed items. Rooms are now matched by seed and slot, and an already-split save is merged back automatically on connect.
-- Checks detected while disconnected were lost; they're now kept until the server confirms them.
-- Points checks stalled: progress toward the next points goal was thrown away at every game over.
-- An AP shop purchase was lost if you left the shop right after buying, or reconnected.
-
-**Crashes**
-- Normal Shop crash ("DoConv illegal undefined/null use at scr_GiveItem") when the only unlocked Normal Shop items can't appear in rounds 1-10 (e.g. only E-Block).
-- Crash on boot or autosave ("Attempting to read from outside the buffer") after a save failed to write, e.g. on a full disk.
-
-**Generation (new seeds only)**
-- Zone and feature unlocks now have real logic, so they can't be placed behind what they unlock, and can no longer be cut from small seeds.
-- Solo seeds with 0 starting supervisors now start with one (the game was unplayable otherwise).
-
-**Other**
-- `/resync` no longer doubles permanent bonuses or re-fires traps.
-- "Reach Round 20/40/60" is awarded even while the next zone is locked.
-- Removed debug logging that grew without limit.
-
-Existing rooms keep working with the new client; the generation fixes apply to newly generated seeds.
-</content>
-    <link href="https://github.com/SsL2727/nubbys-number-factory-archipelago/releases/tag/v1.4.0"/>
-  </entry>
   <entry>
     <id>https://github.com/lilDavid/AP-SamusReturns/releases/tag/0.4.0</id>
     <title>Metroid: Samus Returns v0.4.0</title>
@@ -1481,5 +1427,36 @@ The options page now has a "Developer's Choice" preset. I've never seen a game a
 - Fixed Chestsanity skipping the shared chests when Keyblade Graveyard was set to Junk and Re Mind was set to Randomize.&#13;
 </content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.15"/>
+  </entry>
+  <entry>
+    <id>https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/tag/0.10.3</id>
+    <title>CrossCode v0.10.3</title>
+    <updated>2026-12-04T07:05:15+00:00</updated>
+    <author>
+      <name>CodeTriangle</name>
+    </author>
+    <content>## Changes to Logic&#13;
+&#13;
+* **Out of the Box** now requires all four elements since they are required to break the boss (@CodeTriangle, #126)&#13;
+* Dungeon entrances have been returned to unidirectional (@CodeTriangle, #126)&#13;
+&#13;
+## Fixes to Mod&#13;
+&#13;
+* Fixed an occasional issue where the game would crash on the title screen (@CodeTriangle, #123)&#13;
+* Fixed an issue where the game would crash if receiving certain traps while offline (@CodeTriangle, #125)</content>
+    <link href="https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/tag/0.10.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Matt41321/Archipelago/releases/tag/v0.8.4</id>
+    <title>Bloons TD6 v0.8.4</title>
+    <updated>2026-12-04T11:13:50+00:00</updated>
+    <author>
+      <name>Matt41321</name>
+    </author>
+    <content>## Added&#13;
+- New Tower Bloonscrapper&#13;
+- New Map Scrapyard Derby&#13;
+- 11 New Knowledge nodes</content>
+    <link href="https://github.com/Matt41321/Archipelago/releases/tag/v0.8.4"/>
   </entry>
 </feed>
