@@ -1,6 +1,21 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 0.4.8
+
+- Fixed the Master Ball seller within the AP menu freezing the game when buying non-free balls multiple times at once
+- Made the Master Ball seller within the AP menu give 10 balls at once when they're free
+- Made the national dex available as soon as the Pokédex itself is given
+- Re-added post-ghetsis locations to the `Post-Ghetsis locations` group
+- Added the `Ranger and breeder rewards` and `Post-badge gates locations` location groups
+- Improved plugin error messages
+- Re-arranged some options in groups
+- Removed the time requirement of the Black Empoleons on Tubeline Bridge and included them in logic
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 0.4.0
+However, UT might be inaccurate when tracking worlds generated before 0.4.8
+
 ## 0.4.7
 
 - Fixed the Cobalion goal condition resetting when rebattling the elite 4 or talking to the legendaries guy in Accumula Town

@@ -6,20 +6,14 @@ apworld
 - Keep levels and amount still broken, see unittests
 - route 17 trainer apparently vanilla levels despite distance and sphere scaling
 - black city map id needs to be changed for tracker, because 0 is bad
-- ranger/breeder location group
-- post badge gates location group
 - progressive power modifier "resets" halfway through
 - snippet disassembler for script disassembler
 - rare encounters threshold for logic, default at 8
+- switch from ndspy to apnds
 
 rom
 - trainer flags setzen lassen wo es in den scripts fehlt und dann besiegte trainer IDs ins datastorage
-- give national dex at start, will be turned into an item later on like running shoes
-- make liberty garden grunts not disappearing
-- make dragonspiral grunt trainers not disappear
-- remove time requirement of tubeline bridge bikers
 - remove once-per-day access to the riches
-- ap menu only adds one master ball to bag when free, text box closes without button press and takes weirdly long
 
 both
 - fill more funny dialog
@@ -32,7 +26,7 @@ both
 - extended location hint for challenge rock
 - a way to check whether map or fly menu is opened, used for switching to ow map in UT
 - Running shoes as an item, making mom cutscene on route 2 a check
-- regional and national pokedex as items
+- regional and national pokedex as items, making both juniper giving dex cutscenes checks
 - reload_key_items sometimes has index out of range error
 - items receiving in client has rare cases of recursion errors
 - make client use static game data pointers
