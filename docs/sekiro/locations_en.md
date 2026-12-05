@@ -1,9 +1,11 @@
 # Sekiro: Shadows Die Twice Locations
 
-[Game Page] | [Items] | Locations
+[Game Page] | [Setup] | [Items] | Locations | [Enemy Randomization]
 
 [Game Page]: /worlds/sekiro/docs/en_Sekiro%20Shadows%20Die%20Twice.md
+[Setup]: /worlds/sekiro/docs/setup_en.md
 [Items]: /worlds/sekiro/docs/items_en.md
+[Enemy Randomization]: /worlds/sekiro/docs/enemy-randomization_en.md
 
 ## Table of Contents
 
@@ -39,12 +41,12 @@ many locations at once:
 * **Prominent:** A small number of locations that are in very obvious locations.
   Mostly boss drops. Ideal for setting as priority locations.
 
-* **Progression:** Locations that contain items in vanilla which unlock other
+* **Progression:** Locations containing items in vanilla which unlock other
   locations.
 
-* **Prayer Beads:** Locations that contain Prayer Beads in vanilla.
+* **Prayer Beads:** Locations containing Prayer Beads in vanilla.
 
-* **Gourd Seeds:** Locations that contain Gourd Seeds in vanilla.
+* **Gourd Seeds:** Locations containing Gourd Seeds in vanilla.
 
 * **Boss Rewards:** Boss drops. Bosses are strong enemies that drop memories.
 
@@ -54,39 +56,46 @@ many locations at once:
 * **Headless:** Headless miniboss drops. These locations contain the spiritfall 
   items in vanilla.
 
-* **Drops:** Drops from anything other than bosses or treasure carps. Includes 
-  minibosses, NPCs and normal enemies.
+* **Drops:** Drops from anything other than (mini-)bosses or treasure carps. 
+  Includes NPCs and normal enemies.
 
-* **Friendly:** Locations that contain items given by friendly NPCs as part of
+* **Friendly:** Locations containing items given by friendly NPCs as part of
   their quests or from non-violent interaction.
 
-* **Prosthetics:** Locations that contain a prosthetic tool unlock item in 
+* **Prosthetics:** Locations containing a prosthetic tool unlock item in 
   vanilla.
 
-* **Esoteric Texts:** Locations that contain an esoteric text item in vanilla.
+* **Esoteric Texts:** Locations containing an esoteric text item in vanilla.
 
-* **Skills:** Locations that contain skills found as item drops in vanilla, such
+* **Skills:** Locations containing skills found as item drops in vanilla, such
   as Shinobi Medicine or Ninjutsu techniques.
 
-* **Upgrade:** Locations that contain non-unique upgrade materials for
+* **Upgrade:** Locations containing non-unique upgrade materials for
   prosthetic tools in vanilla.
 
-* **Treasure Carp Scales:** Locations that contain treasure carp scales in 
+* **Treasure Carp Scales:** Locations containing treasure carp scales in 
   vanilla.
   
-* **Memories:** Locations that contain memories in vanilla.
+* **Memories:** Locations containing memories in vanilla.
 
-* **Unique:** Locations that contain items which can be obtained once in a run,
+* **Unique:** Locations containing items which can be obtained once in a run,
   such as keys, notes, reusable items, prosthetics & unique upgrades.
 
-* **Miscellaneous:** Locations that contain generic stackable items such as
+* **Miscellaneous:** Locations containing generic stackable items such as
   sugars, coin purses, mibu balloons, resistance buffs and so on.
 
 * **Hidden:** Locations that are particularly difficult to find, such as in
   crawl spaces, down hidden drops, behind walls and so on.
 
-* **Offering Box:** Locations that contain items which move into the Offering
+* **Offering Box:** Locations containing items which move into the Offering
   Box after becoming unavailable elsewhere.
+
+* **Generic Pickups:** Locations containing generic items that are picked up 
+  off the ground. Ground pickup locations normally containing prosthetics, 
+  prayer beads and gourd seeds are still randomized. This also does not include 
+  chests, as those are also special.
+
+* **Chests:** Locations that are found inside of chests.
 
 ## Understanding Location Names
 
@@ -365,7 +374,7 @@ Gun Fort Shrine Key.
 * **Swamp Island:** The landmass at the end of the toxic swamp, coming from the
   Bodhisattva Valley idol.
 
-* **Shrine Cave:** The cave that contains the underground shrine proceeding past
+* **Shrine Cave:** The cave containing the underground shrine proceeding past
   the Toxic Memorial Mob.
 
 * **Underground Shrine:** The underground temple guarded by a Great Serpent.
@@ -660,7 +669,7 @@ static _Sekiro_ randomizer].
 <tr><td>AC: Mibu Possession Balloon - lake, bridge</td><td>On the other end of the bridge leading to the Great Serpent Shrine</td></tr>
 <tr><td>AC: Mibu Possession Balloon - lake, under bridge</td><td>On the surface of the rear moat, underneath the bridge leading toward the Great Serpent Shrine</td></tr>
 <tr><td>AC: Mibu Possession Balloon - underwater, lake, near bridge</td><td>Underwater past and to the right of the bridge leading to the Great Serpent Shrine</td></tr>
-<tr><td>AC: Mushin Esoteric Text - Tengu after unlocking special technique</td><td>Given by Isshin or Emma after learning Shadowrush, Living Force, Ashina Cross, and High Monk.</td></tr>
+<tr><td>AC: Mushin Esoteric Text - Tengu after unlocking special technique</td><td>Given by Isshin or Emma after learning Shadowrush, Living Force, Ashina Cross, or High Monk.</td></tr>
 <tr><td>AC: Nightjar Beacon Memo - Fujioka</td><td>Given by Fujioka the Info Broker after completing his request in Ashina Castle</td></tr>
 <tr><td>AC: Okami&#x27;s Ancient Text - Kuro</td><td>Given by Kuro after he recruits you to achieve Immortal Severence and you show him Lotus of the Palace, describing Ashina Depths</td></tr>
 <tr><td>AC: Page&#x27;s Diary - Kuro</td><td>Given by Kuro after he recruits you to achieve Immortal Severence and you show him Lotus of the Palace, to ask Emma about the Mortal Blade</td></tr>
@@ -831,13 +840,17 @@ static _Sekiro_ randomizer].
 <tr><td>AR/C: Prayer Bead - miniboss drop</td><td>Dropped by Seven Ashina Spears - Shume Masaji Oniwa</td></tr>
 <tr><td>AR: Bundled Jizo Statue - moon-view tower, red balcony</td><td>On the red balcony on the roof of the Moon-View Tower</td></tr>
 <tr><td>AR: Ceramic Shard - gatehouse, below</td><td>Below the Gate House</td></tr>
+<tr><td>AR: Fistful of Ash - ledge after miniboss</td><td>On the way to Secret Passage shortly after the Ashina Reservoir Sculptor&#x27;s Idol location</td></tr>
 <tr><td>AR: Fistful of Ash - stairs to gatehouse</td><td>At the base of the stairs leading up to the Gate House</td></tr>
 <tr><td>AR: Gyoubu&#x27;s Broken Horn - gatehouse, chest</td><td>In the chest in Ashina Reservoir Gate House</td></tr>
 <tr><td>AR: Heavy Coin Purse - door left of Secret Passage</td><td>Against a door grappling up to the left of the Secret Passage entrance</td></tr>
 <tr><td>AR: Heavy Coin Purse - gatehouse, next to chest</td><td>On the ground</td></tr>
 <tr><td>AR: Mibu Balloon of Soul - underwater, starting well</td><td>Underwater in the starting well</td></tr>
 <tr><td>AR: Mibu Balloon of Spirit - moat</td><td>In the moat below the Secret Passage entrance</td></tr>
+<tr><td>AR: Ornamental Letter - starting well</td><td>In the starting well</td></tr>
 <tr><td>AR: Pellet - broken cart in yard</td><td>Past the entrance gate to Ashina Reservoir where the Taro Troops are patrolling</td></tr>
+<tr><td>AR: Pellet - ledge under bridge</td><td>On a ledge after crossing underneath the bridge on the way to the Secret Passage</td></tr>
+<tr><td>AR: Pellet - moon-view tower, upper floor</td><td>On the upper floor of the Moon-View Tower</td></tr>
 <tr><td>AR: Prayer Bead - moon-view tower, miniboss drop</td><td>Dropped by Seven Ashina Spears - Shikibu Toshikatsu Yamauchi, or in the Offering Box after the Central Forces invasion</td></tr>
 <tr><td>AR: Prayer Bead - starting well, miniboss drop</td><td>Dropped by Lone Shadow Longswordsman</td></tr>
 <tr><td>AR: Scrap Iron - door left of Secret Passage</td><td>Against a door grappling up to the left of the Secret Passage entrance</td></tr>
@@ -948,7 +961,7 @@ static _Sekiro_ randomizer].
 <tr><td>FP2: Ungo&#x27;s Sugar - Feeding Grounds, up stairs from idol</td><td>Up the stairs from the Feeding Grounds area</td></tr>
 <tr><td>FP2: Yashariku&#x27;s Spiritfall - underwater, headless drop</td><td>Dropped by Underwater Headless</td></tr>
 <tr><td>HE1: Ako&#x27;s Sugar - Estate Path, first compound, along right wall</td><td>Behind one of the smaller huts in the first group of houses down the Estate Path</td></tr>
-<tr><td>HE1: Antidote Powder - Estate Path shortcut, second right courtyard, NPC</td><td>Given by a villager you can talk to in the group of buildings not yet invaded by bandits</td></tr>
+<tr><td>HE1: Antidote Powder - Estate Path shortcut, second right compound, NPC</td><td>Given by a villager you can talk to in the group of buildings not yet invaded by bandits</td></tr>
 <tr><td>HE1: Bulging Coin Purse - side path before cave, enemy drop</td><td>Dropped by either of the two Shinobi Hunters in a side path before the cave leading up to the Main Hall</td></tr>
 <tr><td>HE1: Bundled Jizo Statue - bamboo path behind Anayama</td><td>Down a short bamboo path over a gate in the area where Anayama is standing</td></tr>
 <tr><td>HE1: Ceramic Shard - Estate Path, beside idol</td><td>Next to the Estate Path Sculptor&#x27;s Idol</td></tr>
@@ -973,8 +986,8 @@ static _Sekiro_ randomizer].
 <tr><td>HE1: Hidden Temple Key - Owl</td><td>Given by dying Owl in the courtyard up Bamboo Thicket Slope</td></tr>
 <tr><td>HE1: Lapis Lazuli - Pot Noble Harunaga after Truly Precious Bait</td><td>Where Pot Noble Harunaga&#x27;s pot used to be after using his Truly Precious Bait</td></tr>
 <tr><td>HE1: Light Coin Purse - Audience Chamber, shinobi door</td><td>Behind the scroll-covered shinobi door near the Audience Chamber</td></tr>
-<tr><td>HE1: Light Coin Purse - Estate Path shortcut, first left courtyard, roof</td><td>In a bird&#x27;s nest on the roof of the house with many gamefowl</td></tr>
-<tr><td>HE1: Light Coin Purse - Estate Path shortcut, first right courtyard, house</td><td>In the main building in the group of houses where you can eavesdrop the bandits arguing about whether to loot the shrine</td></tr>
+<tr><td>HE1: Light Coin Purse - Estate Path shortcut, first left compound, roof</td><td>In a bird&#x27;s nest on the roof of the house with many gamefowl</td></tr>
+<tr><td>HE1: Light Coin Purse - Estate Path shortcut, first right compound, house</td><td>In the main building in the group of houses where you can eavesdrop the bandits arguing about whether to loot the shrine</td></tr>
 <tr><td>HE1: Light Coin Purse - Main Hall, left building after marsh</td><td>In the open building in Main Hall after crossing the marsh, before accessing the Audience Chamber building</td></tr>
 <tr><td>HE1: Light Coin Purse - by Pot Noble Harunaga</td><td>On Pot Noble Harunaga&#x27;s island</td></tr>
 <tr><td>HE1: Mask Fragment: Right - Pot Noble Harunaga</td><td>Sold by Pot Noble Harunaga, or Koremori in Fountainhead after using his Truly Precious Bait</td></tr>
@@ -987,7 +1000,7 @@ static _Sekiro_ randomizer].
 <tr><td>HE1: Mibu Possession Balloon - left of gate to Bamboo Thicket Slope idol</td><td>In front of the large gate leading to the Bamboo Thicket Slope</td></tr>
 <tr><td>HE1: Mibu Possession Balloon - side path before cave, crouch opening</td><td>Crouching through an opening in bamboo near where the two Shinobi Hunters can be found, partly down a side path before the cave leading up to the Main Hall</td></tr>
 <tr><td>HE1: Mist Raven&#x27;s Feathers - three-story pagoda</td><td>In the Three-Story Pagoda guarded by a Lone Shadow</td></tr>
-<tr><td>HE1: Oil - Audience Chamber, left hallway before shinobi door</td><td>In the hallway with the scroll-covered shinobi door near the Audience Chamber</td></tr>
+<tr><td>HE1: Oil - Audience Chamber, hallway to shinobi door</td><td>In the hallway with the scroll-covered shinobi door near the Audience Chamber</td></tr>
 <tr><td>HE1: Oil - Main Hall, between well and idol</td><td>Between the well you climb out of and the Main Hall Sculptor&#x27;s Idol</td></tr>
 <tr><td>HE1: Oil - before Bamboo Thicket Slope bridge</td><td>On Bamboo Thicket Slope right before the bridge leading up to the courtyard</td></tr>
 <tr><td>HE1: Pellet - Audience Chamber, left room</td><td>In the area with books and bookshelves near the Audience Chamber</td></tr>
@@ -1002,7 +1015,7 @@ static _Sekiro_ randomizer].
 <tr><td>HE1: Prayer Bead - before Bamboo Thicket Slope, miniboss drop</td><td>Dropped by Shinobi Hunter Enshin of Misen</td></tr>
 <tr><td>HE1: Sakura Droplet - boss drop</td><td>Dropped by Lady Butterfly</td></tr>
 <tr><td>HE1: Scrap Iron - three-story pagoda, enemy drop</td><td>Guaranteed drop from the Lone Shadow guarding the Three-Story Pagoda</td></tr>
-<tr><td>HE1: Shinobi Axe of the Monkey - Estate Path shortcut, first right courtyard, shrine</td><td>In the shrine where you can eavesdrop bandits arguing about whether to loot the shrine</td></tr>
+<tr><td>HE1: Shinobi Axe of the Monkey - Estate Path shortcut, first right compoound, shrine</td><td>In the shrine where you can eavesdrop bandits arguing about whether to loot the shrine</td></tr>
 <tr><td>HE1: Snap Seed - Audience Chamber, Inosuke</td><td>Given by Inosuke before the Lady Butterfly fight</td></tr>
 <tr><td>HE1: Treasure Carp Scale - behind rock before first bridge</td><td>Behind a rock on the shore before crossing the first bridge</td></tr>
 <tr><td>HE1: Treasure Carp Scale - near Pot Noble Harunaga, Carp drop</td><td>Dropped by Treasure Carp on the surface of the Dragonspring lake, near Pot Noble Harunaga</td></tr>
@@ -1012,7 +1025,7 @@ static _Sekiro_ randomizer].
 <tr><td>HE1: Treasure Carp Scale - underwater, Dragonspring Lake, Carp drop #2</td><td>Dropped by one of the two underwater Treasure Carp in Dragonspring lake</td></tr>
 <tr><td>HE1: Treasure Carp Scale - underwater, under Bamboo Thicket Slope bridge, Carp drop</td><td>Dropped by underwater Treasure Carp in the river under the Bamboo Thicket Slope bridge</td></tr>
 <tr><td>HE1: Truly Precious Bait - Pot Noble Harunaga after trading 6 scales</td><td>Given by Pot Noble Harunaga after using 6 carp scales at his shop</td></tr>
-<tr><td>HE1: Ungo&#x27;s Sugar - Estate Path shortcut, first left courtyard, house</td><td>In the large building in the second group of houses on the right down the Estate Path</td></tr>
+<tr><td>HE1: Ungo&#x27;s Sugar - Estate Path shortcut, first left compound, house</td><td>In the large building in the second group of houses on the right down the Estate Path</td></tr>
 <tr><td>HE1: Ungo&#x27;s Sugar - left of Estate Path, over wall</td><td>In the grassy area to the left of the Estate Path after the Sculptor&#x27;s Idol</td></tr>
 <tr><td>HE1: Unrefined Sake - Main Hall, miniboss drop</td><td>Dropped by Juzou the Drunkard</td></tr>
 <tr><td>HE1: Withered Red Gourd - Pot Noble Harunaga</td><td>Sold by Pot Noble Harunaga, or Koremori in Fountainhead after using his Truly Precious Bait</td></tr>
@@ -1049,9 +1062,9 @@ static _Sekiro_ randomizer].
 <tr><td>HF: Mibu Balloon of Wealth - sinkhole, 3-item group</td><td>Below the tree with the gamefowl in a group of three items</td></tr>
 <tr><td>HF: Oil - left of temple</td><td>On the ground to the left of the temple</td></tr>
 <tr><td>HF: Oil - temple front, near stone lantern</td><td>On the other side of a tree from the front left of the temple</td></tr>
+<tr><td>HF: Pellet - above sinkhole, ledge above Bonfire</td><td>On a ledge behind the Temple Master. Can be accessed by climbing up a path to the right of the tree with the gamefowl and grappling over.</td></tr>
 <tr><td>HF: Pellet - cliffside, ledge hang at end</td><td>At the end of the ledge hang looping back from the area with the monkeys to the tree overlooking the temple, before grappling up</td></tr>
 <tr><td>HF: Pellet - sinkhole, 3-item group</td><td>Below the tree with the gamefowl in a group of three items</td></tr>
-<tr><td>HF: Pellet - sinkhole, ledge above Bonfire</td><td>On a ledge behind the Temple Master. Can be accessed by climbing up a path to the right of the tree with the gamefowl and grappling over.</td></tr>
 <tr><td>HF: Prayer Bead - cliffside, miniboss drop</td><td>Dropped by Tokujiro the Glutton</td></tr>
 <tr><td>HF: Scrap Iron - sinkhole, 3-item group</td><td>Below the tree with the gamefowl in a group of three items</td></tr>
 <tr><td>HF: Scrap Magnetite - sinkhole, beside miniboss</td><td>Next to the Headless</td></tr>
@@ -1060,7 +1073,7 @@ static _Sekiro_ randomizer].
 <tr><td>HF: Unrefined Sake - cliffside, miniboss drop</td><td>Dropped by Tokujiro the Glutton</td></tr>
 <tr><td>HF: Yashariku&#x27;s Sugar - inside temple</td><td>In the temple</td></tr>
 <tr><td>HF: Yashariku&#x27;s Sugar - sinkhole, up ledge behind miniboss</td><td>Under the tree branch bridge between the Temple Master and the forest before the temple, near the Headless</td></tr>
-<tr><td>HF: Yellow Gunpowder - opposite of temple, against wall</td><td>In the forest in front of the temple area, farthest from the temple</td></tr>
+<tr><td>HF: Yellow Gunpowder - temple front, near 3-item group</td><td>In the forest in front of the temple area, farthest from the temple</td></tr>
 <tr><td>MV: Adamantite Scrap - Head Priest&#x27;s house, behind</td><td>On the ground behind the Head Priest&#x27;s house</td></tr>
 <tr><td>MV: Adamantite Scrap - Inuhiko&#x27;s house, bird&#x27;s nest on roof</td><td>In the bird&#x27;s nest on top of Inuhiko&#x27;s house, the last house down the path on the other side of the pond</td></tr>
 <tr><td>MV: Adamantite Scrap - villager fields, upper ledge on right</td><td>On a high-up ledge to the right of the field with the laboring villagers</td></tr>
@@ -1107,6 +1120,7 @@ static _Sekiro_ randomizer].
 <tr><td>MV: Red Lump - Head Priest&#x27;s house, behind pots</td><td>Behind some pots on the first floor of the Head Priest&#x27;s house</td></tr>
 <tr><td>MV: Scrap Magnetite - downstream from Mibu Village idol, enemy drop</td><td>Guaranteed drop from the Sabimaru-wielding Lone Shadow downstream of the Mibu Village Sculptor&#x27;s Idol</td></tr>
 <tr><td>MV: Shelter Stone - Wedding Cave</td><td>On the cave altar</td></tr>
+<tr><td>MV: Treasure Carp Scale - Exiled Memorial Mob</td><td>Unique item sold by Exiled Memorial Mob</td></tr>
 <tr><td>MV: Treasure Carp Scale - Head Priest&#x27;s house, enemy drop</td><td>Dropped by the Head Priest after you give him Water of the Palace, reload, and kill him</td></tr>
 <tr><td>MV: Treasure Carp Scale - near enemy downstream from Mibu Village idol</td><td>At the end of the river near the Mibu Village Sculptor&#x27;s Idol, guarded by a Sabimaru-wielding Lone Shadow</td></tr>
 <tr><td>MV: Treasure Carp Scale - underwater, near Water Mill idol, Carp drop</td><td>Dropped by an underwater Treasure Carp up the river from the Water Mill Sculptor&#x27;s Idol</td></tr>
@@ -1182,7 +1196,7 @@ static _Sekiro_ randomizer].
 <tr><td>ST: Mibu Balloon of Spirit - area with kite mechanism</td><td>In the area with the kite mechanism</td></tr>
 <tr><td>ST: Mibu Balloon of Spirit - cave, shallow section with puddle</td><td>In the narrow cave section you crouch through to get from the Main Hall to where the Temple Master&#x27;s corpse is</td></tr>
 <tr><td>ST: Mibu Balloon of Spirit - cricket building, right of exit</td><td>To the right after exiting the cricket building through the open window</td></tr>
-<tr><td>ST: Mibu Balloon of Spirit - sloped path. base</td><td>Up the slope from the building with Long Arm Centipede Sen-Un, guarded by many hounds</td></tr>
+<tr><td>ST: Mibu Balloon of Spirit - sloped path, base</td><td>Up the slope from the building with Long Arm Centipede Sen-Un, guarded by many hounds</td></tr>
 <tr><td>ST: Mibu Balloon of Spirit - temple grounds side path #1 </td><td>In front of a big cluster of small statues on the Temple Grounds side of the broken bridge, heading nearly all the way down the slope</td></tr>
 <tr><td>ST: Mibu Balloon of Spirit - temple grounds side path #2</td><td>In front of a cluster of a few small statues on the Temple Grounds side of the broken bridge, heading nearly all the way down the slope</td></tr>
 <tr><td>ST: Mibu Balloon of Spirit - temple grounds side path #3</td><td>In front of a big cluster of small statues on the Temple Grounds side of the broken bridge, heading nearly all the way down the slope</td></tr>
@@ -1200,7 +1214,7 @@ static _Sekiro_ randomizer].
 <tr><td>ST: Persimmon - temple grounds side path, persimmon tree</td><td>Under a persimmon tree all the way down the slope from Temple Grounds, on the Temple Grounds side of the broken bridge</td></tr>
 <tr><td>ST: Prayer Bead - bridge arena, miniboss drop</td><td>Dropped by Armored Warrior</td></tr>
 <tr><td>ST: Prayer Bead - cliffside temple, miniboss drop</td><td>Dropped by Long Arm Centipede Sen-Un</td></tr>
-<tr><td>ST: Prayer Bead - underwater, carp pond</td><td>Underwater in the Temple Grounds pond</td></tr>
+<tr><td>ST: Prayer Bead - underwater, carp pond, statue</td><td>Underwater in the Temple Grounds pond</td></tr>
 <tr><td>ST: Puppeteer Ninjutsu - Halls of Illusion, boss drop</td><td>Dropped by Folding Screen Monkeys</td></tr>
 <tr><td>ST: Red and White Pinwheel - hill with many pinwheels before bridge arena</td><td>Up the hill with many red and white pinwheels before Armored Warrior&#x27;s building</td></tr>
 <tr><td>ST: Rice for Kuro - Divine Child for Persimmon</td><td>Given by the Divine Child after receiving and eating rice three times and then healing her with a Persimmon</td></tr>
@@ -1296,18 +1310,14 @@ static _Sekiro_ randomizer].
 <tr><td>SVP: Snap Seed - next to Toxic Memorial Mob</td><td>Next to the Toxic Memorial Mob</td></tr>
 <tr><td>SVP: Snap Seed - right ledge after Gun Fort shrine</td><td>Dropping down to the right after using the Gun Fort Shrine Key</td></tr>
 <tr><td>SVP: Treasure Carp Scale - underwater, lake at Riven Cave entrance</td><td>Underwater in the lake guarded by the Great Serpent, right before the Riven Cave entrance</td></tr>
-<tr><td>SVP: Treasure Carp Scale - underwater, lake close to Riven Cave entrance, Carp drop</td><td>Dropped by the underwater Treasure Carp farther from the Riven Cave entrance</td></tr>
-<tr><td>SVP: Treasure Carp Scale - underwater, lake far from Riven Cave entrance, Carp drop</td><td>Dropped by the underwater Treasure Carp closer to the Riven Cave entrance</td></tr>
+<tr><td>SVP: Treasure Carp Scale - underwater, lake close to Riven Cave entrance, Carp drop</td><td>Dropped by the underwater Treasure Carp closer from the Riven Cave entrance</td></tr>
+<tr><td>SVP: Treasure Carp Scale - underwater, lake far from Riven Cave entrance, Carp drop</td><td>Dropped by the underwater Treasure Carp farther to the Riven Cave entrance</td></tr>
 <tr><td>SVP: Ungo&#x27;s Sugar - island before Toxic Memorial Mob</td><td>In an island in the poison swamp before the Toxic Memorial Mob</td></tr>
 <tr><td>SVP: Ungo&#x27;s Sugar - left side ledge opposite of 23-enemy cluster</td><td>In a cliff alcove in Bodhisattva Valley on the opposite side from the many monkeys. Can be accessed by grappling to a lower tree branch, then again to the alcove itself.</td></tr>
 <tr><td>SVP: Yashariku&#x27;s Sugar - underwater, lake between rocks</td><td>Underwater in the lake guarded by the Great Serpent, near the rock structure before the Riven Cave entrance</td></tr>
 <tr><td>SVP: Yellow Gunpowder - before Toxic Memorial Mob, enemy drop</td><td>Guaranteed drop from the Elder Monkey patrolling in front of the Toxic Memorial Mob</td></tr>
 <tr><td>SVP: Yellow Gunpowder - swamp island, enemy drop</td><td>Guaranteed drop from the meditating Elder Monkey in the poison swamp area</td></tr>
 <tr><td>SVP: Yellow Gunpowder - under Bodhisattva Valley idol in toxic water</td><td>In the poison swamp well below the Bodhisattva Valley Sculptor&#x27;s Idol</td></tr>
-<tr><td>T: Fistful of Ash - ledge after miniboss</td><td>On the way to Secret Passage shortly after the Ashina Reservoir Sculptor&#x27;s Idol location</td></tr>
-<tr><td>T: Ornamental Letter - starting well</td><td>In the starting well</td></tr>
-<tr><td>T: Pellet - ledge under bridge</td><td>On a ledge after crossing underneath the bridge on the way to the Secret Passage</td></tr>
 <tr><td>T: Pellet - miniboss drop</td><td>Dropped by Leader Shigenori Yamauchi</td></tr>
-<tr><td>T: Pellet - moon-view tower, upper floor</td><td>On the upper floor of the Moon-View Tower</td></tr>
 </table>
 <!-- end location table -->

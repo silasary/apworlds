@@ -17,7 +17,7 @@ You start a run with almost nothing unlocked:
 - shop slots 4 and 5 are locked, so you can only buy from the first three.
 
 Items from the multiworld lift these restrictions step by step. Your checks are goals you reach in normal
-TFT matches, for example "Reach Top 4 with 7 Blossom active".
+TFT matches, for example "Reach Top 4 with 7 Ionic Spark active".
 
 ## What items can I receive?
 
@@ -36,16 +36,18 @@ some locations hold traps instead, which add a short extra restriction such as n
 
 ## What are the locations?
 
-There are 171 checks, generated from the current TFT set:
+There are 234 checks, generated from the current TFT set:
 
-- **Major checks** (33): a trait at a high breakpoint or a 5-cost champion on your final board, for example
-  "Reach Top 4 with Alune on your board". They need a Top 4 finish (a victory in Tocker's Trials). Only a few
+- **Major checks** (42): a trait at a high breakpoint or a 5-cost champion on your final board, for example
+  "Reach Top 4 with Zeri on your board". They need a Top 4 finish (a victory in Tocker's Trials). Only a few
   majors are open at the start; each Progressive Major Check Unlock opens one more.
-- **Minor checks** (138): "Field a 2-Star X" and "Field a 3-Star X" for every champion, plus checks such as
+- **Minor checks** (192): "Field a 2-Star X" and "Field a 3-Star X" for every champion, plus checks such as
   "Have 5 Traits active", "Reach 80 gold", "Reach level 8" and "Reach Stage 5". They are
-  completed during the match and need no Top 4.
+  completed during the match and need no Top 4. The 7-cost champions you have to unlock first (Baron Nashor,
+  Rakan, Smeech, Sona) only have a 2-Star check.
 
-3-Star checks for 4- and 5-cost champions never hold an item you need to progress. Turn off
+3-Star checks for 4- and 5-cost champions and the 2-Star checks for 7-cost champions never hold an item you
+need to progress. Turn off
 `three_star_progression` and the same goes for all 3-Star checks, which is fairer to the other games in a
 multiworld.
 
@@ -67,7 +69,7 @@ reviewed and overridden.
 
 ## Which TFT set is supported?
 
-The checks are built from the champions and traits of one TFT set (currently Set 18). When a new set comes out,
+The checks are built from the champions and traits of one TFT set (currently Set 19). When a new set comes out,
 a new APWorld version with new checks is released. Seeds generated with an older APWorld cannot be played with
 checks from a newer set.
 

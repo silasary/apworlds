@@ -2,153 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-05T12:18:15.936819+00:00</updated>
+  <updated>2026-12-05T18:15:34.412711+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7</id>
-    <title>Pokemon Crystal v6.0.7</title>
-    <updated>2026-11-30T22:08:15+00:00</updated>
-    <author>
-      <name>gerbiljames</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## Bug Fixes&#13;
-- Fix the Waterfall HM item ball not respecting coloured item balls&#13;
-- Fix Pokemon request locations being included when set to only randomize the request species&#13;
-&#13;
-_This release is backwards compatible down to 6.0.0._</content>
-    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.7</id>
-    <title>Slay the Spire II v1.4.3.post2</title>
-    <updated>2026-12-01T01:03:55+00:00</updated>
-    <author>
-      <name>Kirbyfanner</name>
-    </author>
-    <author>
-      <name>Platano Bailando</name>
-    </author>
-    <author>
-      <name>Lyxn</name>
-    </author>
-    <author>
-      <name>MartyredG</name>
-    </author>
-    <author>
-      <name>Terairk</name>
-    </author>
-    <content>&gt; [!IMPORTANT]
-&gt; **Supports the game's beta branch v0.114.0. Main branch is supported but I don't test on there as I only really have time to test for one branch but it should work.**
-
-## Setup
-
-For installation (including manual), YAML configuration, generation and connection instructions, see
-[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).
-
-Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.16+** separately.
-
-The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder)
-
-# Version Information
-
-- **Archipelago Mod:** 2.2.7
-- **APWorld:** 1.4.3
-- **Slay the Spire II main branch:** v0.111.1
-- **Slay the Spire II beta branch:** v0.114.0
-
-# Changelist
-
-Since 2.2.5 (2.2.6 was a Workshop-only update):
-
-1) Fixed connecting to rooms on some hosts, such as trackz.dev, sitting at "Downloading game data" for 3 minutes before logging in.
-2) With Ancient Relic Location set to Start of Act, Act 2 and Act 3 checkpoints now save and load even if you don't have that act's Progressive Ancient yet. To claim an Ancient you passed, load the boss checkpoint before that act.
-3) Trash Heap, Colorful Philosophers and Reflections are now in their acts' event pools on every save, and Darv can be the Act 2 or Act 3 Ancient.
-4) New saves no longer get scripted runs: Act 1 and the bosses are random from the first run, and a save's first run no longer has the set fights, events and first chest.
-
-Also to note:
-Megacrit's scanner means new versions of the mod may take 15 mins to several hours (depending on the backlog) to appear on the Steam Workshop.
-
-### Version compatibility
-
-The APWorld hasn't changed, so seeds generated with APWorld 1.4.3 work as before. This mod needs STS2-RitsuLib 0.6.16 or newer.
-
-Everyone in a multiplayer lobby should use the same mod version and game branch.
-
-Tested in singleplayer and two-player multiplayer on the beta branch.
-
-## Known Issues/Limitations
-
-- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.
-- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.
-</content>
-    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.2.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.5</id>
-    <title>Homura-Hime v0.4.5</title>
-    <updated>2026-12-01T03:06:48+00:00</updated>
-    <author>
-      <name>Kevin Anderson</name>
-    </author>
-    <content>Gameplay release: handing a quest item over early now finishes the quest properly (the Elevator Lever, Nurikabe's Shoe and Hat, etc.), a player who got stuck at the Level 2 Area 1 elevator is freed, the Climax no longer freezes the game when its results screen closes, and the Elevator Lever can be left to the story when Chapter 2 comes first. See README for installation instructions.
-
-APWorld release: the Skip Early Macguffin checks option now covers the elevator lever handoff in chapter 2 if chapter 2 is randomized to be your first mission.
-
-**Update the plugin and the .apworld together.** Seeds from 0.4.x still play with this plugin (the new Elevator Lever rule only applies to seeds generated with this world; an older seed keeps the Lever as an item), and saves and server records are not touched.
-
-### New:
-
-**Quest items handed over early finish the quest:**
-
-- The multiworld can send you a quest item long before the story asks for it. Handing it over before the quest has got that far used to lose the hand-over: the NPC took the item, but the quest waited for ever (the Level 2 Area 1 elevator never worked). The quest now goes on to its hand-in step, the steps it skips are settled, and the quest finishes on the spot. This covers the Elevator Lever (Level 2 Area 1), Nurikabe's Shoe (Level 2 Area 4) and Nurikabe's Hat (Level 3 Area 5), and any other NPC that is built the same way.
-- The locations of the fights that you skip this way are checked at the hand-in: the Shoe's and the Hat's own fights (B04 and B05), with the hand-over itself.
-- **If you were stuck at the elevator** (the guard took the Lever, but the elevator did nothing): talk to the guard again and the quest goes on.
-
-**Tournament counter in Level 4 Area 4:**
-
-- Handing the Inugami Certificate to a stall no longer necessarily skips the tournament. The tournament is played first while its three Tournament Reward locations are open, and the hand-over is kept until the quest reaches it.
-- If a quest has already gone past the tournament without it being played (an early hand-over on an older version), talking to the service counter puts it back: a message says the tournament is open again, and the next talk is the sign-up.
-
-**Skip Early Macguffin Checks now covers the Elevator Lever too:**
-
-- When Chapter 2 is the first world you play, the Elevator Lever is left to the story: it is not an item, its hand-over is not a location, and the logic counts on the elevator from the start of the chapter. (With Chapter 1 first, the Pretty Little Flower is left to the story, as in 0.4.4.)
-
-### Fixes:
-
-- **The game no longer freezes after the Climax's results screen.** When the Climax is cleared before Chapter 5, the hub's clear-reward step waited for a reward panel that the Climax never has, and the player could not move. The step is now skipped for worlds without a reward (the Climax and the Finale).
-- **The festival stalls of Level 4 Area 4 checked the wrong NPC's items.** All four stalls looked up the item list of Ann instead of their own. Each one now uses its own.
-- An NPC's item check can no longer leave a dialog half-way and lock the player's input if it fails; the game's own answer is used.
-
-### Changes:
-
-- The option's description, the world's guide and the sample YAML describe the Lever rule.
-- New tests for the hand-in events, the mission rules, the tournament rule, the reward rule and the Lever's world option (with Chapter 2 first, and with another world first).
-
-### Known issues:
-
-- A key item that a quest uses up (the Pretty Little Flower is taken by the house NPC) is given back by the repair after the next reload or batch of items. It does no harm, but is not vanilla behavior.
-- After the quest is put back on the tournament, the first talk to the service counter only brings the sign-up counter back; talk to her a second time to sign up.
-</content>
-    <link href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/narramoment/Archipelago/releases/tag/1.2.1</id>
-    <title>Jak II v1.2.1</title>
-    <updated>2026-12-01T05:06:10+00:00</updated>
-    <author>
-      <name>narramoment</name>
-    </author>
-    <content>- turns off debug flag by default (we don't really need it anymore, although the option _is_ there via the repl)&#13;
-- adds a silly sound effect after compiling :D&#13;
-&#13;
-**Full Changelog**: https://github.com/narramoment/Archipelago/compare/1.2.0...1.2.1</content>
-    <link href="https://github.com/narramoment/Archipelago/releases/tag/1.2.1"/>
-  </entry>
   <entry>
     <id>https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3</id>
     <title>The Legend of Zelda: Four Swords Adventures v0.1.3.post2</title>
@@ -208,6 +66,20 @@ APWorld release: the Skip Early Macguffin checks option now covers the elevator 
 &#13;
 </content>
     <link href="https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.0.2-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.0</id>
+    <title>Puyo Puyo Tetris v0.1.0</title>
+    <updated>2026-12-01T17:45:25+00:00</updated>
+    <author>
+      <name>dragonchem</name>
+    </author>
+    <content>- Bundled fonts into the application so that it renders correctly on any system&#13;
+- Added cleared markers to the tracker&#13;
+&#13;
+After multiple tests in multiworld, I feel confident in saying the base of the client is now fully completed.&#13;
+Next steps is adding full automated testing, then expanding the options able to be set through the options creator.</content>
+    <link href="https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.0"/>
   </entry>
   <entry>
     <id>https://github.com/Ishigh1/Oracle-of-Seasons-apworld/releases/tag/oos-26.2.5</id>
@@ -1326,7 +1198,9 @@ I wanted to add 2.2 features to it but I was sick all the week so i couldnt sorr
     <author>
       <name>EpicPuppy613</name>
     </author>
-    <content>- Completely revamped the setup guide, now available at: https://github.com/EpicPuppy613/Wynnpelago/wiki/Setup&#13;
+    <content>**Compatible with Wynnpelago v0.5.0+**&#13;
+&#13;
+- Completely revamped the setup guide, now available at: https://github.com/EpicPuppy613/Wynnpelago/wiki/Setup&#13;
 (its still somewhat a work in progress, but will be improved over the coming days)&#13;
 &#13;
 **New Features**&#13;
@@ -1345,6 +1219,18 @@ I wanted to add 2.2 features to it but I was sick all the week so i couldnt sorr
 - Updated content to match latest Wynncraft version&#13;
 - Logic fixes</content>
     <link href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.1</id>
+    <title>Wynncraft v0.5.1</title>
+    <updated>2026-12-04T19:47:45+00:00</updated>
+    <author>
+      <name>EpicPuppy613</name>
+    </author>
+    <content>**Compatible with Wynnpelago v0.5.1+**&#13;
+&#13;
+- Actually remove world event checks</content>
+    <link href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.1"/>
   </entry>
   <entry>
     <id>https://github.com/routhken/Archipelago/releases/tag/v0.5.1</id>
@@ -1687,5 +1573,141 @@ Use **Mod and APWorld 0.8.0** with **Sentinel Core 2.0.0**.&#13;
 - Fixed swapped White 2 Reversal Mountain hidden item flags
 </content>
     <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.1.0</id>
+    <title>Sekiro: Shadows Die Twice v1.1.0</title>
+    <updated>2026-12-05T13:50:21+00:00</updated>
+    <author>
+      <name>Yenix</name>
+    </author>
+    <content># Sekiro: Shadows Die Twice APWorld 1.1.0&#13;
+&#13;
+This release contains the APWorld for Sekiro, as well as a template YAML. &#13;
+This is only compatible with the [Sekiro AP Client](https://github.com/antonovanton000/SekiroArchipelagoClient/releases) by DirefulLemur0. &#13;
+If you already have the client, you will be prompted to update it upon opening.&#13;
+&#13;
+**The client hosted at the fswap repository is not supported by this APWorld at the moment. This may change at some point in the future, but currently DO NOT USE IT with this APWorld, as it will not work and is not yet supported.**&#13;
+&#13;
+## Changes from last release&#13;
+&#13;
+**New features at a glance:** &#13;
+- Traps have arrived in Sekiro, because the game is too easy, amirite?&#13;
+- Automatic hints have been added (see Client section for more detail)&#13;
+&#13;
+**APWorld:**&#13;
+- New trap items and a corresponding option have been added&#13;
+- Traps dynamically replace filler items&#13;
+- Added location group "Generic Pickups" to allow easy exclusion of most ground pickups in the game&#13;
+- Added location group "Chests" for another priority option&#13;
+- Removed miniboss drops from the "Drops" location group (they were wrongly included to begin with)&#13;
+- Added location group "Drops" as a default exclusion&#13;
+- Mask Fragments are now useful&#13;
+- Hirata 2 (HE2) now logically requires access to the first invasion (AC/I) for scaling reasons&#13;
+- Require Dragon's Tally Board for non-underwater Headless locations, if the Headless enemies are not randomized&#13;
+- Make some lore note locations given by Kuro and Emma missable in Shura and require access to the first invasion (AC/I) before considering them in logic due to their access logic being weird&#13;
+- Removed excess Treasure Carp Scales and Precious Baits from item pool&#13;
+- Update some location rules not working correctly&#13;
+- Moved relevant Tutorial locations to Ashina Reservoir to make them non-missable&#13;
+- Moved Senpou Temple item accessible from Ashina Outskirts to the Ashina Outskirts region&#13;
+- Lots of tweaking to allow for more exclusions while still having "extra item adding" options enabled&#13;
+- New Enemy Randomizer documentation courtesy of Paperkoopa!&#13;
+- Updated existing documentation&#13;
+&#13;
+**Client:**&#13;
+&#13;
+- Traps:&#13;
+&#13;
+1. Trap item support including new effects&#13;
+2. Dynamic trap effect durations based on trap difficulty&#13;
+&#13;
+- Hints:&#13;
+&#13;
+1. Add automatic hints for foreign items when entering shops for the first time&#13;
+2. Added a hint statue in Dilapidated Temple (Used for immersive in-game hints, try it out!)&#13;
+3. Added vague hints on existing inscriptions&#13;
+4. Include flavour text based on item rarity in foreign shop item descriptions&#13;
+&#13;
+- The Owl ending dialogue is now limited to the selected goal option in your YAML (no more missclicks)&#13;
+- Add background colors to foreign item pickups based on rarity&#13;
+- Add Archipelago color scheme to server text log&#13;
+- Item popups now wait for input confirmation and do not automatically close&#13;
+- Add a separate button in the client to disable the enemy randomizer temporarily (We heard you!)&#13;
+- Quest NPC invincibility to allow for more unmissables (Anayama, Doujun and Carp Attendant)&#13;
+- Fix slot persistence when switching between slots (Support for multiple slots now works)&#13;
+- Rework death detection to better support all cases of Deathlink&#13;
+- Fix the incense burner being usable before meeting all logical requirements&#13;
+- Fix SSI final deathblow not being possible in Owl rooftop arena on first encounter in specific cases&#13;
+- Fix Offering Box item detection&#13;
+- Fix some other item detections&#13;
+- Add enemy rando readme and template to presets folder&#13;
+- Add license information&#13;
+- Some updates to UI&#13;
+&#13;
+For further documentation on what is implemented, read the [game info guide](https://github.com/yenix4/ArchipelagoSekiro/blob/main/worlds/sekiro/docs/en_Sekiro%20Shadows%20Die%20Twice.md) and check out the Template YAML for an in-depth option documentation. &#13;
+Please also make sure to read the [setup instructions](https://github.com/yenix4/ArchipelagoSekiro/blob/main/worlds/sekiro/docs/setup_en.md) carefully.&#13;
+&#13;
+## Bug Reports / Suggestions&#13;
+&#13;
+Feel free to join us in the Archipelago After Dark discord (if you are not in there already). We have a channel for Sekiro in that server which serves as the central point of discussion for this implementation. &#13;
+Since this game is rated 17+ or above it shouldn't be an issue, but the server is age restricted to 18+ years. **So only join if you are 18 and above** or the mods will getcha. https://discord.gg/Sbhy4ykUKn&#13;
+&#13;
+## Acknowledgements&#13;
+&#13;
+This is only regarding the APWorld implementation. The client implementation has a separate list.&#13;
+A massive thank you goes to:&#13;
+&#13;
+- Natalie (nex3) and her predecessors of the DS3 AP implementation, as it made an excellent template to convert to the Sekiro APWorld.&#13;
+- DirefulLemur0, for spending countless hours with me debugging, testing, and just generally having a great time with the project.&#13;
+- NewSoupVi, for providing APQuest, which helped understand the basics before diving into the DS3 AP.&#13;
+- thefifthmatt, for already doing the hard work of figuring out all the in-game IDs and whatnot in his static randomizer.&#13;
+- Everyone in the discord who helped with the location and item descriptions and who gave feedback while the alpha versions were being tested. Most particularly Okkim (mkvprocrastinator), who organized the whole data maintenance sheet and put up with my mad ramblings when I started transferring it to code.&#13;
+- The many helpful people of the #apworld-dev channel who were always ready to help and fill my vast canyons of missing knowledge.&#13;
+- Again to Natalie and also to Paperkoopa, for their code reviews and spotting things I blatantly missed.&#13;
+- Anyone who plays this implementation. Enjoy it!&#13;
+&#13;
+---&#13;
+Starting from here is the same info on the new APWorld/Client starting from 1.0.0 that will be present for a while&#13;
+&#13;
+## What has changed from the alpha?&#13;
+&#13;
+Pretty much all the issues that were present in the most recent working alpha version have been fixed. (Enemy randomizer issues can still happen. We use the latest published release by thefifthmatt, which can still have some rare bugs)&#13;
+&#13;
+Existing options that were not working have been fixed. This means all options you can find in the template YAML are now supported.&#13;
+&#13;
+New options / changed options:&#13;
+&#13;
+- **Goal:** Allows the choice between Shura or full game playthroughs&#13;
+- **Replacing Esoteric Texts with Skills:** Allows skills from skill trees to be added to the item pool, replacing the esoteric texts&#13;
+- **Additional Region Blockers:** Adds custom hard progression blocks to a bunch of areas to allow for more gated spheres&#13;
+- **Deathlink** now supports the choice of full death or any death&#13;
+- **Enemy Randomizer** now supports more granular choices of enemy groups to randomize</content>
+    <link href="https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.1.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/thejoshwolfe/Archipelago/releases/tag/space-age-v5.0.0</id>
+    <title>Factorio: Space Age v5.0.0</title>
+    <updated>2026-12-05T15:17:25+00:00</updated>
+    <author>
+      <name>Berserker</name>
+    </author>
+    <author>
+      <name>Josh Wolfe</name>
+    </author>
+    <content># Factorio: Space Age apworld 5.0.0&#13;
+&#13;
+* (BREAKING) Uses the `host.yaml` setting group `factorio_space_age_options` instead of `factorio_options`. To migrate, I recommend simply copying the contents of the `factorio_options:` group into `factorio_space_age_options:`. [#32](https://github.com/thejoshwolfe/Archipelago/issues/32)&#13;
+* Factorio 2.1.x is marked stable, so this apworld release is no longer flagged as a pre-release. If you didn't read the "MAJOR FEATURE" from 4.0.0, please do so.&#13;
+* Upgrade aquilo-orbit-start version, which is used for `starting_planet: aquilo_orbit`:&#13;
+    * Now includes Tips and Tricks tutorials for creating space platforms and inserting into the ocean.&#13;
+    * Other bugfixes listed here: https://mods.factorio.com/mod/aquilo-orbit-start/changelog&#13;
+* Added logical dependencies (enabled by default) for `starting_planet: aquilo_orbit` to make additional space platforms and craft cargo bays before automating logistic science.&#13;
+* Added better error messages for some startup errors in the Client. Thanks Ginja and Teledahn for helping triage issues in Discord.&#13;
+&#13;
+download: https://github.com/thejoshwolfe/Archipelago/releases .&#13;
+general docs: https://github.com/thejoshwolfe/Archipelago/blob/space-age/worlds/factorio_space_age/docs/en_Factorio_Space_Age.md .&#13;
+setup guide: https://github.com/thejoshwolfe/Archipelago/blob/space-age/worlds/factorio_space_age/docs/setup_en.md .&#13;
+source code: https://github.com/thejoshwolfe/Archipelago/tree/space-age/worlds/factorio_space_age .</content>
+    <link href="https://github.com/thejoshwolfe/Archipelago/releases/tag/space-age-v5.0.0"/>
   </entry>
 </feed>

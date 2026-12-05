@@ -1,9 +1,11 @@
 # Sekiro: Shadows Die Twice Items
 
-[Game Page] | Items | [Locations]
+[Game Page] | [Setup] | Items | [Locations] | [Enemy Randomization]
 
 [Game Page]: /worlds/sekiro/docs/en_Sekiro%20Shadows%20Die%20Twice.md
+[Setup]: /worlds/sekiro/docs/setup_en.md
 [Locations]: /worlds/sekiro/docs/locations_en.md
+[Enemy Randomization]: /worlds/sekiro/docs/enemy-randomization_en.md
 
 ## Item Groups
 
@@ -25,6 +27,7 @@ once:
 * **Upgrade:** Non-unique upgrade materials to upgrade prosthetic tools.
 * **Miscellaneous:** Generic stackable items such as sugars, coin purses, 
   mibu balloons, resistance buffs and so on.
+* **Traps:** "Custom items with mostly negative impact on your gameplay."
 
 ## Custom Items
 

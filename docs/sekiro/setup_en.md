@@ -1,5 +1,12 @@
 # Sekiro: Shadows Die Twice Randomizer Setup Guide
 
+[Game Page] | Setup | [Items] | [Locations] | [Enemy Randomization]
+
+[Game Page]: /worlds/sekiro/docs/en_Sekiro%20Shadows%20Die%20Twice.md
+[Items]: /worlds/sekiro/docs/items_en.md
+[Locations]: /worlds/sekiro/docs/locations_en.md
+[Enemy Randomization]: /worlds/sekiro/docs/enemy-randomization_en.md
+
 ## Required Software
 
 - [Sekiro: Shadows Die Twice]
@@ -15,7 +22,7 @@ https://github.com/yenix4/ArchipelagoSekiro/releases
 
 ## Optional Software
 
-[Poptracker] (still early in development and not complete):
+[Poptracker] (still early in development and not complete)
 
 [Poptracker]: 
 https://github.com/vonTungsten/Sekiro-Poptracker/releases
@@ -25,7 +32,8 @@ https://github.com/vonTungsten/Sekiro-Poptracker/releases
 
 First, download the client for your OS from the link above 
 (`randomizerAP_*_*.zip`). Extract the contained randomizerAP folder into your 
-Sekiro game directory.
+Sekiro game directory. **Do not rename this folder or place it anywhere else, 
+otherwise the mod will not work.**
 
 This randomizer _only_ supports the latest version of _Sekiro_, 1.06. This
 is the latest version, so you don't need to do any downpatching! However, if
@@ -33,6 +41,9 @@ you've already downpatched your game to use an older version of the randomizer,
 you'll need to reinstall the latest version before using this version. You 
 should also delete the `dinput8.dll` file if you still have one from an older 
 randomizer version.
+
+The minimum required version of the Archipelago Launcher is **0.6.7**, any 
+version prior to that is not compatible with the Sekiro APWorld!
 
 ### Client Operation
 

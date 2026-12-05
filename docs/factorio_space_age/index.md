@@ -11,13 +11,16 @@ https://www.factorio.com/
 
 
 ## Downloads
-- <a href="https://github.com/thejoshwolfe/Archipelago/releases/download/space-age-v4.0.2/factorio_space_age.apworld">Latest Version (4.0.2)</a>
+- <a href="https://github.com/thejoshwolfe/Archipelago/releases/download/space-age-v5.0.0/factorio_space_age.apworld">Latest Version (5.0.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Factorio_Space_Age">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
-## Other Documentation files
-- <a href="en_Factorio_Space_Age">en_Factorio_Space_Age</a>
+### Multiworld Setup Guide
+
+A guide to setting up the Archipelago Factorio software on your computer.
+
+- <a href="setup_en">English by Berserker, Farrak Kilhn, Josh Wolfe</a>
+
