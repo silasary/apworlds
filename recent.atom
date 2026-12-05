@@ -2,44 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-05T06:18:18.404998+00:00</updated>
+  <updated>2026-12-05T12:18:15.936819+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.2</id>
-    <title>Metroid Fusion v1.23.2</title>
-    <updated>2026-11-30T19:26:10+00:00</updated>
-    <author>
-      <name>StalledStorm</name>
-    </author>
-    <content>## Fixed&#13;
-&#13;
-* You should now be able to use missiles correctly, instead of being stopped at multiples of 256.</content>
-    <link href="https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.3</id>
-    <title>Outer Wilds v1.4.3</title>
-    <updated>2026-11-30T19:59:22+00:00</updated>
-    <author>
-      <name>IxrecsRandomizers</name>
-    </author>
-    <content>For installation instructions [see the README](https://github.com/Ixrec/OuterWildsArchipelagoRandomizer#installation).&#13;
-&#13;
-- @RS-Mind fixed a rare bug that would inconsistently prevent the game from loading HN1's cores, FQ's Lost Strings, and other planets with a "cloud layer" you have to fly through, making a large portion of those mods unplayable when it happened.&#13;
-- @msyverw fixed the logic around Deep Bramble spawn and Interstellar Warp Drive. Most importantly, the logic is now aware that you can warp back to Timber Hearth Village using only IWD; it used to incorrectly believe Launch Codes was also required.&#13;
-- Option improvements intended to reduce the need for `random`/weights/triggers, and reduce the risk of conflicts if you do need that complexity:&#13;
-	- Added `required_friends: "max"` to automatically calculate the maximum friend count for a Song of the Universe goal.&#13;
-	- `spawn: random_non_vanilla` is now finally capable of choosing `deep_bramble` if `enable_fc_mod: true`.&#13;
-	- `early_key_item: any` will now do nothing on `spawn: vanilla` instead of placing an additional early item.&#13;
-- The ship log that lets you put a marker on The Stranger is now auto-revealed when playing a slot which enabled the story mod that requires visting it, not just slots that enabled the DLC&#13;
-- In-game tracker's AP Inventory Mode now shows the Stranger Light Modulator entry if the slot enabled a story mod that uses it, not just if the slot enabled DLC&#13;
-- Fixed an exception being thrown when receiving a death link on the main menu&#13;
-</content>
-    <link href="https://github.com/IxrecsRandomizers/OuterWildsArchipelagoRandomizer/releases/tag/v1.4.3"/>
-  </entry>
   <entry>
     <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.7</id>
     <title>Pokemon Crystal v6.0.7</title>
@@ -1505,7 +1472,7 @@ This is a pre release so expect to run into issues&#13;
   </entry>
   <entry>
     <id>https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2</id>
-    <title>Deltarune v2.3.2</title>
+    <title>Deltarune v2.3.2.post2</title>
     <updated>2026-12-05T04:48:23+00:00</updated>
     <author>
       <name>Mewlif</name>
@@ -1702,5 +1669,23 @@ Use **Mod and APWorld 0.8.0** with **Sentinel Core 2.0.0**.&#13;
 **v0.8.0 requires a room generated with APWorld 0.8.0. Rooms from 0.7.x cannot be upgraded; keep Mod 0.7.3 with Sentinel Core 1.1.4 to finish them, or generate a new room for 0.8.0.**&#13;
 </content>
     <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4</id>
+    <title>Pokemon Black 2 and White 2 v0.1.4.post2</title>
+    <updated>2026-12-05T08:56:24+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed bug that causes stuttering on White 2
+- Fixed Victory Road Fly unlocking before passing the Badge Check gates
+- Added missing Strength logic to Seaside Cave B1F (Black Belt Rich north)
+- Fixed Plasma Frigate password grunts bypassing blind trainers
+- Fixed Abundant Shrine elder gift
+- Fixed APtransceiver Flash crashing the game
+- Fixed Mistralton City TM collector garbage text and broken AP check replacement when tmhm_hunt is active
+- Fixed swapped White 2 Reversal Mountain hidden item flags
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4"/>
   </entry>
 </feed>

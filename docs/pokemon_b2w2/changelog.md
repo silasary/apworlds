@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.1.4
+- Fixed bug that causes stuttering on White 2
 - Fixed Victory Road Fly unlocking before passing the Badge Check gates
 - Added missing Strength logic to Seaside Cave B1F (Black Belt Rich north)
 - Fixed Plasma Frigate password grunts bypassing blind trainers

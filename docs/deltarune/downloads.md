@@ -1,9 +1,12 @@
 # Deltarune
 
 ## Latest
-- <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld">Latest Version (2.3.2)</a>
+- <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld">Latest Version (2.3.2.post2)</a>
 
 ## All Versions
+
+#### v2.3.2.post2
+- <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld">https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld</a>
 
 #### v2.3.2
 - <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld">https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld</a>
