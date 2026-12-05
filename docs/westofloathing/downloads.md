@@ -1,9 +1,12 @@
 # West of Loathing
 
 ## Latest
-- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v0.3.6-alpha/westofloathing.apworld">Latest Version (0.3.2.post3)</a>
+- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v1.0.0/westofloathing.apworld">Latest Version (1.0.0)</a>
 
 ## All Versions
+
+#### v1.0.0
+- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v1.0.0/westofloathing.apworld">https://github.com/TylerJG92/WOLAP/releases/download/v1.0.0/westofloathing.apworld</a>
 
 #### v0.3.2.post3
 - <a href="https://github.com/TylerJG92/WOLAP/releases/download/v0.3.6-alpha/westofloathing.apworld">https://github.com/TylerJG92/WOLAP/releases/download/v0.3.6-alpha/westofloathing.apworld</a>

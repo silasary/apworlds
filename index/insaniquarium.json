@@ -1,6 +1,6 @@
 {
   "authors": [
-    "dmwever, benyoung32"
+    "benyoung32, dmwever"
   ],
   "description": "Insaniquarium Deluxe: feed your fish, fight off aliens, collect the pets.",
   "game": "Insaniquarium Deluxe",
@@ -77,6 +77,21 @@
       "title": "Insaniquarium Deluxe v0.3.0",
       "version_simple": "0.3.0",
       "world_version": "0.3.0"
+    },
+    "release-insaniquarium-v0.3.1": {
+      "created_at": "2026-12-05T02:52:55Z",
+      "description": "\ufeff\r\n## What's New in v0.3.1\r\n\r\n### Bug Fixes\r\n\r\n- **Gus crash w/ alien randomization** - Gus can no longer spawn alongside another alien when alien randomization is enabled\r\n\r\n### Changes\r\n\r\n- **Early game progression** - At least one food quality and weapon upgrade are guaranteed to be accessible in the first tank to make the early game a little less painful.\r\n\r\n### Planned Features\r\n\r\n- **Tracker integration** - Integrate APWorld with pop tracker\r\n- **Shell shop** - Optionally place some locations within the virtual tank to make bonus shells important for the archipelago\r\n\r\n## Required Software\r\n\r\n- **Insaniquarium Deluxe** (Disk or Steam version)\r\n- **Archipelago**: Version `0.6.7` or newer\r\n- **Insaniquarium Client**: Download provided `winfish-source` folder or from the [Github repository](https://github.com/benyoung32/WinFish). This is a modified version of the WinFish decompilation project. **It only includes the code, assets from your English copy of the game are needed to run it**\r\n\r\n## Installation\r\n\r\n1. Download the provided `insaniquarium.apworld` from the file below and install into the Archipelago Launcher\r\n2. Download the modified client from the files below or from the [Github repository](https://github.com/benyoung32/WinFish)\r\n3. Copy the data asset folders: `data, fishsongs, images, music, properties, sounds` and `bass.dll` from your copy of Insaniquarium Deluxe into the clients's root directory\r\n\r\nProvided directory: \r\n\r\n![directory before copying files](https://raw.githubusercontent.com/benyoung32/Archipelago/7caa4ce164b925f9ca5b6427db74b93be205d355/worlds/insaniquarium/docs/imgs/before.png \"Before\")\r\n\r\nDirectory after copying in your asset files:\r\n\r\n![directory after copying, contains several more folders than before](https://raw.githubusercontent.com/benyoung32/Archipelago/7caa4ce164b925f9ca5b6427db74b93be205d355/worlds/insaniquarium/docs/imgs/after.png \"After\")\r\n## Generating\r\n\r\n1. Download `Insaniquarium Deluxe.yaml`\r\n2. Edit your desired options, save, and move the yaml file in your Players folder\r\n3. Generate APWorld using the Archipelago Launcher\r\n\r\n## Playing\r\n\r\n1. Launch **AP Insaniquarium Deluxe.exe** from inside the `winfish-source` zip after copying in the necessary asset folders\r\n2. From the main menu, go to the profile selection screen\r\n3. Click the `NEW CONNECTION` button\r\n4. Enter your Archipelago connection information:\r\n   - **Server / Host**: Host address and port (e.g., `archipelago.gg:38281` or `localhost:38281`)\r\n   - **Slot Name**: The player name specified in your configuration YAML (`name: Player1`).\r\n   - **Password**: Password for the room (leave blank if none)\r\n\r\n## Release Assets\r\n- **`insaniquarium.apworld`**: Archipelago game world package.\r\n- **`Insaniquarium.yaml`**: Player configuration YAML template.\r\n- **`winfish-source-v0.3.1.zip`**: Source code of the WinFish Archipelago client.\r\n",
+      "download_url": "https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.3.1/insaniquarium.apworld",
+      "has_manifest": true,
+      "hash_sha256": "6475526d944801a7e346e163f51c6e39632a15a5cf175eec724f81dc61db5ed1",
+      "html_url": "https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 77585,
+      "source_url": "https://api.github.com/repos/benyoung32/Archipelago",
+      "tag": "release-insaniquarium-v0.3.1",
+      "title": "Insaniquarium Deluxe v0.3.1",
+      "version_simple": "0.3.1",
+      "world_version": "0.3.1"
     }
   },
   "webworld_theme": "ocean"

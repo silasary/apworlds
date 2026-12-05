@@ -4,11 +4,16 @@ PEAK is a multiplayer climbing game where you and your friends must reach the su
 
 
 ## Downloads
-- <a href="https://github.com/Mickemoose/peak-archipelago/releases/download/0.6.2/peak.apworld">Latest Version (0.6.2.post2)</a>
+- <a href="https://github.com/Mickemoose/peak-archipelago/releases/download/0.6.3-RC-1/peak.apworld">Latest Version (0.6.3rc1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 - <a href="en_PEAK">English</a>
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up the Archipelago randomizer for PEAK.
+
+- <a href="setup_en">English by Mickemoose</a>
 

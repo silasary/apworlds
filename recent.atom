@@ -2,245 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-05T00:19:35.382323+00:00</updated>
+  <updated>2026-12-05T06:18:18.404998+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/randomouscrap98/AP_ACGC_PC/releases/tag/v0.7.0-rc4</id>
-    <title>Animal Crossing v0.7.0.post2</title>
-    <updated>2026-11-30T06:37:52+00:00</updated>
-    <author>
-      <name>haloopdy</name>
-    </author>
-    <content>Setup instructions: https://github.com/randomouscrap98/AP_ACGC_PC/blob/0.7.0/docs/setup_en.md&#13;
-Game info: https://github.com/randomouscrap98/AP_ACGC_PC/blob/master/docs/game_info_en.md&#13;
-&#13;
-**EDIT 2026-11-30:** hotfix to fix tools getting deleted&#13;
-&#13;
-This is a **RELEASE CANDIDATE** for a new "GameCube" version of the ap world, including a way to play on your modded Wii! The PC port has also been almost entirely refactored, so if you want to help test by playing the PC port, you still can!&#13;
-&#13;
-I recommend not updating to this version unless you want to help test!&#13;
-&#13;
-- New **Beach Hints:** letters(?) wash up on shore and picking them up gives you hint. Optional, default on&#13;
-- **Shuffle hourly music:** default off&#13;
-- **Music + Sound effects volume**&#13;
-- **Screen margins:** mostly only needed for CRTs&#13;
-- **Better crash reports**&#13;
-- **Radiosanity:** put songs in the pool, listening to them is a check. Can get checks out of logic (if enabled)&#13;
-- **Traps/deathlink:** several traps ranging from silly to horrible&#13;
-- **Instant goal release:** default off&#13;
-- **L/R swaps tabs**&#13;
-- **"Random per letter" option**&#13;
-- **"Museum Items" group:** for hinting "any" museum item for your goal&#13;
-- **Reworked AP page:** sorry, there's too much now&#13;
-- **Goals Page:** see what you're still missing (summary)&#13;
-- **Delete unread mail allowed**&#13;
-- **Slower Banded Dragonfly:** only on Easier Critters&#13;
-- **Fix Acre Freeze Bug:** (new to rc4+)&#13;
-- **GC Diagnostics Logging:** you have to turn it on in Dolphin (only useful if you're trying to find an error to report to me)&#13;
-- **Fix old upstream bug:** GC stereo was swapped&#13;
-- **Fix stuck weather on GC**&#13;
-&#13;
-The game has received MASSIVE changes to make this work. Some features are unavailable on Gamecube (outdoor furniture, etc) but should otherwise be fully playable and compatible with all apworld options.&#13;
-&#13;
-This ships a new `Animal Crossing Gamecube Client` in the launcher (only used for Dolphin and Wii) and an `Animal Crossing Gamecube Patcher` for patching your rom, which you only need to do once per version. If you had RC1, you **NEED** to patch again!! You do not need to use the Animal Crossing client for the PC Port, it's builtin!&#13;
-&#13;
-Please see the setup instructions at the top of this release for more information. To summarize:&#13;
-- When playing on Wii, you must install a homebrew app, which is a modified version of Nintendont&#13;
-- The new client is REQUIRED for Dolphin/Wii, but otherwise does nothing for the PC Port&#13;
-- You must patch your iso just once per apworld version.&#13;
-- The patch lives in the **apworld**, you do not need to download it separately.&#13;
-&#13;
-No game assets are distributed in any of these releases.&#13;
-&#13;
-&lt;img height="400" alt="shot_20261130_011250" src="https://github.com/user-attachments/assets/3e301d33-05e1-445d-b662-502f1ff1dfa9" /&gt;&#13;
-&#13;
-&#13;
-</content>
-    <link href="https://github.com/randomouscrap98/AP_ACGC_PC/releases/tag/v0.7.0-rc4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.9</id>
-    <title>Universal Tracker v0.3.9</title>
-    <updated>2026-11-30T07:46:03+00:00</updated>
-    <author>
-      <name>FarisTheAncient</name>
-    </author>
-    <content> * Fixed how Client gets access to host.yaml options, this fixes excluded locations on the map (again)&#13;
- * Fixed something with how we were removing unneeded panels (on disconnect)&#13;
-   * This was based on the efforts of #157 by @nickdavies &#13;
-   * I'm unsure why this wasn't working before? but the kivy docs to say to use the method they found&#13;
- * Fixes that one bug about non-ascii characters in yamlless slot names&#13;
- * Adding support for JSONC&#13;
- * Entrances on the map can now be rendered correctly with glitched access&#13;
- * Fixed default `/explain` not checking for glitched logic lol&#13;
- * Fixed something with tooltips, i honestly don't remember what it was supposed to be, but if it broke blame @qwint &#13;
-&#13;
-**Full Changelog**: https://github.com/FarisTheAncient/Archipelago/compare/Tracker_v0.3.8...Tracker_v0.3.9</content>
-    <link href="https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.9"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.4</id>
-    <title>NieR:Automata v0.6.4</title>
-    <updated>2026-11-30T09:26:45+00:00</updated>
-    <author>
-      <name>ToRaNek</name>
-    </author>
-    <content>## NieR:Automata for Archipelago - v0.6.4
-
-Two fixes from a tester's run. Replace `NierAutomataAP.exe` (or the `.apworld`). The mod is the same as v0.6.3. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
-
-### Fixed
-- **Softlock: an area Pass could be placed in the Resistance Camp warehouse.** `Chest: Resistance Camp #8`, `#10`, `#11` and `AP Item: Resistance Camp #2` are in the warehouse (the crate room), which is closed early in the story, but they counted as reachable from chapter 2. They now only count from chapter 5 (Pascal's Village).
-- **Chests that did not count.** 8 chests listed with no contents in the game files were skipped: 3 in the Abandoned Factory, 3 in the Forest Zone, 1 in the Amusement Park theater, 1 in the Flooded City. They are now checks.
-
-### Seeds already generated
-- A seed keeps the logic it was generated with. If a Pass is stuck in the warehouse in your current game, the host can type in the server console: `/send &lt;player&gt; Desert Pass` (or the Pass you need).
-- The 8 new chests are added at the end of the list: existing location names and ids do not change. They are only checks in seeds generated with this version.
-
-### Numbers (default settings)
-137 / 334 / 424 / 490 / 492 checks for `story_progress` / `ending_a` / `ending_b` / `ending_cd` / `ending_e`. A real generation with `ending_e` gives 493 locations (492 checks + the goal).
-
-### How it was tested
-- The 32 chest positions listed with no contents were visited in the running game: a chest object is present at 8 of them, absent at the other 24. Two more, inside a factory room that was not loaded, could not be checked and stay skipped.
-- 375 automated tests.
-
-### Not proven
-- **When the warehouse opens**: not checked in game. The chapter comes from the tester's report (he could not enter before coming back from Pascal's Village).
-- **Opening one of the 8 new chests sends its check**: the chests are there, but none was opened during the tests.
-- Linux / Proton still not tested by the author.
-
-### Files
-- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
-- `nier_automata.apworld`: Archipelago world + client.
-- `dinput8.dll`: the mod (unchanged since v0.6.3), for a manual install or Linux.
-- `NieR Automata.yaml`: settings template.
-</content>
-    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.1</id>
-    <title>Paper Mario v0.7.1</title>
-    <updated>2026-11-30T11:47:38+00:00</updated>
-    <author>
-      <name>icebound777</name>
-    </author>
-    <content>## Bugfixes/Corrections&#13;
-&#13;
-* Item receiving&#13;
-  * Fix issue where getting sent multiple `Magical Seeds` at the same time would result in only receiving the first one.&#13;
-  * Fix issue where using `send` or `getitem` commands to get more copies of a multi-key item (like `Fortress Key`, `Ruins Key`, `Magical Seed` etc.) than exist in the game would result in permanent error messages on the client side.</content>
-    <link href="https://github.com/icebound777/PMR_APWorld/releases/tag/0.7.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.0</id>
-    <title>Final Fantasy Resonance v0.33.0</title>
-    <updated>2026-11-30T14:31:45+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This one is mostly about the stuff around the game. Scaling has real controls now: enemies and bosses each get their own switch and strength, plus a Custom mode with sliders. Archipelago saves are marked on the Load and Save screens, a new game opens with a welcome window that sums up your seed, and side quests are on by default. Adrastea at Mobliz Shipyard is a boss check now, and the client can show Universal Tracker's tab if you have it installed. Please send feedback with the template in the [Playtester guide](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/playtester_guide.md).&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.0, build `ccc8887b`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.0, build `f487fd9c`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from the same release. The mod logs `version 0.64.0 (build ccc8887b)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.0 (build f487fd9c)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods` (there's a new script in it, `cards.lua`), and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed. Adrastea is a new location, side quests are on by default, and some boss logic changed. The template yaml asks for world 0.33.0.&#13;
-- Your old scaling settings carry over. If you only ever set one strength, bosses use it too.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### What's changed since v0.32.0&#13;
-&#13;
-v0.32.1's fix for Grandshelt's capital and castle on the Map screen is in here too.&#13;
-&#13;
-**Scaling controls.** The **Settings** tab of the **Archipelago** entry in the main menu has:&#13;
-&#13;
-- **AP: Enemy scaling** and **AP: Boss scaling**, on or off. A kind you turn off keeps the game's own levels and stats.&#13;
-- **AP: Enemy strength** and **AP: Boss strength**, each Casual, Normal or Expert. So you can have easy hallway fights and Expert bosses, or the other way round.&#13;
-- **AP: Custom scaling** (off by default). Turn it on and the strengths swap for six sliders: level, HP and power (Attack and Intelligence) for enemies, and the same three for bosses. They start at whatever your strengths were. Each slider is the value from party level 25 up, and below that it ramps in the same way the presets do.&#13;
-- The rows change as soon as you flip Custom. You don't need to leave the page.&#13;
-- The Seed tab says what's scaling and how, and the log's `scale:` and `battle: won` lines name the curve you're on, so reports are easy to compare.&#13;
-&#13;
-**Save slot cards.** On the Load and Save screens, an Archipelago save's card has a gold line under the place name: "Archipelago: &lt;your slot&gt; on &lt;server&gt;". That way you can tell your seeds' saves apart. Saves from before this build get their line the first time you load them with the client connected. Save another game over a slot and its line goes away. `ffrap_cards` in the UE4SS console lists what the mod knows, and `ffrap_cards off` hides the lines.&#13;
-&#13;
-**Welcome window.** About a second after a new Archipelago game puts you at the start, the game's own dialog opens with your seed's settings. It shows your goal and what the tower needs (party members, Visions, Crystal Fragments), what's shuffled or in its usual place (party members, Visions, key items), and which optional checks are on (radar, Aileen's forge, side quests). `ffrap_welcome` opens it again any time.&#13;
-&#13;
-**Adrastea.** Mobliz Shipyard's third lift starts the Adrastea fight now. It's a story boss check with an item and a Crystal Fragment. Its logic wants a heal, or Lightning, or Water. You stay in the shipyard after the win. The shipyard's Magic Pot no longer counts as the Adrastea win by mistake.&#13;
-&#13;
-**Logic.**&#13;
-&#13;
-- Side quests are on by default (`include_side_quests`).&#13;
-- The later bosses (tiers C and D) have their own rules from the game data: Double Action, Triple Action, absorbs and counters. Sephiroth's last phase is weak to Light.&#13;
-- Three story skills the open start used to skip are back: Lid's Enterprise Airstrike at level 30, Fina's Holy at 40 and Rain's The Power Within at 43. They show in the Level Up screen at those levels, and the logic knows about them.&#13;
-&#13;
-**Client.** If you have Universal Tracker (`tracker.apworld`) installed, the Final Fantasy Resonance Client gets UT's **Tracker** tab in the same window. Without UT it works as before.&#13;
-&#13;
-**Other fixes.**&#13;
-&#13;
-- Lid doesn't talk about the radar while you're flying anymore.&#13;
-- The **New Game (Archipelago)** label on the title follows the client within a few seconds. You don't have to back out to the title to refresh it.&#13;
-- Grandshelt's capital and castle stay on the Map screen and count for fast travel once you walk in (from v0.32.1).&#13;
-- A bit more trimming of the mod's loop for the stutter some of you saw.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **Scaling.** Try different strengths for enemies and bosses, turn one kind off, and try Custom. Tell me what you used and how it felt. The `scale:` and `battle: won` lines in `UE4SS.log` help a lot.&#13;
-- **Save cards.** Do the gold lines show on the right saves, and stay right when you scroll and save over slots?&#13;
-- **The welcome window** on a new seed: does it match your yaml, and does it fit on your screen?&#13;
-- **Adrastea:** walk up to the shipyard's third lift. The fight should start, and the check should go out after the win.&#13;
-- **Side quests**, now that they're on by default: any quest that won't start or won't send its check.&#13;
-- **The stutter**, especially on laptops. Send the `perf:` lines from `UE4SS.log`, or run `ffrap_perf` right when it happens.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- A story boss win shows no item pop-up. That's expected: the check goes out and the item comes in the feed.&#13;
-- A Progressive Radar received while flying turns the radar on, but its treasures only dig after a map change.&#13;
-- When two checks come at once (a chest right after a boss win), the second pop-up can show the game's own item. The check is still sent.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
-- Not done yet: espers other than Siren come the vanilla way, and the Chamber of Arms and the Arena are untouched.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.2</id>
-    <title>Deadlock v1.2.2</title>
-    <updated>2026-11-30T14:44:15+00:00</updated>
-    <author>
-      <name>ArchipelagoBrad</name>
-    </author>
-    <content>- Added Note that the APWorld is Maintenance only now in the ReadMe.&#13;
-&gt; Repository's ReadMe only change. Not included in download/APWorld.&#13;
-- Changed Rate Limit Message in the world itself.&#13;
-&gt; Rate limit is now data based (100GB/min, 250GB/hour). So request count message no longer applied. Rate limit should be unlikely to hit due to this but not guaranteed. &#13;
-- Added Notes to Self Hosting Sections&#13;
-&gt; Warning that self hosting was in Beta and that it is most likely not needed due to the above rate limit changes.&#13;
-</content>
-    <link href="https://github.com/ArchipelagoBrad/deadlockipelago/releases/tag/1.2.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.53</id>
-    <title>Mental Omega v1.53.0</title>
-    <updated>2026-11-30T18:12:45+00:00</updated>
-    <author>
-      <name>Mental Omega Randomizer contributors</name>
-    </author>
-    <content>- Fix Shopmode UI breaking and not working properly</content>
-    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.53"/>
-  </entry>
   <entry>
     <id>https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.2</id>
     <title>Metroid Fusion v1.23.2</title>
@@ -952,6 +718,149 @@ The zip carries a fresh `ap_config.json`, so merging replaces your saved server 
     <link href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4"/>
   </entry>
   <entry>
+    <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.0</id>
+    <title>West of Loathing v1.0.0</title>
+    <updated>2026-12-03T03:40:35+00:00</updated>
+    <author>
+      <name>Xylen</name>
+    </author>
+    <author>
+      <name>TylerJG92</name>
+    </author>
+    <content># Changelog for v1.0.0&#13;
+&#13;
+&gt;WARNING: This is a breaking update! You MUST Regenerate your Slot Seed and Yaml Template/options to use this update.&#13;
+&#13;
+WOLAP v1.0.0 Is not compatable with any prior APWorld, and must be used with the newest version APWorld attached below. If you attempt to use this client with a world generated under an older APWorld, your game will fail to send checks, you will not get the right items, ect.&#13;
+&#13;
+## Client Changes:&#13;
+&#13;
+* Added popup dialog to lock check `Fort Cowardice - Pie Safe` behind a selection to avoid accidental check not sending&#13;
+* Shortened the `El Vibrato Cylinder` location names to abbriviations to avoid truncation&#13;
+* Fixed a bug where if the `Letter to Roy` is given to Roy before going to the postal station, it locks the player out of the first paperstack's check&#13;
+* Added a fallback in one of the ghostwood quests for if the player is at logging quest progression 2 and dosent have the visitor permit.&#13;
+* Added missed shop price Variety that is based now on AP Item flags.&#13;
+* Added Can of Kerosene to Dirtwater Mercantile&#13;
+* Added ability to find `Lost Dutch Oven Mine` from Wandering Region C&#13;
+* Fixed a bug that still allowed pete (and also random map unlock's sometimes) to override the `Region D - 3rd encounter` check location&#13;
+* Changed `Strange Stone Arrow`, `El Vibrato Transponder` and `El Vibrato Device` to new `Progressive El Vibrato Device`&#13;
+* Changed all 3 `El Vibrato Cylinder` items into a single `Progressive El Vibrato Cylinder` item&#13;
+* Changed all items for Curly's Meat Quest into a single `Progressive Curly's Meat` item so player gets them in order&#13;
+* Changed all Jellybean items (excluding the Honey Jellybean) into a single `Progressive Jellybean` Item so player gets them in order&#13;
+* Added the code nessecary for the player to be granted the 3 new currency items `5,000 Meat`, `1,000 Meat` and `100 Meat`&#13;
+* Added Shop Warning for when the player is about to sell an item that is used for progression or needed for checks&#13;
+* Added feature where items sold to Lloyd at the Missed shop in his bar get forwarded to the `Dirtwater Mercantile`store to keep the missed item shop decluttered. &#13;
+* Added DeathLink features:&#13;
+    * Added toggle to options to be able to turn on or off DeathLink from within the game&#13;
+    * If DeathLink is turned on, Player passes a Death to the AP Server whenever they lose a combat or choose to give up a combat.&#13;
+        * In special events (ie blowing up your dough at Kellog Ranch or Summoning Duke Bovicus in the wrong condition) you will also send a deathlink.&#13;
+    * When a DeathLink is recieved from the server, the players Anger will rise by 1 as if they lost a combat. If it gets too high the player will pass out and end back up in front of the Dirtwater Jewel.&#13;
+* Added Misspoint for `Danny's Tannery (St. Rage Shed) - Grady's Cowsbane Seeds` if you send Grady to Dirtwater without asking him about Cowsbane.&#13;
+* Added Check Locations and Misspoints for new check location `El Vibrato Chamber (Curious False Mountain) - TIMESQUEEZE Cowsbane Seeds`&#13;
+* Fixed flag routine bug that locked the player out of getting `Jeweler's Cabin - Spectacles` after giving the specticals to the blind soldier in Fort Unnecessary.&#13;
+* Added `Stardust` as an item in the item pool to be used for the `Dave B Defeated` check location.&#13;
+    * Added a fallback to use if Dave B has not been defeated yet, it will now ask if you really want to use the item.&#13;
+* Added support for new `Gun Manor Boiler Room - Wishing Well Token` check.&#13;
+* Added support for new check locations `Gun Manor Hedge Maze - Tea Leaf Bush` and `Gun Manor Boiler Room - Boiler Spout` to introduce the entire line of Tea Service to the randomize pool.&#13;
+* Fixed a bug that skips over `Region D - 3rd encounter` even without pete (skip chance)&#13;
+* Added workaround for check `Kellogg Ranch (Kitchen) - Dough Baked`, once complete if the player does the steps again they will get the `Kellogg Flakes` item like they would in vanilla.&#13;
+* Added `Wander Sanity` Support in the code. When toggled off, the code will instead give you its vanilla items in *most* places, with the exception of still randomized tools like the shovel, skill books and the varmit skinning knife.&#13;
+* Added support for 2 new items in the item pool `Kellogg Ranch Brochure` and `Goblin Flapjacks x2`&#13;
+* Added `Crate Sanity` Support in the code. When toggled off the code will instead give you its vanilla items in *most* places, with the exception of still randomized 1 item `Perfumed Pocket Square` due to it being a `Stench Resistance` item and crate sanity can unlock all its items from the very beginning if the player is *very* determined, so to avoid having Stench Resistance open too early in logic, the item will remain randomized.&#13;
+* Added `Haystack Sanity` Support in the code. Only change is when toggled on, haystacks in addition to their needle will also give a check.&#13;
+* Added an extra bit of script for the halves of Curly's map, now it forces the player to read the first half so they can get the other half check from Hallow way. The script will also require that both maps be in the inventory to combine regardless of which map half is being used.&#13;
+* Added `Bridge Method` support to now gate the game further so it isnt so fast. The player will be able to choose what bridge they would like to go after and the code now locks the other options not selected.&#13;
+* Added `Norton Method` support to now gate the game further so it isnt so fast. The player will be able to choose what Item is associated with their end game for Norton, and all other non selected options will not work to end the game.&#13;
+* Added a suprise in the end credits to give recognition to helpers.&#13;
+* Added dialog in the `Rail camp (west)` and at `Frisco` with your Pardner to remind you what your options were you chose in the yaml as your method.&#13;
+* Added 6 check locations for `Dirtwater Band` to recruit each member and to go play the bell in the dirtwater stage once they are all recruited.&#13;
+* Added Support for `Region Lock` in the clients code based on passed slot data.&#13;
+* Added support for 7 new check locations for `Wander Sanity`: `Wander Sanity - Cultist Encounter {number} (Pale Horse)`, These checks will only be active in the world if the player selects the Pale Horse as their horse in the Yaml, This replaces the last known places to get the Necromancy Books within the game, now you can only get them via the randomization pool.&#13;
+* Moved **The Perfessor's House** from Region B to A to prevent Region Lock players from being able to access Region B too early, (for some reason the games code wouldn't allow disabling unlocking the map location when wandering Region A or C without doing this so it was the only option.)&#13;
+* Added new map location for if the player in `Region Lock` is able to get to `Railroad Camp (west)` before building the railroad, it now displays as `Giant Canyon` with a suiting map icon.&#13;
+* Added Rope to the shop in dirtwater to remove dependency on the `A Length of Rope` item in the Archipelago.&#13;
+* Fixed a bug that can sometimes cause any of the Saint Return items to dissapear after they have been returned, if the player fights the boss it is associated with after returning the item.&#13;
+&#13;
+## AP World Changes:&#13;
+&#13;
+* Fixed Dirtwater shops logic to include indirect conditions so they realize they are in logic on time&#13;
+* Fixed `Ghostwood Office Supply - Stapler` Logic to now ALSO check for `Ghostwood Visitor's ID`&#13;
+* Added logic to `Gustavson Gulch Destroyed - Dynamite Crate` to include an `or player has Gustavson Gulch Treasure Cave Key` since it will be forwarded to the missed shop when the player goes to collect the treasure from the cave.&#13;
+* Removed Item `PotempkinRemains Of The Potemkin Gang` from item pool as the reason it was there in the first place was proven wrong.&#13;
+* Updated `El Vibrato Fluid x5` to progressive and made the vending machine checks require them to be given to the player to become in logic.&#13;
+* Reverted access rule for `Tony's Boots` to no longer look at the mushroom map to see if it is in logic.&#13;
+* Removed Logic requirement for `Deepest Delve Mine` that requires `Can of Kerosene`&#13;
+* Changed `Can of Kerosene` from a progression item to filler&#13;
+* Updated `Cheap Cigar` to `Cheap Cigar X3` for extra stench resistance/quest progressions&#13;
+* Updated `Lost Dutch Oven Mine`'s Region access for better logic (see below, new choice fixed this even better)&#13;
+* Fixed a bug where the helper `can_get_breadwood_lumber` was looking for `Overdue Breadwood Book x5` when it should have been looking for `Breadwood Bread Bowl x5`&#13;
+* Updated all mention of `Strange Stone Arrow`, `El Vibrato Transponder` and `El Vibrato Device` with the new `Progressive El Vibrato Device` items&#13;
+* Changed all 3 `El Vibrato Cylinder` items into a single `Progressive El Vibrato Cylinder` item for smoother logic.&#13;
+* Changed all items for Curly's Meat Quest into a single `Progressive Curly's Meat` item so player gets them in order&#13;
+* Changed all Jellybean items (excluding the Honey Jellybean) into a single `Progressive Jellybean` Item so player gets them in order&#13;
+* Added 3 new currency items to the pool:&#13;
+    * `5,000 Meat` is a Deprioritized Progression item, there will be 2 in the pool.&#13;
+    * `1,000 Meat` is a Useful item, there will always be 3 in the pool&#13;
+    * `100 Meat` is a filler item, there will always be 5 in the pool but can randomize extras if there is space to do so.&#13;
+* Added DeathLink to the yaml options as a toggle, player can also turn it on or off from within the options in game.&#13;
+* Added New check location for `El Vibrato Chamber (Curious False Mountain) - TIMESQUEEZE Cowsbane Seeds`&#13;
+    * Added logic rules that allow this check to show up if the player can get to and activate the Time Squeezer before they get all required items to grow them at Lazy-A-Dude ranch&#13;
+    * Added misspoints and proper logic to bring this into logic if the player is able to grow the item at Lazy-A-Dude ranch instead.&#13;
+* Added Logic rule for `Mr. Gun's Manliness Room- Booze Cart` to require the `Shower Curtain` to convince the person to leave the cart and thus allowing the checks to be gotten off the cart.&#13;
+* Added `Stardust` to item pool and updated `Dave B Defeated` check to include Stardust or pickaxe as logic requirements to do this check.&#13;
+* Added `Gun Manor Boiler Room - Wishing Well Token` as a new check location in the Gun Manor DLC.&#13;
+* Added Check Location `Gun Manor Hedge Maze - Tea Leaf Bush`&#13;
+    * Added rule logic to require `Tea Service` to be able to get this check&#13;
+* Added Check Location `Gun Manor Boiler Room - Boiler Spout`&#13;
+    * Added rule logic to require `Tea Service (With Tea Leaves)` to be able to get this check&#13;
+* Added new region `Gun Manor Boiler Room` to place checks grouped together into the boiler room.&#13;
+* Fixed a logic bug that can show `Gun Manor Visitor's Center - Photo` too early in logic.&#13;
+* Renamed all checks for `Random Event` into `Wander Sanity`&#13;
+* Added `Wander Sanity` as a toggleable option in the yaml. Toggling off will cause the game to no longer generate checks, and instead replace the items there with their vanilla item.&#13;
+    * Dissabling will change `Bottle of Ghost Whisky` from a Progressive item to a Useful item as it is no longer required for any checks, but is still required to get the ghost ring which is a really nice and useful item in the game.&#13;
+* Added 2 new items to the item pool `Kellogg Ranch Brochure` and `Goblin Flapjacks x2`, both are considered filler, and the kellogg brochure toggles off with the `Wander Sanity`.&#13;
+* Added `Crate Sanity`, Replaced `Progressive Loot` as its logic names. This is a toggleable yaml option that will cause the items to either randomize or be placed back in their vanilla location. (see client update for exception)&#13;
+* Added 16 new check locations under a toggleable YAML option called `Haystack Sanity`, this only adds more checks to the pool on each haystack that is currently accessable within the game as it is.&#13;
+* Restructured the YAML file within options creators to include option groups&#13;
+    * Sanity Options added that include `Wander Sanity`, `Crate Sanity` and `Haystack Sanity`, all 3 options are toggled on by default&#13;
+    * DLC Options added that now includes `Gun Manor DLC Enabled` and `Randomize Gun Manor Coach`, both are also now disabled by default, so players who dont have the DLC and are trying a blind randomizer with default settings wont accidentally keep these options on.&#13;
+* Fixed a logic bug where `Morton's Quarry (Tiny Diverticulum) - Hex Puzzle` wasnt looking to see if the player could get `Abandoned Mine (Side Tunnel 2) - Drilling Machine`&#13;
+* Added Universal Tracker integration! No longer will a Yaml be needed for UT to work with WOLAP. All options will now be sent directly into UT so it can do its generation better.&#13;
+* Added `Bridge Method` Yaml option, Now the player may choose in their Yaml what bridge method of the 3 they would like to persue. All other Methods will be locked out after generation.&#13;
+    * `Vanilla Completion Required?` Yaml option added to augment the `Bridge Method` option, if enabled the player will be required to go to all locations associated with unlocking that bridge method (i.e. For the El Vibrato Model Bridge, the player must get the item from the randomizer but also be able to get to and has to get to the Curious Copse to do the quest to build the item in the game [get its check])&#13;
+    * `(Breadwood Lumber Bridge Vanilla) Increase number of Breadwood quests?` Yaml option augments the Vanilla Completion Required option even further to now also require all 7 Breadwood quests be completed for the lumber bridge to be built instead of the normal 5.&#13;
+* Added `Norton Method` Yaml option. Now the player may choose in their Yaml what method(s) to end the game with. Any unselected method will no longer work in the game to complete it.&#13;
+    * `Require Vanilla Completions for Norton?` Yaml option was added to Augment the `Norton Method`, if enabled the player not only will be required to get the item needed from the randomizer pool, but also be able to complete the quest that would normally give you said item.&#13;
+* Added a region `End Credits` that now will look for if the player can get the required item in the `Norton Method` and get to the location for the quest (if the vanilla completion option is on) before showing "Go-Mode".&#13;
+    * Moved the `Temp Victory Item` into the End Credit Region.&#13;
+* Removed all the Indirect Conditons in the Rules and instead turned on `explicit_indirect_conditions` so the Server will now update with every check. Small enough world this isnt much of a problem but Was the only way I could find to resolve an issue with updates of `Bridge Method` and `Norton Method` to be able to see anything in logic past `Frisco` as the conditions were not allowing the bool to update logic properly ever.&#13;
+* Added 6 checks for `Dirtwater Band`&#13;
+    * `Dirtwater Band - Recruit Wasco` added&#13;
+    * `Dirtwater Band - Recruit Jaw Harp Player` added&#13;
+    * `Dirtwater Band - Recruit Washboard Player` added&#13;
+    * `Dirtwater Band - Recruit Guitar Man` added&#13;
+    * `Dirtwater Band - Recruit Booper` added&#13;
+    * `Dirtwater Band - Watch The Aristocrats Play (Ring The Bell)` added&#13;
+* Added `Region Lock` option to the Yaml, Players can choose between 3 options:&#13;
+    * `None` will not lock the regions&#13;
+    * `Progressive` will lock all regions except for A and Gun Manor, and they unlock in order (A-&gt;B-&gt;C-&gt;E-&gt;D-&gt;F-&gt;G-&gt;H) *It is intentional that C unlocks E*&#13;
+    * `Chaotic` All Regions except A and Gun Manor are locked and they can unlock randomly, once unlocked it will unlock a single map location in that region where you can go to wander/unlock other map points. All normal unlock routes to other regions need to be used still (I.E. Abandoned Pickle Factory still needs you to go to the dirtwater jail and use the poster)&#13;
+        * `Chaotic` has a Weight Range. The Higher the weight is the more likely that lower level regions will unlock first, the lower the weight is the more chaotic the changes are but may result in higher level regions unlocking sooner. Enemy Difficulty per region **HAS NOT** been adjusted, so unlocks in higher level regions from region A can be a problem sometimes.&#13;
+        * `Chaotic` Region Lock Item names are as follows:&#13;
+            * `Comfortable Saddle` will unlock Region B&#13;
+            * `Horse's Nose Plugs` will unlock Region C&#13;
+            * `Rubber Horse Shoes` will unlock Region D&#13;
+            * `Horse's Anti-Neigh-Cromancy Amulet` will unlock Region E&#13;
+            * `Horse's Cool Shades` will unlock Region F&#13;
+            * `Horse's H.O.R.S.E Badge (Horses Organization of Real Safety Enthusiests)` will unlock Region G&#13;
+            * `Horse's Hoarse Throat Spray` will unlock Region H&#13;
+    * DLC Enabled function will still work as before, accessable from Region A right at the begining of the game so if the ghost carrage is not randomized, you may need to go here very early and very unprepared.&#13;
+* Adjusted misc logic settings for better logic&#13;
+* Moved the Perfessors house in the Region Ref Table into Region A instead of B, no longer causing the Perfessors house to require the `Comfortable Saddle` to be considered in logic if Region Lock is selected in the Yaml.&#13;
+* Removed dependency of `A Length of Rope` for logic checks, they can be easily found wandering and I added more to the shop in dirtwater as well.</content>
+    <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02</id>
     <title>Northgard v2026.12.2</title>
     <updated>2026-12-03T04:08:17+00:00</updated>
@@ -1469,5 +1378,329 @@ I wanted to add 2.2 features to it but I was sick all the week so i couldnt sorr
 - Updated content to match latest Wynncraft version&#13;
 - Logic fixes</content>
     <link href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/routhken/Archipelago/releases/tag/v0.5.1</id>
+    <title>Grim Dawn v0.5.1</title>
+    <updated>2026-12-05T00:37:42+00:00</updated>
+    <author>
+      <name>DaKennyMan22</name>
+    </author>
+    <content>* Fixed aether crystal also giving magma spheres.&#13;
+* Fixed Fulminated Wood requiring access to a lore note and failing generation if notes were disabled.&#13;
+* Fixed Edge of Sanity not sending a check when convincing kovcha to kill the bloodbound.&#13;
+* Fixed FoA normal progression items being placed in the pool when prog progression was enabled. This also fixed the ~1% failure rate in the fuzzer tests.&#13;
+* Completing Vessera's quest now also grants the location check for Fen Gulder since he doesn't spawn when the quest is done.&#13;
+* Connecting a character to a slot for the first time now saves multiworld information to that character so it can't send locations when accidentally connecting to other grim dawn slots.&#13;
+&#13;
+[Installation Instructions](https://github.com/routhken/Archipelago/blob/Grim_Dawn/worlds/grim_dawn/docs/guide_en.md)&#13;
+[Poptracker Pack](https://github.com/routhken/Grim_Dawn_tracker/releases)&#13;
+Mod [v3.1](https://github.com/routhken/Archipelago/releases/tag/mod_3.1)</content>
+    <link href="https://github.com/routhken/Archipelago/releases/tag/v0.5.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/studkid/RiftArchipelago/releases/tag/1.1.0</id>
+    <title>Rift of the Necrodancer v1.1.0</title>
+    <updated>2026-12-05T00:57:00+00:00</updated>
+    <author>
+      <name>studkid</name>
+    </author>
+    <content># Additions&#13;
+- [APWorld] Added Hololive 2 DLC pack &#13;
+&#13;
+# Changes&#13;
+- [Client] Mod now works on the stable branch of the game &#13;
+   - If you are playing on the beta, use the 1.0.1-beta build instead.  Note the new DLC will not be accessible on that version.</content>
+    <link href="https://github.com/studkid/RiftArchipelago/releases/tag/1.1.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.1</id>
+    <title>Insaniquarium Deluxe v0.3.1</title>
+    <updated>2026-12-05T02:52:55+00:00</updated>
+    <author>
+      <name>benyoung32, dmwever</name>
+    </author>
+    <content>﻿&#13;
+## What's New in v0.3.1&#13;
+&#13;
+### Bug Fixes&#13;
+&#13;
+- **Gus crash w/ alien randomization** - Gus can no longer spawn alongside another alien when alien randomization is enabled&#13;
+&#13;
+### Changes&#13;
+&#13;
+- **Early game progression** - At least one food quality and weapon upgrade are guaranteed to be accessible in the first tank to make the early game a little less painful.&#13;
+&#13;
+### Planned Features&#13;
+&#13;
+- **Tracker integration** - Integrate APWorld with pop tracker&#13;
+- **Shell shop** - Optionally place some locations within the virtual tank to make bonus shells important for the archipelago&#13;
+&#13;
+## Required Software&#13;
+&#13;
+- **Insaniquarium Deluxe** (Disk or Steam version)&#13;
+- **Archipelago**: Version `0.6.7` or newer&#13;
+- **Insaniquarium Client**: Download provided `winfish-source` folder or from the [Github repository](https://github.com/benyoung32/WinFish). This is a modified version of the WinFish decompilation project. **It only includes the code, assets from your English copy of the game are needed to run it**&#13;
+&#13;
+## Installation&#13;
+&#13;
+1. Download the provided `insaniquarium.apworld` from the file below and install into the Archipelago Launcher&#13;
+2. Download the modified client from the files below or from the [Github repository](https://github.com/benyoung32/WinFish)&#13;
+3. Copy the data asset folders: `data, fishsongs, images, music, properties, sounds` and `bass.dll` from your copy of Insaniquarium Deluxe into the clients's root directory&#13;
+&#13;
+Provided directory: &#13;
+&#13;
+![directory before copying files](https://raw.githubusercontent.com/benyoung32/Archipelago/7caa4ce164b925f9ca5b6427db74b93be205d355/worlds/insaniquarium/docs/imgs/before.png "Before")&#13;
+&#13;
+Directory after copying in your asset files:&#13;
+&#13;
+![directory after copying, contains several more folders than before](https://raw.githubusercontent.com/benyoung32/Archipelago/7caa4ce164b925f9ca5b6427db74b93be205d355/worlds/insaniquarium/docs/imgs/after.png "After")&#13;
+## Generating&#13;
+&#13;
+1. Download `Insaniquarium Deluxe.yaml`&#13;
+2. Edit your desired options, save, and move the yaml file in your Players folder&#13;
+3. Generate APWorld using the Archipelago Launcher&#13;
+&#13;
+## Playing&#13;
+&#13;
+1. Launch **AP Insaniquarium Deluxe.exe** from inside the `winfish-source` zip after copying in the necessary asset folders&#13;
+2. From the main menu, go to the profile selection screen&#13;
+3. Click the `NEW CONNECTION` button&#13;
+4. Enter your Archipelago connection information:&#13;
+   - **Server / Host**: Host address and port (e.g., `archipelago.gg:38281` or `localhost:38281`)&#13;
+   - **Slot Name**: The player name specified in your configuration YAML (`name: Player1`).&#13;
+   - **Password**: Password for the room (leave blank if none)&#13;
+&#13;
+## Release Assets&#13;
+- **`insaniquarium.apworld`**: Archipelago game world package.&#13;
+- **`Insaniquarium.yaml`**: Player configuration YAML template.&#13;
+- **`winfish-source-v0.3.1.zip`**: Source code of the WinFish Archipelago client.&#13;
+</content>
+    <link href="https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Mickemoose/peak-archipelago/releases/tag/0.6.3-RC-1</id>
+    <title>PEAK v0.6.3rc1</title>
+    <updated>2026-12-05T03:30:22+00:00</updated>
+    <author>
+      <name>ArchipelagoBrad</name>
+    </author>
+    <author>
+      <name>ManNamedGarbo</name>
+    </author>
+    <author>
+      <name>Mickemoose</name>
+    </author>
+    <content>## PEAKPELAGO 0.6.3 RC-1&#13;
+&#13;
+This is a pre release so expect to run into issues&#13;
+&#13;
+- Vanilla ascents should no longer unlock during AP gameplay&#13;
+- Performance improvements with all of the AP Links (TrapLink, RingLink, etc.)&#13;
+- Link messages can be collapsed into a single message if there are many of the same kinds in a small time frame&#13;
+- Performance fix involving the version number UI object&#13;
+- Some fixes to Free the Soul goal&#13;
+- Potential fix for Progressive Mountain not being counted when earned during gameplay</content>
+    <link href="https://github.com/Mickemoose/peak-archipelago/releases/tag/0.6.3-RC-1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2</id>
+    <title>Deltarune v2.3.2</title>
+    <updated>2026-12-05T04:48:23+00:00</updated>
+    <author>
+      <name>Mewlif</name>
+    </author>
+    <author>
+      <name>theemeraldsword85</name>
+    </author>
+    <author>
+      <name>Tenebrosful</name>
+    </author>
+    <author>
+      <name>Vintagix</name>
+    </author>
+    <author>
+      <name>Deadzi</name>
+    </author>
+    <author>
+      <name>Charaster</name>
+    </author>
+    <author>
+      <name>Potato</name>
+    </author>
+    <author>
+      <name>TerraFail457</name>
+    </author>
+    <content>[Setup Guide](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/setup_en.md) - [Q&amp;A](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/en_DELTARUNE.md) - [Credits](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/DELTARUNEAP%20CREDITS.md)&#13;
+&#13;
+[Game Mod Releases](https://github.com/Tenebrosful/DeltaruneAP-mod/releases)&#13;
+Or, alternatively,&#13;
+[GameBanana Page](https://gamebanana.com/mods/699556)&#13;
+&#13;
+Report bugs either on the [Discord Channel](https://discord.com/channels/731205301247803413/1481971897024516250) or the [GitHub Issues Tab](https://github.com/theemeraldsword85/DELTARUNEAP/issues)!&#13;
+&#13;
+### **INCOMPATIBLE WITH ALL VERSIONS BEFORE 2.3.2**&#13;
+&#13;
+## Chapter 1&#13;
+- Renamed "CH1: ?????? - Hidden Item" to "CH1: ?????? - Item Inside Hole" to be slightly more descriptive&#13;
+- Recruit Locations have been renamed to be more consistent with other chapters' recruit locations&#13;
+&#13;
+## Chapter 2&#13;
+- Basement teacup ride is now in no-hit hard logic without Kris&#13;
+- Potential fix to the ThornRing occasionally being in logic without Noelle&#13;
+&#13;
+## Chapter 3&#13;
+- Shadow Mantle Holder is now in no-hit extreme logic without Kris&#13;
+&#13;
+## Chapter 5&#13;
+- Swapped Green &amp; Yellow compliment lists in progressive area unlock order, since castle east has far more locations</content>
+    <link href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.0</id>
+    <title>DOOM Eternal v0.8.0</title>
+    <updated>2026-12-05T04:59:03+00:00</updated>
+    <author>
+      <name>snowzzrra</name>
+    </author>
+    <content># DOOM Eternal Archipelago v0.8.0 — Master Levels, Arena Checks &amp; Ultra-Nightmare&#13;
+&#13;
+v0.8.0 is the last big update and makes the mod **feature complete**. It adds the six Master Levels, Arena Checks, new DLC pickups, Ultra-Nightmare, reward-quality and mastery options, and a redesigned launcher in English and Brazilian Portuguese. Item delivery, room installation, and the Sentinel Core were rebuilt from the ground up for reliability.&#13;
+&#13;
+Use **Mod and APWorld 0.8.0** with **Sentinel Core 2.0.0**.&#13;
+&#13;
+## Master Levels&#13;
+&#13;
+- Added the six standard **Master Levels**: **Cultist Base**, **ARC Complex**, **Super Gore Nest**, **Mars Core**, **Taras Nabad**, and **The World Spear**.&#13;
+- Added **Include Master Levels**, off by default. When it is on, all six are included, whatever the **Mission Pool** and **Mission Order** settings are.&#13;
+- Each Master Level has its own **Access** item, such as `The World Spear Master Level Access`, its own pickups, and its own **Mission Complete** check. Completing a Master Level is separate from completing the normal mission on the same map.&#13;
+- Added **203 Master Level checks**: **89 pickups** (Extra Lives, Soulspheres, Mega Armor, BFG Ammo, Berserk, Onslaught, and Overdrive), **108 arenas**, and **6 completions**.&#13;
+&#13;
+| Master Level | Pickups | Arenas | Completion | Total |&#13;
+|---|---:|---:|---:|---:|&#13;
+| Cultist Base | 14 | 13 | 1 | 28 |&#13;
+| ARC Complex | 9 | 15 | 1 | 25 |&#13;
+| Super Gore Nest | 16 | 16 | 1 | 33 |&#13;
+| Mars Core | 19 | 18 | 1 | 38 |&#13;
+| Taras Nabad | 19 | 22 | 1 | 42 |&#13;
+| The World Spear | 12 | 24 | 1 | 37 |&#13;
+&#13;
+- Master Levels can be launched from the Fortress mission terminal or from Mission Select, where they appear as **ML**.&#13;
+- Received items arrive inside Master Levels, and the **ITEMS FOUND** and Killsanity counters appear on the Master Level HUD.&#13;
+- Logic prepares you for Master Levels using their original enemy encounters. From combat rating 90 up, Standard logic expects at least **5 weapons, 2 usable weapon mods, 2 Health upgrades, 2 Armor upgrades, and 1 Ammo upgrade**. A Master Level with Spirits also requires **Plasma Rifle + Microwave Beam**.&#13;
+&#13;
+## New goals&#13;
+&#13;
+- Added the **Complete N Master Levels** goal, with **Master Level Count** from **1 to 6** (default **1**). Each completion must be a different Master Level.&#13;
+- Added **Complete all Master Levels** to **Additional Victory Requirements**.&#13;
+&#13;
+## Arena Checks&#13;
+&#13;
+- Added **Arena Checks**: clearing an arena sends a check. There are **96 Base Campaign**, **62 DLC**, and **108 Master Level** arenas. If you return to an arena for a different fight, that fight can be a separate check.&#13;
+- Choose which levels have them: **All Levels**, **DLC and Master Levels** (default), **Only DLC Levels**, **Only Master Levels**, or **No Levels**.&#13;
+- With **Include Slayer Gates** on, the Slayer Gate fights keep their **Slayer Gate Complete** reward instead of also sending an arena check.&#13;
+&#13;
+## New DLC pickups&#13;
+&#13;
+- Added **25 pickup checks** in the normal DLC missions: **16 BFG Ammo, 6 Soulspheres, and 3 Mega Armor**.&#13;
+- By mission: **UAC Atlantica Facility** 6, **The Blood Swamps** 8, **The Holt** 3, **The World Spear** 2, **Reclaimed Earth** 3, and **Immora** 3.&#13;
+- Renamed seven existing locations to match where they are. For example, the three Cultist Base Dopefish are now **Dopefish Below the Crane Hook**, **Dopefish Behind the Ice Wall**, and **Dopefish by the Skull Switch**.&#13;
+&#13;
+## Ultra-Nightmare&#13;
+&#13;
+- Added **Ultra-Nightmare** to **Campaign Difficulty**. You fight on Nightmare. A death that gets past **Extra Life** and **Saving Throw** sends you back to the start of the current mission or Master Level.&#13;
+- A lethal DeathLink also triggers the restart.&#13;
+- Checks you already sent stay sent, and received items are not given to you a second time.&#13;
+- Quitting or crashing does not count as a death.&#13;
+&#13;
+## Better rewards for Fortress and Slayer Gates&#13;
+&#13;
+- Added **Useful Fortress Rewards** (**0–100%**, default **75%**). It reserves that share of the Sentinel Battery rooms for progression or useful items. With all 12 rewards active, 75% guarantees 9.&#13;
+- Added **Useful Slayer Gate Rewards** (**0–100%**, default **75%**). It does the same for Slayer Gate completion rewards. With all 8 Gates active, 75% guarantees 6.&#13;
+&#13;
+## Weapon mastery&#13;
+&#13;
+- Added **Mastery Logic**:&#13;
+  - **Strict** (default): mastery challenges open in logic only once you have enough Weapon Upgrade Points for every active mastery.&#13;
+  - **Relaxed**: each challenge opens once you have 3 bundles of Weapon Upgrade Points. Progression items can be placed there, so spending points on other mods can delay you.&#13;
+  - **Excluded**: each challenge opens at 3 bundles, but its reward location only gets non-progression items.&#13;
+- **Mastery Requirements** still controls how many actions each challenge needs.&#13;
+- Each **Weapon Upgrade Points (3)** item now simply gives **+3 points**.&#13;
+&#13;
+## New and changed options&#13;
+&#13;
+- Added **Skip Cutscenes**, on by default. Turn it off to watch the openings of **Hell on Earth**, **UAC Atlantica Facility**, and **The World Spear**, and the endings of **Final Sin** and **The Dark Lord**.&#13;
+- Added **Start Inventory from Pool**. It moves an item from the pool to your starting inventory. **Start Inventory** now gives an extra copy. Create Player shows them as **Add from pool** and **Add extra**.&#13;
+- Renamed the **Logic Difficulty** values so they describe what you get. **Expert** expects less equipment, **Standard** stays the default, and **Relaxed** expects more equipment. These names were reversed in 0.7.3.&#13;
+- Renamed the **Icon's Wrath** enemy preset to **Icon of Wrath**. Its YAML value is still `icons_wrath`.&#13;
+- Capped **Density**, **Enemy Count Multiplier** (**1–500%**) and **Enemy Length** (**100–500%**). These were previously capped at 10,000%.&#13;
+- Capped **Kills per Check** at **1–1000** and a fixed **Kill Rewards** count at **1–2000**. **Auto** stays the default.&#13;
+&#13;
+## Logic and progression&#13;
+&#13;
+- Kill milestones become reachable once the missions you can reach **and complete** add up to their kill target, with a **10%** margin. Targets beyond the room's estimated kills only hold filler or traps.&#13;
+- Kills in Master Levels count toward Killsanity during play. They are not used to estimate the number of Auto rewards.&#13;
+- The logic now expects an armor-recovery source, **Flame Belch** or **Super Shotgun + Meat Hook + Meat Hook Mastery**, in the second half of the campaign.&#13;
+- In **Reclaimed Earth**, the **City Entrance** is reachable without the Meat Hook. The Meat Hook is required past it. As a random starting mission, Reclaimed Earth needs the Super Shotgun and Meat Hook in your starting inventory.&#13;
+- If an arena would be filled from a reference fight with less than half of its original enemies, it now keeps its own fight as the reference, so big arenas are no longer filled with small fights.&#13;
+- **Universal Tracker** recovers the room's settings. It can show a mastery challenge or battery room as reachable out of logic when you can afford that purchase.&#13;
+- The spoiler log has a DOOM Eternal section: mission order and Access items, goal, opening preparation, enemy preset, pool counts, and automatic adjustments.&#13;
+&#13;
+## Enemies and encounters&#13;
+&#13;
+- Fixed the **Samur** fight in **The Holt**: after dying at its checkpoint, a randomized enemy could replace Samur. Its floorless second phase now uses only flying enemies that fit.&#13;
+- Fixed zombies that replaced other enemies counting as optional in mixed fights. Only the zombies originally placed as zombies remain optional.&#13;
+- Replacement enemies that can't jump through a portal or perform the original entrance now land on the arena floor. **UAC Atlantica Facility** portals and the **The World Spear** waterfall arena were corrected.&#13;
+- When an enemy fails to spawn, the Core retries it or uses the original enemy, so one failed spawn no longer spoils the following arenas.&#13;
+- `ap_finish_encounter` can also end an encounter waiting on enemies that are already gone.&#13;
+- Fixed generation sometimes refusing a valid enemy setup with "Requested renewable pool cannot preserve native ammunition".&#13;
+&#13;
+## Items, HUD, and Automap&#13;
+&#13;
+- Items are delivered in the order you received them. An item waiting on something else no longer holds up the rest.&#13;
+- Weapon masteries wait for their weapon. Grenade upgrades wait for the Frag Grenade. Items that belong to a specific mission wait for that mission.&#13;
+- Collected pickups and their Automap markers disappear as soon as the check is confirmed.&#13;
+- On maps shared by a mission and a Master Level, only the markers of the version you loaded are shown.&#13;
+- The Fortress updates its layout when your progression changes and when you return to it.&#13;
+- The Crucible/Hammer switch indicator and its key sit beside the special weapon and equipment. They show even without the Ice Bomb or other equipment.&#13;
+&#13;
+## DeathLink&#13;
+&#13;
+- **DeathLink Grace** is now **Deaths before sending** in Settings (**0–99**, default **0**). The launcher shows how many deaths remain before the next DeathLink. Changing the value restarts the count.&#13;
+- Outgoing DeathLinks are queued by the Core and no longer get lost if sending has to be retried.&#13;
+&#13;
+## Launcher&#13;
+&#13;
+- Redesigned the launcher around four sections: **Play**, **Create Player**, **Help**, and **Settings**.&#13;
+- **Play** holds the room connection, setup progress, and chat, plus the **Items**, **Activity**, and **Hints** tabs.&#13;
+- Added **Português (Brasil)**. Select the language with the flag button and restart the launcher. In-game text follows DOOM Eternal's language setting.&#13;
+- Added an **Items** tab showing every received item, who sent it, and its status, such as **Waiting for Frag Grenade**, **Arrives in its mission**, or **Needs your attention**.&#13;
+- From the Items tab you can show only the items that need attention, use **Try again** (or **Try again (N)** for all of them at once), or use **Mark as received**.&#13;
+- Rewrote installation as four steps: **Find the game**, **Connect to a room**, **Install the room mod**, and **Start DOOM Eternal**, with per-map progress while the room is built.&#13;
+- If an installation is interrupted, the launcher shows that and offers how to recover.&#13;
+- Fixed a leftover `ap_client.exe` blocking installation as if DOOM were open. A second running DoomEAP session is now reported as such.&#13;
+- Fixed interrupted game saves blocking even a backup. The launcher now keeps the files, checks both checkpoint generations, and tells you which one it recovered.&#13;
+- Fixed the **Linux/Proton** launch-option check looking for the wrong override. Other launch options are preserved.&#13;
+- Support Reports include the item-delivery timeline, installation history, checkpoint generations, and Automap and arena diagnostics. They no longer freeze the launcher.&#13;
+&#13;
+## Bug fixes&#13;
+&#13;
+- **Saves after a crash** ([#8](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/8)): checkpoint data left half-written by a crash no longer blocks the room with "Invalid Metadata". The game keeps two checkpoint generations and recovers the last good one automatically.&#13;
+- **Ammo Refill** ([#8](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/8)): fills every ammo type you own, including the Heavy Cannon and Chaingun bullets.&#13;
+- **Arena difficulty** ([#9](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/9)): big arenas, such as the last fight in Reclaimed Earth, are no longer filled from a much smaller reference fight.&#13;
+- **Game not connecting on Linux/Proton** ([#10](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/10)): the launch-option check looks for the right override, so the Core loads and the Fortress checks appear.&#13;
+&#13;
+## Technical changes&#13;
+&#13;
+- **Item-delivery ledger:** every received item is recorded in a local database before it is delivered. Each delivery has a permanent identity, so after a disconnect, crash, or restart the launcher can tell what was delivered, what is still missing, and what needs your decision.&#13;
+- **Sentinel Core 2.0.0:** a new protocol, generated from one schema for both sides, covers 28 command types. It separates "accepted", "ran", "had an effect", and "acknowledged". Native hooks install together, and checkpoint writes keep two verifiable generations.&#13;
+- **Room data, schema 7:** the APWorld sends a fully resolved room (campaign, settings, enemy recipes, tracker data, and compatibility requirements). The launcher checks it against its own catalog before building anything.&#13;
+- **Recoverable installation:** each install records what it writes, backs up, and verifies, so the launcher can roll back its own changes and report outside changes.&#13;
+- **Room builds:** maps are built in parallel, with up to 4 worker processes, and the output stays the same on every run.&#13;
+- **Release pipeline:** every push runs checks on generated data and on end-to-end player scenarios: rooms, checks, DeathLink, delivery, recovery, spending, and room isolation. Releases are built from pinned Mod, APWorld, and Core commits, with checksums.&#13;
+&#13;
+**v0.8.0 requires a room generated with APWorld 0.8.0. Rooms from 0.7.x cannot be upgraded; keep Mod 0.7.3 with Sentinel Core 1.1.4 to finish them, or generate a new room for 0.8.0.**&#13;
+</content>
+    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.0"/>
   </entry>
 </feed>

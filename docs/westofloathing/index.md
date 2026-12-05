@@ -7,10 +7,16 @@ colorful cast of characters, some of whom are good, many of whom are bad, and a 
 
 
 ## Downloads
-- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v0.3.6-alpha/westofloathing.apworld">Latest Version (0.3.2.post3)</a>
+- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v1.0.0/westofloathing.apworld">Latest Version (1.0.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_West_of_Loathing">English</a>
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up the West of Loathing AP mod for Archipelago multiworld games.
+
+- <a href="setup_en">English by Xylen</a>
 

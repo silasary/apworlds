@@ -1,18 +1,22 @@
 # PvZ2 Gardendless
 
 PvZ2 Gardendless — A web-based reimagining of Plants vs. Zombies 2.
-Each world requires its unique Key item to access. Modern Day unlocks
-once a configurable number of world goals are met. Victory = defeat the
-Modern Day Zomboss.
+Each world requires its unique Key item to access, Modern Day included.
+Victory = complete a configurable number of worlds, where completing one
+means its Zomboss, its final level or its World Key level.
 
 
 ## Downloads
-- <a href="https://github.com/kurt-cole/pvz2ge-ap/releases/download/v0.5/pvz2gardendless.apworld">Latest Version (0.5)</a>
+- <a href="https://github.com/kurt-cole/pvz2ge-ap/releases/download/v0.5.1/pvz2gardendless.apworld">Latest Version (0.5.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_PvZ2 Gardendless">English</a>
+- <a href="en_PvZ2_Gardendless">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Mod Setup Guide
+
+How to set up the PvZ2 Gardendless Archipelago mod
+
+- <a href="setup_en">English by Trikehard</a>
 
