@@ -1,9 +1,12 @@
 # NieR:Automata
 
 ## Latest
-- <a href="https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.7/nier_automata.apworld">Latest Version (0.6.7)</a>
+- <a href="https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.8/nier_automata.apworld">Latest Version (0.6.8)</a>
 
 ## All Versions
+
+#### v0.6.8
+- <a href="https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.8/nier_automata.apworld">https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.8/nier_automata.apworld</a>
 
 #### v0.6.7
 - <a href="https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.7/nier_automata.apworld">https://github.com/ToRaNek/NierAutomataAP/releases/download/v0.6.7/nier_automata.apworld</a>

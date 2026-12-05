@@ -1,9 +1,12 @@
 # Wynncraft
 
 ## Latest
-- <a href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.4.7/wynncraft.apworld">Latest Version (0.4.7)</a>
+- <a href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.5.0/wynncraft.apworld">Latest Version (0.5.0)</a>
 
 ## All Versions
+
+#### v0.5.0
+- <a href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.5.0/wynncraft.apworld">https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.5.0/wynncraft.apworld</a>
 
 #### v0.4.7
 - <a href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.4.7/wynncraft.apworld">https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/download/v0.4.7/wynncraft.apworld</a>

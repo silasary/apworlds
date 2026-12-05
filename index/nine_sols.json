@@ -634,6 +634,21 @@
       "title": "0.7.2",
       "version_simple": "0.7.2",
       "world_version": "0.7.2"
+    },
+    "0.7.3": {
+      "created_at": "2026-12-04T18:11:44Z",
+      "description": "For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).\r\n\r\n- Fixes for potentially seed-breaking ER-related issues:\r\n\t- Removed an incorrect logical connection from \"ED (Passages) - Upper Elevator\" to \"Tianshou Arena\". There was a bunch of confusion around this since it could only matter in ER, but the door between the elevator and arena only opens after Tianshou is defeated, so it turned out to not be logically relevant even in ER.\r\n\t- Added a missing logical region for the tiny area between GOSW_MIDDLE_RIGHT_PORTAL and the pillar that initially blocks it, so ER is now aware you need to trigger the GoSE spike ball to break the pillar first.\r\n\t- Normally when you enter AF (Monitoring), the AFM node is auto-unlocked since you can't otherwise reach upper AFM from below (unless you play on `ledge_storage` logic). This wasn't working for some ER seeds, but has now been fixed.\r\n- Fixes for non-breaking ER-related issues:\r\n\t- ER connections to YC_RIGHT_PORTAL or AM_RIGHT_PORTAL have \"forced open\" the in-game doors there since 0.7.0, but the logic was unaware of this \"forcing open\" behavior. This manifested as Universal Tracker believing you could not simply walk through these doors after they were forced open. Now the logic is aware of this behavior.\r\n\t- Added a missing logical connection from \"BR - Root Node\" to \"Upper Exit\". Its absence was causing Universal Tracker to incorrectly believe you couldn't access BR_TOP_ELEVATOR when ER made you do BR backwards.\r\n\t- `prevent_annoying_runbacks: true`'s effect on the Ji runback is now disabled in ER, since it only made sense on the vanilla Ji runback.\r\n\t- Corrected position of the UT map page marker for LYR_BOTTOM_PORTAL\r\n- Attempting to start the Jiequan fight in Factory (GH) will sometimes fail if you received the final item for it while in Factory (GH). I was unable to completely fix this, but I was able to improve it so that simply Resting or Teleporting is enough to work around it; you should no longer need a whole separate save file to unblock yourself. Also, if you hit this corner case, there is now an in-game console message asking you to Rest or Teleport.\r\n",
+      "download_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.3/nine_sols.apworld",
+      "has_manifest": true,
+      "hash_sha256": "19233d02dbef1ab7564ab90f8e7ce2094eae9dfe12fb6bc4d756059a1c0439ea",
+      "html_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 3669015,
+      "source_url": "https://api.github.com/repos/IxrecsRandomizers/NineSolsArchipelagoRandomizer",
+      "tag": "0.7.3",
+      "title": "0.7.3",
+      "version_simple": "0.7.3",
+      "world_version": "0.7.3"
     }
   },
   "webworld_theme": "ocean"

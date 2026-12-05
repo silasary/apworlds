@@ -1,9 +1,12 @@
 # None
 
 ## Latest
-- <a href="https://github.com/adeko69/Clone_Drone_AP/releases/download/v2.0/clone_drone_ap.apworld">Latest Version (2.0)</a>
+- <a href="https://github.com/adeko69/Clone_Drone_AP/releases/download/v2.1/clone_drone_ap.apworld">Latest Version (2.1)</a>
 
 ## All Versions
+
+#### v2.1
+- <a href="https://github.com/adeko69/Clone_Drone_AP/releases/download/v2.1/clone_drone_ap.apworld">https://github.com/adeko69/Clone_Drone_AP/releases/download/v2.1/clone_drone_ap.apworld</a>
 
 #### v2.0
 - <a href="https://github.com/adeko69/Clone_Drone_AP/releases/download/v2.0/clone_drone_ap.apworld">https://github.com/adeko69/Clone_Drone_AP/releases/download/v2.0/clone_drone_ap.apworld</a>
