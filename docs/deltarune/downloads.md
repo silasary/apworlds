@@ -8,6 +8,9 @@
 #### v2.3.2.post2
 - <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld">https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld</a>
 
+#### v2.3.2+hotfix1
+- <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2%2Bhotfix1/deltarune.apworld">https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2%2Bhotfix1/deltarune.apworld</a>
+
 #### v2.3.2
 - <a href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld">https://github.com/theemeraldsword85/DELTARUNEAP/releases/download/v2.3.2/deltarune.apworld</a>
 

@@ -2,71 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-05T18:15:34.412711+00:00</updated>
+  <updated>2026-12-06T00:22:24.856962+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3</id>
-    <title>The Legend of Zelda: Four Swords Adventures v0.1.3.post2</title>
-    <updated>2026-12-01T16:28:53+00:00</updated>
-    <author>
-      <name>Drogings</name>
-    </author>
-    <content>* Combined all Key and Moon Pearl items into their respective level's Key and Moon Pearl items&#13;
-* The Client will remember what Doors and Gates were opened&#13;
-* Added Big Chests as locations&#13;
-* Added 3 new traps&#13;
-* Added Option to disable traps&#13;
-* Added a trick rule&#13;
-* Remade Key and Moon Pearl logic for the new system&#13;
-* Fixed some logic&#13;
-* Fire Trap now sets all 4 Links on fire&#13;
-* Fixed issue when Fire Trap is received during a transition&#13;
-* Fixed wrong Royal Jewel color in the notifications for Red and Purple&#13;
-* Fixed Duplicate Ticket message when the Client is restarted</content>
-    <link href="https://github.com/Drogebot/Archipelago-zfsa/releases/tag/v0.1.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.13</id>
-    <title>Kingdom Hearts III v2.0.0b13</title>
-    <updated>2026-12-01T17:11:15+00:00</updated>
-    <author>
-      <name>Codex</name>
-    </author>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>Logic: Fixes a frozen ingredient (010)</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.13"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Arrcival/ArchipelagoDK/releases/tag/v2.1.4</id>
-    <title>Dome Keeper v2.1.4</title>
-    <updated>2026-12-01T17:36:14+00:00</updated>
-    <author>
-      <name>Arrcival</name>
-    </author>
-    <content/>
-    <link href="https://github.com/Arrcival/ArchipelagoDK/releases/tag/v2.1.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.0.2-beta</id>
-    <title>Puyo Puyo Tetris v0.0.2b0</title>
-    <updated>2026-12-01T17:45:25+00:00</updated>
-    <author>
-      <name>dragonchem</name>
-    </author>
-    <content>First pass of the UI for the setup and tracker page, including the following fixes:&#13;
-- If star 2 is unlocked, game no longer automatically sends star 1&#13;
-- Disconnect no longer leaves client soft-locked&#13;
-- Connect page is styled like PPT menus&#13;
-- Tracker page, just as a whole&#13;
-&#13;
-</content>
-    <link href="https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.0.2-beta"/>
-  </entry>
   <entry>
     <id>https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.0</id>
     <title>Puyo Puyo Tetris v0.1.0</title>
@@ -943,6 +883,94 @@ However, UT might be inaccurate when tracking worlds generated before 0.4.8</con
     <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.8"/>
   </entry>
   <entry>
+    <id>https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.0</id>
+    <title>Hollow Knight: Silksong v0.6.0</title>
+    <updated>2026-12-04T01:21:58+00:00</updated>
+    <author>
+      <name>BatAtVideoGames</name>
+    </author>
+    <content>This update has been in the works for 1 month, hundreds of manhours were put into it by the diligent mappers and I've done my best to resolve every bug reported and add plenty of suggestions and add QoL that personally felt would enhance the randomizer in a lot of ways.&#13;
+**This will also be the last update before Sea of Sorrow release, there's a good chance you might need to downgrade your game in order to have the randomizer work**. &#13;
+Rest assured we'll be hard at work the second it drops to get the randomizer up to speed with all the new areas and other changes it might bring, so please be kind/patient. And of course as per usual I do not mind if someone wants to [buy me a coffee](https://streamlabs.com/batatvideogames/tip). &#13;
+&#13;
+## Major&#13;
+&#13;
+- **EVERY SINGLE AREA GOT LOGIC OVERHAULS. FULL GAME NOW HAS SPLIT ABILITY COMPLIANT MAPPING AND EVERY REPORT HAS BEEN RESOLVED**&#13;
+- Tons of bugfixes, see Minor and Beta below to read them all&#13;
+- We now have a [Youtube Channel](https://www.youtube.com/@Jane.Silksong) for uploading skips used in the randomizer. 22 of these are now embedded into the logic so using /explain or /get_logical_path that use these routes can spit out the corresponding skip link when needed&#13;
+- Universal Tracker now shows mapped routes that need tricks outside your selected logic, with the required trick named in the explanation&#13;
+- The in-game map markers allow for the same, but it needs to be optionally enabled under "show trick routes" in mod settings (using modmenu mod or manually editing the mod config file)&#13;
+- Journal-rando now allows chooseing between bosses/enemies/both and whether first kill/max kills/both count&#13;
+- We have a [cool website options creator](https://batatvideo.games/projects/silksong-archipelago-randomizer/options) now that lets you import and export YAMLs, save presets, search for options and also tell you about incompatible settings before generation. Also backwards compatible with older YAMLs and shows what options have been removed or renamed&#13;
+- **New options**: &#13;
+  - Added Smart Tool Usage Logic for routes that use tools in tricky ways&#13;
+  - Smart Skill Usage Logic for routes that use Silk Skills in tricky ways&#13;
+  - Voltvessel Water Pogo for routes that pogo on water electrified by Voltvessels&#13;
+  - Silk Skill Stall Logic&#13;
+  - Shaman Scuttle Slides&#13;
+  - Tool Refill Cost under Costsanity.  Choose Normal, Free or Free only for enabled skips for tool refills at benches&#13;
+- Similar to death-link, knockback-link can now be toggled in the mod settings so it can be enabled or disabled while playing&#13;
+- Added death-link back in YAML options because players cannot read, it'll remain toggle-able in mod settings mid-run&#13;
+- Hornet Statuette rando&#13;
+- Added CBT as a difficulty above Difficult for some trick settings&#13;
+&#13;
+## Minor&#13;
+&#13;
+- Hint outlines are now a lot clearer for category map markers&#13;
+- Recent Items keeps its history through benchwarps&#13;
+- Recent Items now hides while paused&#13;
+- Corrected Voltstone to Voltridian (oops)&#13;
+- Water recovery no longer selects sinking Bilewater platforms as safe respawn points&#13;
+- Updated High Halls Gauntlet and Savage Beastfly combat logic&#13;
+- Usable bind is now considered for combat logic&#13;
+- Faster Craftmetal safety checks in large multiworld generation&#13;
+- Excluded Bone Bottom Supplies, Pilgrim's Rest Supplies and Queen's Egg from Act 1 when wish shuffle is off&#13;
+- Silk Heart Logic now accepts at least one Silk Heart OR usable Weavelight&#13;
+- Fixed Act 1 seeds with vanilla skills potentially omitting the Deep Docks Simple Key, leaving five checks unreachable and causing generation failures&#13;
+- Fixed Plasmified Zango’s boss check failing to register after a normal defeat&#13;
+- bellway_access setting has been renamed to bellways_require_bell_beast to avoid confusion&#13;
+- Huntress quest logic now accepts Needle Phial for skewering when it can be equipped&#13;
+- Needle Phial remains available after completing either alchemy wish, preventing overlapping wishes from becoming impossible&#13;
+- Fixed Act 1 generation failing when Random starting location selected Songclave&#13;
+- Fixed five reachable locations being incorrectly excluded from Act 2 seeds with Silk Soar available&#13;
+- Fixed the High Halls Pale Rosary Necklace becoming uncollectable after falling below the bank vault&#13;
+- Fixed Garb of the Pilgrims incorrectly requiring Bell Beast and the Mosshome route to be in logic&#13;
+- Fixed teleporting through the Archipelago inventory menu using a Silk Skill when confirm and cast share a controller button&#13;
+- Fixed Needolin and Silkhearts not appearing in the inventory when received through Archipelago&#13;
+- Fixed the Swamp Squit first-kill pin appearing over the Bilewater Bellway instead of inside Bilewater West Hall&#13;
+- Fixed tools and Silk Skills keeping their new-item dots after being inspected in the inventory&#13;
+- Fixed the French mapper still being alive by throwing him into an active volcano&#13;
+- Fixed checks beyond Raging Conchfly appearing in logic without meeting its combat requirements. Arena’s left exit now stays closed until Raging Conchfly is defeated&#13;
+- Fixed randomized Everbloom failing to repel Abyss tendrils and prevent void-induced silk drain before completing its ritual&#13;
+- Counted tool uses now check ammo capacity, including increases from Tool Pouches and Shell Satchel&#13;
+- Garmond now waits until you win his spar before settling in Songclave when his checks are randomized&#13;
+- Added Shakra and Garmond and Zaza to Boss Credits and Journalsanity for Act 2 and Act 3 goals&#13;
+- Fixed Literacy Traps disappearing and leaving you unable to move when an elevator ride ends&#13;
+- Fixed manual tool placement requiring a Memory Locket despite already owning the slot unlock&#13;
+- Pimpillo, Cogflies and OG Silkshots crafting stations preview their rewards beside the Craftmetal icon and doesn't hide the yes/no prompts with alphabet rando on&#13;
+- 3 new literacy trap copypastas&#13;
+- Added cloak switching in the inventory. Press A to cycle between no cloak, regular, drifters and faydown cloak. Only works with what you own&#13;
+- Added Naked Pogo Logic as a separate YAML option below Crest Pogo Logic. May require downgrading cloak in inventory&#13;
+- Added support for Reserve Bind Stall routes. These require a usable Reserve Bind and both Heal Stall Logic and Smart Tool Usage Logic&#13;
+- Added Curveclaw &lt;-&gt; Curvesickle switching through the tool menu's Transform action at a bench (like Voltvessels)&#13;
+- Fixed unfinished courier deliveries blocking players from accepting other deliveries when Wish Shuffle is off&#13;
+- Drapefly/Drapelord RNG in Arborium_11 is now deterministic (2 drapeflies before shopkeeper rescue, 1 drapefly and 1 drapelord post rescue)&#13;
+- The extra AP inventory page now shows the melodies in the same order as the vanilla objective&#13;
+- start_with_maps: true includes Verdania's map when the goal is Act 3&#13;
+- Fixed Spider Strings and Druid's Eyes appearing in logic before their required quests with wish-shuffle enabled&#13;
+- Several UT images have been replaced with better ones&#13;
+&#13;
+## Beta&#13;
+&#13;
+- Fixed missing boss souls allowing traversal through several arenas&#13;
+- NPC soul portraits preload at startup to avoid freezes when receiving souls (by Skaii)&#13;
+- Fixed Dreg Husk's background animation and explosion playing without its soul in Whiteward Tunnel&#13;
+- Fixed Passing of the Age appearing in logic without Soul of Mr Mushroom when NPC Souls is enabled&#13;
+- Fixed First Kill: Tarmite appearing in logic without all Skull Cavern gauntlet souls&#13;
+- Removed "first kill" checks for enemy souls. Use enemy journal entries for basically the same effect, it was a holdover to deal with the amount of filler needed for the setting and also a "test run" of journal entries anyway</content>
+    <link href="https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/brodieberger/MMZero3Archipelago/releases/tag/v0.5.0</id>
     <title>Mega Man Zero 3 v0.5.0</title>
     <updated>2026-12-04T02:10:38+00:00</updated>
@@ -1709,5 +1737,248 @@ general docs: https://github.com/thejoshwolfe/Archipelago/blob/space-age/worlds/
 setup guide: https://github.com/thejoshwolfe/Archipelago/blob/space-age/worlds/factorio_space_age/docs/setup_en.md .&#13;
 source code: https://github.com/thejoshwolfe/Archipelago/tree/space-age/worlds/factorio_space_age .</content>
     <link href="https://github.com/thejoshwolfe/Archipelago/releases/tag/space-age-v5.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.2</id>
+    <title>Kingdom Hearts III v2.0.2</title>
+    <updated>2026-12-05T18:53:41+00:00</updated>
+    <author>
+      <name>Codex</name>
+    </author>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>__**2.0.0**__&#13;
+&#13;
+**Feature Highlights**&#13;
+0.2 added. You must own on EGS or Steam (natrually)&#13;
+The dark portal leads to 0.2 if you had the option selected. Be sure to launch the 2.8 -&gt; 0.2 game &amp; then closing at least once. __You should not have the 0.2 game open when running the KH3 AP__.&#13;
+R2 to swap to Aqua/Sora while playing, in combat, or in the death screen or in the camp menu&#13;
+R1 in the camp menu to open the accessories&#13;
+L1 to open the challenge log. (Each one is an AP check)&#13;
+Everything is AP'd in 0.2 - Challenge logs, chests, victory bonuses. I recommend not having the grinding challenges on.&#13;
+`/gameflow kh02 0` in the kh3 client *be in GOA* to reset the world just in case something goes wrong.&#13;
+&#13;
+Auto cutscene skipper&#13;
+Playable characters - Play as Kairi/Roxas/Riku/Aqua by setting it in the AP Options settings in-game, and hitting R2 while playing as Sora. Need to unlock first&#13;
+&#13;
+&#13;
+**Boss Rando**&#13;
+Fixes a few boss rando issues&#13;
+Upgraded Yozora when randomized. You've been warned :Eyes: &#13;
+&#13;
+**KH3 Client**&#13;
+Added sorting to the hint tracker&#13;
+Added filtering to the hint tracker (right click on the column)&#13;
+Added status selection in the hints tab&#13;
+The Save Manager now shows check progress for each saved run.&#13;
+Fixed a few Save Manager bugs&#13;
+&#13;
+**Misc**&#13;
+Refactored/organized most of the code + added variables for most of the magic numbers&#13;
+Fixes a Save manager bug when having 0 vanilla saves and you patch game&#13;
+Optimized a bunch of misc functions and tick ms&#13;
+Enemy/Boss/palette color randomization no longer depends on the apclient - now is entirely moved over to the dll&#13;
+Lucky emblems are remembered between deaths/saves, just like chests :slight_smile:&#13;
+Lowered APworld size by more than 50%&#13;
+Fixes chip/dale on steam not being suppressed on the space screen&#13;
+Increased the score per enemy in KG 10k heartless by x2 (so it will complete the bar at twice the speed)&#13;
+Sora collection in KG changed a bit. Only need to collect 1 sora from the first map, and then 1 more (auto collected) in the next map&#13;
+Setting the kg gameflow to 0, also resets the other extra flags related to kg (a full reset now)&#13;
+Reduced slot data size&#13;
+Fixed when the Tank Yard save point unlocks in Monstropolis's Select an Area menu.&#13;
+&#13;
+**Goal changes**&#13;
+Proofs are gone, now only heart pieces&#13;
+Heart pieces can be between 3 and 30&#13;
+{x} world completion requirement&#13;
+&#13;
+**Experimental items** (NYI)&#13;
+- Added a new Item that lets you unlock any world you want. Not sure how to implement yet, but maybe one of these ways? (it 100% breaks logic)&#13;
+1) YAML option for 'I hate BK'; After idling in GoA for 30m, give the Gate Opener item&#13;
+2) Start with {n} Gate Openers&#13;
+3) Add Gate Openers to the Pool&#13;
+- MIght add something like a keyring option that locks all chests in a map, but the item when found will give all chest loot from that world&#13;
+&#13;
+The two items are not really meant for a normal AP run, but more for like you want to run with a faster set of APworlds or just a faster game&#13;
+&#13;
+**Bug fixes**&#13;
+Can no longer die via deathlink during aethletic flow (air step) as this causes bad things to happen&#13;
+Battlegate 0 is now available + is now a check&#13;
+EXP mult + blvl sync settings are now properly set via the YAML&#13;
+Fixes ingredient logic to not be tied to chest logic (still uses its reference logic though)&#13;
+Some seed generation issues fixed&#13;
+Data fights no longer give vanilla rewards&#13;
+&#13;
+**Tracker**&#13;
+Renamed ingredient pickups to be more friendly&#13;
+&#13;
+**GoA**&#13;
+ Twilight town portal is now pink based on story value, not a 'done' value&#13;
+&#13;
+**YAML**&#13;
+Added the YAML generator to the kh3 client. Also includes an easy multigen + run local server button.&#13;
+Roxas chestsanity: lets playable Roxas open oblivion/oathkeeper chests when chestsanity on. Only really takes affect when you add him to your starting inventory.&#13;
+Added a setting for skipping kairi heart pieces in scala remind (just have to go beat darkside)&#13;
+Fixed (Added?) Auto cutscene skipper. Added to the ingame settings&#13;
+Added Exclude Caribbean Ingredients for Ingredientsanity and Ingredientsanity+&#13;
+Added hints for Keyblade styles, plus the Keyblades or party members that unlock world portals&#13;
+(Generation) Removed the Rock Titan wall-run bonus check.&#13;
+Added Mixed to Portal Unlocks. Each world has a 50/50 chance to open with its Keyblade or its party member&#13;
+You can now receive items during special battles&#13;
+&#13;
+**Friends**&#13;
+All friends can now swim underwater and attack&#13;
+Friends should now teleport into the arena fine&#13;
+Xion / Kairi now heal when following outside of combat&#13;
+&#13;
+**Playable chars**&#13;
+Kairi's idle pose is now a thing. It was unused by the devs. Keyblade also vanishes on out of combat/idle timer similar to Sora.&#13;
+Added wall run for all alt characters (they borrow from Sora's wall run anim)&#13;
+Added the ability to ground slam&#13;
+Swim given to all of them via Sora anms&#13;
+Pirate ship, map, barrel, chest, ingredient, goa portal, save point reaction given to all (lmk if i missed one)&#13;
+They can also use the camera to take pics&#13;
+Added the flowmotion particle when swapping&#13;
+&#13;
+**Finish 0.2 to gain the ability to swap to Aqua at any point in the AP.&#13;
+Finish KG to play as Roxas&#13;
+Finish Remind to play as Kairi**&#13;
+&#13;
+Playable characters can now ledge grab/jump at the apex&#13;
+Adjusted camera height on kairi slightly to match sora&#13;
+Adds a bunch of remaining reactions to playable characters that initially didnt work&#13;
+Adds idle stance to Roxas&#13;
+Kairi idle/outside of combat animations pulled from other characters&#13;
+Kairi's shotlock is now x2 magic scaling&#13;
+Playable characters now gain +accessory/item/equipment/hp/mp bonuses, and gain double flight, jump, scan from sora.&#13;
+Kairi can glide once Sora has it&#13;
+They have 100 max AP&#13;
+KG/Remind now work fine with playable characters and teleport them to the correct spot after cutscenes&#13;
+&#13;
+**Traps**&#13;
+Added King Mickey Trap&#13;
+Added Betrayal Trap (friends attack you)&#13;
+&#13;
+**Game**&#13;
+Added the race marker to The Caribbean’s nautical chart&#13;
+&#13;
+**Vanilla Tweak (fix?)**&#13;
+Bix hero six friend rescue: can no longer damage the elemental goo/pole spin bots with keyblade hits.&#13;
+Red = Fire&#13;
+Blue = Blizz or Water&#13;
+Yellow = Thunder</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Cocoayashi/DressmakerArchipelago/releases/tag/v1.0.0</id>
+    <title>Dressmaker v1.1.0</title>
+    <updated>2026-12-05T19:21:26+00:00</updated>
+    <author>
+      <name>Cocoyasi</name>
+    </author>
+    <content>Updated for December 5th update&#13;
+&#13;
+-added frabric checks to be turned off or on&#13;
+         - if you turn fabric checks on, you will get fabric as a reward with one fabric at a time&#13;
+         - if off, you will get fabrics in bundles of 10&#13;
+-gold amount given is now configurable&#13;
+-bug fix: sketchbook no longer shows blank on first launch of save&#13;
+-bug fix: vanilla unlocks no longer show when you level up</content>
+    <link href="https://github.com/Cocoayashi/DressmakerArchipelago/releases/tag/v1.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2%2Bhotfix1</id>
+    <title>Deltarune v2.3.2+hotfix1</title>
+    <updated>2026-12-05T20:55:54+00:00</updated>
+    <author>
+      <name>Mewlif</name>
+    </author>
+    <author>
+      <name>theemeraldsword85</name>
+    </author>
+    <author>
+      <name>Tenebrosful</name>
+    </author>
+    <author>
+      <name>Vintagix</name>
+    </author>
+    <author>
+      <name>Deadzi</name>
+    </author>
+    <author>
+      <name>Charaster</name>
+    </author>
+    <author>
+      <name>Potato</name>
+    </author>
+    <author>
+      <name>TerraFail457</name>
+    </author>
+    <content>[Setup Guide](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/setup_en.md) - [Q&amp;A](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/en_DELTARUNE.md) - [Credits](https://github.com/theemeraldsword85/DELTARUNEAP/blob/main/worlds/deltarune/docs/DELTARUNEAP%20CREDITS.md)&#13;
+&#13;
+[Game Mod Releases](https://github.com/Tenebrosful/DeltaruneAP-mod/releases)&#13;
+Or, alternatively,&#13;
+[GameBanana Page](https://gamebanana.com/mods/699556)&#13;
+&#13;
+Report bugs either on the [Discord Channel](https://discord.com/channels/731205301247803413/1481971897024516250) or the [GitHub Issues Tab](https://github.com/theemeraldsword85/DELTARUNEAP/issues)!&#13;
+&#13;
+### **INCOMPATIBLE WITH ALL VERSIONS BEFORE 2.3.2**&#13;
+&#13;
+## Chapter 1&#13;
+&#13;
+- I meant to rename the lost recruits too I promise&#13;
+&#13;
+## Chapter 2&#13;
+&#13;
+- Fixed a logic issue with Spamton's Shop not being in logic with speedrun glitches in accordance with a recent mod change</content>
+    <link href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2%2Bhotfix1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.1</id>
+    <title>Toy Story 2 v4.0.1</title>
+    <updated>2026-12-05T21:11:44+00:00</updated>
+    <author>
+      <name>imklubb</name>
+    </author>
+    <content># New **_(PS1 &amp; PC)_**&#13;
+ - **Randomizer Menu** &#13;
+   - The "Randomizer Hint" menu on the pause screen has been renamed to "Randomizer"&#13;
+   - The item feed setting has been moved to this menu with it defaulting to `Both` &#13;
+   - The original client option in QOL and Hotkey have been replaced in lieu of this&#13;
+ - **Omit Souls Option** &#13;
+   - A new option has been added to let you omit specific souls from being randomized. Each one listed will be given to you at the start if you randomize souls&#13;
+&#13;
+# **Color Coding** _**(PC)**_&#13;
+ - The PC version now color codes on screen text similar to the PS1 version. It should now be easier to tell what you have and can do at a glance.&#13;
+&#13;
+# Logic **_(PS1 &amp; PC)_**&#13;
+ - The following levels have had their logic tweaked &#13;
+   - Alleys and Gullies&#13;
+   - Al's Toy Barn&#13;
+   - Al's Penthouse&#13;
+&#13;
+# Credits&#13;
+PS1 - @imklubb &#13;
+PC - @cheeseandcereal </content>
+    <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.6</id>
+    <title>Homura-Hime v0.4.6</title>
+    <updated>2026-12-05T22:12:55+00:00</updated>
+    <author>
+      <name>Kevin Anderson</name>
+    </author>
+    <content>Client-only release: fixes for replaying chapters that are already cleared. See README for installation instructions.
+
+**Update the plugin. The .apworld only changes its version number** (it is built with the plugin so the two match), so seeds from 0.4.x play as they are and nothing has to be regenerated. Saves and server records are not touched.
+
+### Fixes:
+
+- **Replaying a cleared chapter starts it fresh.** The first time you enter a chapter you have already cleared from outside it (the Chapter Select, the pause menu's travel list or a door), its saved progress is wiped, as the game does after the ending. Before, the level came up half-played and quests could not be completed. Moving between areas of the chapter you are in does not wipe again.
+- **The game no longer locks up on load.** A level whose intro had already been passed could leave the player frozen, because its intro held the player lock and was then switched off. The lock is released after about a second.
+</content>
+    <link href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.4.6"/>
   </entry>
 </feed>

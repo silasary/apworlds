@@ -1,259 +1,197 @@
-# Mario Golf: Toadstool Tour Setup
+# Installing Mario Golf: Toadstool Tour Archipelago
 
-This guide describes the 1.0 setup. Use a fresh or dedicated copied
-Dolphin memory card. The recommended YAML keeps experimental features outside
-the room and the MGTT client warns when a generated slot enables them.
+## 1.1.1-rc4 Options Creator
 
-## Requirements
+Select guaranteed clubs from the equipment list in the Archipelago player-options
+form. For a text-based creator, the accepted woods are 1W, 3W and 4W; the irons
+are 3I through 9I; the wedges are PW, AW and SW. The putter choices are
+30 ft Putter, 100 ft Putter and 200 ft Putter. For example:
 
-- Archipelago 0.6.7.
-- A legally dumped, exact NTSC-U disc image (`GFTE01`).
-- Official Dolphin.
-- Python 3.10 or newer for the patch/build scripts and client dependencies.
-
-## Install or build the APWorld
-
-Remove every older MGTT APWorld, install the current package, and completely
-restart Archipelago Launcher. A developer can rebuild the same package locally
-with:
-
-```sh
-python3 tools/build_apworld.py
+```yaml
+guaranteed_starting_clubs: [1W, 7I, SW, 30 ft Putter]
 ```
 
-Start with `MGTT_1.0_Recommended.yaml`. It uses four starting golfers, one wood,
-one iron, and one wedge per golfer, per-character putter ranges, vanilla spin,
-and verified 1P/2P Ring Attack. `MGTT_One_Club_Per_Golfer.yaml` is the harder
-alternative. Optional Coin Attack, Speed Golf, practice/challenge, Congo
-Canopy, per-course Character Match, shuffled-spin, and 3P/4P Ring Attack
-settings are available for testing but produce an explicit client warning.
+General Accomplishment Checks is the parent switch. Leave it on and turn
+Include Rare Shots off to remove just the hole-in-one, albatross, 50-foot
+putt, bunker chip-in and 100-yard hole-out. Single-drive and cumulative
+distance checks each have their own switch under General Accomplishments.
+The 300-yard drive has live confirmation. The final 100,000-yard driving and
+over-1,000-foot holed-putt thresholds still need end-to-end confirmation.
 
-## Create the patched copy
+Locked native golfer portraits and main-mode icons dim by default. Older
+YAMLs with an explicit visual setting retain that preference.
 
-The patcher verifies the full ISO and `main.dol`, refuses unknown revisions,
-and will not overwrite its input:
+## 1.1.1-rc3 custom starts
 
-```sh
-python3 tools/patch_iso.py "/path/to/Mario Golf - Toadstool Tour (USA).iso" \
-  "/path/to/MGTT-Archipelago.iso"
-```
+Choose **Guaranteed Starting Clubs and Putter Lengths** to begin with specific
+equipment. For example, `guaranteed_starting_clubs: [1W, 7I, 30 ft Putter]`
+gives each golfer the driver, seven iron and short putter. Pinned equipment
+counts toward the starting quantities. Pinning extra pieces expands the bag.
+Set Starting Woods, Irons or Wedges to customize its composition; when all
+three are zero the existing Starting Clubs or Balanced Bags setting applies.
+Balanced Bags always includes at least one of each type. Vanilla clubs start full.
 
-Keep the source and patched ISO private. Neither may be redistributed.
+Use **Follow Club Distribution** for shared lengths with global bags and
+independently rolled lengths with character bags. Shuffle Putter Ranges and
+Approach Shot must be on for lengths to be restricted. Specific putters are
+guaranteed for everyone in either scope.
 
-## Configure Dolphin on macOS
+Guaranteed Starting Modes and Courses count toward their starting totals.
+At least one of Tournament and Ring Attack is included. Course selection
+applies to regular and Star course access; Ring Attack uses its own sequence.
 
-The client uses Dolphin's built-in PowerPC GDB server on macOS. Close Dolphin,
-open the active Dolphin User folder's `Config/Dolphin.ini`, and add:
+Tighter Equipment Logic budgets regular tournament placements and Ring Attack
+according to course difficulty. The final two courses and every Star tournament
+require a Star golfer whose own bag has a wood, iron, wedge and 30-foot putter.
+For Star tournaments the same golfer must also have either the 100- or 200-foot
+putter. This applies to top-three finishes, first place, winning any Star
+tournament, and tournament victory goals.
+Players can enter and earn checks earlier. Seven Under With Each Golfer and
+Rare Shot Accomplishments can be switched off independently when generating.
 
-```ini
-[General]
-GDBPort = 55000
-```
+## 1.1.1-rc2 testing update
 
-If `[General]` already exists, add only the `GDBPort` line to that section.
-Launch the patched game. It may initially appear paused while waiting for the
-bridge. Then launch **Mario Golf: Toadstool Tour Client** from Archipelago and
-connect with the generated slot name.
+Use `/mgtt_checks` to see server-confirmed progress by category, or
+`/mgtt_checks Lakitu Valley` to list the matching checks in your slot.
+The client now reads single-hole coin feats from the banked player scorecard.
+Congo Canopy Front 9 can also report directly from its finished scoreboard.
+New seeds require access to Stroke Play or Tournament before the generator
+can rely on the generic birdie, albatross, 300-yard drive or individual
+putt-distance checks. Early clears in other modes still count.
 
-If the GDB bridge exits or disconnects, stop and restart emulation before
-relaunching the client; Dolphin's GDB listener is one connection per boot.
+This is an APWorld-only stability candidate using the **unchanged 1.1.0 game patch**.
+Existing 1.1.0 rooms retain their items, locations, goals and checked history.
+Close the client before replacing mgtt.apworld, then reopen and reconnect.
+Do not generate a replacement room to update an existing game.
 
-## Configure Dolphin on Windows or Linux
+New-room options `accomplishment_checks`, `course_accomplishment_checks`, and
+`golfer_accomplishment_checks` remove whole feat packages when set to false.
+All default to true, preserving existing YAMLs. Excluding a location is not the
+same as removing it. A reduced pool must still hold all shuffled items.
 
-Install the bridge dependency:
+For coin reports, run `/mgtt_coins`: it shows the current P1 card plus confirmed
+and pending per-golfer totals. Stay connected before playing. Old imported
+scorecards are baselined, not automatically awarded. Use one gameplay client
+per slot. Unacknowledged absolute coin totals now have a local backup.
 
-```sh
-python -m pip install -r mgtt/requirements.txt
-```
+If an older seed's save has blocked Ring Attack clears, back up that card, connect
+to the correct room, return to **character select**, and use `/mgtt_ring_replay`.
+This resets only imported, unreported Ring Attack stars so you can replay those
+levels. It preserves AP-confirmed clears, all other save data and the server's
+check history. It does not cheat in checks or items. Wait for the repair message
+before entering Ring Attack. Re-clearing levels on a clean card can also recover
+from the old seed baseline while the client observes Ring Attack play.
 
-Start the patched game, launch **Mario Golf: Toadstool Tour Client**, and
-connect with the generated slot name. The automatic backend uses
-`dolphin-memory-engine` on these platforms.
+The optional 1.1.1-rc1 PopTracker marks removed accomplishment packages inactive;
+1.1.0's tracker still tracks inventory but does not know these new switches.
 
-Opening an Archipelago connection link for an MGTT slot should launch that same
-client automatically. Version 0.7.2 accepts the positional link format emitted
-by Archipelago 0.6.7 and transfers the embedded slot name/password into the
-login. Version 0.7.3 also loads the built-in GFTE01 address map directly from
-the installed APWorld ZIP on Windows. Version 0.7.4 releases a stale
-`dolphin-memory-engine` attachment before retrying and distinguishes a
-not-yet-running/wrong Dolphin process from an unpatched retail ISO. If startup
-fails, a visible error dialog
-points to the Archipelago log
-folder instead of allowing the child process to disappear silently.
+The installation instructions below apply to the unchanged base patch.
 
-The supported clean ISO is GFTE01, 1,459,978,240 bytes, with SHA-256
-`08a1f0c1f7336418fa814a19907f2094d81062d5e7636ab096a43c41132410f0`.
-Do not use a different region or revision.
+## What you need
 
-On Windows, verify the image with `Get-FileHash -Algorithm SHA256`. Close all
-Dolphin instances, start only the verified patched image, wait until emulation
-begins, and then launch the MGTT client.
+- Archipelago. **0.6.7 is the tested compatibility baseline** and the minimum declared by this APWorld.
+- Dolphin for GameCube emulation.
+- Your own clean **USA GFTE01** Mario Golf: Toadstool Tour ISO, exactly **1,459,978,240 bytes**.
+- The official **1.1.0 APWorld and matching patch**. The PopTracker is optional.
 
-To use Dolphin GDB explicitly instead, configure the same `GDBPort` setting and
-launch the client with `--dolphin-backend gdb`.
+Required clean ISO SHA-256:
 
-## Current behavior
+`08a1f0c1f7336418fa814a19907f2094d81062d5e7636ab096a43c41132410f0`
 
-The window title now identifies the client as **Archipelago Mario Golf:
-Toadstool Tour Client**. `/mgtt_status`, `/mgtt_inventory`,
-`/mgtt_messages`, and `/mgtt_diagnostics <label>` report or export bridge,
-inventory, popup-queue, and sanitized support state. Clear log
-messages announce when the patched game connects to or disconnects from
-Dolphin. Native Archipelago popups are disabled for 1.0 because
-they share unsafe retail dialog state; item receipts and completed checks are
-shown immediately in the MGTT client window. Every native golfer has one
-progressive item name: the first received
-copy grants the base golfer and the second grants the Star golfer. The bridge
-synchronizes golfer/Star presentation, twelve independent Tournament course
-permissions, the standard-club limiter,
-putter/Approach shot type, global or per-golfer standard clubs, spin permission
-masks, and progressive Power Shot capacity. Spin and zero-capacity Power
-enforcement are not currently playable gates. It reports
-retail tournament, Character Match, and 1P–4P Ring Attack records, plus live shot
-and round results.
+Patched 1.1.0 ISO SHA-256:
 
-Enter `/clubs` to show the global standard-club inventory in the MGTT client
-window. With per-character clubs, use `/clubs Mario` (or
-another native golfer); omitting the name uses the active golfer when one is
-known. Spaces, underscores, joined names, and unique short forms are accepted,
-including `/clubs Diddy`, `/clubs Diddy_Kong`, and `/clubs DiddyKong`.
-`shuffle_clubs: per_character` starts each golfer with one random standard club.
-`shuffle_clubs: per_character_balanced` instead starts every golfer with one
-random wood, one random iron, and one random wedge; the other ten clubs remain
-independent Archipelago items for that golfer. Both choices use the same native
-per-golfer bag enforcement.
-The desktop answer is immediate. Native `/clubs` popups remain disabled with
-the rest of the unsafe retail message bridge.
+`859b850cf14546404f0c2556b62dcb39451177edf071a9ace5e550d5c146dca0`
 
-Receiving `Advance Tour Golfers - Neil & Ella` can create a byte-exact captured
-transfer record only when both copies of a slot are blank. The 15 custom
-club-set items update the managed Neil/Ella record. Genuine transferred
-golfers are preserved byte-for-byte, mismatched primary/mirror copies are not
-modified, and populated profiles are never automatically deleted. If every
-slot is occupied or an existing transfer can bypass shuffled golfer access,
-the client displays a one-time warning.
+Another region, an already-patched image, or an RVZ file is not valid patch input. If you use RVZ, convert your own dump back to ISO in Dolphin first; the resulting clean ISO must pass the checksum.
 
-`advance_tour_golfer_stats` controls the driving-distance fields of AP-created
-Neil/Ella records. `weak` gives Neil/Ella 205/200 yards, `standard` gives
-305/300 and is the default, and `overpowered` gives 405/400. `random` selects
-one of those complete pairs once during seed generation and serializes the
-resolved choice, so reconnects cannot reroll it. This option never rewrites the
-stats of genuine transferred golfers on an already populated card.
+## 1. Install the APWorld
 
-`shuffle_tournaments` places access to the six physical courses in the
-multiworld. `starting_tournaments` is retained as the YAML key for
-compatibility, but its display name is **Starting Regular Courses**: it chooses
-how many random regular courses begin owned, from 1 through 6, and defaults to
-one. A regular course item opens its corresponding course anywhere the game
-uses course access, including regular Tournament, Star Tournament, and
-Character Match. The
-default `character_match_course_access: follow_tournament_items` follows those
-items; the compatibility value `all_courses` precollects all six. The six old
-`Tournament - <Star event>` item IDs remain readable for older rooms but are
-retired from new generation. `Tournament and Star Tournament Modes` is a
-single progression item covering both halves of the retail Tournament feature, and
-the matching course item authorizes both versions with either a base or Star
-golfer.
+Close Archipelago and the MGTT client. Put **mgtt.apworld** in Archipelago's **custom_worlds** folder. Remove older or duplicate MGTT APWorlds from that folder, then restart Archipelago.
 
-`starting_characters` accepts 1 through all 16 native golfers and defaults to
-four. Per-character standard clubs are the intended/default club scope. Global
-and vanilla club scopes remain available for compatibility and smaller rooms.
-The default `ring_shot_player_counts: one_and_two_player` includes the verified
-1P and 2P checks and raises the effective starting roster to at least four.
-`single_player_only` keeps only 1P checks. The opt-in `all_player_counts` also
-includes 3P and 4P checks and raises the effective starting roster to at least
-four golfers. Player 1 uses the Archipelago club bag in multiplayer Ring
-Attack; players 2–4 intentionally retain full retail bags for 1.0 stability.
-The configured and effective counts are both recorded in slot data.
+Keep the file named **mgtt.apworld**. Do not unzip it or rename it to include a version number. A ZIP-based internal format is normal.
 
-Per-character putter ranges are the default. Each supported golfer starts with
-one random range and can receive the other two independently. `global` remains
-available as a compatibility/fallback scope if controller testing uncovers a
-blocking per-golfer issue.
+The game is listed as **Mario Golf: Toadstool Tour**. Use the MGTT client entry in the launcher, not the generic text client.
 
-When `shuffle_power_shots` is enabled, `starting_power_shot_capacity` accepts
-1 through 9 and defaults to 6. Remaining progressive capacity copies are
-placed until the player can reach 9. When shuffling is disabled, retail's
-six-shot capacity is used. This configured capacity applies only to regular
-Tournament, Star Tournament, and Stroke Play; Ring Attack and other modes keep
-their native mode-specific Power Shot rules.
+## 2. Patch your own ISO
 
-Ring Attack also keeps its retail course progression. Clear all six levels on
-the current course to reveal the next course. Physical AP course items do not
-gate this menu; confirmed Ring Attack checks are restored into the native save
-records so progress survives reconnects and golfer changes.
+Extract the outer release bundle or the standalone Patch ZIP into a normal folder. Inside it you should have:
 
-Generated worlds use Mulligans for otherwise-empty locations, up to a cap of
-99. The supported 1.0 option catalog stays within that cap, so it generates no
-`Nothing` items. There is no trap option in 1.0, and no trap can enter a
-generated item pool.
+- `MGTT-1.1.0.mgttpatch`
+- `Apply Patch.cmd`
+- `Apply-MGTTPatch.ps1`
+- `mgtt_patch.py`
 
-The bundled `MGTT_Standard_Tour.yaml`, `MGTT_Short_Tour.yaml`, and
-`MGTT_Complete_Tour.yaml` examples provide recommended, shorter, and maximal
-starting points. They are ordinary YAMLs and can be copied and adjusted.
+### Windows — drag and drop
 
-The `goal` choices are `all_tournaments`, `all_pro_character_matches`,
-`all_single_player_ring_shots`, and `all_three`. All Tournaments requires first
-place in every regular and Star Tournament. The Character Match goal requires
-victories over all 16 native opponents on Pro difficulty. All Three combines
-those two sets with all 36 one-player Ring Attack clears. Invitation letters
-and retail Star awards are local vanilla behavior only. The historical
-`all_star_characters` spelling remains a compatibility alias for the Pro-match
-goal, and `bowser_championship` remains an alias for `all_tournaments`.
+Keep exactly one .mgttpatch in that folder. Drag your **clean ISO** onto **Apply Patch.cmd**. Follow the prompts, wait for success, and use the newly created ISO. This Windows route uses PowerShell and does not require Python.
 
-The client recognizes renamed transferred golfers from agreeing
-primary/mirror records. The two roles participate in per-character standard
-club and spin shuffling, and `/clubs Neil` or `/clubs Ella` reports their bags.
-Names such as Joshy/Sally remain visible in-game and are shown beside the
-mapped role. The native guard denies transferred-golfer cursor values 16/17
-until the pair item is received without rewriting genuine records.
+Do not run the command file from inside the ZIP preview. The inner patch is itself a ZIP-based container, but its filename must end in **.mgttpatch**, not **.mgttpatch.zip**. Turn on filename extensions in Explorer if unsure.
 
-The client publishes compact roster/mode/difficulty permissions. 0.9.4's
-generic widget patches did not intercept the real confirmation paths and were
-removed. The development patch now guards the capture-verified character-grid
-and main/Side Games confirmation instructions. It recognizes Putting Practice
-and its three difficulty entries, suppresses A for locked selections, and plays
-the retail unavailable sound. Replacement-ISO controller acceptance is still
-pending. Doubles, Club Slots, and Training remain local in the current model;
-Match Play and Skins Match are not Toadstool Tour modes.
+### Python alternative — Windows, macOS or Linux
 
-`enable_debug_commands` defaults to false. The complete and expanded capture
-profiles set it true to expose `/mgtt_debug_item` and `/mgtt_debug_check` in a
-dedicated test room; those commands use real server ReceivedItems and
-LocationChecks paths and permanently alter that room.
-
-The same debug-only gate protects `/mgtt_debug_loadout <golfer>`. In a
-per-character club room it requests all 13 clubs for that golfer; in a global
-room it requests the global set. It also requests all putter ranges and
-Approach Shot. Wait for the server's ReceivedItems messages before recording a
-Character Match or other full-bag capture.
-
-Unmapped contest and aggregate special-mode checks are kept out of the default
-profile. Near-Pin uses its saved aggregate leaderboard and YAML distance
-target. Coin Attack results feed seed-persistent cumulative counters;
-practice/challenge and Congo Canopy score locations remain opt-in. The 1.0
-supported boundary includes Birdie Challenge Front 9 and Congo Canopy Front 9;
-the longer-round IDs remain reserved.
-
-## Capture a diagnostic snapshot
-
-Version 0.8.2 added a read-only calibration command for the remaining native
-selectors and result fields. While the client says Dolphin is connected, leave
-the game on the screen to capture and enter:
+Install Python 3.10 or newer if necessary. In **PowerShell or Terminal**, change to the extracted patch folder and run:
 
 ```text
-/mgtt_capture near-pin-start
+python mgtt_patch.py apply "clean.iso" "MGTT-1.1.0.mgttpatch" "MGTT-Archipelago-1.1.0.iso"
 ```
 
-The client writes `MGTT-capture-...zip` to Archipelago's `logs` folder and
-prints the exact path. The command reads emulated RAM only; it does not write
-game memory or modify the memory card. Version 0.8.4 writes to a temporary file,
-verifies every read length, records per-range SHA-256 hashes, and publishes the
-ZIP only after it is complete. Use a short label and wait for the “saved to”
-message before continuing.
+On macOS/Linux, use `python3` if that is your Python command. Replace the filenames with full quoted paths if they are elsewhere.
 
-Before each upload batch, also run `/mgtt_diagnostics batch-name`. It writes a
-small JSON file beside the captures without the Archipelago server address or
-password. If the client finds multiple MGTT APWorld archives in
-`custom_worlds`, it prints a warning; remove the older copies and restart the
-Launcher before testing.
+This is a shell command, **not** Python code: do not type it into a Python `>>>` prompt. You can run it from any folder if you supply full paths to the script, input ISO, patch and output ISO.
+
+Both patchers validate the source and output checksums, retain the clean source, and refuse to overwrite an existing output. Allow about 1.5 GB of free space for the new image.
+
+## 3. Generate and host a room
+
+Choose **one** provided YAML per MGTT player. Edit its `name` and settings, then generate your multiworld using Archipelago with this APWorld installed. Each player needs a unique slot name. The person generating needs every custom APWorld used by the room.
+
+The Recommended, Balanced Bags and Full Features YAMLs are **alternatives**, not three required players. Use the resulting generated game to host a room. Installing a custom world locally does not automatically add it to a website's YAML-generation list.
+
+## 4. Start playing
+
+1. Stop Dolphin before changing memory cards. Back up existing saves.
+2. For a new AP slot, use a dedicated fresh GameCube memory card or GCI-folder save environment. Do not delete/swap a card after booting; the loaded save is already in RAM.
+3. Cold-boot the **new 1.1.0-patched ISO** in Dolphin. Do not load an old Dolphin savestate.
+4. Open the MGTT client from Archipelago Launcher. Connect with the room's server/address, exact slot name and password if required.
+5. Wait for both slot authentication and the game's connection/inventory messages. Keep the client running while playing.
+6. Save and exit normally when possible. Use one gameplay client per slot. An additional PopTracker connection is fine.
+
+The client connects to Dolphin through its memory interface; you do not enter the Archipelago server in Dolphin. Windows uses direct memory access by default. On macOS the client defaults to Dolphin's GDB interface at 127.0.0.1:55000; Dolphin must be configured to expose that local interface. Windows is the primary packaged launcher workflow; other platforms require the corresponding Dolphin and Python dependency setup.
+
+### macOS GDB connection
+
+With Dolphin closed, open the active Dolphin User folder's Config/Dolphin.ini.
+In its existing [General] section add GDBPort = 55000 (or create that section
+if missing). Start the patched game, then start the MGTT client. The game may
+wait for that first connection before running. After a GDB disconnection,
+stop and restart emulation before reconnecting. Keep the debug interface local;
+do not forward its port to the internet.
+
+If running the client from an Archipelago source checkout on Windows/Linux,
+install mgtt/requirements.txt into that same Python environment. Do not install
+dependencies into an unrelated Python and expect a frozen Windows launcher to
+use them. The launcher-installed APWorld path and source-development path are
+different setups.
+
+## 5. Optional PopTracker
+
+Install PopTracker 0.35.3 or newer. Put **MGTT-PopTracker-1.1.0.zip** in its packs folder and load it without extracting it. Click its AP connection button and use the same server and slot as the MGTT client.
+
+The MGTT client publishes full inventory snapshots for startup/reconnect refresh. Choose the compact, per-character or global layout to match your preference. Manual tracker clicks only change your local display; they do not award checks in Archipelago.
+
+## Updating a prerelease game
+
+- Replace the APWorld and **repatch the clean ISO with 1.1.0**. RC1/RC2 use the same protocol number, but their ISO lacks this release's multiplayer auto-club fix.
+- Public item/location IDs are retained. Existing rooms keep their generated options and locations; they do not gain new checks merely by replacing the client.
+- Use a fresh room/save to experience the full release settings. Do not mix saves or savestates between slots.
+- Old false checks cannot be retracted. Existing duplicate Advance Tour records are preserved rather than deleted automatically.
+- The new durable mulligan ledger begins with this version; spending that an older client never recorded cannot be reconstructed.
+- Keep the client's `mgtt-state` folder in the Archipelago user-data directory. It backs up pending mulligan spending and distance credit if a connection is interrupted.
+
+## If something goes wrong
+
+First check the APWorld version, patched ISO checksum, exact slot name, and whether Dolphin was cold-booted with the intended save. Keep both the Archipelago client log and any error message.
+
+If a check is missed or incorrectly awarded, note the course, mode, golfer, human/CPU turn and what happened. If still near the event, run `/mgtt_diagnostics short-label` and `/mgtt_capture short-label`, wait for capture completion, and attach the outputs to your report. Do not upload an ISO or memory card. Captures contain game memory; share them privately for diagnosis, not as release assets.
+
+If debug commands are enabled in the room's YAML, `/help` lists the available item/check tools. Server permissions can still affect cheat delivery. Turn debugging on before generation if your group wants that fallback.

@@ -5,7 +5,7 @@ and tuned around parries, combos and Blessed Shots.
 
 
 ## Downloads
-- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.5/homura_hime.apworld">Latest Version (0.4.5)</a>
+- <a href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/download/v0.4.6/homura_hime.apworld">Latest Version (0.4.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

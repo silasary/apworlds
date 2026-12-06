@@ -1,7 +1,7 @@
 -- ============================================================================
 -- Toy Story 2 (PS1) Archipelago - ALL-IN-ONE BizHawk script
 -- ----------------------------------------------------------------------------
--- CONNECTOR VERSION: 4.0.0   <-- must match the .apworld release.
+-- CONNECTOR VERSION: 4.0.1   <-- must match the .apworld release.
 --   If a player reports odd behaviour (e.g. checks sending early), have them
 --   confirm this line. It is also printed in the BizHawk Lua console on load and
 --   again when settings are received, so they can read it back without opening
@@ -28,7 +28,7 @@
 -- Single source of truth for the connector release version (see header). Bump this
 -- in lockstep with the .apworld release. Global so it stays in scope across the
 -- Part 1 / Part 2 do...end blocks without consuming a local slot.
-TS2_VERSION = "4.0.0"
+TS2_VERSION = "4.0.1"
 -- Free-text build tag, printed beside the version on load. NOT parsed anywhere:
 -- the client and the title screen only ever read TS2_VERSION, so a hotfix can
 -- be told apart in a player's console without tripping the version check.
@@ -5593,13 +5593,8 @@ function select_is_pressed()
 end
 
 function update_item_feed()
-    -- Debounced Select press -> bump the cycle counter (skip during cutscene trap).
-    local sel_down = select_is_pressed() and not CS.active
-    if sel_down and not feed_select_was_down then
-        local c = mainmemory.read_u8(FEED_CYCLE_ADDR)
-        mainmemory.write_u8(FEED_CYCLE_ADDR, (c + 1) % 256)
-    end
-    feed_select_was_down = sel_down
+    -- 4.0.1: the feed's mode is picked in the pause menu's RANDOMIZER page
+    -- (TS2Q, "item feed"), not with Select any more; the client remembers it.
 
     local seq = mainmemory.read_u8(0x1FEA00)
     if seq ~= feed.seq then
@@ -8093,8 +8088,9 @@ end)()
 --   * Level Select: every card can be browsed (the PPT counter shows your AP
 --     tokens; the map no longer jumps ahead by itself), and the card you're on
 --     says whether it's open and, if not, why.
---   * RANDOMIZER HINTS under the pause menu: Rex's hiding spot (Hide 'n Seek)
---     and the Star Command Missions table, both from the client.
+--   * RANDOMIZER under the pause menu: Rex's hiding spot (Hide 'n Seek), the
+--     Star Command Missions table (both from the client) and, 4.0.1, the item
+--     feed's mode (was the Select button).
 --   * Quick Loads skip the recap after a coin level and a boss's results.
 --   * No laser: the gun's own code refuses to start a shot (update_moves says
 --     when), instead of holding Square down.
@@ -8452,7 +8448,7 @@ TS2Q = (function()
         for i, s in ipairs(why) do draw_centred("card" .. i, CARD_Y + i * 10, s, YELLOW) end
     end
 
-    -- ── RANDOMIZER HINTS (pause menu) ──────────────────────────────────────
+    -- ── RANDOMIZER (pause menu; "randomizer hints" before 4.0.1) ───────────
     -- The pause menu (handler 0x800742C4): page 0x0A1624 (0 = main), cursor
     -- 0x0A1564 (3 = EXIT LEVEL), buttons now 0x0A1480 / last frame 0x0A11E4,
     -- up 0x10, down 0x40, cancel 0x1000, jump 0x4000. Down on EXIT LEVEL does
@@ -8490,11 +8486,22 @@ TS2Q = (function()
     --   0x00F604  15 bytes: 10 levels x 6 missions, 2 bits each
     --             (0 not in the pool, 1 open, 2 out of logic, 3 done)
     --   0x00F613  Mission Stars received outside a mission (sent)
+    --   0x00F614  4.0.1: the item feed's mode, 0x80 | 0-3 (off / sent /
+    --             received / both); no 0x80: an older client, no item feed page
+    --   0x00F615  4.0.1 lua -> client: item feed mode wanted, 1-4 = mode + 1
+    --             (client clears)
     --   0x00F620  lua -> client: Rex hint wanted for level 1-10 (client clears)
     --   0x00F621  client -> lua: the level the reply is for
     --   0x00F622  64 bytes: the reply, NUL padded
     local HB, HB_TAG = 0x00F600, 0xC7
     local REX_REQ, REX_LVL, REX_TEXT, REX_TEXT_LEN = 0x00F620, 0x00F621, 0x00F622, 64
+    local FEED_MODE, FEED_REQ = 0x00F614, 0x00F615
+    local FEED_ROWS = { "off", "sent", "received", "both" }
+    local function feed_mode()
+        local v = mm.read_u8(FEED_MODE)
+        if v & 0x80 == 0 then return nil end
+        return v & 3
+    end
     local LEVELS = { "andy's house", "andy's neighborhood", "construction yard", "alleys and gullies",
         "al's toy barn", "al's space land", "elevator hop", "al's penthouse",
         "airport infiltration", "tarmac trouble" }
@@ -8534,6 +8541,7 @@ TS2Q = (function()
         local f, p = mm.read_u8(HB + 1), {}
         if f & 1 ~= 0 then p[#p + 1] = "rex hint" end
         if f & 2 ~= 0 then p[#p + 1] = "missions" end
+        if feed_mode() then p[#p + 1] = "item feed" end
         return p
     end
     local function wrap(s, width)
@@ -8622,12 +8630,19 @@ TS2Q = (function()
                 if (edge & 0x10) ~= 0 then hm.page = math.max(1, hm.page - 1) end
                 if (edge & 0x40) ~= 0 then hm.page = math.min(#P, hm.page + 1) end
                 if (edge & 0x1000) ~= 0 then hm.depth = 0 end
-                if (edge & 0x4000) ~= 0 then hm.depth, hm.row, hm.reply, hm.waiting = 2, 1, nil, nil end
+                if (edge & 0x4000) ~= 0 then
+                    hm.depth, hm.row, hm.reply, hm.waiting = 2, 1, nil, nil
+                    if P[hm.page] == "item feed" then hm.row = (feed_mode() or 3) + 1 end
+                end
             else                                                          -- a page
                 if P[hm.page] == "rex hint" then
                     if (edge & 0x10) ~= 0 then hm.row = math.max(1, hm.row - 1); hm.reply, hm.waiting = nil, nil end
                     if (edge & 0x40) ~= 0 then hm.row = math.min(#REX_ROWS, hm.row + 1); hm.reply, hm.waiting = nil, nil end
                     if (edge & 0x4000) ~= 0 then ask_rex(level, hm.row) end
+                elseif P[hm.page] == "item feed" then
+                    if (edge & 0x10) ~= 0 then hm.row = math.max(1, hm.row - 1) end
+                    if (edge & 0x40) ~= 0 then hm.row = math.min(#FEED_ROWS, hm.row + 1) end
+                    if (edge & 0x4000) ~= 0 then mm.write_u8(FEED_REQ, hm.row) end
                 end
                 if (edge & 0x1000) ~= 0 then hm.depth, hm.reply, hm.waiting = 1, nil, nil end
             end
@@ -8635,11 +8650,17 @@ TS2Q = (function()
         hm.page = math.min(hm.page, #P)
         if not font_ready() then return end
         if hm.sel and hm.depth == 1 then
-            draw_page("randomizer hints", P, hm.page, ADV)
+            draw_page("randomizer", P, hm.page, ADV)
         elseif hm.sel and hm.depth == 2 then
             if P[hm.page] == "missions" then
                 draw_page("missions", missions_page(), 0, GLYPH_W + 2,
                           function(w) return MISSION_PAINT[w] end)
+            elseif P[hm.page] == "item feed" then
+                -- the mode in use is green; picking one waits for the client
+                local cur, rows = feed_mode(), {}
+                for i, r in ipairs(FEED_ROWS) do rows[i] = (cur == i - 1) and (r .. " - on") or r end
+                draw_page("item feed", rows, hm.row, ADV,
+                          function(w) return (w == "on" or w == "-") and GREEN or nil end)
             else
                 local rows = {}
                 for i, r in ipairs(REX_ROWS) do rows[i] = r end
@@ -8650,7 +8671,7 @@ TS2Q = (function()
                 draw_page("rex hint", rows, hm.row, ADV)
             end
         else
-            draw_centred("row", ROW_Y, "randomizer hints", hm.sel and ORANGE or YELLOW)
+            draw_centred("row", ROW_Y, "randomizer", hm.sel and ORANGE or YELLOW)
         end
     end
 

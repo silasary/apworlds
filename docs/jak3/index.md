@@ -7,12 +7,16 @@ It adds new weapons, devices and playable areas.
 
 
 ## Downloads
-- <a href="https://github.com/Blake645/Archipelago/releases/download/3.1.2/jak3.apworld">Latest Version (3.1.2)</a>
+- <a href="https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld">Latest Version (3.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Jak 3">English</a>
+- <a href="en_Jak_3">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up ArchipelagoGOAL 3 (Archipelago on OpenGOAL)
+
+- <a href="setup_en">English by Blake645</a>
 

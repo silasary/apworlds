@@ -6,7 +6,7 @@ delivery.
 
 
 ## Downloads
-- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.0-beta.15/kh3.apworld">Latest Version (2.0.0b15)</a>
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.2/kh3.apworld">Latest Version (2.0.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

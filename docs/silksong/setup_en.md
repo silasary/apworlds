@@ -6,6 +6,8 @@ It randomizes Silksong checks and items into an Archipelago multiworld, allowing
 
 This project is currently being tested and improved. Expect occasional bugs or logic changes between releases.
 
+You can look at more features of the randomizer on the [features page](APWorld/silksong/docs/features.md).
+
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
@@ -32,7 +34,7 @@ The exact checks and options available can change as the randomizer develops. Us
 
 - *Hollow Knight: Silksong* on PC
 - BepInEx configured for Silksong
-- Archipelago (v0.6.7+)
+- Archipelago (v0.6.8+)
 - The Archipelago client included with the release or your Archipelago installation
 
 There are multiple installation methods due to different issues with each of them at times, follow one of the methods below to install the Archipelago randomizer.
@@ -53,7 +55,7 @@ The profile code contains the Archipelago Randomizer Mod, Custom Music Randomize
 
 **NOTE: Please make sure to press "Update Mods" when installing or when new versions release and it'll automatically update you to the latest version of the mod.**
 
-**Cogfly Import Code:** `01a199f2-e780-ee3e-dcf9-9cdff4c98dce` (Same as R2Modman)
+**Cogfly Import Code:** `01a1bd74-2ab1-af6c-d1e3-7d4c97d62492/` (Same as R2Modman)
 
 ### Using R2Modman (3.2.18+) / Thunderstore Manager (1.123.1+)
 1.) First start off by installing [R2Modman](https://r2modman.com/download-latest/) to the latest version for your preferred operating system.
@@ -66,7 +68,7 @@ The profile code contains the Archipelago Randomizer Mod, Custom Music Randomize
 
 **NOTE: Please make sure to press "Update Mods" when installing or when new versions release and it'll automatically update you to the latest version of the mod.**
 
-**R2Modman Import Code:** `01a199f2-e780-ee3e-dcf9-9cdff4c98dce` (Same as Cogfly)
+**R2Modman Import Code:** `01a1bd74-2ab1-af6c-d1e3-7d4c97d62492` (Same as Cogfly)
 
 ### Manually
 1.) Find your Hollow Knight: Silksong installation folder based on your Silksong storefront.
@@ -106,7 +108,9 @@ The resulting folder structure should look something like:
 
 3.) Launch the Archipelago Launcher and drag the .apworld file into the client. Restart the Archipelago Launcher after installing the apworld.
 
-4.) You can then generate a options configuration for yourself using one of the following two methods:
+4.) You can then generate a options configuration for yourself using one of the following three methods:
+
+  - Follow this [link](https://batatvideo.games/projects/silksong-archipelago-randomizer/options/) to go to a tailor-made options creator that allows you to download the YAML to be used for generation.
 
   - Press the "Options Creator" on the Launcher. Select Hollow Knight: Silksong on the left hand side of the screen that pops up and select all your preferred options. Finally, press export options and save it.
 
@@ -164,6 +168,8 @@ Alternatively, you can always replace Cogfly with a different mod manager that a
 
 #### Old Import Codes
 
+[**v0.5.5**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.5) Import Code: `01a1bd74-2ab1-af6c-d1e3-7d4c97d62492`
+
 [**v0.5.4**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.4) Import Code: `01a199f2-e780-ee3e-dcf9-9cdff4c98dce`
 
 [**v0.5.3**](https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.5.3) Import Code: `01a18ae7-61f6-2d35-4c42-ed7578c6fc75`
@@ -184,7 +190,9 @@ Worst case scenario, delete your Silksong folder, reinstall it using Verify Inte
 ### Cogfly - Getting a Server Returned HTTP Response Code 502 Error
 This has been happening for a little bit where it seems that Cogfly is having a connection issue with Thunderstore. 
 Try manually installing the mod list using the photo below, [swap to R2Modman](https://github.com/Batatvideogames/silksong-archipelago-randomizer#using-r2modman-3218--thunderstore-manager-11231) using the same code, or try a [manual install](https://github.com/Batatvideogames/silksong-archipelago-randomizer#manually).
-<img width="1377" height="506" alt="image" src="https://github.com/user-attachments/assets/dcc2824c-d762-4300-8aac-1493a651054d" />
+
+
+<img src="https://pandora.auroramoonlight.xyz/gFX2I9VqSNGd.png" />
 
 ### Additional common issues or troubleshooting steps to take
 
