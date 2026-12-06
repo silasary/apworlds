@@ -2,103 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-06T12:18:23.652864+00:00</updated>
+  <updated>2026-12-06T18:24:49.400192+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.1.0</id>
-    <title>Crash Bandicoot N. Sane Trilogy v1.1.0.post2</title>
-    <updated>2026-12-02T08:45:18+00:00</updated>
-    <author>
-      <name>Rando</name>
-    </author>
-    <content>## New Features&#13;
-- Start as Coco with both characters available, or start with one character and find the other as an item&#13;
-  - Some levels will require either Crash or Coco unlocked to enter&#13;
-- Secret Endings as a goal condition&#13;
-- Optionally add&#13;
-  - Crystal requirements to Crash 2 and 3 bosses&#13;
-  - Relic requirements to Crash 3 secret entrances&#13;
-  - Key checks in Sunset Vista and Jaws of Darkness&#13;
-- The console stays open when the game loses focus and hides server details by default&#13;
-  - Change the visibility setting with `/privacy on` or `/privacy off`&#13;
-- The HUD now shows hub totals for CB1 Islands, CB2 floors and CB3 pathways&#13;
-- F2 shows campaign inventory&#13;
-&#13;
-## Bugfixes&#13;
-- Completed checks count toward the possible total even if they were out of logic&#13;
-- Level and boss clears report even with autosave off&#13;
-- Fixed a bug with missed gem, crystal, and relic checks&#13;
-- Relics now follow level-clear logic&#13;
-- Updated crate and Box Gem logic mainly for Crash 3&#13;
-- New seeds store less slot data&#13;
-&#13;
-## Compatability and game-engine fixes&#13;
-- Updated `dinput8.dll` to reduce stutter from repeated controller scans.&#13;
-It refreshes the controller list when devices connect or disconnect.&#13;
-- Full support for [Special K](https://www.special-k.info/)&#13;
-&#13;
-**The 1.1.0 client supports existing seeds generated with APWorld 1.0.4 through 1.0.8**&#13;
-**New 1.1.0 seeds require client 1.1.0 or later**</content>
-    <link href="https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.1.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.14</id>
-    <title>Kingdom Hearts III v2.0.0b14</title>
-    <updated>2026-12-02T09:47:56+00:00</updated>
-    <author>
-      <name>Codex</name>
-    </author>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>Fixes an issue where the Save Manager can remove saves on a second client launch.</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.14"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.5</id>
-    <title>NieR:Automata v0.6.5</title>
-    <updated>2026-12-02T12:13:39+00:00</updated>
-    <author>
-      <name>ToRaNek</name>
-    </author>
-    <content>## NieR:Automata for Archipelago - v0.6.5
-
-Fixes from a tester's run. Replace all four files: the mod (`dinput8.dll`) changed. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
-
-### Fixed
-- **AP Items out of bounds.** Each AP Item was dropped 1.5 m to the side of one of the game's own collection points, which often put it inside a crate, a rock, or outside the playable area. They are now placed on the collection point itself (30 cm off).
-- **Found hints stayed on the client map.** A hint is removed once its check is done.
-- **The mod silently did not start on some PCs.** Windows reserves ranges of ports at boot (Hyper-V, WSL, Docker) and the mod's port can fall in one: no signs, no coloured messages, slow client, and no error. The mod now takes another port and tells the client which one (`mod_port` file next to its key).
-
-### Security
-- The client and the mod now prove to each other that they know the mod's key, and the key itself is no longer sent over the local connection. The client only contacts the port the mod announced.
-- With a `dinput8.dll` from v0.6.4 or older, the client still sends the key the old way, because those mods understand nothing else. Install the new `dinput8.dll` to get the new handshake.
-
-### How it was tested
-- AP Items: real client connected to a local server, 5 desert spots, each AP Item was 0.30 m from the collection point and was picked up from it.
-- Port: on a PC where Windows had reserved the usual port, the mod listened on another one and the real client found it.
-- Handshake, against the real mod: right key accepted, wrong key refused (new and old handshake), the mod's proof checked by hand, a client using the old handshake still accepted.
-- 381 automated tests.
-
-### Not proven
-- AP Items: only 5 of the 174 spots were tried. If one is still unreachable, report its name.
-- Hints on the map: automated test only, the map itself was not opened.
-- Linux / Proton still not tested by the author.
-
-### Not done yet (asked by testers)
-Tracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.
-
-### Files
-- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
-- `nier_automata.apworld`: Archipelago world + client.
-- `dinput8.dll`: the mod, for a manual install or Linux.
-- `NieR Automata.yaml`: settings template.
-</content>
-    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.5"/>
-  </entry>
   <entry>
     <id>https://github.com/Amapelago/world/releases/tag/0.5.6</id>
     <title>Okami HD v0.5.6</title>
@@ -1918,5 +1826,130 @@ Find the apworld and several template yamls below.</content>
    - Every level has had it's logic adjusted except for Alleys and Gullies&#13;
    - A Total of 187 changes were made. Most of which are Insane Skips</content>
     <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.3</id>
+    <title>Final Fantasy Resonance v0.33.3</title>
+    <updated>2026-12-06T11:47:55+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is another tester build on the way to v0.34.0, so it's marked pre-release. It has everything from v0.33.2 (the new-game crash fix) plus everything I've built since v0.33.1. The big one is that the espers can be items now. Behemoth works, the Arena's top ranks are fairer, and there are a bunch of smaller fixes. The apworld changed, so you need a new seed.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.3, build `5080c185`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.3, build `e9f9e585`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from this release together. The mod logs `version 0.64.3 (build 5080c185)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.3 (build e9f9e585)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed. Item ids, shop slots and some locations changed, and the template yaml asks for world 0.33.3. A v0.33.1 or v0.33.2 seed won't work with this apworld.&#13;
+- For UE4SS, take a `zDEV-UE4SS_v3.0.1-...` zip from the "Experimental Release Archive 2" release, such as `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip`. v4.0.0 works too, but I've played less on it.&#13;
+&#13;
+### What's changed since v0.33.1&#13;
+&#13;
+**From the v0.33.2 hotfix.** No more crash on **New Game (Archipelago)** on a slow load. The new start waits up to 10 seconds for your character, then puts you at your starting town.&#13;
+&#13;
+**Espers as items (`include_espers`).**&#13;
+&#13;
+- With `include_espers` on, Siren, Ramuh, Titan, Ifrit, Shiva, Odin, Carbuncle and Leviathan are items. Each one you receive puts the summon on both Finas. Bahamut isn't an item yet, so his scene works the way it does in the base game.&#13;
+- Winning an esper's fight or finishing its quest no longer teaches the summon, and the game's "You can now summon ..." window is closed for you. If an esper scene ever gets stuck, `ffrap_summonpopup off` in the UE4SS console brings the window back.&#13;
+- Carbuncle's quest is a new location, "Ruby Cave: Carbuncle".&#13;
+- The Archipelago page's Seed tab lists the summons you have (`Summons: Siren, Ramuh`), since there's no key item to show them.&#13;
+- With `include_bosses` on, you don't start with Siren anymore. You get her from her fight, like the other espers.&#13;
+- A Fina who gets a summon before Siren still gets the Summon command.&#13;
+&#13;
+**Bosses and the Arena.**&#13;
+&#13;
+- Behemoth on the Crystal Tower walkway works. His fight starts, the Sworn Six's support hits land, and he takes real damage.&#13;
+- Arena ranks 3 and 4 had far more HP than a story boss of your level (up to 9 times). Their HP now follows the story bosses' curve, so they land between half and one and a half times a story boss's HP.&#13;
+- Arena clears are counted where the game actually runs them, so every real clear sends its check.&#13;
+- The Colosseum's battle list shows each battle's Archipelago item as its first-time reward.&#13;
+&#13;
+**Shops and merchant ships.**&#13;
+&#13;
+- Shopsanity only uses shops that an NPC actually opens. About 100 slots in lists nobody sells from are gone, so there are about 430 slots now.&#13;
+- A Colosseum shop slot that needs an Arena rank past your `arena_ranks` holds only filler, so you're never sent into a rank your seed didn't ask for.&#13;
+- Merchant ship offers name the Archipelago item and its player, in the item's colour.&#13;
+- No more "Bought ..." line in the item feed for shop purchases.&#13;
+&#13;
+**Other fixes.**&#13;
+&#13;
+- Fast travel from a dungeon no longer reaches places you haven't visited, including the airship before you have the Airship item.&#13;
+- The main quest tracker ("Chapter 8") is gone from the top left in the open world. A side quest you pick on the Quests screen still shows there.&#13;
+- On a seed's save the game no longer gives the "Conscience Renewed" Steam achievement just for loading. Your other saves are left alone.&#13;
+- Long item names on the chest pop-up wrap onto more lines instead of running out of the frame.&#13;
+- Less stutter after browsing the Quests screen, and from the airship.&#13;
+- On UE4SS v4.0.0 the quest tracker no longer errors.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- **Espers as items:** win an esper fight (Ramuh, Titan, Ifrit, Shiva, Odin) or finish Carbuncle's or Leviathan's quest. Is there no "You can now summon" window, and does the scene play to the end? Does the Seed tab's `Summons:` line show what you have?&#13;
+- **Arena ranks 3 and 4:** at your scaling's level and on normal/normal, can a good party win them? Are ranks 1 and 2 no harder than before?&#13;
+- **Colosseum shops:** with `include_shops` on and `arena_ranks` below 4, check the spoiler log. Is there any progression item in a Colosseum slot behind a rank past your `arena_ranks`?&#13;
+- **The achievement:** if you don't have "Conscience Renewed" yet, finish a character quest on your seed. Does it stay locked? Send the `trophy:` line from the log.&#13;
+- **UE4SS v4.0.0:** play for a while (towns, dungeons, the Quests screen, shops, the Arena) and send any `[FFRAP]` line that says `failed:`.&#13;
+- **New game:** you should land in your starting town and be able to walk. If the log says `left there`, send it.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
+- Not in yet: Bahamut as an item or a check, merchant ship 5 (a radar part), and the Chamber of Arms pedestals without a base weapon location.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.3</id>
+    <title>NSMBW v0.4.3</title>
+    <updated>2026-12-06T13:35:41+00:00</updated>
+    <author>
+      <name>Miiroun</name>
+    </author>
+    <content># New Super Mario Bros Wii v0.4.3&#13;
+&#13;
+## Features&#13;
+No new features.&#13;
+&#13;
+&#13;
+## Fixes&#13;
+- Hintmovie logic didn't require world1&#13;
+- Game froze when leaving a level (thanks @RyanCarroll7 for the fix)&#13;
+- 9-8 clear didn't send&#13;
+- Error when entering world9 from a special level.&#13;
+- Logic issue regarding order of 4-Ghosthouse&#13;
+- The wrong level showed up on the hint tab&#13;
+- You sometimes got the wrong power-up when changing depending on what was unlocked&#13;
+- Lock end of world worked in reverse&#13;
+- Random power-up could give you power-ups you didn't have unlocked&#13;
+- ?-Switch level element now works&#13;
+&#13;
+&#13;
+## Backwards compatibility&#13;
+This update is backwards compatible ONLY with 0.4.X&#13;
+&#13;
+&#13;
+## Links&#13;
+[Download](&lt;https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.3&gt;)&#13;
+[Setup Guide](&lt;https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/blob/NSMBW/worlds/nsmbw/docs/setup_en.md&gt;)</content>
+    <link href="https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.1</id>
+    <title>Puyo Puyo Tetris v0.1.1</title>
+    <updated>2026-12-06T14:57:17+00:00</updated>
+    <author>
+      <name>dragonchem</name>
+    </author>
+    <content/>
+    <link href="https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.1"/>
   </entry>
 </feed>

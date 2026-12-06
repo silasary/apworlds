@@ -18,7 +18,7 @@
   * [Specific AI-usage](#specific-ai-usage)
 <!-- TOC -->
 ## Main developer
-- [Miiroun](https://github.com/Miiroun) : Coded apworld, client and patches.
+- [Miiroun](https://github.com/Miiroun) : Coded most of the apworld, client and patches.
 
 ## Main logic designer
 - [React](https://github.com/ReactJacob) : Developed most of logic.
@@ -27,13 +27,15 @@
 ## Others that helped
 - Sponk : Created 3d model of star coin merged with archipelago logo and boss key model
 - CrazyJoe : Created the custom title screen
+- [Ryan Carroll](https://github.com/RyanCarroll7) : Made a few PRs that fixing some annoying bugs
 - Flo : Playtester and designed some icons
 - Matgamer2575 : started project and found some memory addresses
 - Adibtw : Consulted Linux compatibility
+- [JAHapner01](https://github.com/JAHapner01) : PRed a fix related to string enums
 - [CelestePihen](https://github.com/CelestePihen) : PRed a few fixes.
 - [IndyGibb](https://github.com/IndyGibb) : PRed some light code changes using Claude
 - Techmuse : helped with locating addresses
-- LuigiXRules : Fixed typos in documentation, provided helpful insight and playtested Us rev1
+- [LuigiXRules](https://github.com/LuigiXRules) : Fixed typos in documentation, provided helpful insight and playtested Us rev1
 
 
 ## Communities that helped

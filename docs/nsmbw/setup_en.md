@@ -28,14 +28,10 @@
 
 
 ## How to play
-0) Verify these points before continuing your setup.
-   - In `host.yaml`, under the section `nsmbw_settings`. Make sure they are their default values `auto_open` : `false` and `auto_open_riivolution` : `true`.
-   - On macOS, you might need to [resign](https://github.com/aldelaro5/dolphin-memory-engine#macos-code-signing) your dolphin copy.
-   - If you disabled `use_riivolution` use [this](../dev_files/dev_docs/secret_options.md#how-to-play-use_riivolution-disabled) guide instead.
 1) Open the archipelago launcher (restart if it was open before) and find the NSMBW Client, open it.
 2) You will be promoted for the location of your dolphin install if they are not located automatically. 
    - You can change their values later on in `host.yaml`. BE CAREFUL use `/` or `\\` NOT `\` as path separators.
-   - Linux only: On Desbian distros like Fedora and Arch users (including SteamOS) you have to install `dolphin-emu-tool` separate from dolphin. It is included in the ´flat-pak´ version.
+   - Linux only: If you are NOT using the Flatpak dolphin installation, you'll have to install `dolphin-emu-tool` separate from dolphin.
 3) Enter your connection details and press `CONNECT` in the client.
    - Do NOT have dolphin open before and during this step.
 4) The game will now open automatically.
@@ -44,7 +40,7 @@
 5) Select `SAVEFILE 2` to play on.
 6) Play the game: Beat levels and collect star coins. Prepare to beat bowser once and for all.
 7) See the quirks section in [en_NSMBW.md](../docs/en_NSMBW.md) for quirks with the implementation.
-7) Save in game to save progress. You can also use savestates but be carful loading them
+8) Save in game to save progress. You can also use savestates but be carful loading them
    - To close the client run `/exit` to make sure everything is saved correctly.
 
 
@@ -53,4 +49,3 @@
 - Simply download [universal tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) and put it into your custom worlds folder (or double click it).
 - UT is integrated into the NSMBW client if you have it in your custom worlds folder.
 - The apworld includes an internal location and image tracker; for it to work make sure you have UT 0.3.8 or newer.
-
