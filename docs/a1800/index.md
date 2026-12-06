@@ -6,10 +6,15 @@ create teeming metropolises!
 
 
 ## Downloads
-- <a href="https://github.com/Dark-Listener/ArchipelagoA1800/releases/download/release/v1.5.1/a1800.apworld">Latest Version (1.5.1)</a>
+- <a href="https://github.com/Dark-Listener/ArchipelagoA1800/releases/download/release/v1.6.0/a1800.apworld">Latest Version (1.6.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up the Archipelago Anno 1800 randomizer on your computer.
+
+- <a href="setup_en">English by Dark Listener</a>
 

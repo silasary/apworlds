@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5
+- Added some customisation options:
+  - Play as Hilbert or Hilda via skip_intro_gender (overworld, battle back sprite, and VS cutins)
+  - randomise_back_sprite to randomise Nate/Rosa's battle back sprite per battle using Pokéstar Studios costumes
+- Overhauled location names again
+- Fixed a freeze at the TM/HM collector
+
 ## 0.1.4
 - Fixed bug that causes stuttering on White 2
 - Fixed Victory Road Fly unlocking before passing the Badge Check gates

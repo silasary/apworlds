@@ -7,7 +7,7 @@ or gil are shuffled, and party members, visions and key items can be added to th
 
 
 ## Downloads
-- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/0.33.1/ff_resonance.apworld">Latest Version (0.33.1)</a>
+- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/0.33.2/ff_resonance.apworld">Latest Version (0.33.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

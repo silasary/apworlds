@@ -1,9 +1,12 @@
 # Pokemon Black 2 and White 2
 
 ## Latest
-- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld">Latest Version (0.1.4.post2)</a>
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.5/pokemon_b2w2.apworld">Latest Version (0.1.5)</a>
 
 ## All Versions
+
+#### v0.1.5
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.5/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.5/pokemon_b2w2.apworld</a>
 
 #### v0.1.4.post2
 - <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld">https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.4/pokemon_b2w2.apworld</a>

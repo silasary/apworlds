@@ -2,137 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-06T06:19:54.406708+00:00</updated>
+  <updated>2026-12-06T12:18:23.652864+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.2</id>
-    <title>shapez 2 v1.1.2</title>
-    <updated>2026-12-02T02:16:45+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## apworld&#13;
-&#13;
-- Added the `Complexity Growth Gradient` option&#13;
-- Fixed the `.spz2scenario` pseudo-patch files not being accepted by the launcher&#13;
-  - Part of the fix is a new `shapez 2 Scenario Installer` launcher component being added which just redirects to `Open Patch`&#13;
-- Fixed generation failures on Linux systems due to default host.yaml settings&#13;
-- Changed some item classifications&#13;
-&#13;
-### Is this version compatible with tracking older multiworld slots?&#13;
-Yes, back to 1.1.0&#13;
-&#13;
-## Client mod&#13;
-&#13;
-- Fixed goals being sent too early because of outdated option names&#13;
-- Fixed the Operator levels goal triggering at the amount of operator lines&#13;
-&#13;
-### Is this version compatible with older multiworld slots and save files?&#13;
-Yes, back to 1.1.0 of the apworld and 1.1.1 of the mod</content>
-    <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.11</id>
-    <title>Donkey Kong 64 v2.0.11</title>
-    <updated>2026-12-02T02:55:05+00:00</updated>
-    <author>
-      <name>2dos</name>
-    </author>
-    <author>
-      <name>AlmostSeagull</name>
-    </author>
-    <author>
-      <name>Ballaam</name>
-    </author>
-    <author>
-      <name>Green Bean</name>
-    </author>
-    <author>
-      <name>Killklli</name>
-    </author>
-    <author>
-      <name>Lrauq</name>
-    </author>
-    <author>
-      <name>PoryGone</name>
-    </author>
-    <author>
-      <name>Umed</name>
-    </author>
-    <content>DK64 Randomizer APWorld file for Archipelago version 2.0.11
-
-This release contains the dk64.apworld file that can be used with the Archipelago multiworld randomizer.</content>
-    <link href="https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.11"/>
-  </entry>
-  <entry>
-    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.1.17</id>
-    <title>Stardew Valley v8.1.16.post2</title>
-    <updated>2026-12-02T04:51:26+00:00</updated>
-    <author>
-      <name>Kaito Kid</name>
-    </author>
-    <author>
-      <name>Jouramie</name>
-    </author>
-    <author>
-      <name>Witchybun (Mod Support)</name>
-    </author>
-    <author>
-      <name>Noa (Entrance Randomizer)</name>
-    </author>
-    <content>## Mod&#13;
-- Reduced the DR Price multiplier for non-money currencies and materials, notably on the strawberry seeds location (10x the seed is too much, now it's 2x)&#13;
-- Added Jojapocalypse consequences on Help Wanted quests and Booksanity</content>
-    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.1.17"/>
-  </entry>
-  <entry>
-    <id>https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/Beta_0.5.0</id>
-    <title>Civilization IV v0.0.1.post8</title>
-    <updated>2026-12-02T05:13:07+00:00</updated>
-    <author>
-      <name>VincentSIFTD</name>
-    </author>
-    <content>Wonder and resource peeks are now available, and peeks in general are a lot prettier with colors and player names. I also cleaned up a bunch of stuff and improved performance. I also think it's tested enough to move to beta, but continue to let me know of issues.&#13;
-&#13;
-### Changelog:&#13;
-- Wonders and Technologies now show the items on their locations if Peekable Locations is set to "All" in the YAML.&#13;
-- All three peek types now color the item name based on the type of check (Progression/Useful/Trap/Filler) and show the player the item is being sent to. Both the item name and player name are also sanitized in an effort to prevent weird characters from breaking the previews (and the player name when receiving an item is sanitized as well)&#13;
-- Fixed base Monument not properly being recognized in the Monument group&#13;
-- Limited Technology Era Gates value to 80% to prevent FillErrors from the fuzzer&#13;
-- Fixed how I handle more items possibly being added to the itempool than there are locations (the previous behavior worked, but by accident)&#13;
-- Cleaned up some debugging messages, and other code cleanup that's not important&#13;
-&#13;
-### Installation Instructions:&#13;
-1. Unzip Civ4-Archipelago-Mod into your Beyond the Sword mod folder (I've been testing it in the My Games one, but theoretically it should also work in the installation folder one; let me know if one or both work or don't work!), make sure the structure is Beyond the Sword/Mods/Civ4-Archipelago-Mod and that there isn't an extra folder in that structure.&#13;
-2. Install the APWorld as normal.&#13;
-&#13;
-### Play Instructions:&#13;
-1. Run the Civilization IV client from Archipelago, but **do not connect from the client**; you'll do so in-game (and eventually I want to remove the ability to connect from the client)&#13;
-2. Start a new Civ4 Beyond the Sword game as normal--**I highly recommend playing in windowed mode**, since this is an alpha and if the game freezes it can be difficult/impossible to close out of it if it's in full screen mode.&#13;
-3. When you load in you'll get a popup saying to connect to the Archipelago Server: you do this by opening up the BUG options (the little dragon in the upper-right corner), entering in your information, then clicking "Save and Connect." If the connection is successful you'll get a popup that says "Successfully Connected," and you can play as normal. If you get an error, try connecting again, it most often means you don't have the client open or you're already connected in the client. Occasionally however the connection will be slow and you connect in the client but get an error in-game; in that case disconnect in the client and try again. **If this happens a lot to you let me know!**&#13;
-&#13;
-### Gameplay Issues:&#13;
-1. The settings aren't balanced at all, and it may make you do things like get 9 Great Scientists when all you have is the library or research Satellites before you have any economic techs. The Techsanity Era Gates setting should help the latter, and I'd highly recommend against large GPsanity numbers unless you have a lot of time to kill (though the added Great People in the pool will help).&#13;
-2. When you're trying to select an "obsolete" wonder to build in the city screen, the building options will jump to the top of the building list due to the hacky way I've implemented that ability. I want to fix it eventually, but for now the easiest way to mitigate it is to use the wonder filter on the right side of the city list (the star), which will have it jump back to the start of the wonders, which hopefully won't make it jump. You can also use the "choose what to build next" dialog, or just select it without moving your mouse (use the scroll wheel).&#13;
-3. The "AP" Unique Units can't be upgraded into, though they can be upgraded themselves. This is planned to be fixed in an upcoming update.&#13;
-4. AP Unique Buildings are programmed assuming you don't have a "natural" Unique Building for your Civilization for purposes like avoiding duplicates of the same class of building, so if you use a Civilization other than AP World things could break.&#13;
-5. If a building has a requirement to be built (such as the University), and you build an AP Unique Building version of it (such as the Seowon), you aren't able to build the original version anymore. There's no reason why you'd need to do this (the only vanilla building that's not strictly worse than the UB alternatives is the Theatre/Hippodrome, and that doesn't suffer the bug), but it's weird behavior.&#13;
-6. I've had some unexpected behavior with Wonders at times: a wonder getting the "cannot be continued" message (even though it can be, and it even retains its production), and a wonder sending both its check and another wonder's check. They seem to be minor and/or in the player's favor, but watch for them.&#13;
-&#13;
-### Technical Issues:&#13;
-1. Whenever you close and reopen the game/a save file, you need to disconnect the client, and you should close and reopen the client to avoid missing checks. I plan to try and automate this in future updates.&#13;
-2. If you add Unique Buildings to the itempool, it causes a noticeable amount of lag when entering the city screen in some cases (due to the coding I need to make them work how I want them to). I think it is more likely to happen if you get a lot of new buildings at once (most often if you start a new game), but I haven't pinpointed the exact cause yet. If you experience this lag (or don't and think you would), let me know!&#13;
-&#13;
-If you have any questions, bug reports, or things I forgot to mention, let me know in [the Civilization IV thread in the Archipelago Discord server](https://discord.com/channels/731205301247803413/1326231506682904576).&#13;
-&#13;
-Github for the APWorld: https://github.com/VincentBorchardt/Archipelago/blob/main/worlds/civ_4/</content>
-    <link href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/Beta_0.5.0"/>
-  </entry>
   <entry>
     <id>https://github.com/randomcodegen/CrashNST-AP/releases/tag/1.1.0</id>
     <title>Crash Bandicoot N. Sane Trilogy v1.1.0.post2</title>
@@ -1961,5 +1835,88 @@ New:&#13;
 &#13;
 **Full Changelog**: https://github.com/niieli/Niko-Archipelago/compare/0.8.7...0.8.8</content>
     <link href="https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.8"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.5</id>
+    <title>Pokemon Black 2 and White 2 v0.1.5</title>
+    <updated>2026-12-06T08:06:47+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Added some customisation options:
+  - Play as Hilbert or Hilda via skip_intro_gender (overworld, battle back sprite, and VS cutins)
+  - randomise_back_sprite to randomise Nate/Rosa's battle back sprite per battle using Pokéstar Studios costumes
+- Overhauled location names again
+- Fixed a freeze at the TM/HM collector
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Dark-Listener/ArchipelagoA1800/releases/tag/release/v1.6.0</id>
+    <title>Anno 1800 v1.6.0</title>
+    <updated>2026-12-06T10:31:49+00:00</updated>
+    <author>
+      <name>DarkListener</name>
+    </author>
+    <content>This release expands the support for Universal Tracker (UT) even further: you no longer need your options yaml locally and glitched logic was added to the tracker - for normal gameplay and traders at least; items are still not covered.&#13;
+&#13;
+Apart from that, notifications for progressive items are better, there's a selection of bugfixes and a lot of backend work happened, but is invisible to the player.&#13;
+&#13;
+### Changes&#13;
+* Added support for YAML-less UT&#13;
+* Added support for glitched logic&#13;
+  * Will show as yellow in the tracker if enabled (default)&#13;
+  * Can be made required for progression, but I expect that to be a miserable experience&#13;
+* Extend UT's /explain function to allow asking about event items&#13;
+* Improved notifications for progressive items: now shows how many you have and what that got you&#13;
+* Extended version checks (incl. UT)&#13;
+* Disabled hint mode per default - backend work removed the vanilla ingame hints, so this option changed to match&#13;
+* Unlocked all lifestyle needs from the start to allow more flexibility&#13;
+* Hopefully finally fixed any occasional desyncs&#13;
+  * As a side effect, sped up how quickly items are received, up to 800 in one frame now&#13;
+* Fixed fires in Enbesa occurring while the player has no water yet&#13;
+* Fixed missing hints for skyscrapers when reaching engineers or investors&#13;
+* Fixed voice line for the lady marmelade recipe playing later than intended&#13;
+* Fixed inconsistent offers from NPC traders (vanilla bugs)&#13;
+* Fixed event items not creating multiple instances for multiple locations&#13;
+&#13;
+This release is **not** compatible with earlier versions.&#13;
+&#13;
+### [Game Page](&lt;https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/en_Anno%201800.md&gt;) | [Setup](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/setup_en.md) | [Items](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/items_en.md) | [Locations](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/locations_en.md) | [Roadmap](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/roadmap_en.md)&#13;
+&#13;
+Find the apworld and several template yamls below.</content>
+    <link href="https://github.com/Dark-Listener/ArchipelagoA1800/releases/tag/release/v1.6.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.2</id>
+    <title>Final Fantasy Resonance v0.33.2</title>
+    <updated>2026-12-06T11:06:39+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>* Fixes an issue where the game would crash on New Game (Archipelago) if the mod couldn't find the player's character pawn within a second.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.2</id>
+    <title>Toy Story 2 v4.0.2</title>
+    <updated>2026-12-06T11:27:51+00:00</updated>
+    <author>
+      <name>imklubb</name>
+    </author>
+    <content># New Option&#13;
+ - **Late Moves**&#13;
+   - If you turn on Movesanity, you can now force some of your moves into later spheres.&#13;
+   - To ensure generation doesn't break, your first 3 listed moves are gaurenteed to go as late as they can. every move after that will progressively get closer and closer to early game.&#13;
+   - _**PLEASE NOTE**_ Some moves like Double Jump and Ledge Grab may still show up mid game because of how much those moves unlock. They will be pushed as far as they can&#13;
+&#13;
+# PS1 Bug Suppression&#13;
+ - There is a bug in the PS1 game that can only happen if you glitch out of bounds. The bug makes none of the rooms load. To keep skips as similar as possible to PC and PS1, the OOB skip in Airport Infiltration has been patched on the PS1 version to not only allow the OOB skip to happen, but to make it possible for the room to load as soon as you clip back in. This is only relevant for `Insane Skips`&#13;
+&#13;
+# Logic&#13;
+ - The Logic has had a major overhaul!&#13;
+   - Every level has had it's logic adjusted except for Alleys and Gullies&#13;
+   - A Total of 187 changes were made. Most of which are Insane Skips</content>
+    <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.2"/>
   </entry>
 </feed>

@@ -286,6 +286,21 @@
       "title": "Bugfixes and Docs | v1.5.1",
       "version_simple": "1.5.1",
       "world_version": "1.5.1"
+    },
+    "release/v1.6.0": {
+      "created_at": "2026-12-06T10:31:49Z",
+      "description": "This release expands the support for Universal Tracker (UT) even further: you no longer need your options yaml locally and glitched logic was added to the tracker - for normal gameplay and traders at least; items are still not covered.\r\n\r\nApart from that, notifications for progressive items are better, there's a selection of bugfixes and a lot of backend work happened, but is invisible to the player.\r\n\r\n### Changes\r\n* Added support for YAML-less UT\r\n* Added support for glitched logic\r\n  * Will show as yellow in the tracker if enabled (default)\r\n  * Can be made required for progression, but I expect that to be a miserable experience\r\n* Extend UT's /explain function to allow asking about event items\r\n* Improved notifications for progressive items: now shows how many you have and what that got you\r\n* Extended version checks (incl. UT)\r\n* Disabled hint mode per default - backend work removed the vanilla ingame hints, so this option changed to match\r\n* Unlocked all lifestyle needs from the start to allow more flexibility\r\n* Hopefully finally fixed any occasional desyncs\r\n  * As a side effect, sped up how quickly items are received, up to 800 in one frame now\r\n* Fixed fires in Enbesa occurring while the player has no water yet\r\n* Fixed missing hints for skyscrapers when reaching engineers or investors\r\n* Fixed voice line for the lady marmelade recipe playing later than intended\r\n* Fixed inconsistent offers from NPC traders (vanilla bugs)\r\n* Fixed event items not creating multiple instances for multiple locations\r\n\r\nThis release is **not** compatible with earlier versions.\r\n\r\n### [Game Page](<https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/en_Anno%201800.md>) | [Setup](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/setup_en.md) | [Items](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/items_en.md) | [Locations](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/locations_en.md) | [Roadmap](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/roadmap_en.md)\r\n\r\nFind the apworld and several template yamls below.",
+      "download_url": "https://github.com/Dark-Listener/ArchipelagoA1800/releases/download/release/v1.6.0/a1800.apworld",
+      "has_manifest": true,
+      "hash_sha256": "bc837d051e87541e414ed7bd6c643fc239510c83179a4d0cd7180b7f1140d94e",
+      "html_url": "https://github.com/Dark-Listener/ArchipelagoA1800/releases/tag/release/v1.6.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 2704982,
+      "source_url": "https://api.github.com/repos/Dark-Listener/ArchipelagoA1800",
+      "tag": "release/v1.6.0",
+      "title": "Expanded Universal Tracker Support and Bugfixes",
+      "version_simple": "1.6.0",
+      "world_version": "1.6.0"
     }
   }
 }

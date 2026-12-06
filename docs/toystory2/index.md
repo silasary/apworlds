@@ -6,7 +6,7 @@ to save Woody and infinity and beyond!
 
 
 ## Downloads
-- <a href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.1/toystory2.apworld">Latest Version (4.0.1)</a>
+- <a href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.2/toystory2.apworld">Latest Version (4.0.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

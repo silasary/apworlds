@@ -1,9 +1,12 @@
 # Toy Story 2
 
 ## Latest
-- <a href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.1/toystory2.apworld">Latest Version (4.0.1)</a>
+- <a href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.2/toystory2.apworld">Latest Version (4.0.2)</a>
 
 ## All Versions
+
+#### v4.0.2
+- <a href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.2/toystory2.apworld">https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.2/toystory2.apworld</a>
 
 #### v4.0.1
 - <a href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.1/toystory2.apworld">https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/download/4.0.1/toystory2.apworld</a>
