@@ -1,0 +1,49 @@
+{
+  "game": null,
+  "github": "https://github.com/murshies/S3K_Archipelago",
+  "manifest_fields": [],
+  "versions": {
+    "v0.0.1": {
+      "created_at": "2026-11-11T14:09:46Z",
+      "description": "This is the initial release for the apworld and PopTracker implementations.",
+      "download_url": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.0.1/s3k.apworld",
+      "has_manifest": false,
+      "hash_sha256": "e35b080ed32a8d6799f42146cc297343185d20384dea2bfb00d8df775126d711",
+      "html_url": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.0.1",
+      "size": 320324,
+      "source_url": "https://api.github.com/repos/murshies/S3K_Archipelago",
+      "tag": "v0.0.1",
+      "title": "Initial Release",
+      "version_simple": "0.0.1",
+      "world_version": "0.0.1"
+    },
+    "v0.0.2": {
+      "created_at": "2026-11-16T14:47:05Z",
+      "description": "This release contains a few small patches/fixes:\r\n\r\n- The apworld previously required `big_rings_to_check` to be at least 1, even when the big rings goal was not enabled. It now accepts 0 when `big_rings_goal` is \"none\".\r\n- Two item boxes were not being randomized in Launch Base Act 1. The new ones are now \"Item Box 19\" and \"Item Box 20\", and the old 19-22 have been shifted down to 21-24\r\n- Add validation that the player has selected at least one goal to complete\r\n- The requirements for Angel Island Act 1, Item Box 3 were not correct. Sonic cannot reach this item box without his hyper form double jump, but previously it was set that he can reach it without any super form.\r\n- Fix a client crash triggered when the player has the apworld installed, but is playing another game.",
+      "download_url": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.0.2/s3k.apworld",
+      "has_manifest": false,
+      "hash_sha256": "165a19d3d2be79b9c78fdfd7f93f564fb2c81d4fb61393f0d2a6f27e979bc389",
+      "html_url": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.0.2",
+      "size": 326063,
+      "source_url": "https://api.github.com/repos/murshies/S3K_Archipelago",
+      "tag": "v0.0.2",
+      "title": "v0.0.2",
+      "version_simple": "0.0.2",
+      "world_version": "0.0.2"
+    },
+    "v0.1.0": {
+      "created_at": "2026-11-30T04:05:30Z",
+      "description": "There are changes to both the game and the PopTracker in this release:\r\n\r\n- The number of collected big rings is now shown in the PopTracker.\r\n- Act selection is now implemented. On the save select menu, the current act is shown in the bottom right corner of the screen if the current zone has multiple acts to select. Press the C button to cycle through the acts. Note that Death Egg Zone act selection is disabled when Death Egg Zone is set as one of the goal zones.\r\n- Fix the logic for Marble Garden Act 2, Item Box 16. Previously this item box was listed as in logic for all three characters, but only Knuckles can actually reach this.",
+      "download_url": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.1.0/s3k.apworld",
+      "has_manifest": false,
+      "hash_sha256": "9bb82fcb1cb90a54f1827350eb8499c3ac709eeb2c44edc3dd4d33b871d22340",
+      "html_url": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.1.0",
+      "size": 326127,
+      "source_url": "https://api.github.com/repos/murshies/S3K_Archipelago",
+      "tag": "v0.1.0",
+      "title": "v0.1.0",
+      "version_simple": "0.1.0",
+      "world_version": "0.1.0"
+    }
+  }
+}
