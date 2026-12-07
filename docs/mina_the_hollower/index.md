@@ -4,14 +4,15 @@
 
 
 ## Downloads
-- <a href="https://github.com/Minapelago/world/releases/download/v1.1.2/mina_the_hollower.apworld">Latest Version (1.1.1.post2)</a>
+- <a href="https://github.com/Minapelago/world/releases/download/v1.1.3/mina_the_hollower.apworld">Latest Version (1.1.3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Mina The Hollower">English</a>
+- <a href="en_Mina_The_Hollower">English</a>
 
 ## Setup Guide
 - <a href="setup_en">English</a>
+
 
 ## Other Documentation files
 - <a href="contributers">contributers</a>

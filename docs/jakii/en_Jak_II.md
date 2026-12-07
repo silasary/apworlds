@@ -2,15 +2,25 @@
 
 ## What does randomization do?
 
-The game currently contains the following Location Checks:
+The game currently contains the following Location Checks (mandatory and optional):
+
+Mandatory Checks:
 - All 65 Main Missions
 - All 27 Side Missions (all the ones listed on the wiki, plus two races and the jet board challenge)
-- All story-relevant items
+- All story-relevant items and upgrades
+
+Optional Checks:
+- All 268 Precursor Orbs
+- Minigame Medals
+- Daxter
 
 These may contain items for different games, as well as items within Jak II.
 In addition, the rewards that you get from the main missions are scattered across the multiworld!
 
 ## What are the Special Items? What do they unlock (if applicable)?
+
+### Optional Randomization
+- Daxter (yes, seriously)
 
 ### Morph Gun/Upgrades
 - Scatter Gun
@@ -68,16 +78,19 @@ Indications of "Locked" or "Unlocked" determine whether the items are currently 
 
 ## What is the goal of the game once randomized?
 
-Currently, the default goal is to raid the Metal Head Nest and defeat Metal Kor. In order to do so, you need access to 
-the Air Train, any gun, and all the following:
-- The Heart of Mar
-- The Time Map
-- The Rift Rider
-- The Precursor Stone
-- Dark Jak
+By default, the goal is defeating Metal Kor, but you have the choice between choosing either to kill a specific boss, 
+reaching mar's tomb or completing a given number of missions. The goals, and their respective requirements, 
+are as follows:
 
-In addition, you may also choose to complete a given number of missions of your choosing. Five missions at minimum, and
-ninety-two at max!
+| Selected Goal          | Requirements (where applicable)                                                          |
+|------------------------|------------------------------------------------------------------------------------------|
+| Defeat Metal Kor       | The Heart of Mar, The Time Map, The Rift Rider, The Precursor Stone, Dark Jak, and a gun |
+| Defeat Baron at Palace | A gun, and any combination of items to satisfy the Slums to Stadium Route                |
+| Defeat Baron at Tomb   | A gun, The Mountain Temple's items, and Daxter                                           |
+| Unlock Mar's Tomb      | The items for the Slums to Market Route, the JET-Board, and Mar's Completed Seal         |
+| Complete _ Missions    | Any of the above goals of your choosing, and however many missions you choose to finish. |
+
+**NOTE: all of these requirements are also tracked by the poptracker and the logic spreadsheet.**
 
 ## What happens when I complete a mission, main or side?
 
@@ -86,7 +99,7 @@ mission list, and your Jak II client will tell you what item you sent out or rec
 In the case of the side missions, a similar case will occur, in that you will receive the respective precursor orbs in 
 game, as well as your text client telling you what you found and who it belongs to.
 
-## What happens when I come across an item location from vanilla?
+## What happens when I come across an item location from the vanilla game?
 
 When you check an item location, you'll send out the check for that location, and, if it completes a mission, it'll also
 send out the check for the mission. For example, helping out Kor and the kid after escaping prison has two checks: one
@@ -143,18 +156,35 @@ note, if you don't have the correct items to go to a specific place, you cannot 
 
 ## What items do I need to utilize the warp menu?
 
-| Location Name                        | Items Required                                             |
-|--------------------------------------|------------------------------------------------------------|
-| Underground Hideout                  | N/A                                                        |
-| Hip-Hog Saloon                       | Red Security Pass or BOTH Green and Yellow Security Passes |
-| The Power Station                    | Items required for the Slums to Port Route                 |
-| Onin's Tent                          | Items required for the Slums to Market Route               |
-| The Stadium                          | Items required for the Slums to Stadium Route              |
-| The entrance of Baron Praxis' Palace | Items required for the Slums to Market Route               |
-| The Landing Pad                      | Items required for the Slums to Landing Route              |
+| Location Name                            | Items Required                                             |
+|------------------------------------------|------------------------------------------------------------|
+| Underground Hideout                      | N/A                                                        |
+| Hip-Hog Saloon                           | Red Security Pass or BOTH Green and Yellow Security Passes |
+| The Power Station                        | Items required for the Slums to Port Route                 |
+| Onin's Tent                              | Items required for the Slums to Market Route               |
+| The Stadium                              | Items required for the Slums to Stadium Route              |
+| The entrance of Baron Praxis' Palace     | Items required for the Slums to Market Route               |
+| The Landing Pad                          | Items required for the Slums to Landing Route              |
+| The Gardens (outside of Mountain Temple) | Items required for the Slums to Market Route               |
+| The Oracle (Water Slums)                 | N/A                                                        |
 
-NOTE: Documentation for each route can be found on the logic spreadsheet in the Jak II Discord thread, or you can just
-use Pop Tracker to track each route individually.
+**NOTE: Documentation for each route can be found on the logic spreadsheet in the Jak II Discord thread, or you can just
+use Pop Tracker to track each route individually.**
+
+## Logic says I have access to missions in the Port, but I can't access it through Haven City. What else can I do?
+
+If you have the JET-Board and the Air Train Pass, you can access the Port (and the Hip Hog Saloon) through the pumping
+station. You simply have to ride the JET-Board across the grind rails behind the pumping station, then access the
+Air Train at the landing pad, which you can ride to the Haven City Port. This logic also applies to anything that can
+be accessed through the Haven City Port, including (but not limited to) the Power Station, the Haven City Sewers (and
+the Industrial Sector), and anything in the marketplace areas.
+
+## Where is the deathlink option? I don't see it in my yaml file!
+
+The deathlink option is an in-game toggle, found in `Game Options`, then `Archipelago Options`. There, you can toggle
+deathlink on and off as much or as little as you'd like, and enjoy it as you please. Though, you'd need to make sure
+that you disconnect from the server before closing the game, so that the server can properly toggle deathlink for you
+upon re-connecting.
 
 ## I think I found a bug, where should I report it?
 

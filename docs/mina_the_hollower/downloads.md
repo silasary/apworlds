@@ -1,9 +1,12 @@
 # Mina The Hollower
 
 ## Latest
-- <a href="https://github.com/Minapelago/world/releases/download/v1.1.2/mina_the_hollower.apworld">Latest Version (1.1.1.post2)</a>
+- <a href="https://github.com/Minapelago/world/releases/download/v1.1.3/mina_the_hollower.apworld">Latest Version (1.1.3)</a>
 
 ## All Versions
+
+#### v1.1.3
+- <a href="https://github.com/Minapelago/world/releases/download/v1.1.3/mina_the_hollower.apworld">https://github.com/Minapelago/world/releases/download/v1.1.3/mina_the_hollower.apworld</a>
 
 #### v1.1.1.post2
 - <a href="https://github.com/Minapelago/world/releases/download/v1.1.2/mina_the_hollower.apworld">https://github.com/Minapelago/world/releases/download/v1.1.2/mina_the_hollower.apworld</a>

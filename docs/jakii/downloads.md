@@ -1,9 +1,12 @@
 # Jak II
 
 ## Latest
-- <a href="https://github.com/narramoment/Archipelago/releases/download/1.2.1/jakii.apworld">Latest Version (1.2.1)</a>
+- <a href="https://github.com/narramoment/Archipelago/releases/download/1.3.0/jakii.apworld">Latest Version (1.3.0)</a>
 
 ## All Versions
+
+#### v1.3.0
+- <a href="https://github.com/narramoment/Archipelago/releases/download/1.3.0/jakii.apworld">https://github.com/narramoment/Archipelago/releases/download/1.3.0/jakii.apworld</a>
 
 #### v1.2.1
 - <a href="https://github.com/narramoment/Archipelago/releases/download/1.2.1/jakii.apworld">https://github.com/narramoment/Archipelago/releases/download/1.2.1/jakii.apworld</a>

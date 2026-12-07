@@ -2,131 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-06T18:24:49.400192+00:00</updated>
+  <updated>2026-12-07T00:25:44.289691+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Amapelago/world/releases/tag/0.5.6</id>
-    <title>Okami HD v0.5.6</title>
-    <updated>2026-12-02T12:50:05+00:00</updated>
-    <author>
-      <name>Axertin</name>
-    </author>
-    <author>
-      <name>Ragmoa</name>
-    </author>
-    <content>- Add Power slash and either sunrise or mist warp  to early items when generating for multiple worlds.&#13;
-- Logically require blooming the Shinshu Field Tree to start the Hasugami sequence</content>
-    <link href="https://github.com/Amapelago/world/releases/tag/0.5.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.1</id>
-    <title>Final Fantasy Resonance v0.33.1</title>
-    <updated>2026-12-02T13:38:17+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is a tester build on the way to v0.34.0. It's a big one: shopsanity, a lot more bosses (and you can see them on the map now), and optional checks for the Arena, the Chamber of Arms, the espers and the merchant ships. Every new option is off by default, so turn on what you want to test. Item pop-ups now show the Archipelago item from the first frame, with no flash of the game's own text.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.1, build `01b5f417`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.1, build `269df588`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from this release together. The mod logs `version 0.64.1 (build 01b5f417)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.1 (build 269df588)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods` (there's a new script in it, `shops.lua`), and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed. Location names changed, there are new locations and options, and the template yaml asks for world 0.33.1.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### What's changed since v0.33.0&#13;
-&#13;
-**Shopsanity (`include_shops`).** Every slot of the shops you can reach in the open world is a location: about 530 of them, in the towns, on the airship and at the Colosseum. Each slot shows the Archipelago item it holds, in its item color, at the slot's own price. Another player's item reads like "Rat's Clump of Hair", and long names shrink to fit the row. Buying it sends the check, and the slot leaves the list right away. Once you leave, the slot sells its own item again. Under the hood each slot sells a cheap consumable that the mod takes back, so gear never asks "Equip now?" and you never get a stat comparison. The Colosseum's shops need Arena rank 1 in logic.&#13;
-&#13;
-**More boss checks.** Each one holds an item and a Crystal Fragment.&#13;
-&#13;
-- New story bosses: Wave Lopros (Cave of Waters), Alluvion (Water Shrine), the Emperor of Zoldaad, Byblos, and Dante on the Crystal Tower walkway.&#13;
-- `arena_ranks` (0 to 4): the first clears of the Colosseum's Arena ranks are boss checks, and so is each battle's first-time reward in those ranks.&#13;
-- `include_chamber_of_arms`: the first awakening at each Chamber of Arms pedestal whose base weapon a location holds. The awakened weapons go into the pool.&#13;
-- `include_espers`: Ramuh, Titan, Ifrit, Shiva and Odin's Shadow. Titan's rock needs the Gaia Hammer, which becomes a key item.&#13;
-- `final_boss_fragments` goes up to 68 now, and it's lowered to what your seed actually has.&#13;
-&#13;
-**Bosses on the map.** Every story boss stands where its fight starts, drawn with its battle sprite, and you walk into it to fight. Bosses show from further away (Ignis is visible before you reach him), and Adrastea's fight starts where you stand. Sanctissimus's four steles are marked read when you arrive, so you can walk straight into those fights.&#13;
-&#13;
-**Other new checks.**&#13;
-&#13;
-- `include_merchant_ships`: what you buy from merchant ships 1 to 4. They need the Airship, and cost 35,000 to 60,000 gil (logic doesn't count gil).&#13;
-- Lid's three Mechabo quests are side quest checks. Each needs a continent where its hunted monster lives.&#13;
-- The three Adamantite chests (Rugged Mountain Path, and two in the Oblivion Palace) are locations, and their Adamantite is in the pool.&#13;
-&#13;
-**Pop-ups.** Item pop-ups (chests, shinies, quests, gifts, Arena and Chamber of Arms wins, merchant ships) show "You found:" and the colored name from the first frame. If one ever breaks, `ffrap_popup instant off` in the UE4SS console goes back to the old way. A quest reward on a black screen uses the right font now.&#13;
-&#13;
-**Names and logic.**&#13;
-&#13;
-- Location names drop the continent, like "Town of Duggle - East-Central Street Chest". World map shinies and radar treasures keep it in the middle: "World Map Shiny - Gronoa - North Bluff NW of Gaberada". Visions no longer say "(Vision)".&#13;
-- A few renames: "Mysidia - Magiapolis - Potion Factory Chest", and the Dilmagia shipyard's locations say "Dilmagia Shipyard" so they don't get mixed up with Mobliz.&#13;
-- Ifrit and Shiva need the Airship, Ever Blooming needs Byblos, and the Pharm shiny on the islet ESE of Dragon's Maw needs both Dragon's Maw bosses.&#13;
-- `priority_story_bosses` sits next to `priority_bosses` in the yaml.&#13;
-&#13;
-**Other fixes.**&#13;
-&#13;
-- A Progressive Radar received while flying shows its treasures right away. You don't need a map change anymore.&#13;
-- The welcome window lists the new options.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **Shops:** buy slots in a few towns, the airship and the Colosseum. Does each purchase send its check and leave the list? Do any names, prices or hover boxes look wrong?&#13;
-- **Pop-ups:** does any pop-up still flash "You obtained the following:" or show a "0" line?&#13;
-- **Bosses:** Behemoth on the Crystal Tower walkway (does the fight start, and does the walkway take you on after?). Do the boss sprites look right and stand on the floor?&#13;
-- **Arena, Chamber of Arms, espers, merchant ships:** turn them on. Does the win or the purchase show the Archipelago item, and do the check and fragment go out?&#13;
-- **Logic:** Tell me about any late-game boss that felt out of reach when logic said go.&#13;
-- **Stutter:** if you feel it, run `ffrap_perf` in the UE4SS console right then and send the `perf:` lines.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
-- Not in yet: Bahamut, merchant ship 5 (a radar part), and the Chamber of Arms pedestals whose base weapon no location holds (the Bow's among them).&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta1</id>
-    <title>Crash Team Racing v0.3.0b1</title>
-    <updated>2026-12-02T17:06:38+00:00</updated>
-    <author>
-      <name>Dowlle</name>
-    </author>
-    <content>## Discord
-
-[Appie's Games](https://discord.com/invite/HxXy4mKQ5E)
-
-CTR Archipelago 0.3.0-beta1 is up for testing. v0.2.4 stays the current stable release. [Full beta1 notes on AP-Pie](https://beta.ap-pie.com/ctr/releases)
-
-- Switch rooms by loading a different Adventure save.
-- Play Solo supports up to four CTR slots in one local multiworld. Added a Trophy Hunt preset.
-- Re-import Lolo Racing GP 2 to restore 16 Relic Races.
-- Export custom track selections to a player YAML. Play Solo keeps separate editions of the same version available.
-- Added more custom AP box placements. Reviewed extra races and pickups on supported custom track builds now apply automatically in new rooms, including CTR and Relic Races on Arabian Heights Day.
-- The tracker shows more check and pad requirements. The spoiler log lists warp pad and boss garage requirements again.
-- Added a DeathLink settings page and an option to disguise traps in the Wumpa Shop.
-- Fixed starting inventory, several rare generation failures, maximized startup and black wedges from distant kart tyres.
-- The in-game updater can offer 0.3.0 stable once it is available.
-
-Use the beta1 client and beta1 APWorld together for new seeds. Finish existing 0.2.x rooms with v0.2.4. The Windows ZIP and Linux x86 tarball both include the matching APWorld and Play Solo runtime. Bring your own clean NTSC-U CTR disc image. [Setup instructions for this build](https://github.com/dowlle/ctr-native-ap/blob/fe8785259f6258516773fb4e64176f29e3cee3ab/SETUP.md)
-</content>
-    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta1"/>
-  </entry>
   <entry>
     <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6</id>
     <title>NieR:Automata v0.6.6</title>
@@ -1951,5 +1831,47 @@ This update is backwards compatible ONLY with 0.4.X&#13;
     </author>
     <content/>
     <link href="https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.1</id>
+    <title>West of Loathing v1.0.0.post2</title>
+    <updated>2026-12-06T19:35:21+00:00</updated>
+    <author>
+      <name>Xylen</name>
+    </author>
+    <author>
+      <name>TylerJG92</name>
+    </author>
+    <content># Changelog for v1.0.1&#13;
+&#13;
+## Client Changes:&#13;
+* Fixed a bug where when in `Chaotic Region Lock` you get the `Year supply of Dynamite`, `Comfortable Saddle` and the `Horses Anti-Neigh-Cromancy Amulet` in just the right order, the map icons dont replace eachother.&#13;
+&#13;
+## APWorld Changes:&#13;
+* No changes were made to the APWorld</content>
+    <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Minapelago/world/releases/tag/v1.1.3</id>
+    <title>Mina The Hollower v1.1.3</title>
+    <updated>2026-12-06T20:10:41+00:00</updated>
+    <author>
+      <name>FyreDay, Axertin, ZXavier</name>
+    </author>
+    <link href="https://github.com/Minapelago/world/releases/tag/v1.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/narramoment/Archipelago/releases/tag/1.3.0</id>
+    <title>Jak II v1.3.0</title>
+    <updated>2026-12-06T23:07:28+00:00</updated>
+    <author>
+      <name>narramoment</name>
+    </author>
+    <content>- add DAXTER as an item and as a location check, including him in as an option and additional requirements in logic&#13;
+- bump the version number to not conflict with previous versions&#13;
+- updates to docs&#13;
+&#13;
+**Full Changelog**: https://github.com/narramoment/Archipelago/compare/1.2.1...1.3.0</content>
+    <link href="https://github.com/narramoment/Archipelago/releases/tag/1.3.0"/>
   </entry>
 </feed>

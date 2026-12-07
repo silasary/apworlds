@@ -149,4 +149,3 @@ in the OpenGOAL Launcher will not work.
 playing.
 - The console windows cannot be run as background processes due to how the compiler works, so the best we can do is
 minimize them.
-- Linux support may not function as intended, please report them as you see them!
