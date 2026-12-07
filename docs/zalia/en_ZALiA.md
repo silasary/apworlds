@@ -22,6 +22,7 @@ Use a seed made with the current ZALiA APWorld. The game refuses older seeds and
 
 - **randomize_item_locations** — Shuffle main items, quest items, maps, container pieces and 1-Up Dolls (default: on)
 - **shuffled_items** — Extra items to shuffle: `pbags`, `small_keys` (else each key stays in its palace), `magical_key` (else it stays in the Great Palace) (default: none)
+- **remove_magical_key** — Replace the Magical Key with a P-Bag. Doors in areas without their own small keys open freely. (default: off)
 - **spell_shuffle** — vanilla, wise_men (Wise Men teach each other's spells) or anywhere (spells go into the item pool) (default: vanilla)
 - **limit_obscure_locations** — Progression items are less likely at out-of-the-way spots (default: off)
 - **dark_room_difficulty** — When dark rooms need Candle or Fire: 0 = all of them, 1 = only the harder ones, 2 = none (default: 0)
@@ -130,4 +131,4 @@ The Magical Key counts as every small key.
 ## Goal
 
 - **Quest 1:** Finish the Great Palace.
-- **Quest 2:** Defeat Ganon in Dragmire Tower. You also need Bottle, Summon, Magical Key, Glove, Stab Down and the required crystals.
+- **Quest 2:** Defeat Ganon in Dragmire Tower. You also need Bottle, Summon, Glove, Stab Down and the required crystals. The Magical Key is needed when `remove_magical_key` is off.
