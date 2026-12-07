@@ -4,7 +4,7 @@ Spyro: A Hero&#x27;s Tail is a 3D platformer and collect-a-thon released in 2004
 
 
 ## Downloads
-- <a href="https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.0/spyro_aht.apworld">Latest Version (2.3.0.post3)</a>
+- <a href="https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.1/spyro_aht.apworld">Latest Version (2.3.0.post4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

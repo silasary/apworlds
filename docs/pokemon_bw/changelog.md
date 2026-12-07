@@ -1,6 +1,16 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 0.4.9
+
+- Fixed Professor Juniper not appearing in Desert Resort post-Ghetsis anymore after fighting all Darmanitan statues
+- Added some more funny dialog lines
+- Fixed patching failures when trying to plando non-existent text lines
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 0.4.0
+However, UT might be inaccurate when tracking worlds generated before 0.4.8
+
 ## 0.4.8
 
 - Fixed the Master Ball seller within the AP menu freezing the game when buying non-free balls multiple times at once

@@ -17,7 +17,6 @@ rom
 
 both
 - fill more funny dialog
-- add funny text "your free trial has ended" to old man in Striaton
 
 # Not urgent
 

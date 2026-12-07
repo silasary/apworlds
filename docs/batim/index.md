@@ -7,12 +7,16 @@ nostalgia for classic cartoons, creating a unique and eerie experience.
 
 
 ## Downloads
-- <a href="https://github.com/Lorecrafter703/BendyAndTheArchipelagoMachine/releases/download/v2.0.1/batim.apworld">Latest Version (2.0.2)</a>
+- <a href="https://github.com/Lorecrafter703/Archipelago/releases/download/v2.0.2.1/batim.apworld">Latest Version (2.0.2.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Bendy and the Ink Machine">English</a>
+- <a href="en_Bendy_and_the_Ink_Machine">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up Bendy and the Ink Machine for MultiWorld.
+
+- <a href="setup_en">English by Lorecrafter703</a>
 

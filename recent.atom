@@ -2,357 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-07T00:25:44.289691+00:00</updated>
+  <updated>2026-12-07T06:19:28.442092+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6</id>
-    <title>NieR:Automata v0.6.6</title>
-    <updated>2026-12-02T22:02:06+00:00</updated>
-    <author>
-      <name>ToRaNek</name>
-    </author>
-    <content>## NieR:Automata for Archipelago - v0.6.6
-
-Fixes from a tester's run. The mod (`dinput8.dll`) is unchanged since v0.6.5. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
-
-### Fixed
-- **Pod programs could be bought again and again.** A program bought in the Maintenance Shop sends its "Pod Program Found" check and is taken back; the shop then offered it again, for nothing. Programs whose check is done are now removed from the shop, like weapons.
-- **Pod programs bought after the last check were lost.** Once all "Pod Program Found" checks are sent (`pod_program_checks`, 4 by default), a program you get in the game is now left to you, like weapons.
-- **Missing chest on the Goliath corpse in the City Ruins.** Added as "Chest: City Ruins #31". It never holds an important item. Only in newly generated games; existing location ids do not move.
-
-### How it was tested
-- Shop: in game, Maintenance Shop opened with two programs marked as found: both are gone from the buy list, the others are still there.
-- Chest: in game, the chest object was read in memory at its position on the wreck, after the crater.
-- 382 automated tests.
-
-### Not proven
-- Program kept after the last check: automated tests only.
-- The new chest was not opened, so its check was not seen being sent.
-- The total with every setting at its highest (792) is the previous figure plus one, not recomputed.
-- Linux / Proton still not tested by the author.
-
-### Not done yet (asked by testers)
-Tracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.
-
-### Files
-- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
-- `nier_automata.apworld`: Archipelago world + client.
-- `dinput8.dll`: the mod, for a manual install or Linux.
-- `NieR Automata.yaml`: settings template.
-</content>
-    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4</id>
-    <title>Librarian Tidy Up the Arcane Library v3.0.4</title>
-    <updated>2026-12-03T01:37:38+00:00</updated>
-    <author>
-      <name>Str8UpWHITE64</name>
-    </author>
-    <content># Librarian-AP 3.0.4&#13;
-&#13;
-A fix release with one new feature. The Recall Stone now tidies loose books back to their own spots, the library stays black until its locked books are hidden, and the stalls and stutters from 3.0.3 are fixed.&#13;
-&#13;
-**Seeds:** seeds made with 3.0.3 keep working with 3.0.4, so there is no need to restart a run in progress.&#13;
-&#13;
-## Install / upgrade&#13;
-&#13;
-Download `Librarian-AP_v3.0.4.zip` and `librarian.apworld`. Merge the zip's `Librarian/` folder over the game folder, and replace `librarian.apworld` in `custom_worlds/`.&#13;
-&#13;
-The zip carries a fresh `ap_config.json`, so merging replaces your saved server and slot. Back up `Librarian/Binaries/Win64/Mods/Librarian-AP/Scripts/ap_config.json` first if you want them back, or just type them in again.&#13;
-&#13;
-## New&#13;
-&#13;
-- **The Recall Stone sends loose books home.** Before the last 20 books, you can use the Recall Stone at any time: it sends every loose, unlocked book back to its own spot instead of bringing books to you. A book whose spot is inside a bookcase lands on the floor in front of it. Shelved books and locked books are not touched. With 20 or fewer books left to shelve, the stone works as in the base game. Use it when a book is stuck somewhere you can't reach, or when the floor is a mess.&#13;
-- **The server box starts with `archipelago.gg:`.** Add your room's port, for example `archipelago.gg:38281`. &#13;
-## Fixes&#13;
-&#13;
-- Locked books are hidden much sooner during the New Game opening. Before, hiding could wait until the opening had finished.&#13;
-- **Putting a stack down no longer freezes the game.** 3.0.3 checked every put-down for books buried in the floor and moved them, which could stall the game for a long time, most of all on stairs and near walls. That check is gone. If a book ends up stuck in the floor or a wall, use the Recall Stone to send it home.&#13;
-- The mod's memory use no longer grows while you play. Before, it grew by about 4 MB a minute, around 500 MB over two hours.&#13;
-- Small stutters with nothing happening are much reduced. Before, the game hitched for a moment about once a minute, with smaller hitches in between.&#13;
-- Butterfingers on or next to stairs now lays the dropped books on the steps or on open floor near you. Before, it could find no floor at all and put the books at your feet.&#13;
-- New Game after Back to Title (another seed, or a run whose save is missing) holds you in the pause menu again until the locked books are hidden. In 3.0.3 you could walk around while they were still being hidden.&#13;
-- Back to Title chosen within a second of opening the pause menu for the first time is no longer missed. Before, after the next Continue you could walk around for about a second before the locked books were hidden.</content>
-    <link href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.0</id>
-    <title>West of Loathing v1.0.0</title>
-    <updated>2026-12-03T03:40:35+00:00</updated>
-    <author>
-      <name>Xylen</name>
-    </author>
-    <author>
-      <name>TylerJG92</name>
-    </author>
-    <content># Changelog for v1.0.0&#13;
-&#13;
-&gt;WARNING: This is a breaking update! You MUST Regenerate your Slot Seed and Yaml Template/options to use this update.&#13;
-&#13;
-WOLAP v1.0.0 Is not compatable with any prior APWorld, and must be used with the newest version APWorld attached below. If you attempt to use this client with a world generated under an older APWorld, your game will fail to send checks, you will not get the right items, ect.&#13;
-&#13;
-## Client Changes:&#13;
-&#13;
-* Added popup dialog to lock check `Fort Cowardice - Pie Safe` behind a selection to avoid accidental check not sending&#13;
-* Shortened the `El Vibrato Cylinder` location names to abbriviations to avoid truncation&#13;
-* Fixed a bug where if the `Letter to Roy` is given to Roy before going to the postal station, it locks the player out of the first paperstack's check&#13;
-* Added a fallback in one of the ghostwood quests for if the player is at logging quest progression 2 and dosent have the visitor permit.&#13;
-* Added missed shop price Variety that is based now on AP Item flags.&#13;
-* Added Can of Kerosene to Dirtwater Mercantile&#13;
-* Added ability to find `Lost Dutch Oven Mine` from Wandering Region C&#13;
-* Fixed a bug that still allowed pete (and also random map unlock's sometimes) to override the `Region D - 3rd encounter` check location&#13;
-* Changed `Strange Stone Arrow`, `El Vibrato Transponder` and `El Vibrato Device` to new `Progressive El Vibrato Device`&#13;
-* Changed all 3 `El Vibrato Cylinder` items into a single `Progressive El Vibrato Cylinder` item&#13;
-* Changed all items for Curly's Meat Quest into a single `Progressive Curly's Meat` item so player gets them in order&#13;
-* Changed all Jellybean items (excluding the Honey Jellybean) into a single `Progressive Jellybean` Item so player gets them in order&#13;
-* Added the code nessecary for the player to be granted the 3 new currency items `5,000 Meat`, `1,000 Meat` and `100 Meat`&#13;
-* Added Shop Warning for when the player is about to sell an item that is used for progression or needed for checks&#13;
-* Added feature where items sold to Lloyd at the Missed shop in his bar get forwarded to the `Dirtwater Mercantile`store to keep the missed item shop decluttered. &#13;
-* Added DeathLink features:&#13;
-    * Added toggle to options to be able to turn on or off DeathLink from within the game&#13;
-    * If DeathLink is turned on, Player passes a Death to the AP Server whenever they lose a combat or choose to give up a combat.&#13;
-        * In special events (ie blowing up your dough at Kellog Ranch or Summoning Duke Bovicus in the wrong condition) you will also send a deathlink.&#13;
-    * When a DeathLink is recieved from the server, the players Anger will rise by 1 as if they lost a combat. If it gets too high the player will pass out and end back up in front of the Dirtwater Jewel.&#13;
-* Added Misspoint for `Danny's Tannery (St. Rage Shed) - Grady's Cowsbane Seeds` if you send Grady to Dirtwater without asking him about Cowsbane.&#13;
-* Added Check Locations and Misspoints for new check location `El Vibrato Chamber (Curious False Mountain) - TIMESQUEEZE Cowsbane Seeds`&#13;
-* Fixed flag routine bug that locked the player out of getting `Jeweler's Cabin - Spectacles` after giving the specticals to the blind soldier in Fort Unnecessary.&#13;
-* Added `Stardust` as an item in the item pool to be used for the `Dave B Defeated` check location.&#13;
-    * Added a fallback to use if Dave B has not been defeated yet, it will now ask if you really want to use the item.&#13;
-* Added support for new `Gun Manor Boiler Room - Wishing Well Token` check.&#13;
-* Added support for new check locations `Gun Manor Hedge Maze - Tea Leaf Bush` and `Gun Manor Boiler Room - Boiler Spout` to introduce the entire line of Tea Service to the randomize pool.&#13;
-* Fixed a bug that skips over `Region D - 3rd encounter` even without pete (skip chance)&#13;
-* Added workaround for check `Kellogg Ranch (Kitchen) - Dough Baked`, once complete if the player does the steps again they will get the `Kellogg Flakes` item like they would in vanilla.&#13;
-* Added `Wander Sanity` Support in the code. When toggled off, the code will instead give you its vanilla items in *most* places, with the exception of still randomized tools like the shovel, skill books and the varmit skinning knife.&#13;
-* Added support for 2 new items in the item pool `Kellogg Ranch Brochure` and `Goblin Flapjacks x2`&#13;
-* Added `Crate Sanity` Support in the code. When toggled off the code will instead give you its vanilla items in *most* places, with the exception of still randomized 1 item `Perfumed Pocket Square` due to it being a `Stench Resistance` item and crate sanity can unlock all its items from the very beginning if the player is *very* determined, so to avoid having Stench Resistance open too early in logic, the item will remain randomized.&#13;
-* Added `Haystack Sanity` Support in the code. Only change is when toggled on, haystacks in addition to their needle will also give a check.&#13;
-* Added an extra bit of script for the halves of Curly's map, now it forces the player to read the first half so they can get the other half check from Hallow way. The script will also require that both maps be in the inventory to combine regardless of which map half is being used.&#13;
-* Added `Bridge Method` support to now gate the game further so it isnt so fast. The player will be able to choose what bridge they would like to go after and the code now locks the other options not selected.&#13;
-* Added `Norton Method` support to now gate the game further so it isnt so fast. The player will be able to choose what Item is associated with their end game for Norton, and all other non selected options will not work to end the game.&#13;
-* Added a suprise in the end credits to give recognition to helpers.&#13;
-* Added dialog in the `Rail camp (west)` and at `Frisco` with your Pardner to remind you what your options were you chose in the yaml as your method.&#13;
-* Added 6 check locations for `Dirtwater Band` to recruit each member and to go play the bell in the dirtwater stage once they are all recruited.&#13;
-* Added Support for `Region Lock` in the clients code based on passed slot data.&#13;
-* Added support for 7 new check locations for `Wander Sanity`: `Wander Sanity - Cultist Encounter {number} (Pale Horse)`, These checks will only be active in the world if the player selects the Pale Horse as their horse in the Yaml, This replaces the last known places to get the Necromancy Books within the game, now you can only get them via the randomization pool.&#13;
-* Moved **The Perfessor's House** from Region B to A to prevent Region Lock players from being able to access Region B too early, (for some reason the games code wouldn't allow disabling unlocking the map location when wandering Region A or C without doing this so it was the only option.)&#13;
-* Added new map location for if the player in `Region Lock` is able to get to `Railroad Camp (west)` before building the railroad, it now displays as `Giant Canyon` with a suiting map icon.&#13;
-* Added Rope to the shop in dirtwater to remove dependency on the `A Length of Rope` item in the Archipelago.&#13;
-* Fixed a bug that can sometimes cause any of the Saint Return items to dissapear after they have been returned, if the player fights the boss it is associated with after returning the item.&#13;
-&#13;
-## AP World Changes:&#13;
-&#13;
-* Fixed Dirtwater shops logic to include indirect conditions so they realize they are in logic on time&#13;
-* Fixed `Ghostwood Office Supply - Stapler` Logic to now ALSO check for `Ghostwood Visitor's ID`&#13;
-* Added logic to `Gustavson Gulch Destroyed - Dynamite Crate` to include an `or player has Gustavson Gulch Treasure Cave Key` since it will be forwarded to the missed shop when the player goes to collect the treasure from the cave.&#13;
-* Removed Item `PotempkinRemains Of The Potemkin Gang` from item pool as the reason it was there in the first place was proven wrong.&#13;
-* Updated `El Vibrato Fluid x5` to progressive and made the vending machine checks require them to be given to the player to become in logic.&#13;
-* Reverted access rule for `Tony's Boots` to no longer look at the mushroom map to see if it is in logic.&#13;
-* Removed Logic requirement for `Deepest Delve Mine` that requires `Can of Kerosene`&#13;
-* Changed `Can of Kerosene` from a progression item to filler&#13;
-* Updated `Cheap Cigar` to `Cheap Cigar X3` for extra stench resistance/quest progressions&#13;
-* Updated `Lost Dutch Oven Mine`'s Region access for better logic (see below, new choice fixed this even better)&#13;
-* Fixed a bug where the helper `can_get_breadwood_lumber` was looking for `Overdue Breadwood Book x5` when it should have been looking for `Breadwood Bread Bowl x5`&#13;
-* Updated all mention of `Strange Stone Arrow`, `El Vibrato Transponder` and `El Vibrato Device` with the new `Progressive El Vibrato Device` items&#13;
-* Changed all 3 `El Vibrato Cylinder` items into a single `Progressive El Vibrato Cylinder` item for smoother logic.&#13;
-* Changed all items for Curly's Meat Quest into a single `Progressive Curly's Meat` item so player gets them in order&#13;
-* Changed all Jellybean items (excluding the Honey Jellybean) into a single `Progressive Jellybean` Item so player gets them in order&#13;
-* Added 3 new currency items to the pool:&#13;
-    * `5,000 Meat` is a Deprioritized Progression item, there will be 2 in the pool.&#13;
-    * `1,000 Meat` is a Useful item, there will always be 3 in the pool&#13;
-    * `100 Meat` is a filler item, there will always be 5 in the pool but can randomize extras if there is space to do so.&#13;
-* Added DeathLink to the yaml options as a toggle, player can also turn it on or off from within the options in game.&#13;
-* Added New check location for `El Vibrato Chamber (Curious False Mountain) - TIMESQUEEZE Cowsbane Seeds`&#13;
-    * Added logic rules that allow this check to show up if the player can get to and activate the Time Squeezer before they get all required items to grow them at Lazy-A-Dude ranch&#13;
-    * Added misspoints and proper logic to bring this into logic if the player is able to grow the item at Lazy-A-Dude ranch instead.&#13;
-* Added Logic rule for `Mr. Gun's Manliness Room- Booze Cart` to require the `Shower Curtain` to convince the person to leave the cart and thus allowing the checks to be gotten off the cart.&#13;
-* Added `Stardust` to item pool and updated `Dave B Defeated` check to include Stardust or pickaxe as logic requirements to do this check.&#13;
-* Added `Gun Manor Boiler Room - Wishing Well Token` as a new check location in the Gun Manor DLC.&#13;
-* Added Check Location `Gun Manor Hedge Maze - Tea Leaf Bush`&#13;
-    * Added rule logic to require `Tea Service` to be able to get this check&#13;
-* Added Check Location `Gun Manor Boiler Room - Boiler Spout`&#13;
-    * Added rule logic to require `Tea Service (With Tea Leaves)` to be able to get this check&#13;
-* Added new region `Gun Manor Boiler Room` to place checks grouped together into the boiler room.&#13;
-* Fixed a logic bug that can show `Gun Manor Visitor's Center - Photo` too early in logic.&#13;
-* Renamed all checks for `Random Event` into `Wander Sanity`&#13;
-* Added `Wander Sanity` as a toggleable option in the yaml. Toggling off will cause the game to no longer generate checks, and instead replace the items there with their vanilla item.&#13;
-    * Dissabling will change `Bottle of Ghost Whisky` from a Progressive item to a Useful item as it is no longer required for any checks, but is still required to get the ghost ring which is a really nice and useful item in the game.&#13;
-* Added 2 new items to the item pool `Kellogg Ranch Brochure` and `Goblin Flapjacks x2`, both are considered filler, and the kellogg brochure toggles off with the `Wander Sanity`.&#13;
-* Added `Crate Sanity`, Replaced `Progressive Loot` as its logic names. This is a toggleable yaml option that will cause the items to either randomize or be placed back in their vanilla location. (see client update for exception)&#13;
-* Added 16 new check locations under a toggleable YAML option called `Haystack Sanity`, this only adds more checks to the pool on each haystack that is currently accessable within the game as it is.&#13;
-* Restructured the YAML file within options creators to include option groups&#13;
-    * Sanity Options added that include `Wander Sanity`, `Crate Sanity` and `Haystack Sanity`, all 3 options are toggled on by default&#13;
-    * DLC Options added that now includes `Gun Manor DLC Enabled` and `Randomize Gun Manor Coach`, both are also now disabled by default, so players who dont have the DLC and are trying a blind randomizer with default settings wont accidentally keep these options on.&#13;
-* Fixed a logic bug where `Morton's Quarry (Tiny Diverticulum) - Hex Puzzle` wasnt looking to see if the player could get `Abandoned Mine (Side Tunnel 2) - Drilling Machine`&#13;
-* Added Universal Tracker integration! No longer will a Yaml be needed for UT to work with WOLAP. All options will now be sent directly into UT so it can do its generation better.&#13;
-* Added `Bridge Method` Yaml option, Now the player may choose in their Yaml what bridge method of the 3 they would like to persue. All other Methods will be locked out after generation.&#13;
-    * `Vanilla Completion Required?` Yaml option added to augment the `Bridge Method` option, if enabled the player will be required to go to all locations associated with unlocking that bridge method (i.e. For the El Vibrato Model Bridge, the player must get the item from the randomizer but also be able to get to and has to get to the Curious Copse to do the quest to build the item in the game [get its check])&#13;
-    * `(Breadwood Lumber Bridge Vanilla) Increase number of Breadwood quests?` Yaml option augments the Vanilla Completion Required option even further to now also require all 7 Breadwood quests be completed for the lumber bridge to be built instead of the normal 5.&#13;
-* Added `Norton Method` Yaml option. Now the player may choose in their Yaml what method(s) to end the game with. Any unselected method will no longer work in the game to complete it.&#13;
-    * `Require Vanilla Completions for Norton?` Yaml option was added to Augment the `Norton Method`, if enabled the player not only will be required to get the item needed from the randomizer pool, but also be able to complete the quest that would normally give you said item.&#13;
-* Added a region `End Credits` that now will look for if the player can get the required item in the `Norton Method` and get to the location for the quest (if the vanilla completion option is on) before showing "Go-Mode".&#13;
-    * Moved the `Temp Victory Item` into the End Credit Region.&#13;
-* Removed all the Indirect Conditons in the Rules and instead turned on `explicit_indirect_conditions` so the Server will now update with every check. Small enough world this isnt much of a problem but Was the only way I could find to resolve an issue with updates of `Bridge Method` and `Norton Method` to be able to see anything in logic past `Frisco` as the conditions were not allowing the bool to update logic properly ever.&#13;
-* Added 6 checks for `Dirtwater Band`&#13;
-    * `Dirtwater Band - Recruit Wasco` added&#13;
-    * `Dirtwater Band - Recruit Jaw Harp Player` added&#13;
-    * `Dirtwater Band - Recruit Washboard Player` added&#13;
-    * `Dirtwater Band - Recruit Guitar Man` added&#13;
-    * `Dirtwater Band - Recruit Booper` added&#13;
-    * `Dirtwater Band - Watch The Aristocrats Play (Ring The Bell)` added&#13;
-* Added `Region Lock` option to the Yaml, Players can choose between 3 options:&#13;
-    * `None` will not lock the regions&#13;
-    * `Progressive` will lock all regions except for A and Gun Manor, and they unlock in order (A-&gt;B-&gt;C-&gt;E-&gt;D-&gt;F-&gt;G-&gt;H) *It is intentional that C unlocks E*&#13;
-    * `Chaotic` All Regions except A and Gun Manor are locked and they can unlock randomly, once unlocked it will unlock a single map location in that region where you can go to wander/unlock other map points. All normal unlock routes to other regions need to be used still (I.E. Abandoned Pickle Factory still needs you to go to the dirtwater jail and use the poster)&#13;
-        * `Chaotic` has a Weight Range. The Higher the weight is the more likely that lower level regions will unlock first, the lower the weight is the more chaotic the changes are but may result in higher level regions unlocking sooner. Enemy Difficulty per region **HAS NOT** been adjusted, so unlocks in higher level regions from region A can be a problem sometimes.&#13;
-        * `Chaotic` Region Lock Item names are as follows:&#13;
-            * `Comfortable Saddle` will unlock Region B&#13;
-            * `Horse's Nose Plugs` will unlock Region C&#13;
-            * `Rubber Horse Shoes` will unlock Region D&#13;
-            * `Horse's Anti-Neigh-Cromancy Amulet` will unlock Region E&#13;
-            * `Horse's Cool Shades` will unlock Region F&#13;
-            * `Horse's H.O.R.S.E Badge (Horses Organization of Real Safety Enthusiests)` will unlock Region G&#13;
-            * `Horse's Hoarse Throat Spray` will unlock Region H&#13;
-    * DLC Enabled function will still work as before, accessable from Region A right at the begining of the game so if the ghost carrage is not randomized, you may need to go here very early and very unprepared.&#13;
-* Adjusted misc logic settings for better logic&#13;
-* Moved the Perfessors house in the Region Ref Table into Region A instead of B, no longer causing the Perfessors house to require the `Comfortable Saddle` to be considered in logic if Region Lock is selected in the Yaml.&#13;
-* Removed dependency of `A Length of Rope` for logic checks, they can be easily found wandering and I added more to the shop in dirtwater as well.</content>
-    <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02</id>
-    <title>Northgard v2026.12.2</title>
-    <updated>2026-12-03T04:08:17+00:00</updated>
-    <author>
-      <name>Chakraa</name>
-    </author>
-    <content>### Added
-- New "Extra Wave Pick" item. Once you have it, every wave reward screen lets you take one more card.
-
-### Changed
-- While a realm still has objectives you haven't done, its maps get extra objective spots, mixing portals and the other objectives. You should be able to clear a realm in about two visits instead of coming back over and over.
-- AP Perk Cards is now just a number from 1 to 6 (how many cards on each wave screen are AP cards), 2 by default. Your old YAMLs with minimum/half/maximum still work.
-- One-card objective rewards lost the "- Card 1" at the end of their names. Same checks, shorter names.
-
-### Fixed
-- Befriend objectives (like Befriend the Giants) now count in co-op no matter who in the group makes friends. If a guest did it, it used to stay stuck at 0/1 with no check. A map that's already stuck needs a fresh start.
-
-If you play co-op, everyone needs to update. Seeds you already generated keep working.
-
-**Full Changelog**: https://github.com/ChakraaThePanda/Archipelago-Northgard/compare/2026.11.13.2...2026.12.02
-</content>
-    <link href="https://github.com/ChakraaThePanda/Archipelago-Northgard/releases/tag/2026.12.02"/>
-  </entry>
-  <entry>
-    <id>https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.0</id>
-    <title>Toy Story 2 v4.0.0</title>
-    <updated>2026-12-03T11:48:56+00:00</updated>
-    <author>
-      <name>imklubb</name>
-    </author>
-    <content># PLEASE NOTE, THE SETUP HAS CHANGED!&#13;
-&#13;
-# New: the PC version&#13;
-- Toy Story 2 for PC can now play Archipelago, through **ToyStory2AP**, cheeseandcereal's plugin for the PC game. Choose **PC** when the Toy Story 2 Client opens. The first time, the client asks where `toy2.exe` is (saved as `pc_game` under `toystory2_options` in `host.yaml`), and from then on it starts the game for you once you've connected to your room.&#13;
-- The PC version needs three add-ons in the game's folder: **ToyStory2AP**, **ToyStory2Fix** and **dgVoodoo2**. The client checks for them, offers to install any that are missing, and asks before updating ToyStory2AP or ToyStory2Fix. ToyStory2AP is always the release that matches this apworld (4.0.0); ToyStory2Fix and dgVoodoo2 come from their latest releases. `/pcparts` installs or updates them any time, and `/pcgame` changes where the game is.&#13;
-- On connect, the client fills in only the room's address, your slot name and the password in the plugin's own `ToyStory2AP.ini`. Everything else in that file is left exactly as it is.&#13;
-- PS1 and PC players can share a slot: remembered shortcuts, coins and Rex hints use the same server keys on both.&#13;
-- The setup guide now has a PC section, with links to all three add-ons.&#13;
-&#13;
-# New: the client opens BizHawk for you (PS1)&#13;
-- Choose **PS1** when the Toy Story 2 Client opens and, if BizHawk is already connected, the client asks for your slot name (and the room's password, if it has one), checks them with the room, then opens BizHawk with your game. A wrong name is caught there, before anything opens, and the game logs in as soon as BizHawk is up. It starts `ts2.lua` by itself once the game reaches its main menu. On the way it skips the boot: it runs it at full speed with the sound off, makes the copyright and ESRB screens skippable (like ToyStory2Fix does on PC) and presses Start past them, the logo movies and the Press Start screen, so you're on the menu in a few seconds. The first time you launch it asks where BizHawk (EmuHawk) and your disc image are.&#13;
-- `/launch` opens it again. To turn it off, set `launch_bizhawk: false` under `toystory2_options` in `host.yaml`.&#13;
-- The client keeps `ts2.lua` in Archipelago's `data/lua` folder up to date on its own. No more installing the lua yourself!&#13;
-- If Universal Tracker isn't installed, the client now says so, with a link to get it.&#13;
-&#13;
-# New: the PC version's quality of life, on PS1&#13;
-These are cheeseandcereal's designs from ToyStory2AP, ported to the PS1 version. Thanks for such great ideas!&#13;
-- **The Level Select has been reworked.** Under the token icons it says OPEN or LOCKED and, when it's locked, why: tokens, tickets, a level unlock, goal conditions, Mission Stars or souls. Every level keeps its real name now, and pressing X on a locked card no longer flashes a message, since all of that is already on screen.&#13;
-- **Every level can be browsed**, in Open and Linear. The token counter shows your real Archipelago token count, the map no longer jumps ahead on its own after a level's first token, and each card shows the tokens you've actually collected there, like the vanilla game.&#13;
-- **RANDOMIZER HINTS in the pause menu.** Press Down from EXIT LEVEL. It has two pages:&#13;
-  - **Rex hint** (Hide 'n Seek seeds): pick a level, or the one you're in, and the client tells you where Rex is hiding. It's the same answer as `/hint_rex`, and it's remembered for Universal Tracker too.&#13;
-  - **Missions** (Star Command Missions seeds): a table of every level's missions, in green when OPEN, grey when DONE and red when OOL (out of logic; needs Universal Tracker), with your Mission Stars underneath. The color coding and OOL are currently not implemented in the PC version.&#13;
-- **Two more remembered shortcuts**: the cup on Al's Space Land's arcade cabinet, and Al's Penthouse's six cannons.&#13;
-- **Quick Loads skip more.** The recap after leaving a coin level and a boss's results screen (and its save prompt) are skipped, so you go straight back to the Level Select. The boss's movie still plays, and both screens still show while a Cutscene Trap is waiting. The loading screens are still fast-forwarded as before.&#13;
-- **No laser is handled in the game's code.** Without the laser, Square does nothing at all (no wind-up, no shot) instead of being held down, and the Disc Launcher and the grappling hook still fire. Basically... it's better coded then my way of doing it.&#13;
-&#13;
-# New: a fourth level for Progressive Laser and Progressive Spin&#13;
-- Both now have **4 levels**. The new **level 1** is the laser or spin **without charging**: a tap still fires the normal laser and does the quick spin, but holding the button never charges (no glow, no charged shot, no big spin, and the spin meter stays hidden).&#13;
-- Level 2 is the game's normal charging, level 3 is the old level 2 and level 4 is the old level 3.&#13;
-- With Movesanity on or LITE Weapons there are 4 of each in the item pool (the first is progression, the rest useful). Logic still needs only one.&#13;
-- With Movesanity off or LITE Traversal you start with two of each, so the laser and spin charge exactly as before.&#13;
-&#13;
-# Logic&#13;
-- The following Levels have had corrected logic&#13;
-  - Alleys and Gullies &#13;
-  - Construction Yard&#13;
-&#13;
-# Fixes&#13;
-- **Linear seeds hide souls from the start.** Until the first item arrived, the client didn't send the game its souls (or missions, Challenge, coin bundle or missing toy state), so a Linear seed's first level had every soul's enemies in it. It's sent from the start now.&#13;
-- **Mission Stars from `/send` or a starting item now count.** Before, the Final Showdown only opened for missions you finished yourself, so an admin sending Mission Stars to a player who couldn't finish did nothing. With per-category missions, extra stars fill whichever category is short. `/missions` shows them.&#13;
-- **Items sent while you were offline are delivered.** Lives, Extra Batteries, Invincible Buzz, Buzz Quips and traps that arrived while your client was closed were skipped when you reconnected. Now they're delivered once when you reconnect (and the traps and life items still wait until you're in a level). The client keeps a small record per seed on your computer so nothing is delivered twice.&#13;
-- **Never Game Over now rescues a fall on your last life.** Falling off the elevator in The Evil Emperor Zurg with no lives left ended in a Game Over even with the option on, because the fall takes a life without emptying your health.&#13;
-- **Extra Coin Bundles no longer empty a level's coins.** Getting more Coin Bundles for a level than its pool holds (from `/send` or a starting item) made the level show 0 coins, so Hamm would never pay out. The count now stops at the level's full amount.&#13;
-- **Token gates set too high are lowered instead of failing generation.** If a token gate needs more tokens than your settings have room for, it's lowered to the most that fit, with a warning in the generation output, as the option text always said. One player's settings no longer stop the whole multiworld from generating.&#13;
-&#13;
-Thanks to @cheeseandcereal for ToyStory2AP, for maintaining ToyStory2Fix, for the designs ported above and for the detailed reports. ToyStory2Fix is by RibShark and AndetSTK (with DxWrapper by Elisha Riedlinger and ThirteenAG's Ultimate ASI Loader), and dgVoodoo2 is by Dege.&#13;
-</content>
-    <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0-beta3</id>
-    <title>Age Of Empires II: Definitive Edition v0.3.0b3</title>
-    <updated>2026-12-03T16:59:29+00:00</updated>
-    <author>
-      <name>dmwever</name>
-    </author>
-    <content># 0.3.0 Beta 3&#13;
-&#13;
-Third pre-release of 0.3.0 - The Tech Tree Update.&#13;
-&#13;
-## Changed in Beta 3&#13;
-&#13;
-- **Two victory objectives.** Every scenario now lists `+ Victory (Location)`, which ticks when the Victory location is checked, and `+ Beat Scenario (in-game)`, which ticks when you win. Only beating the scenario offers Declare Victory in the APavilion and marks the scenario Completed.&#13;
-&#13;
-## Bugfixes&#13;
-&#13;
-- Collected Victory no longer wins the scenario.&#13;
-- A scenario could fail to be marked Completed, so the goal never released and the next scenario stayed locked. A won scenario now stays Completed.&#13;
-- Attila 6 and Joan 5 now show their victory objectives. Attila 6's AP objectives are grouped under their own header, as in the other scenarios.&#13;
-- The client's log file is written correctly on Windows.&#13;
-&#13;
-## Upgrading from 0.3.0-beta2&#13;
-Update **both** halves: `age.2.files.zip` and `age2de.apworld`. Run `/install full` and enable the **Ageipelago** mod under Local in the Mod Center.&#13;
-&#13;
-**Full Changelog**: https://github.com/dmwever/Ageipelago/compare/v0.3.0-beta2...v0.3.0-beta3</content>
-    <link href="https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0-beta3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3</id>
-    <title>shapez 2 v1.1.3</title>
-    <updated>2026-12-03T17:18:12+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## apworld&#13;
-- Fixed generation failures resulting from not enough complexity&#13;
-- Fixed incorrect information in the description of the `Complexity Growth Gradient` option&#13;
-- Added a `Operator lines` parameter to `Complexity Growth Gradient`&#13;
-- Made the starting asteroids generate in random patterns&#13;
-- Changed the displayed name of the manual-like client to reduce confusion&#13;
-&#13;
-### Is this version compatible with tracking older multiworld slots?&#13;
-Yes, back to 1.1.0&#13;
-&#13;
-## Client mod&#13;
-No changes, see 1.1.2 for downloading it outside of the Steam workshop</content>
-    <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.3"/>
-  </entry>
   <entry>
     <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.7</id>
     <title>NieR:Automata v0.6.7</title>
@@ -653,6 +307,16 @@ The options page now has a "Developer's Choice" preset. I've never seen a game a
 - Fixed Chestsanity skipping the shared chests when Keyblade Graveyard was set to Junk and Re Mind was set to Randomize.&#13;
 </content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.0-beta.15"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Silvris/Archipelago/releases/tag/mm11_0.1.0</id>
+    <title>Mega Man 11 v0.1.0</title>
+    <updated>2026-12-04T07:02:04+00:00</updated>
+    <author>
+      <name>Silvris</name>
+    </author>
+    <content>* Initial release.</content>
+    <link href="https://github.com/Silvris/Archipelago/releases/tag/mm11_0.1.0"/>
   </entry>
   <entry>
     <id>https://github.com/CodeTriangle/CCMultiworldRandomizer/releases/tag/0.10.3</id>
@@ -1186,6 +850,25 @@ Use **Mod and APWorld 0.8.0** with **Sentinel Core 2.0.0**.&#13;
     <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4"/>
   </entry>
   <entry>
+    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.1.18</id>
+    <title>Stardew Valley v8.1.16.post3</title>
+    <updated>2026-12-05T13:30:00+00:00</updated>
+    <author>
+      <name>Kaito Kid</name>
+    </author>
+    <author>
+      <name>Jouramie</name>
+    </author>
+    <author>
+      <name>Witchybun (Mod Support)</name>
+    </author>
+    <author>
+      <name>Noa (Entrance Randomizer)</name>
+    </author>
+    <content>- Rebalanced the Joja hold music to be more coherent with their customer base</content>
+    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.1.18"/>
+  </entry>
+  <entry>
     <id>https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.1.0</id>
     <title>Sekiro: Shadows Die Twice v1.1.0</title>
     <updated>2026-12-05T13:50:21+00:00</updated>
@@ -1518,6 +1201,18 @@ Report bugs either on the [Discord Channel](https://discord.com/channels/7312053
     <link href="https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2%2Bhotfix1"/>
   </entry>
   <entry>
+    <id>https://github.com/ColgateSupreme/SWBTS-Archipelago-Randomizer/releases/tag/0.1.0</id>
+    <title>sw_baby_trading_sim v0.1.0</title>
+    <updated>2026-12-05T21:01:53+00:00</updated>
+    <author>
+      <name>ColgateSupreme</name>
+    </author>
+    <content>## SWBTS AP v0.1.0 - Initial Release!&#13;
+&#13;
+The first release is finally here! Many features and logic are still WIP, but this has been a blast to work on so far. See the readme on the main page for more info.</content>
+    <link href="https://github.com/ColgateSupreme/SWBTS-Archipelago-Randomizer/releases/tag/0.1.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.1</id>
     <title>Toy Story 2 v4.0.1</title>
     <updated>2026-12-05T21:11:44+00:00</updated>
@@ -1623,6 +1318,23 @@ New:&#13;
 &#13;
 **Full Changelog**: https://github.com/niieli/Niko-Archipelago/compare/0.8.7...0.8.8</content>
     <link href="https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.8"/>
+  </entry>
+  <entry>
+    <id>https://github.com/jonloveslegos/Archipelago/releases/tag/dust-1.0.2</id>
+    <title>DustAET v1.0.2</title>
+    <updated>2026-12-06T06:15:58+00:00</updated>
+    <author>
+      <name>Mewlif</name>
+    </author>
+    <content>ADDED:&#13;
+- Now supports Universal Tracker's ``/explain`` command to display item requirements&#13;
+- Now supports Universal Tracker saying if you can get certain locations out of logic&#13;
+&#13;
+FIXED:&#13;
+- Removed blueprint items that don't exist from the apworld&#13;
+- Laundry quest locations no longer need White Resonance gem, since warping from savepoints don't need warp stones, you can use the savepoint to warp out without needing the resonance gem&#13;
+- Watching the cutscene near the beginning where Dust fails to climb vines on a wall no longer removes Iron Grip from your inventory</content>
+    <link href="https://github.com/jonloveslegos/Archipelago/releases/tag/dust-1.0.2"/>
   </entry>
   <entry>
     <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.5</id>
@@ -1873,5 +1585,82 @@ This update is backwards compatible ONLY with 0.4.X&#13;
 &#13;
 **Full Changelog**: https://github.com/narramoment/Archipelago/compare/1.2.1...1.3.0</content>
     <link href="https://github.com/narramoment/Archipelago/releases/tag/1.3.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.9</id>
+    <title>Pokemon Black and White v0.4.9</title>
+    <updated>2026-12-07T01:41:23+00:00</updated>
+    <author>
+      <name>BlastSlimey</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+- Fixed Professor Juniper not appearing in Desert Resort post-Ghetsis anymore after fighting all Darmanitan statues&#13;
+- Added some more funny dialog lines&#13;
+- Fixed patching failures when trying to plando non-existent text lines&#13;
+&#13;
+### Is this version compatible with older multiworld slots and save files?&#13;
+Yes, back to 0.4.0&#13;
+However, UT might be inaccurate when tracking worlds generated before 0.4.8</content>
+    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.9"/>
+  </entry>
+  <entry>
+    <id>https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.0</id>
+    <title>s3k v0.2.0</title>
+    <updated>2026-12-07T03:35:32+00:00</updated>
+    <author>
+      <name>murshies</name>
+    </author>
+    <content># Make super state a progressive item in big ring hunt&#13;
+&#13;
+This only applies when the player is only doing the big ring hunt goal. Instead of giving all of the emeralds to the player at the start of the game in this mode, add two "Progressive Super State" items to the item pool for each character. So, the new item names are:&#13;
+&#13;
+- Progressive Super State - Sonic&#13;
+- Progressive Super State - Tails&#13;
+- Progressive Super State - Knuckles&#13;
+&#13;
+In game, getting one of these items will give that character the next set of emeralds. The PopTracker has been updated to show how many of each super state item have been collected.&#13;
+&#13;
+# Filler Items&#13;
+&#13;
+1 Ups are now a filler item.&#13;
+&#13;
+# Logic Changes&#13;
+&#13;
+- Angel Island 1, Item Box 12: This can be reached as Knuckles by doing a spindash jump from the right, and then gliding back towards the right wall. Climb up and then glide over to the item box. This is marked as hard difficulty.&#13;
+- Angel Island 1, Item Box 16: Super Knuckles has enough speed to glide over the spikes, towards Sonic &amp; Tails miniboss arena. This is marked as hard difficulty.&#13;
+- Lava Reef 1, Big Ring 3: Previously, I had this marked as reachable in hard mode by Hyper Sonic, using a very tight double jump. I've only ever been able to do this once, so given how difficult this is even with Hyper Sonic, I've changed the logic to mark it as reachable only by Tails.&#13;
+- Sandopolis 1, Big Ring 4: This can be reached by Knuckles by damage boosting on the spikes, and then scaling the wall. It was already marked this way in logic, but has been bumped up to hard difficulty.</content>
+    <link href="https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1</id>
+    <title>Spyro: A Hero's Tail v2.3.0.post4</title>
+    <updated>2026-12-07T03:39:25+00:00</updated>
+    <author>
+      <name>PhoenixAki</name>
+    </author>
+    <author>
+      <name>mayaxtg</name>
+    </author>
+    <author>
+      <name>ebbeaht</name>
+    </author>
+    <content># Spyro: A Hero's Tail v2.3.1: oops&#13;
+This is a small hotfix that addresses a concern that absolutely boggles my mind how it went undetected during the entire nearly-month-long v2.3.0 prerelease phase. C'est la vie...&#13;
+&#13;
+There are 2 .apworld files included below:&#13;
+1) `spyro_aht.apworld`, which is v2.3.1. This has the fix described below, which I expect to be incompatible with pre-existing v2.3.0 seeds.&#13;
+2) `spyro_aht.fixed.apworld`, which is a modified version of v2.3.0 that adds a custom client command `/unlock_cannons`. This command emulates the fix, but in a way that should make it still compatible with pre-existing v2.3.0 seeds. Install this (rename it to `spyro_aht.apworld` once downloaded) if you are playing a pre-existing v2.3.0 seed that is affected by this issue, and then use the normal `spyro_aht.apworld` from this release for all future seeds to entirely avoid the issue.&#13;
+&#13;
+[Setup Guide](&lt;https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&amp;-FAQ&gt;)&#13;
+&#13;
+# Changelog (compared to v2.3.0)&#13;
+- Fixed cannons staying locked in-game even when `cannon_lock` is disabled in YAML. This is now fixed by having the generator always create the "Cannon Unlock" item, and simply giving it to players in their starting inventory if `cannon_lock` is disabled.&#13;
+&#13;
+## What's Changed&#13;
+* v2.3.1 (Cannon Lock issue) by @PhoenixAki in https://github.com/PhoenixAki/PhoenixAP/pull/16&#13;
+**Full Changelog**: https://github.com/PhoenixAki/PhoenixAP/compare/AHT-v2.3.0...AHT-v2.3.1</content>
+    <link href="https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1"/>
   </entry>
 </feed>

@@ -9,7 +9,7 @@ while still using the well-known grid-based movement mechanics and battle UI.
 
 
 ## Downloads
-- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.8/pokemon_bw.apworld">Latest Version (0.4.8)</a>
+- <a href="https://github.com/BlastSlimey/PokemonBWAP/releases/download/0.4.9/pokemon_bw.apworld">Latest Version (0.4.9)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

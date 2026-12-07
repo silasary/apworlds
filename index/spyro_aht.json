@@ -311,6 +311,21 @@
       "title": "Spyro: A Hero's Tail: v2.3.0 (Prerelease)",
       "version_simple": "2.3.0",
       "world_version": "2.3.0.post2"
+    },
+    "AHT-v2.3.1": {
+      "created_at": "2026-12-07T03:39:25Z",
+      "description": "# Spyro: A Hero's Tail v2.3.1: oops\r\nThis is a small hotfix that addresses a concern that absolutely boggles my mind how it went undetected during the entire nearly-month-long v2.3.0 prerelease phase. C'est la vie...\r\n\r\nThere are 2 .apworld files included below:\r\n1) `spyro_aht.apworld`, which is v2.3.1. This has the fix described below, which I expect to be incompatible with pre-existing v2.3.0 seeds.\r\n2) `spyro_aht.fixed.apworld`, which is a modified version of v2.3.0 that adds a custom client command `/unlock_cannons`. This command emulates the fix, but in a way that should make it still compatible with pre-existing v2.3.0 seeds. Install this (rename it to `spyro_aht.apworld` once downloaded) if you are playing a pre-existing v2.3.0 seed that is affected by this issue, and then use the normal `spyro_aht.apworld` from this release for all future seeds to entirely avoid the issue.\r\n\r\n[Setup Guide](<https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ>)\r\n\r\n# Changelog (compared to v2.3.0)\r\n- Fixed cannons staying locked in-game even when `cannon_lock` is disabled in YAML. This is now fixed by having the generator always create the \"Cannon Unlock\" item, and simply giving it to players in their starting inventory if `cannon_lock` is disabled.\r\n\r\n## What's Changed\r\n* v2.3.1 (Cannon Lock issue) by @PhoenixAki in https://github.com/PhoenixAki/PhoenixAP/pull/16\r\n**Full Changelog**: https://github.com/PhoenixAki/PhoenixAP/compare/AHT-v2.3.0...AHT-v2.3.1",
+      "download_url": "https://github.com/PhoenixAki/PhoenixAP/releases/download/AHT-v2.3.1/spyro_aht.apworld",
+      "has_manifest": true,
+      "hash_sha256": "0c98e68c306fc3507f978e500a1919863f7092f5b3cfba77771b7f9a7c5e9c1c",
+      "html_url": "https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 99373,
+      "source_url": "https://api.github.com/repos/PhoenixAki/PhoenixAP",
+      "tag": "AHT-v2.3.1",
+      "title": "Spyro: A Hero's Tail: v2.3.1 (Cannon Lock fix)",
+      "version_simple": "2.3.0",
+      "world_version": "2.3.0.post4"
     }
   },
   "webworld_theme": "grass"
