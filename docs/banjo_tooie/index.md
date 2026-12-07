@@ -7,14 +7,18 @@ increased focus on puzzle-solving over the worlds of Banjo-Kazooie.
 
 
 ## Downloads
-- <a href="https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/download/V4.13.1/banjo_tooie.apworld">Latest Version (4.13.1)</a>
+- <a href="https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/download/V4.13.2/banjo_tooie.apworld">Latest Version (4.13.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
-- <a href="setup_fr">French</a>
+
+### Setup Banjo-Tooie
+
+A guide to setting up Archipelago Banjo-Tooie on your computer.
+
+- <a href="setup_en">English by Beebaleen</a>
+- <a href="setup_fr">French by g0goTBC</a>
 
 ## Other Documentation files
 - <a href="en_Banjo-Tooie">en_Banjo-Tooie</a>

@@ -2,7 +2,7 @@
 
 ## Required Software
 
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases). This source fork now bundles framework 0.6.8; the standalone KirbyAM APWorld retains its 0.6.7 minimum.
+- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases). KirbyAM requires Archipelago 0.6.8 or later. This source fork bundles Archipelago 0.6.8.
 - A USA Kirby & The Amazing Mirror ROM. The Archipelago community cannot provide this.
 - [BizHawk](https://tasvideos.org/BizHawk/ReleaseHistory) 2.7 or later
 - Alternatively, standalone [mGBA](https://mgba.io/downloads.html) with scripting support; see the setup below.
@@ -34,16 +34,31 @@ clear it.
 8. A patched `.gba` file will be created in the same place as the patch file.
 9. On your first time opening a patch with BizHawk Client, you will also be asked to locate `EmuHawk.exe` in your BizHawk install.
 
+At the title screen, choose File 1 to start or continue your game. Files 2 and 3 are disabled, but any saves in them are left intact.
+
 If you're playing a single-player seed and you don't care about autotracking or hints, you can stop here, close the
 client, and load the patched ROM in any emulator. However, for multiworlds and other Archipelago features, continue
 below using your selected emulator and its connector.
 
+### Choosing starting abilities
+
+With **Ability Gating** on, **Random Starting Abilities** (`random_starting_abilities`) sets
+how many distinct unlocks the seed gives you at random, not which ones. The default is 0.
+
+- To guarantee a specific unlock at the start, list it in `start_inventory`.
+- To put a specific unlock at a specific check, use `plando_items` with `from_pool: true`.
+  The host must enable item plando.
+
+The random draw skips both. Unlocks let Kirby use abilities after finding a source in-game;
+they don't equip Kirby or change what enemies or statues grant.
+
 ## Checking Your Goal
 
 After connecting your KirbyAM slot, enter `/goal` in the client to display the seed's victory condition.
-For an area-boss goal it names the resolved boss and area, including when the generator chose a random boss.
-Legacy hidden-boss seeds keep their target hidden. If slot data or the target is unavailable, the command says so.
+A specifically configured area boss is named right away. For Capture the Flag or a randomly chosen area boss, `/goal` explains the objective without naming it and tells you that `/goal reveal` will show the spoiler. `/goal reveal` only displays the exact name in your client. If your current slot has not connected or lacks a valid target, the client does not reveal it.
 This command only displays information; it does not change progress or report completion. It is also listed in `/help`.
+If you want to avoid a random area-boss spoiler, don't inspect or share the local saved client log:
+its troubleshooting details can identify the boss even before you use `/goal reveal`.
 
 For a shorter multi-boss seed, use:
 
@@ -59,8 +74,10 @@ Master Hand + Crazy Hand count together as one. This is an alternative victory c
 
 **Count-goal seeds require the updated KirbyAM APWorld/client on the player's machine.** Older clients treat this
 unknown goal as Dark Mind; the framework's minimum-client-version check does not enforce the KirbyAM plugin update.
-Existing goals and legacy hidden-boss seeds remain supported by the updated client. No ROM patch rebuild is needed
-for this client-side goal addition.
+Older seeds using the retired standalone hidden-boss goal (value 3) must be regenerated. Use the current area-boss
+goal with a randomized target instead.
+
+For development and troubleshooting internals, see the [KirbyAM developer guide](https://github.com/hasherwi/Archipelago-kirbyam/blob/main/worlds/kirbyam/dev-docs/_start-here.md).
 
 Before playing a count-goal seed, install the APWorld containing this feature on each player's machine,
 restart the client, connect to the intended slot and run `/goal`. It must show the configured number of
@@ -68,7 +85,18 @@ distinct area bosses. An unknown command, a Dark Mind requirement or unavailable
 client/slot setup needs correcting before play. Updating only the generator or server does not update
 the player's client. A successful server connection alone does not establish compatibility.
 
+**Custom sprite artwork by Aarcayne Art.** Area Keys and the Copy Ability Room
+unlock display their own key sprites. With Area Keys enabled, Kirby already owns the Rainbow Route key when
+the game starts; the other eight keys remain randomized.
+
 ## Connecting to a Server
+
+For a new room, use the same KirbyAM release for generation and for every Kirby player's
+APWorld/client, and use the patch produced for each slot. A newer major release
+does not support older seeds or ROM patches. To finish an older room, keep its
+matching APWorld/client and patched ROM. To move to the current release, regenerate
+the room and apply its new patch. If the client reports an incompatible seed, it
+leaves emulator writes paused for that slot.
 
 By default, opening a patch file will do steps 1-5 below for you automatically. Even so, keep them in your memory just
 in case you have to close and reopen a window mid-game for some reason.
@@ -98,6 +126,27 @@ You should now be able to receive and send items. You'll need to do these steps 
 progress or asynchronous items not yet saved may require replay. Keep each seed/team/slot
 on a fresh, isolated native save; do not share saves or savestates between seeds.
 
+
+## Finding and sharing diagnostic logs
+
+Reproduce the problem, note the time and what you expected, then look in the
+`logs` directory under Archipelago’s writable installation or user-data folder.
+Under the default user-data fallback on Linux, look in
+`${XDG_DATA_HOME:-~/.local/share}/Archipelago/logs`; on macOS, look in
+`~/Library/Application Support/Archipelago/logs`.
+
+- **BizHawk:** open the latest `BizHawkClient_*.txt` from the session in question.
+- **Standalone mGBA:** if you launched **KirbyAM mGBA Client**, open the latest
+  `KirbyAMmGBAClient_*.txt`. If you used **BizHawk Client** with the mGBA
+  connector instead, use `BizHawkClient_*.txt`.
+
+The saved file includes routine KirbyAM diagnostics not shown in the live
+client window. In a bug report, include your emulator version, OS, APWorld and
+client versions, connector version, the steps to reproduce, and the relevant
+log excerpt. Review the excerpt first: remove passwords, session tokens, private
+server addresses or local paths, and any spoilers you don’t want to reveal.
+Don’t attach ROMs or saves. For generation failures, include the seed and the
+relevant options or a sanitized minimal YAML.
 
 ## Optional PopTracker
 
@@ -138,15 +187,16 @@ configuration or GUI workflow. Follow the setup below and keep each seed's saves
    `python -m worlds.kirbyam.mgba_launcher path/to/seed.apkirbyam`.
    From the Launcher CLI use
    `ArchipelagoLauncher "KirbyAM mGBA Client" -- path/to/seed.apkirbyam`.
-   The Kirby-specific launcher validates and patches the ROM, then prints its path.
+   The Kirby-specific launcher validates and patches the ROM, then displays its path in the client window (or console with `--nogui`).
    It does not launch an emulator or change global emulator settings.
 4. The launcher exports its bundled Lua adapter and MIT notices alongside AP's
-   existing `base64.lua` and `json.lua`, and prints the exported script path.
-   The default directory is `kirbyam/mgba-connector` under Archipelago's user-data
+   existing `base64.lua` and `json.lua`, and displays the exported script path in the same place.
+   The default directory is `kirbyam/mgba-connector-<bundle ID>` under Archipelago's user-data
    location (which can be its writable installation directory). To choose a
    directory, pass `--connector-dir path/to/connector` to the world launcher.
-   Different existing files are never replaced: use a fresh directory when
-   upgrading. The adapter is bundled inside the APWorld, so no shared AP source
+   When the bundle changes, load the new script shown in the client log. Old
+   exports are kept. A custom directory with different files still needs a new
+   destination. The adapter is bundled inside the APWorld, so no shared AP source
    edits or global `rom_start` changes are needed. See
    [connector provenance and license](https://github.com/hasherwi/Archipelago-kirbyam/blob/main/worlds/kirbyam/mgba/README.md).
 5. Put the patched ROM in a fresh directory unique to this seed/team/slot. Configure
@@ -154,7 +204,7 @@ configuration or GUI workflow. Follow the setup below and keep each seed's saves
    seed. Verify the save destination before playing.
 6. Open the patched `.gba` in mGBA. In **Tools > Scripting**, use
    **File > Load script** to load the exported `connector_bizhawkclient_mgba.lua`
-   at the path printed by the launcher.
+   at the path shown by the client or console. These local paths are not written to the saved logs.
 7. Keep the scripting window and game running. Look for the connector's loopback
    listening message and `Connected (mGBA protocol 1)`, followed by Kirby ROM
    validation in the client. Connect the client to the AP room normally.
@@ -187,7 +237,6 @@ correct freshly patched USA ROM. If disconnected, unpause emulation, close the o
 script/client connection, then reload the script and reconnect. Do not open router
 ports: the emulator interface is local only, on 127.0.0.1 ports 43055–43059.
 
-For bug reports include emulator/build version, OS, APWorld/client revision,
-connector revision and relevant logs, without ROM bytes, saves or auth tokens.
 The developer acceptance checklist covers item receipt, physical checks, reconnects,
-all native save slots, isolation and Dark Mind/credits goal reporting.
+File 1 play and isolation from disabled Files 2 and 3, and Dark Mind/credits goal
+reporting.
