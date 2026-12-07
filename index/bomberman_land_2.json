@@ -1,0 +1,36 @@
+{
+  "authors": [
+    "Pika"
+  ],
+  "flags": [],
+  "game": "Bomberman Land Touch! 2",
+  "github": "https://github.com/frieseca/APBombermanLand2Touch",
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "setup_guide_url": "See release notes",
+  "sheet_disclosure": [
+    "Minimal",
+    "https://discord.com/channels/731205301247803413/1477888140059480205/1577206008978079776"
+  ],
+  "sheet_stability": "Unstable",
+  "versions": {
+    "v1.0.0": {
+      "created_at": "2026-12-01T02:58:20Z",
+      "description": "**Randomizer Features**\r\n-Supports playing through the full game and ends when exiting the evil palace and triggering the end game cutscene.\r\n-Supports both the Aqua Route and Pink Route of the game\r\n\r\n**Locations**\r\n- All 45 Minigames + Bomberhouses\r\n- All Minigame Challenges VS a Computer Opponent\r\n- All Treasure Chests\r\n- All Event Rewards\r\n- All Stamps\r\n- One Store Bought Item per Zone\r\n\r\n**Items**\r\n-Star, Moon, Sun, Earth Pieces, Heart, Lightning, and Rainbow\r\n-Tokens\r\n-All Keys\r\n-All Equippable Hats, Cloaks, and Items.\r\n-Ink for all Stamps\r\n-Minecart Ticket, Boat Ticket, Starbomber's Blessing of Flight, and Sunny Tower Cannon Access\r\n\r\n**Installation**\r\nInstall the Archipelago client according to the [AP Website] (https://archipelago.gg/tutorial/Archipelago/setup_en)\r\nDownload the prereq installer for [BizHawk]\r\n(https://tasvideos.org/Bizhawk) and run it. Then download the latest release of BizHawk.\r\nInstall the APWorld into the archipelago client and generate a game using your YAML file (as of now the only YAML setting is your name).\r\nOpen the BizHawk Client through the Archipelago client.\r\nIn BizHawk open your legally aquired ROM of Bomberman Land Touch! 2 (USA).\r\nGo to Archipelago/Data/Lua and drag the connector_bizhawk_generic.lua file onto the BizHawk emulator.\r\nConnect in the open BizHawk client to the server using your slot name and the port number.\r\nYou should now be connected! Start a new save file in save file 1 because I don't know if using a different one affects anything! The game can be played entirely with a mouse, except microphone minigames which are triggered with M. Don't be afraid to slow down the emulator if a game is too hard (*cough* boom tunes *cough*).\r\n\r\n**Current weird quirks**\r\n-Shop Checks are done by bringing the tokens required to buy the minecart ticket, boat ticket, or worn broom to their related shop. Until you bring these tokens which will immediately buy the check, the warping for this shop will not be unlocked. Some tokens are in the randomizer, but at any time you can beat a minigame's high score to get a token. Because of the accessibility of these, tokens are not in logic and you are expected to get some this way.\r\n\r\n-Stamps cannot be collected until you have the ink for that stamp. Once you have all stamps you can turn them in at the Earth Zone turn in to unlock the warp and check.\r\n\r\n-The guards blocking the minecart, boat, and cannon are removed when you receive them as an item. Technically if you beat the cosplay challenge, you can just talk to the cannon guard to make him go away. This is not intended so don't do it. Or do. I'm not your dad.\r\n\r\n**DISCLAIMERS AND WARNINGS**\r\nThrough my testing there are currently a few ways to get stuck/make checks inaccessible. I have programmed out the worst of these and programmed in logic allowing the player to play around these for others. This does require being intentional and I would recommend making save states throughout your playthrough. Be warned that while loading from a save state WILL give you all items you have received, you will need to go rebeat any minigames and challenges that are not in your save state.\r\n\r\nSoftlocked without a regular bomb:\r\n-Three spots in the game dump you in Star C which you will be stuck in if you don't have a regular bomb. Things in these locations will NEVER have the regular bomb and neither will Star C itself, so you can avoid entering these until you have a regular bomb to avoid being soft locked.\r\n1. Tightrope to the Earth Zone Sage (if you fall off you go to Star C).\r\n2. Vortexes in Star D (if you get sucked in you go to Star C).\r\n3. Doing the Boat in Sun Zone (this will ALWAYS go to Star C).\r\n\r\nFlying to the evil palace requires specific items if you want to get back and also requires specific items to go forward. Unless you are confident you can beat the game, I would not recommend flying to the evil palace unless you have:\r\n1. The Forest Key (this is required to enter the palace anyway)\r\n2. The Fire Key (this allows you to leave the palace area)\r\n3. 15 Star Pieces (this allows you to leave Earth A\r\n\r\nTaking the Minecart:\r\nIf you take the minecart to Sun Zone, make sure you have bought an item from one of the other zones so that you can warp back or else you may be trapped behind a 10 star piece gate in Sun Zone.\r\n\r\nThe Mini Zone in Star Castle:\r\nWhen you are in the mini zone there are 5 checks to get. If you get the 3 the game thinks are important you will be locked out of the mini zone when you leave. Make sure to get all 5 while you are in there!\r\n\r\nZombie Mode:\r\nBefore entering the section of the game where people are zombified I HIGHLY recommend saving, as you will be temporarily blocked out of most checks. This area was hard to test and it is possible that it could trigger before you have completed everything prior.",
+      "download_url": "https://github.com/frieseca/APBombermanLand2Touch/releases/download/v1.0.0/bomberman_land_2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "11d6dbc8f8f624ea482bd54480c7bb083318af84be3a1cb4701583aedd45baa4",
+      "html_url": "https://github.com/frieseca/APBombermanLand2Touch/releases/tag/v1.0.0",
+      "minimum_ap_version": "0.6.8",
+      "size": 22905,
+      "source_url": "https://api.github.com/repos/frieseca/APBombermanLand2Touch",
+      "tag": "v1.0.0",
+      "title": "Bomberman Land Touch! 2 AP v1.0.0",
+      "version_simple": "0.0.1",
+      "world_version": "0.0.1"
+    }
+  }
+}

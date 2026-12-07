@@ -1,0 +1,65 @@
+{
+  "authors": [
+    "lindenk"
+  ],
+  "game": "Luftrausers",
+  "github": "https://github.com/Lindenk/luftrapelago",
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "setup_guide_url": "https://github.com/Lindenk/luftrapelago/blob/main/readme.md",
+  "sheet_disclosure": [
+    "Minimal",
+    "https://discord.com/channels/731205301247803413/1569121132781510787/1569127130372112536"
+  ],
+  "sheet_stability": "Unstable",
+  "versions": {
+    "v0.1.0": {
+      "created_at": "2026-11-08T22:22:40Z",
+      "description": "The first iteration of a playable AP World for Luftrausers. Install the apworld in the Archipelago install under custom_games to generate a world, and copy the version.dll next to the game's binary to play",
+      "download_url": "https://github.com/Lindenk/luftrapelago/releases/download/v0.1.0/luftrausers.apworld",
+      "has_manifest": true,
+      "hash_sha256": "beda8278ed8bb5ae8f063efc3dd5ccf4fdc0584a31139a88ccd0351e6b4caab2",
+      "html_url": "https://github.com/Lindenk/luftrapelago/releases/tag/v0.1.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 12101,
+      "source_url": "https://api.github.com/repos/Lindenk/luftrapelago",
+      "tag": "v0.1.0",
+      "title": "Initial Release!",
+      "version_simple": "0.1.0",
+      "world_version": "0.1.0"
+    },
+    "v0.1.1": {
+      "created_at": "2026-11-08T23:54:56Z",
+      "description": "The AP World attempted to load the archipelago.json from within the compressed apworld. Hard coded for now",
+      "download_url": "https://github.com/Lindenk/luftrapelago/releases/download/v0.1.1/luftrausers.apworld",
+      "has_manifest": true,
+      "hash_sha256": "0acaaad8911ae44f5920ffc1d54ddb11adfe134698d879246d66ff3b8093f450",
+      "html_url": "https://github.com/Lindenk/luftrapelago/releases/tag/v0.1.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 12129,
+      "source_url": "https://api.github.com/repos/Lindenk/luftrapelago",
+      "tag": "v0.1.1",
+      "title": "Fixed AP World attempting to load JSON while zipped",
+      "version_simple": "0.1.1",
+      "world_version": "0.1.1"
+    },
+    "v0.1.2": {
+      "created_at": "2026-11-09T02:34:40Z",
+      "description": "Fixed an issue where some memory pointers did not use the correct offset. Disabled steam api entirely (instead of just attempting to stub achievements functions)",
+      "download_url": "https://github.com/Lindenk/luftrapelago/releases/download/v0.1.2/luftrausers.apworld",
+      "has_manifest": true,
+      "hash_sha256": "f398f278a8fd214e53d0a196fc6002a8ff0f1e40c4ade426bf299908afd4dbd4",
+      "html_url": "https://github.com/Lindenk/luftrapelago/releases/tag/v0.1.2",
+      "minimum_ap_version": "0.6.7",
+      "size": 12130,
+      "source_url": "https://api.github.com/repos/Lindenk/luftrapelago",
+      "tag": "v0.1.2",
+      "title": "Fixed harded coded memory and steam api crashes",
+      "version_simple": "0.1.2",
+      "world_version": "0.1.2"
+    }
+  }
+}
