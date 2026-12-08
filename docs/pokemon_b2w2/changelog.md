@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+- Fixed trainer line-of-sight crash when blind trainers is off
+- Fixed APtransceiver flash crashing in zones with special lighting (e.g. Abyssal Ruins)
+- Updated some location rules
+
 ## 0.1.5
 - Added some customisation options:
   - Play as Hilbert or Hilda via skip_intro_gender (overworld, battle back sprite, and VS cutins)

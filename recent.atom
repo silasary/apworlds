@@ -2,52 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-08T06:21:42.818853+00:00</updated>
+  <updated>2026-12-08T12:27:16.074766+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.4</id>
-    <title>shapez 2 v1.1.3.post2</title>
-    <updated>2026-12-04T16:54:54+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## apworld&#13;
-No changes&#13;
-&#13;
-## Client mod&#13;
-- Fixed the `2hapezipelago.connectpassword` command printing the help text instead of connecting&#13;
-- Fixed the `2hapezipelago.help` text being oudated&#13;
-### Is this version compatible with older multiworld slots and save files?&#13;
-Yes, back to 1.1.0</content>
-    <link href="https://github.com/BlastSlimey/2hapezipelago/releases/tag/1.1.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.3</id>
-    <title>Nine Sols v0.7.3</title>
-    <updated>2026-12-04T18:11:44+00:00</updated>
-    <author>
-      <name>IxrecsRandomizers</name>
-    </author>
-    <content>For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).&#13;
-&#13;
-- Fixes for potentially seed-breaking ER-related issues:&#13;
-	- Removed an incorrect logical connection from "ED (Passages) - Upper Elevator" to "Tianshou Arena". There was a bunch of confusion around this since it could only matter in ER, but the door between the elevator and arena only opens after Tianshou is defeated, so it turned out to not be logically relevant even in ER.&#13;
-	- Added a missing logical region for the tiny area between GOSW_MIDDLE_RIGHT_PORTAL and the pillar that initially blocks it, so ER is now aware you need to trigger the GoSE spike ball to break the pillar first.&#13;
-	- Normally when you enter AF (Monitoring), the AFM node is auto-unlocked since you can't otherwise reach upper AFM from below (unless you play on `ledge_storage` logic). This wasn't working for some ER seeds, but has now been fixed.&#13;
-- Fixes for non-breaking ER-related issues:&#13;
-	- ER connections to YC_RIGHT_PORTAL or AM_RIGHT_PORTAL have "forced open" the in-game doors there since 0.7.0, but the logic was unaware of this "forcing open" behavior. This manifested as Universal Tracker believing you could not simply walk through these doors after they were forced open. Now the logic is aware of this behavior.&#13;
-	- Added a missing logical connection from "BR - Root Node" to "Upper Exit". Its absence was causing Universal Tracker to incorrectly believe you couldn't access BR_TOP_ELEVATOR when ER made you do BR backwards.&#13;
-	- `prevent_annoying_runbacks: true`'s effect on the Ji runback is now disabled in ER, since it only made sense on the vanilla Ji runback.&#13;
-	- Corrected position of the UT map page marker for LYR_BOTTOM_PORTAL&#13;
-- Attempting to start the Jiequan fight in Factory (GH) will sometimes fail if you received the final item for it while in Factory (GH). I was unable to completely fix this, but I was able to improve it so that simply Resting or Teleporting is enough to work around it; you should no longer need a whole separate save file to unblock yourself. Also, if you hit this corner case, there is now an in-game console message asking you to Rest or Teleport.&#13;
-</content>
-    <link href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.3"/>
-  </entry>
   <entry>
     <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.8</id>
     <title>NieR:Automata v0.6.8</title>
@@ -1699,5 +1658,34 @@ This APWorld expects a client of at least version 0.2.0 or greater, and will not
 &#13;
 **Full Changelog**: https://github.com/nielrenned/PokemonSnap_Archipelago/compare/v0.10.0...v0.11.0</content>
     <link href="https://github.com/nielrenned/PokemonSnap_Archipelago/releases/tag/v0.11.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.6</id>
+    <title>Pokemon Black 2 and White 2 v0.1.6</title>
+    <updated>2026-12-08T09:39:31+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed trainer line-of-sight crash when blind trainers is off
+- Fixed APtransceiver flash crashing in zones with special lighting (e.g. Abyssal Ruins)
+- Updated some location rules
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0</id>
+    <title>Build a Jetpack v0.4.0</title>
+    <updated>2026-12-08T12:03:43+00:00</updated>
+    <author>
+      <name>ChromaNyan</name>
+    </author>
+    <content>Added the AP Shop: A new option to add 12 more locations to the game&#13;
+&#13;
+Modified option groups slightly&#13;
+Altered sea 8 logic for consistency reasons&#13;
+Buffed Rapid Dive&#13;
+&#13;
+Backwards compatibility with 0.3.1 multiworlds has not been extensively tested. If anything breaks, use the client from the previous release to connect to a multiworld generated on an older version.</content>
+    <link href="https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0"/>
   </entry>
 </feed>
