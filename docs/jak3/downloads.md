@@ -1,9 +1,12 @@
 # Jak 3
 
 ## Latest
-- <a href="https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld">Latest Version (3.2.0)</a>
+- <a href="https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld">Latest Version (3.2.0.post2)</a>
 
 ## All Versions
+
+#### v3.2.0.post2
+- <a href="https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld">https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld</a>
 
 #### v3.2.0
 - <a href="https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld">https://github.com/Blake645/Archipelago/releases/download/3.2.0/jak3.apworld</a>

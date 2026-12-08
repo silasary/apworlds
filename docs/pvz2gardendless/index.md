@@ -7,7 +7,7 @@ means its Zomboss, its final level or its World Key level.
 
 
 ## Downloads
-- <a href="https://github.com/kurt-cole/pvz2ge-ap/releases/download/v0.5.1/pvz2gardendless.apworld">Latest Version (0.5.1)</a>
+- <a href="https://github.com/kurt-cole/pvz2ge-ap/releases/download/v0.5.1/pvz2gardendless.apworld">Latest Version (0.5.1.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
