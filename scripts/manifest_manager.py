@@ -1,9 +1,13 @@
 import json
+import os
 import pathlib
 
 import yaml
 
 index = pathlib.Path("index")
+
+do_upgrades_into = not os.getenv("CI")
+dirty = []
 
 
 class IndexManager:
@@ -42,11 +46,15 @@ class IndexManager:
                     bt = max([v["created_at"] for v in b.get("versions", {}).values()], default="")
                     if bt > at:
                         self.manifests_by_game[game] = b
-                        # a["upgrades_into"] = os.path.basename(b["_filename"])
+                        if do_upgrades_into:
+                            a["upgrades_into"] = os.path.basename(b["_filename"])
+                            dirty.append((a["_filename"], a))
                         print(f"Picked {b['_filename']} as the latest for {game}")
                     else:
                         self.manifests_by_game[game] = a
-                        # b["upgrades_into"] = os.path.basename(a["_filename"])
+                        if do_upgrades_into:
+                            b["upgrades_into"] = os.path.basename(a["_filename"])
+                            dirty.append((b["_filename"], b))
                         print(f"Picked {a['_filename']} as the latest for {game}")
                 else:
                     self.manifests_by_game[game] = manifest
@@ -125,3 +133,8 @@ def write_yaml_file(file_path: pathlib.Path, data: dict) -> None:
             # Convert namedtuples into normal lists
             data[key] = list(value)
     file_path.write_text(yaml.safe_dump(data, sort_keys=True))
+
+
+for path, manifest in dirty:
+    save_manifest(path, manifest)
+dirty.clear()
