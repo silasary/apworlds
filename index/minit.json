@@ -328,6 +328,21 @@
       "title": "New Patcher",
       "version_simple": "0.7.0",
       "world_version": "0.7.0"
+    },
+    "v0.8.0": {
+      "created_at": "2026-12-07T23:04:16Z",
+      "description": "as part of the new(er) minit patch I'm now able to use websockets internally instead of restful polling, which means now i have cool new technology like:\r\n* Actually getting an item when you get sent it instead of needing to die first\r\n* [KnockbackLink](https://archipelago.miraheze.org/wiki/Knockback_Link)\r\n* maybe some other things later\r\n\r\nNotes:\r\n\r\nDeathLink (and now KnockbackLink) are now explicitly toggles in the Proxy Client. You can use the `F1` settings menu to enable and disable them.\r\n\r\nThis does mean though that this release client **is not compatible with previous mod releases (v0.1.1 and earlier)**\r\nAnd will require v0.2.0+\r\n\r\nBut as long as client+mod are kept matching the apworld version used to generate should not matter\r\n",
+      "download_url": "https://github.com/qwint/APMinit/releases/download/v0.8.0/minit.apworld",
+      "has_manifest": true,
+      "hash_sha256": "99bca2520eb798ceec6af80871096d4f85bc80b8807164da613410b371b16990",
+      "html_url": "https://github.com/qwint/APMinit/releases/tag/v0.8.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 42540,
+      "source_url": "https://api.github.com/repos/qwint/APMinit",
+      "tag": "v0.8.0",
+      "title": "Websocket Refactor",
+      "version_simple": "0.8.0",
+      "world_version": "0.8.0"
     }
   }
 }

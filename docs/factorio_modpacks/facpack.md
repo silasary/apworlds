@@ -11,6 +11,7 @@
       2. [startingItems.json](#startingitemsjson)
       3. [progressive.json](#progressivejson)
       4. [techsOverride.json](#techsoverridejson)
+3. [Extractor JSON files](extractor.md)
 
 # How to Create a FacPack
 Warning: currently very little varification is done on FacPacks so ensure that they are completable before sending off.
@@ -38,7 +39,11 @@ If the start is completable, it should be completable all the way through.
    - The name of this folder doesn't matter, but you might want to avoid spaces if you upload to GitHub
 
 6. Create folder in the pack called `Extractor`
-   and add the files generated in step 4 that can be found in `factorio/script-output`
+   and add the files generated in step 4 that can be found in `factorio/script-output`.
+   See the [Extractor JSON reference](extractor.md) for the file structures.
+   These files are generated automatically by
+   [ModdedFactorioExtractor](https://github.com/Osiris32-and-a-half/ModdedFactorioExtractor)
+   and should not be edited manually.
 
 7. Create required files that can be found [here](#required-files)
    - It is recommended to enable `show-debug-info-in-tooltips` on factorio as all pack settings use factorio internal names (setting can be found by hitting F4)
@@ -66,7 +71,7 @@ Capitalisation of file names is important.
 - "downloadLocation": (required) string displayed in YAML for host to find the pack if needed
 - "author": (required) string, currently unused, planned to use in error messages so people know who to shout at :P
 - "version": (required) string, currently unused, planned to resolve pack conflicts
-- "formatVersion": (required) string, currently unused, planned to quickly error on out of date packs
+- "formatVersion": (required) string used to select the FacPack reader. `2.0.0` is currently supported; packs with missing or unsupported formats are rejected.
 #### Example:
 ```json
 {
@@ -156,13 +161,15 @@ replace <>
     - "<product_name>": amount
     - "<product_name>": amount
     - ...
-  - "category": "<category_name>"
+  - "categories":
+    - "<category_name>"
+    - ...
   - "energy": <time for one craft>
 #### Example:
 ```json
 {
-  "temp_steam": {"ingredients": {"water": 10, "coal":  1}, "products": {"steam": 100}, "category": "crafting-with-fluid", "energy": 5},
-  "mine_wood": {"ingredients": {}, "products": {"wood": 1}, "category": "crafting", "energy": 5}
+  "temp_steam": {"ingredients": {"water": 10, "coal":  1}, "products": {"steam": 100}, "categories": ["crafting-with-fluid"], "energy": 5},
+  "mine_wood": {"ingredients": {}, "products": {"wood": 1}, "categories": ["crafting"], "energy": 5}
 }
 ```
 

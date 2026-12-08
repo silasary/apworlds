@@ -1,9 +1,12 @@
 # Minit
 
 ## Latest
-- <a href="https://github.com/qwint/APMinit/releases/download/v0.7.0/minit.apworld">Latest Version (0.7.0)</a>
+- <a href="https://github.com/qwint/APMinit/releases/download/v0.8.0/minit.apworld">Latest Version (0.8.0)</a>
 
 ## All Versions
+
+#### v0.8.0
+- <a href="https://github.com/qwint/APMinit/releases/download/v0.8.0/minit.apworld">https://github.com/qwint/APMinit/releases/download/v0.8.0/minit.apworld</a>
 
 #### v0.7.0
 - <a href="https://github.com/qwint/APMinit/releases/download/v0.7.0/minit.apworld">https://github.com/qwint/APMinit/releases/download/v0.7.0/minit.apworld</a>
