@@ -1,6 +1,14 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 0.4.10
+
+- Fixed the Professor Juniper cutscene in Desert Resort repeatedly being played, preventing the player to go into Relic Castle
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 0.4.0
+However, UT might be inaccurate when tracking worlds generated before 0.4.8
+
 ## 0.4.9
 
 - Fixed Professor Juniper not appearing in Desert Resort post-Ghetsis anymore after fighting all Darmanitan statues

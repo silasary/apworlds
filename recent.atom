@@ -2,77 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-08T12:27:16.074766+00:00</updated>
+  <updated>2026-12-08T18:23:57.519749+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.8</id>
-    <title>NieR:Automata v0.6.8</title>
-    <updated>2026-12-04T18:39:30+00:00</updated>
-    <author>
-      <name>ToRaNek</name>
-    </author>
-    <content>## NieR:Automata for Archipelago - v0.6.8
-
-Fix for a softlock reported by a tester at the end of route B. The mod (`dinput8.dll`) is unchanged since v0.6.5. [README](https://github.com/ToRaNek/NierAutomataAP#readme) - [version francaise](https://github.com/ToRaNek/NierAutomataAP/blob/master/README.fr.md)
-
-### Fixed
-- **The jump back made by the route lock left the game in a bad state.** When route C begins without "Route C/D Access", the client takes you back to chapter 7 of route B. The jump it used did not reset what the first route C scene had changed: every unfinished side quest was marked broken, some route C states stayed on, and story scenes already played once did not start again. Every jump of the client (route locks, chapter locks, Chapters tab) now goes through the game's own Chapter Select function, so the game resets its story and quest states for that chapter itself.
-- **"Go" in the Chapters tab did nothing while you waited for a route item or a chapter key.** It now works: it is the way out if the story stops moving after a jump.
-
-### If you are stuck after a jump back (0.6.7 or older)
-Update, connect, then Chapters tab &gt; **Go** on a chapter of your route (for example "B 07-01" or "B 09-02 9S Supports 2B").
-
-### Good to know
-- The jump back to route B happens during the credits of ending B, before the game offers to save. That is the lock, not a crash. Your checks and items are kept by the client.
-- As with the game's Chapter Select, a side quest you had started but not finished starts over after a jump.
-
-### How it was tested
-- In game, end of route B replayed. Jump back to chapter 7 with the old jump: 43 side quests marked broken (2 in a clean game), route C states still on, the opening dialogue of "9S Supports 2B" skipped. With the new one: same state list as a clean game, the dialogue plays again.
-- In game, with the client's own functions: lock during the credits, replay from the Chapters tab while waiting, start of route C when the item arrives, start of route B, back to route A, an A2 chapter. Weapons, level, Pod programs and access points unchanged before and after. Save files on disk unchanged.
-- 393 automated tests.
-
-### Not proven
-- The tester's exact softlock in "9S Supports 2B" was not reproduced by the author; the bad state above is the likely cause, not a proven one.
-- The "Go" button itself was not clicked in the client window: the function behind it was called directly.
-- One jump target is not in the game's chapter menu and keeps the old jump: the end of chapter 7 of route B (chapter lock).
-- The rebuilt launcher was not run by the author.
-- Linux / Proton still not tested by the author.
-
-### Not done yet (asked by testers)
-Tracker page in the client, a NieR icon in the Archipelago launcher, a look at running the mod together with YPL / NAMS.
-
-### Files
-- `NierAutomataAP.exe`: launcher (contains the .apworld and the mod).
-- `nier_automata.apworld`: Archipelago world + client.
-- `dinput8.dll`: the mod, for a manual install or Linux.
-- `NieR Automata.yaml`: settings template.
-</content>
-    <link href="https://github.com/ToRaNek/NierAutomataAP/releases/tag/v0.6.8"/>
-  </entry>
-  <entry>
-    <id>https://github.com/adeko69/Clone_Drone_AP/releases/tag/v2.1</id>
-    <title>clone_drone_ap v2.1</title>
-    <updated>2026-12-04T18:51:30+00:00</updated>
-    <author>
-      <name>adeko69</name>
-    </author>
-    <content># Clone Drone in the Danger Zone AP 2.1 - Scrap Scaling&#13;
-&#13;
-## Major feature:&#13;
-- You can now load a x1, x2.5, x5 scaling.&#13;
-- Both end check and Scrap Requirement get multiplied by it. So if a check is supposed to load at 15000/100000 scrap, then in x5, it'll spawn at 20000/500000, making checks more separated one from another.&#13;
-- Potential scrap in x1 is now between 50% and 150%, instead of 100% and 200%.&#13;
-- Scaling also reduces the base scrap chances. in 2.5x mode, your gains are reduced between 30% to 100%. in 5x, it's between 10% and 50%. Yes it's not actually x2.5 or x5 but more x1.5 and x3.33 but I decide my own rules of math :distorted_face: &#13;
-&#13;
-## New Items&#13;
-- Min-max items. Any of the three new modes can have up to 100-200% of base scrap chances.&#13;
-&#13;
-I wanted to add 2.2 features to it but I was sick all the week so i couldnt sorry</content>
-    <link href="https://github.com/adeko69/Clone_Drone_AP/releases/tag/v2.1"/>
-  </entry>
   <entry>
     <id>https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.0</id>
     <title>Wynncraft v0.5.0</title>
@@ -1687,5 +1621,41 @@ Buffed Rapid Dive&#13;
 &#13;
 Backwards compatibility with 0.3.1 multiworlds has not been extensively tested. If anything breaks, use the client from the previous release to connect to a multiworld generated on an older version.</content>
     <link href="https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.10</id>
+    <title>Pokemon Black and White v0.4.10</title>
+    <updated>2026-12-08T12:40:37+00:00</updated>
+    <author>
+      <name>BlastSlimey</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+- Fixed the Professor Juniper cutscene in Desert Resort repeatedly being played, preventing the player to go into Relic Castle&#13;
+&#13;
+### Is this version compatible with older multiworld slots and save files?&#13;
+Yes, back to 0.4.0&#13;
+However, UT might be inaccurate when tracking worlds generated before 0.4.8</content>
+    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.10"/>
+  </entry>
+  <entry>
+    <id>https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.1</id>
+    <title>Manual_FantasyLife_JBtheShadow v1.3.1</title>
+    <updated>2026-12-08T13:47:37+00:00</updated>
+    <author>
+      <name>JBtheShadow</name>
+    </author>
+    <content># Changes:&#13;
+* Logic for Master licenses was tweaked so custom rule `has_license` requires Chapter 6 instead of Chapter 7;&#13;
+* Level and Skill packs had their names and categories renamed to conform with unit tests;&#13;
+* Item rarity locations have been readded to reduce the number of failed world gens; &#13;
+# Fixes:&#13;
+* Rules validating chapter requirement for licenses, levels and skill levels has been rewritten to be deterministic;&#13;
+  * There were edge cases where the same rank could also require a different number of chapters;&#13;
+# TODO:&#13;
+* [ ] Same as previous releases&#13;
+&#13;
+There shouldn't be any changes in the yaml from v1.3.0. Use the launcher's Options Creator or Generate Template Options for an up-to-date yaml.</content>
+    <link href="https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.1"/>
   </entry>
 </feed>
