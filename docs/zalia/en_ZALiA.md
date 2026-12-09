@@ -57,7 +57,7 @@ Use a seed made with the current ZALiA APWorld. The game refuses older seeds and
 - **randomize_palette** — Random colors. You can still change them in-game (default: off)
 - **force_quit_penalty** — Forcing a game over (hold LT+RT+SELECT, or Esc) to warp costs 75% of your XP. Losing all lives always does (default: on)
 - **starting_quest** — Quest 1 or Quest 2 (default: Quest 1)
-- **starting_attack_level**, **starting_magic_level**, **starting_life_level** — Starting levels. Logic ignores them (1-9, default: 1)
+- **starting_attack_level**, **starting_magic_level**, **starting_life_level** — Starting levels. Logic ignores them, except the Magic level for Fairy and Thunder costs (1-9, default: 1)
 - **kakusu_required_count** — Gold Slimes needed for the Kakusu reward (0-12, default: 7)
 - **kakusu_individual_location_count** — How many Gold Slimes are checks of their own (0-12, default: 0)
 - **crystals_required_count** — Crystals needed to enter the Great Palace, and for the Quest 2 goal (0-6, default: 6)
@@ -74,7 +74,7 @@ Use a seed made with the current ZALiA APWorld. The game refuses older seeds and
 - **Spells:** Shield, Jump, Heal, Fairy, Fire, Reflect, Enigma, Thunder, Summon (Quest 2 only)
 - **Skills:** Stab Down, Stab Up
 - **Palace items:** small keys (3 to 6 per crystal palace), six crystals (each always at its boss)
-- **Useful:** Heart and Magic container pieces (four make a container), 1-Up Dolls
+- **Useful:** Heart and Magic container pieces (three make a container), 1-Up Dolls. You start with 3 Magic containers, so logic expects 3 more Magic pieces before Fairy and 6 before Thunder
 - **Filler:** P-Bags
 
 ## What You Need Where
