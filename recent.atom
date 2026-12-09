@@ -2,71 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-08T18:23:57.519749+00:00</updated>
+  <updated>2026-12-09T00:26:04.516513+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.0</id>
-    <title>Wynncraft v0.5.0</title>
-    <updated>2026-12-04T19:47:45+00:00</updated>
-    <author>
-      <name>EpicPuppy613</name>
-    </author>
-    <content>**Compatible with Wynnpelago v0.5.0+**&#13;
-&#13;
-- Completely revamped the setup guide, now available at: https://github.com/EpicPuppy613/Wynnpelago/wiki/Setup&#13;
-(its still somewhat a work in progress, but will be improved over the coming days)&#13;
-&#13;
-**New Features**&#13;
-- New region lock modes: Off, Zone, and Areas&#13;
-  - Zones are groiups of several regions that are all unlocked with a single item&#13;
-  - Areas are groups of several zones that are all unlocked with a single item&#13;
-- New options: starting level &amp; starting gear level&#13;
-- New option: gear lock mode&#13;
-  - Replaces the old "single gear rarity" option&#13;
-  - New option that allows you to unlock gear levels and rarities separately&#13;
-- Added Lootrun checks&#13;
-- Added Raid checks&#13;
-- Added Time Trial checks&#13;
-&#13;
-**Upkeep**&#13;
-- Updated content to match latest Wynncraft version&#13;
-- Logic fixes</content>
-    <link href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.1</id>
-    <title>Wynncraft v0.5.1</title>
-    <updated>2026-12-04T19:47:45+00:00</updated>
-    <author>
-      <name>EpicPuppy613</name>
-    </author>
-    <content>**Compatible with Wynnpelago v0.5.1+**&#13;
-&#13;
-- Actually remove world event checks</content>
-    <link href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/routhken/Archipelago/releases/tag/v0.5.1</id>
-    <title>Grim Dawn v0.5.1</title>
-    <updated>2026-12-05T00:37:42+00:00</updated>
-    <author>
-      <name>DaKennyMan22</name>
-    </author>
-    <content>* Fixed aether crystal also giving magma spheres.&#13;
-* Fixed Fulminated Wood requiring access to a lore note and failing generation if notes were disabled.&#13;
-* Fixed Edge of Sanity not sending a check when convincing kovcha to kill the bloodbound.&#13;
-* Fixed FoA normal progression items being placed in the pool when prog progression was enabled. This also fixed the ~1% failure rate in the fuzzer tests.&#13;
-* Completing Vessera's quest now also grants the location check for Fen Gulder since he doesn't spawn when the quest is done.&#13;
-* Connecting a character to a slot for the first time now saves multiworld information to that character so it can't send locations when accidentally connecting to other grim dawn slots.&#13;
-&#13;
-[Installation Instructions](https://github.com/routhken/Archipelago/blob/Grim_Dawn/worlds/grim_dawn/docs/guide_en.md)&#13;
-[Poptracker Pack](https://github.com/routhken/Grim_Dawn_tracker/releases)&#13;
-Mod [v3.1](https://github.com/routhken/Archipelago/releases/tag/mod_3.1)</content>
-    <link href="https://github.com/routhken/Archipelago/releases/tag/v0.5.1"/>
-  </entry>
   <entry>
     <id>https://github.com/studkid/RiftArchipelago/releases/tag/1.1.0</id>
     <title>Rift of the Necrodancer v1.1.0</title>
@@ -1657,5 +1597,117 @@ However, UT might be inaccurate when tracking worlds generated before 0.4.8</con
 &#13;
 There shouldn't be any changes in the yaml from v1.3.0. Use the launcher's Options Creator or Generate Template Options for an up-to-date yaml.</content>
     <link href="https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wilsonao/ff8_arch/releases/tag/v0.11.0</id>
+    <title>Final Fantasy VIII v0.11.0</title>
+    <updated>2026-12-08T20:19:52+00:00</updated>
+    <author>
+      <name>ff8_arch</name>
+    </author>
+    <content>## Install
+
+1. Archipelago **Launcher** → **Install APWorld** → pick `ff8.apworld` (or copy it into `custom_worlds/`), then restart the Launcher.
+2. Optional: drop `ff8_ap_tracker.zip` into PopTracker's `packs/` folder.
+3. Optional: `ff8_visual_tracker.zip` is a map preset for the [Archipelago Visual Tracker](https://github.com/Wakamu/Archipelago/releases/latest) — see **Visual Tracker** below.
+
+### Visual Tracker
+
+`ff8_visual_tracker.zip` pins every FF8 check on clickable world / extras / GF-ability maps inside the Archipelago Visual Tracker client. To use it:
+
+1. Install [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) (`tracker.apworld`) and [`visualtracker.apworld`](https://github.com/Wakamu/Archipelago/releases/latest) via **Launcher → Install APWorld**, then restart the Launcher.
+2. Copy `ff8_visual_tracker.zip` into the `visual_packs/` folder of your Archipelago install (create it next to `custom_worlds/` if missing). Do **not** unzip it.
+3. Launcher → **Visual Tracker**, connect to your server/slot; the FF8 preset is picked up automatically.
+
+Visual Tracker support grew out of a community map layout contributed by **caedesender** (Discord) — thank you!
+
+Requires Archipelago 0.6.7+ and *Final Fantasy VIII* Steam 2013 (`FF8_EN.exe`). Setup guide: the **Final Fantasy VIII** page on your WebHost, or the [Player Guide](https://github.com/wilsonao/ff8_arch/blob/main/docs/player-guide.md).
+
+
+## What's Changed
+* Release v0.11.0: unearnable-check fixes, magic ledger floor, cameo GFs, Ragnarok hold, magic tuning by @wilsonao in https://github.com/wilsonao/ff8_arch/pull/13
+
+
+**Full Changelog**: https://github.com/wilsonao/ff8_arch/compare/v0.10.0...v0.11.0</content>
+    <link href="https://github.com/wilsonao/ff8_arch/releases/tag/v0.11.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.10</id>
+    <title>PokePark v1.2.10</title>
+    <updated>2026-12-08T21:01:20+00:00</updated>
+    <author>
+      <name>Joe Mama (Mekurushi)</name>
+    </author>
+    <content>- fixed in-game text buffer truncation&#13;
+**Full Changelog**: https://github.com/Mekurushi/Archipelago_Pokepark/compare/1.2.9...1.2.10</content>
+    <link href="https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.10"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.5</id>
+    <title>Final Fantasy Resonance v0.33.5</title>
+    <updated>2026-12-08T21:51:00+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>Another tester build on the way to v0.34.0, so it's marked pre-release. The big one here is scaling: you all said v0.33.4 was too easy, and I found it too spongy late, so Normal hits harder early and enemies lose HP as you level past 30. There's also a new boss, Archwitch Fina, and a fix for Leviathan's black battle. She's a new location, so you need a new seed.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.5, build `44ea9ff5`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.5, build `bd759a82`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from this release together. The mod logs `version 0.64.5 (build 44ea9ff5)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.5 (build bd759a82)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed. The options are the same as v0.33.4 (only `final_boss_fragments` now goes up to 73), so your old yaml works, but a v0.33.4 seed won't have Archwitch Fina.&#13;
+- For UE4SS, take a `zDEV-UE4SS_v3.0.1-...` zip from the "Experimental Release Archive 2" release, such as `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip`. v4.0.0 works too.&#13;
+&#13;
+### What's changed since v0.33.4&#13;
+&#13;
+**Scaling.** Nothing in scaling had changed since v0.33.0, but low-level runs showed the problem: too soft early, too spongy late. The full numbers are in [docs/scaling.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/scaling.md).&#13;
+&#13;
+- On Normal, enemies sit at 95% to 100% of your party's level (was 92%) with 85% to 100% HP (was 70% to 85%). So early fights take a few more hits.&#13;
+- Past party level 30, enemy HP tapers off: 4.5% less for each level, down to a floor. At party level 40 a Normal enemy has about 71% HP, at 60 about 36%. Bosses taper much less (1% a level), so they stay a real fight. Enemy and boss damage don't taper.&#13;
+- Expert is a step harder than the new Normal: enemies at 100% to 103% of your level with up to 115% HP and power, and bosses up a bit too.&#13;
+- Casual and Normal bosses are the same as before.&#13;
+- The Custom sliders default to the new Normal (enemy level and HP 100).&#13;
+&#13;
+**New boss.**&#13;
+&#13;
+- Archwitch Fina on the Battlefield in Fina's Psyche. Walk up to her sprite to start the fight. Winning sends "Fina's Psyche: Archwitch Fina" and gives a Crystal Fragment. That's 73 bosses, and a default seed has 58 fragments to find.&#13;
+&#13;
+**Fixes.**&#13;
+&#13;
+- Leviathan's battle was black again if you loaded a save that was already in Lake Dorr. The battle stage is set before the map loads now, so it shouldn't matter where you load.&#13;
+&#13;
+**For testing only.**&#13;
+&#13;
+- A console command, `ffrap_encounters`, for random battles in Fina's Psyche. More below.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- **Scaling, on Normal:** under party level 20, do field fights take a few more hits now without being a slog? Past 40, do enemies and bosses go down faster than on v0.33.4 while still hitting hard? Try Expert for a while too: is it a step harder? Tell me your party level and strength when you report.&#13;
+- **Leviathan:** save in Lake Dorr, quit to the title, load that save and go straight to him. Does the battle show the lake, and can you finish it?&#13;
+- **Archwitch Fina:** does her sprite stand on the Battlefield, does walking up start the fight, and does the win send her check and a fragment?&#13;
+- **Random battles in Fina's Psyche:**&#13;
+  - On the Battlefield with random battles on: do you get any? If not, open the UE4SS console there, run `ffrap_encounters`, and send me the `encounters:` line.&#13;
+  - In the Psyche's forest or camp, run `ffrap_encounters`, then `ffrap_encounters add`, and walk around for a minute. Do battles start? Does the game stay up? If nothing happens, leave the map, come back, and run `ffrap_encounters add` again. Send me every `encounters:` line either way, and if it crashes, the crash files below.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- A story boss win shows no item pop-up. That's expected: the check goes out and the item comes in the feed.&#13;
+- When two checks come at once (a chest right after a boss win), the second pop-up can show the game's own item. The check is still sent.&#13;
+- A boss sprite blinks out while a menu or scene is open and comes back half a second after.&#13;
+- Not in yet: Gilgamesh and the character-quest bosses, merchant ship 5 (a radar part), and the Chamber of Arms pedestals whose base weapon no location holds.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.5"/>
   </entry>
 </feed>
