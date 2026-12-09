@@ -81,6 +81,20 @@ Starting a new file with collected items will cause all collected items to be aw
     - Breaking metal blocks with inconvenient placement using unideal abilities (ie, 6-6 Big Switch with Wheel)
     - Using various abilities to break blocks through walls or from below in ways would seem impossible (ie, 2-4 laser room with cutter)
 
+- `Ability Shuffle`
+    Randomizes the copy ability given by every enemy, midboss, and inhalable boss projectile in the game, with some restrictions. Great for Replayability!
+    - Each copy ability will be obtainable from at least one source that is always accessible (ie, not from a World Boss that can't be refought)
+        - This includes Crash, Mike, UFO, and even "no ability". Everything will appear at least once!
+    - The Light ability is never randomized, and the enemy it normally comes from will always have it, due to it being totally useless outside dark rooms.
+    - All items are garaunteed to be collectable (as in, at least one enemy in the Big Switch section of 6-3 will have Laser OR UFO)
+    - Need an ability and don't know where to find it during gameplay? Use the "/find {ability}" command in the client
+
+- `Ability Plando`
+    Controls ability shuffle, allowing you to assign any copy ability to any enemy in the game, ie Waddle Dee : Hammer, Sparky : Freeze. Works even without Ability Shuffle active!
+    For a full list of all enemy name options, check the spoiler log of a game generated with Ability Shuffle on. 
+    - Some very restrictive configurations may throw logic errors
+    - The Light ability and its associated enemy cannot be Plando'd
+
 - `Lock Bonus Doors`:
     Locks all doors to minigames and other side areas (Arenas, Museums, Warp Star Stations) until the correponding key is obtained. Adds Bonus door keys to the item pool.
     If this option is disabled while Warp Station Skips are enabled, then Warp Stations will still be locked behind keys. 
@@ -107,3 +121,6 @@ Starting a new file with collected items will cause all collected items to be aw
 
 - `/doors`:
     Lists all currently unlocked bonus doors in the overworld (Museums, Arenas, Minigames). Useful if you want to know if a door is accessible without having to travel there.  
+
+- `/find {ability}`
+    Lists all enemies that yield the specified Copy Ability, ie "/find Hammer", if that ability has been unlocked. Works with or without ability shuffle on.

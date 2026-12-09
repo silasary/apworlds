@@ -1,9 +1,12 @@
 # Geoguessr
 
 ## Latest
-- <a href="https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.4/geoguessr.apworld">Latest Version (0.2.2.post2)</a>
+- <a href="https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.5/geoguessr.apworld">Latest Version (0.2.2.post3)</a>
 
 ## All Versions
+
+#### v0.2.2.post3
+- <a href="https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.5/geoguessr.apworld">https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.5/geoguessr.apworld</a>
 
 #### v0.2.2.post2
 - <a href="https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.4/geoguessr.apworld">https://github.com/remigranotier/geoguessr-archipelago/releases/download/v0.2.4/geoguessr.apworld</a>

@@ -4,7 +4,7 @@ Full catalogue; each seed&#x27;s shape comes from one signed manifest.
 
 
 ## Downloads
-- <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.53/mental_omega.apworld">Latest Version (1.53.0)</a>
+- <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.54/mental_omega.apworld">Latest Version (1.54.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

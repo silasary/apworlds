@@ -117,6 +117,20 @@
       "title": "0.0.2 Warp Skips & Commands",
       "version_simple": "0.0.2",
       "world_version": "0.0.2.post3"
+    },
+    "v0.1.0": {
+      "created_at": "2026-12-09T15:53:45Z",
+      "description": "This major release overhauls the region and location logic to be compatible with the new **Ability Shuffle** feature. Also includes some minor logic updates, corrections to Tests, and location name changes. \r\n\r\n### Ability Shuffle\r\n- New option that randomizes the Copy Ability of every enemy, midboss, and other inhalable projectile in the game if selected\r\n- Great for replayability and using rare Copy Abilities you may not have mastered!\r\n- Need an ability and don't know which enemy it's on? Use the new `/find {ability}` command in the client\r\n- The Enemy to Ability map is shown in the Spolier Log and included in Slot Data\r\n\r\n### Ability Plando\r\n- New option complimentary to Ability Shuffle that lets you assign specific Copy Abilities to any enemy / projectile in the game\r\n- Can even be used without Ability Shuffle active\r\n\r\n### Client Command: `/find {ability}`\r\n- New client command that lists all enemies/entities that yield the specified copy ability.\r\n- Works whether Ability Shuffle is active or not\r\n\r\n## Full Changelog\r\n- 11/2/26\r\n    - Begin building enemy ability shuffle (rules need finalizing, no patching yet)\r\n    - Fix UFO logic for 2-3 1up\r\n    - Updated 7-5 Cannon logic again to require Fire AND Burning on normal logic (so the Player can use their preference)\r\n- 11/30/26\r\n    - Confirm AP 0.6.8 compatiblity \r\n    - Finish enemy ability shuffle rules, confirm stable generation\r\n    - Add ability-less 4-4 wheel race to advanced logic\r\n    - Add writing of randomized ability table to spoiler log\r\n- 12/1/26\r\n    - Begin Ability Shuffle Testing\r\n    - Add Ability Plando Option for Ability Shuffle Testing\r\n    - Fix Advanced Logic Test #4\r\n- 12/2/26\r\n    - Continue debugging Ability Shuffle and Ability Shuffle tests\r\n- 12/3/26\r\n    - Complete Debugging for Ability Shuffle Logic.\r\n- 12/7/26\r\n    - Add at-gen / at-patch token writing for Ability Shuffle. QA to follow. \r\n- 12/8/26\r\n    - Add missing arena/museum enemy region rules\r\n    - Add \"Mike Correction\" procedure in Client.py for Mike to work with Ability Shuffle\r\n    - Prep Docs for Release",
+      "download_url": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld",
+      "has_manifest": false,
+      "hash_sha256": "8bdc390e7b3b0856e6a8e0f88b83933753938c931c3cebb233e0ab7debcac3de",
+      "html_url": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.1.0",
+      "size": 133287,
+      "source_url": "https://api.github.com/repos/VizCount467/Kirby-NIDL-AP",
+      "tag": "v0.1.0",
+      "title": "0.1.0 Ability Randomization",
+      "version_simple": "0.1.0",
+      "world_version": "0.1.0"
     }
   }
 }

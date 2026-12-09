@@ -36,7 +36,4 @@ By default, opening a patch file will do steps 1-5 below for you automatically. 
 7. To connect the client to the server, enter your room's address and port (e.g. archipelago.gg:38281, localhost:38247) into the top text field of the client and click Connect. 
   - Connection should be established on the in-game title screen or startup menu before starting a file - certain systems *will* break otherwise.
 
-You should now be able to receive and send items. You'll need to do these steps every time you want to reconnect. Kirby Nightmare in Dreamland relies on the AP connection to send and receive items -- you cannot obtain any items without a connection, nor will any locations you check be reflected in the multiworld. Thus, playing without a connection is completely useless, and may cause certain systems to break. 
-
-
-
+You should now be able to receive and send items. You'll need to do these steps every time you want to reconnect. Kirby Nightmare in Dreamland relies on the AP connection to send and receive items -- you cannot obtain any items without a connection, nor will any locations you check be reflected in the multiworld. Thus, playing without a connection is completely useless, and may cause certain systems to break.

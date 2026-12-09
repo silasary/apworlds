@@ -15,12 +15,12 @@
 ## APWorldのインストール
 
 1. [GitHubのリリースページ](https://github.com/Taoshix/Archipelago-RaC3/releases)から`rac3.apworld`をダウンロードします。
-2. `rac3.apworld`をダブルクリックして、お使いの Archipelago にインストールします。
+2. `rac3.apworld`をダブルクリックして、お使いのArchipelagoにインストールします。
 3. Archipelago Launcherを再起動します。
 
-## PCSX2 の設定
+## PCSX2の設定
 
-1. PCSX2 の「ツール（Tools）」で「詳細設定を表示（Show Advanced Settings）」にチェックを入れます。
+1. PCSX2の「ツール（Tools）」で「詳細設定を表示（Show Advanced Settings）」にチェックを入れます。
 2. 「システム（System）」→「設定（Settings）」→「詳細（Advanced）」タブの「PINE 設定（PINE Settings）」を開きます。
 3. 「有効化（Enable）」にチェックを入れ、「スロット（Slot）」が `28011` になっていることを確認します。
 
@@ -31,13 +31,13 @@
 ### YAMLファイルとは？
 
 YAMLファイルには、ジェネレーターがゲームを生成するときに使う設定が入っています。
-マルチワールドではプレイヤーごとに YAML ファイルを用意します。同じマルチワールドに参加するプレイヤー同士でも、
+マルチワールドではプレイヤーごとにYAMLファイルを用意します。同じマルチワールドに参加するプレイヤー同士でも、
 それぞれ好きな設定で遊べます。
 
 ### YAMLファイルの入手方法
 
 [ラチェット＆クランク3の設定ページ](/games/Ratchet%20and%20Clank%203/player-options)で設定を選んで、YAMLファイルを作成できます。
-Archipelago Launcherの「Options Creator」でも、画面上で設定を選んで YAMLファイルを書き出せます。
+Archipelago Launcherの「Options Creator」でも、画面上で設定を選んでYAMLファイルを書き出せます。
 テキストエディターで編集したい場合は、同じランチャーの「Generate Template Options」でひな形を生成できます。
 
 ### マルチワールドの生成とホスト
@@ -49,7 +49,7 @@ Archipelago Launcherの「Options Creator」でも、画面上で設定を選ん
    - 各プレイヤーのYAMLファイルを`Players`フォルダーに入れます。
 2. Archipelago Launcherの「Generate」を選び、マルチワールドを生成します。
    - 生成されたZIPファイルは`output`フォルダーに保存されます。
-3. オンラインでホストする場合は、`output`フォルダーの ZIP ファイルを[Archipelago のアップロードページ](https://archipelago.gg/uploads)にアップロードします。
+3. オンラインでホストする場合は、`output`フォルダーのZIPファイルを[Archipelagoのアップロードページ](https://archipelago.gg/uploads)にアップロードします。
    - ローカルでホストする場合は、Archipelago Launcherの「Host」を選び、`output`フォルダーのZIPファイルを指定します。
 
 ### マルチワールドのサーバーに接続
@@ -70,5 +70,5 @@ Archipelago Launcherの「Options Creator」でも、画面上で設定を選ん
 
 よくある問題については、[FAQ（英語）](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/frequently_asked_questions_Rac3_en.md)をご確認ください。
 
-さらにサポートが必要な場合は、[ArchipelagoのDiscord サーバー](https://discord.gg/archipelago)に参加し
+さらにサポートが必要な場合は、[ArchipelagoのDiscordサーバー](https://discord.gg/archipelago)に参加し
 `Custom Games N-Z`カテゴリーの`#ratchet-and-clank-3`チャンネルで質問してください。

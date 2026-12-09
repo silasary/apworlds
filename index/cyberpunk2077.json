@@ -212,6 +212,21 @@
       "title": "v0.7.6",
       "version_simple": "0.7.6",
       "world_version": "0.7.6"
+    },
+    "v0.7.7": {
+      "created_at": "2026-12-09T14:03:58Z",
+      "description": "**Cyberpunk Archipelago v0.7.7 (Bugfix & Stability Update)**\r\n\r\n**Goal & Ending Fixes**\r\n\u2022 Fixed **\"Complete Any Ending W/ All Side Quests\"** completing the run early as soon as an ending was reached \u2014 it now waits until all required side quests are finished (#57)\r\n\u2022 Fixed the **Phantom Liberty ending** (*Things Done Changed*) not triggering run completion when credits roll (#56)\r\n\u2022 Fixed **\"Complete Only Phantom Liberty Questline\"** allowing base-game endings to finish the run\r\n\u2022 Run completion now properly retries on reconnect if you finished an ending or final side quest while offline\r\n\r\n**Progression & Multiworld Generation Fixes**\r\n\u2022 Fixed a generation bug that could place all checks into Sphere 1 instead of properly gating districts behind access tokens\r\n\u2022 Fixed district restrictions missing **5 Badlands subdistricts** (Laguna Bend, Sierra Sonora, SoCal Badlands, Yucca, Morro Rock)\r\n\u2022 Fixed missing quest prerequisites, **The Beast In Me** / **Archer Quartz \"Bandit\"** region logic, and **Tarot 23\u201326** checks\r\n\u2022 Added **Marty Jenklow** (Aldecaldos camp gunsmith) to the checks automatically released when the camp moves after *Queen of the Highway*\r\n\u2022 Fixed progressive **Overheat**, **Short Circuit**, and **Reboot Optics** quickhack tier upgrades\r\n\r\n**Connection, Save & Gameplay Fixes**\r\n\u2022 Fixed items and Eddies duplicating when reconnecting to a room\r\n\u2022 Fixed items leaking across different saves or being skipped when starting a new seed on an existing character\r\n\u2022 Fixed items and Eddies being lost if received during loading screens or cutscenes, and sped up syncing large item backlogs on reconnect\r\n\u2022 Fixed **Tarot** pickups done offline not syncing when reconnecting\r\n\u2022 Fixed **Vendor Sanity** checks letting you spend Eddies while disconnected without sending the check (vendor checks are now hidden until connected)\r\n\u2022 Fixed **DeathLink** posting death messages in chat even when forgiven by DeathLink Amnesty, and fixed DeathLink getting stuck disabled after revivals\r\n\u2022 Improved connection stability, TLS/certificate reliability (including Linux/Proton), disconnect reliability, and reduced in-game stutter and log spam\r\n\r\n**Compatibility**\r\n\u2022 Includes updates to **both** the APWorld and the in-game mod (`CyberpunkAP.dll` + RedScript + CET bridge). Please update both together.\r\n\u2022 Generating new seeds with `0.7.7` is recommended for the generation/progression fixes, though the updated client remains compatible with existing `0.7.5`/`0.7.6` rooms.\r\n",
+      "download_url": "https://github.com/247Tossing/cyberpunk_archipelago/releases/download/v0.7.7/cyberpunk2077.apworld",
+      "has_manifest": true,
+      "hash_sha256": "c2c80420673bef9375db56397ea0f9e750687594d5a1bb28a7e3396f9d51e0fd",
+      "html_url": "https://github.com/247Tossing/cyberpunk_archipelago/releases/tag/v0.7.7",
+      "minimum_ap_version": "0.6.6",
+      "size": 46878,
+      "source_url": "https://api.github.com/repos/247Tossing/cyberpunk_archipelago",
+      "tag": "v0.7.7",
+      "title": "v0.7.7",
+      "version_simple": "0.7.7",
+      "world_version": "0.7.7"
     }
   }
 }
