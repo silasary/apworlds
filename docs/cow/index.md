@@ -5,11 +5,12 @@ a volcano above a pool of lava 🤘. Hop on your deck and milk each level, or be
 
 
 ## Downloads
-- <a href="https://github.com/CodeTriangle/ArCowPelago/releases/download/0.2.0/cow.apworld">Latest Version (0.2.0)</a>
+- <a href="https://github.com/CodeTriangle/ArCowPelago/releases/download/0.2.1/cow.apworld">Latest Version (0.2.0.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
 ## Setup Guide
 - <a href="setup_en">English</a>
+
 

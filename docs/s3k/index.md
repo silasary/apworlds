@@ -1,6 +1,8 @@
-# None
+# Sonic 3 &amp; Knuckles
 
-
+Sonic 3 &amp; Knuckles is the third mainline game for the Sega Genesis. Play as
+Sonic, Tails, and Knuckles to thwart Dr. Robotnik&#x27;s plans to steal the
+Master Emerald and relaunch the Death Egg.
 
 
 ## Downloads
@@ -9,7 +11,10 @@
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
+### Multiworld Setup Guide
+
+A guide to setting up Sonic 3 &amp; Knuckles for Archipelago
+
+- <a href="setup_en">English by murshies</a>
 

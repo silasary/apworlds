@@ -1,4 +1,4 @@
-# None
+# Sonic 3 &amp; Knuckles
 
 ## Latest
 - <a href="https://github.com/murshies/S3K_Archipelago/releases/download/v0.2.0/s3k.apworld">Latest Version (0.2.0)</a>

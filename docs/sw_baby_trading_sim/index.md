@@ -1,6 +1,7 @@
-# None
+# Space Warlord Baby Trading Simulator
 
-
+Space Warlord Baby Trading Simulator is a surrealist, absurd intergalactic stock
+trading sim based on trading investments in the hypothetical lives of alien babies.
 
 
 ## Downloads

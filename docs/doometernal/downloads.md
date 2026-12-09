@@ -1,9 +1,12 @@
 # DOOM Eternal
 
 ## Latest
-- <a href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.0/doometernal.apworld">Latest Version (0.8.0)</a>
+- <a href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.1/doometernal.apworld">Latest Version (0.8.1)</a>
 
 ## All Versions
+
+#### v0.8.1
+- <a href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.1/doometernal.apworld">https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.1/doometernal.apworld</a>
 
 #### v0.8.0
 - <a href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.0/doometernal.apworld">https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.8.0/doometernal.apworld</a>

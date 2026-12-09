@@ -1,6 +1,7 @@
-# None
+# A Hat in Time
 
-
+A Hat in Time is a cute-as-peck 3D platformer featuring a little girl who stitches hats for wicked powers!
+Freely explore giant worlds and recover Time Pieces to travel to new heights!
 
 
 ## Downloads
@@ -8,10 +9,12 @@
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-
-## Setup Guide
-- <a href="setup_en">English</a>
+- <a href="en_A_Hat_in_Time">English</a>
 
 
-## Other Documentation files
-- <a href="en_A_Hat_in_Time">en_A_Hat_in_Time</a>
+### Multiworld Setup Guide
+
+A guide for setting up A Hat in Time to be played in Archipelago.
+
+- <a href="setup_en">English by CookieCat</a>
+
