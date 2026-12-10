@@ -2,58 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-10T12:21:00.477491+00:00</updated>
+  <updated>2026-12-10T18:15:40.706166+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/energymaster22/YARGArchipelago/releases/tag/1.4.0</id>
-    <title>YARG v1.4.0</title>
-    <updated>2026-12-06T03:38:07+00:00</updated>
-    <author>
-      <name>Energymaster22</name>
-    </author>
-    <author>
-      <name>thedrummonger</name>
-    </author>
-    <content># Use Client Version 1.y.z.&#13;
-New:&#13;
-- Support for Christmas Keys 03&#13;
-## What's Changed&#13;
-* 75 add christmas keys 03 by @energymaster22 in https://github.com/energymaster22/YARGArchipelago/pull/76&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/energymaster22/YARGArchipelago/compare/1.3.0...1.4.0</content>
-    <link href="https://github.com/energymaster22/YARGArchipelago/releases/tag/1.4.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.8</id>
-    <title>Here Comes Niko! v0.8.8</title>
-    <updated>2026-12-06T04:30:12+00:00</updated>
-    <author>
-      <name>nieli</name>
-    </author>
-    <content>Added Apple Basket and Bug Net hint to slotdata &#13;
-## Logic&#13;
-- Added 'Swim Course' (precise) to "Chatsanity - Carrot" &amp; "Hairball City - Carrot (Chatsanity)" &#13;
-- Added 'Swim Course' (precise) to "Chatsanity - Frog of Destruction" &amp; "Hairball City - Frog of Destruction (Chatsanity)"&#13;
-- Added 'Swim Course' (precise) to "Hairball City - Breakable Boxes Near Frog Of Destruction"&#13;
-## Installation&#13;
-1. Double click the apworld or open ArchipelagoLauncher and `Install APWorld`&#13;
-2. Open ArchipelagoLauncher &#13;
-3. `Generate Template Options` to get the yaml or use the one under the release&#13;
-&#13;
-## Playing&#13;
-1. Setup your yaml and put it in `...\Archipelago\Players`&#13;
-2. Click `Generate` on the ArchipelagoLauncher&#13;
-3. `...\Archipelago\output` should have a AP_XXX.zip&#13;
-4. Host locally via `Host` on the ArchipelagoLauncher OR Upload the zip to the [website](https://archipelago.gg/uploads)&#13;
-5. Follow the Install instructions for the [Mod](https://github.com/niieli/NikoArchipelagoMod?tab=readme-ov-file#installation)&#13;
-&#13;
-**Full Changelog**: https://github.com/niieli/Niko-Archipelago/compare/0.8.7...0.8.8</content>
-    <link href="https://github.com/niieli/Niko-Archipelago/releases/tag/0.8.8"/>
-  </entry>
   <entry>
     <id>https://github.com/jonloveslegos/Archipelago/releases/tag/dust-1.0.2</id>
     <title>DustAET v1.0.2</title>
@@ -1620,8 +1573,8 @@ Most of this code and documentation was written with Claude and manually tested;
   </entry>
   <entry>
     <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4</id>
-    <title>DOOM Eternal v0.7.3.post2</title>
-    <updated>2026-12-09T23:01:50+00:00</updated>
+    <title>DOOM Eternal v0.7.3.post3</title>
+    <updated>2026-12-09T23:12:03+00:00</updated>
     <author>
       <name>snowzzrra</name>
     </author>
@@ -1637,12 +1590,16 @@ Use **Mod 0.7.4** with **APWorld 0.7.3** and **Sentinel Core 1.1.4**. The APWorl
 - If the launcher can't read the room connection, it now shows **Room connection interrupted** and lets you reconnect, instead of looking connected while nothing gets through.&#13;
 - If you are still on v0.7.3 and checks stop: disconnect and reconnect in the launcher **without closing the game**. The checks made while it was frozen are sent after reconnecting.&#13;
 &#13;
+## Room compatibility&#13;
+&#13;
+- Fixed rooms generated with **APWorld 0.7.1 or 0.7.2** being refused with **Room version mismatch** since v0.7.3. Those rooms connect again, and their Tentacles are still replaced by a mobile enemy when the launcher prepares the room package.&#13;
+&#13;
 ## Room package&#13;
 &#13;
 - Fixed **ROOM MOD UPDATE REQUIRED** showing up after a player in the multiworld changed their name with `!alias`, while **UPDATE ROOM PACKAGE** did nothing. The room package now uses each player's slot name, so aliases no longer change it.&#13;
 - **UPDATE ROOM PACKAGE** now always reinstalls the room package. If setup can't start, the launcher shows why instead of ignoring the click.&#13;
 &#13;
-**These fixes do not require a new room. Rooms that work with v0.7.3 keep working. If you installed the room package while an alias was active, the launcher asks for one update after you install v0.7.4; select UPDATE ROOM PACKAGE once.**&#13;
+**These fixes do not require a new room. Rooms generated with APWorld 0.7.1, 0.7.2 and 0.7.3 work with v0.7.4. If you installed the room package while an alias was active, the launcher asks for one update after you install v0.7.4; select UPDATE ROOM PACKAGE once.**&#13;
 </content>
     <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4"/>
   </entry>
@@ -1771,5 +1728,17 @@ This version requires the [patcher version v0.5.0](https://github.com/TheMasterZ
 - Fixed logic issue with Ganon fight.&#13;
 - Reordered yaml options.</content>
     <link href="https://github.com/Alchav/Archipelago/releases/tag/alttp2026-v7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1</id>
+    <title>Parkitect v1.7.0.post3</title>
+    <updated>2026-12-10T12:37:51+00:00</updated>
+    <author>
+      <name>Crusher</name>
+    </author>
+    <content>Well as usual you find all information at the [mod](https://github.com/CrusherRL/AP_Parkitect/releases/tag/1.7.0)!&#13;
+&#13;
+Fixed archipelago.json</content>
+    <link href="https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1"/>
   </entry>
 </feed>

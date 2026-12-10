@@ -5,13 +5,17 @@ Construct your own coasters, design efficiently operating parks that fully immer
 
 
 ## Downloads
-- <a href="https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.0/parkitect.apworld">Latest Version (1.7.0)</a>
+- <a href="https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.1/parkitect.apworld">Latest Version (1.7.0.post3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Parkitect randomizer on your computer.
+
+- <a href="setup_en">English by Crusher</a>
 
 ## Other Documentation files
 - <a href="en_parkitect">en_parkitect</a>

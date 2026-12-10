@@ -1,4 +1,7 @@
 {
+  "authors": [
+    "Crusher"
+  ],
   "description": "Parkitect is a modern take on classic theme park tycoon games where you build and manage the theme parks of your dreams!\nConstruct your own coasters, design efficiently operating parks that fully immerse your guests in their theming and play through the campaign.",
   "game": "Parkitect",
   "github": [
@@ -6,7 +9,11 @@
     "https://github.com/CrusherRL/AP_Parkitect_World"
   ],
   "license": "MIT",
-  "manifest_fields": [],
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
   "setup_guide_url": "https://github.com/CrusherRL/AP_Parkitect",
   "sheet_disclosure": [
     "Minimal",
@@ -359,6 +366,36 @@
       "title": "Version 1.7.0",
       "version_simple": "1.7.0",
       "world_version": "1.7.0"
+    },
+    "1.7.0r2": {
+      "created_at": "2026-10-04T22:25:50Z",
+      "description": "Installation instructions can be found [[here](https://github.com/CrusherRL/AP_Parkitect?tab=readme-ov-file#-installation)].\r\n\r\n(NOTE: I updated the APWorld due mismatching files from Github and APWorld - 10th Dec 2026 12:41:40 UTC)\r\n\r\nEnjoy!\r\n\r\n> **Notes**\r\n>\r\n> * This release is **not** backward compatible with seeds generated **before v1.7.0**.\r\n> * This release requires Archipelago 0.6.7\r\n> \r\n\r\n# Parkitect Archipelago \u2014 Release Notes\r\n\r\n## Fix\r\n* Fixed timing for suppressed Messages\r\n* Early Items were not placed on Sphere 1\r\n* Moved \"Taco Shop\" and \"Pancake Shop\" from FACILITIES Stalls to FOOD Stalls\r\n* Fixed issue that Scenario Items were not filtered with DLC Items\r\n* Potentially Fixed FillErrors issues\r\n* Fixed issue that Facility Category had potential to include REVENUE and PROFIT\r\n\r\n## Features\r\n* Updated AP Rules with RuleBuilder\r\n* Increased Sphere 1 from 3 Items to 12 Items\r\n* Updated All Testcases and added new tests\r\n\r\n## QOL\r\n* Sphere 1 has lower ratings for extra challenges (\"Pay Money: X\" and \"Employee: X\")",
+      "download_url": "https://github.com/CrusherRL/AP_Parkitect/releases/download/1.7.0/parkitect.apworld",
+      "has_manifest": true,
+      "hash_sha256": "ee817cd2b47e5ff83d195a4e202f91ce97488984aed9b0d3814f23a4ee31094b",
+      "html_url": "https://github.com/CrusherRL/AP_Parkitect/releases/tag/1.7.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 93744,
+      "source_url": "https://api.github.com/repos/CrusherRL/AP_Parkitect",
+      "tag": "1.7.0r2",
+      "title": "Version 1.7.0",
+      "version_simple": "1.7.0",
+      "world_version": "1.7.0.post2"
+    },
+    "1.7.1": {
+      "created_at": "2026-12-10T12:37:51Z",
+      "description": "Well as usual you find all information at the [mod](https://github.com/CrusherRL/AP_Parkitect/releases/tag/1.7.0)!\r\n\r\nFixed archipelago.json",
+      "download_url": "https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.1/parkitect.apworld",
+      "has_manifest": true,
+      "hash_sha256": "ee817cd2b47e5ff83d195a4e202f91ce97488984aed9b0d3814f23a4ee31094b",
+      "html_url": "https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 93744,
+      "source_url": "https://api.github.com/repos/CrusherRL/AP_Parkitect_World",
+      "tag": "1.7.1",
+      "title": "Version 1.7.1",
+      "version_simple": "1.7.0",
+      "world_version": "1.7.0.post3"
     }
   }
 }
