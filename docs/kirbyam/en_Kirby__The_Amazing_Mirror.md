@@ -68,6 +68,7 @@ Use exact item/location names from this world (or the item groups listed above) 
 
 
 - There is an optional setting to enable one-life mode (no_extra_lives). If you die you are instantly sent back to the Hub, and any 1Ups you receive will be immediately removed.
+- **Retain Ability on Hit** (`retain_ability_on_hit`, default off, under *Make the game easier*): keeps human players' current Copy Ability when taking non-lethal damage, slipping, or being grabbed and thrown instead of dropping an ability star. CPU Kirbys, voluntary Select drops, single-use abilities (Crash, Cook, Magic), Sleep (including Narcolepsy), Droppy's ability steal, death, and native room-transition restrictions (Mini on doors, UFO entering Central Circle) keep their normal behavior. The setting is embedded in the patched ROM so it works offline on both BizHawk and mGBA.
 - For a fixed one-hit challenge, set `minimum_health: 1` and `maximum_health: 1`. This removes Vitality Counters and healing filler from the pool. For a one-hit start with four upgrades, use `minimum_health: 1` and `maximum_health: 5`.
 - Filler items use weighted generation rather than equal odds. Current whole-number weights are: Cell Phone Battery 25, Energy Drink 17, 1 Up 15, Max Tomato 15, Small Food 14, Hunk of Meat 9, Invincibility Candy 5.
 - Goal modes:

@@ -85,18 +85,18 @@ This is fine! Here are some recommended settings and guidelines:
 - Starting Class Count: 4 or 5 is a good value. Expect 2 or 1 to be extremely harsh.
 - Skill Sanity Mode:
   - For stratum 1 and 2 goals, Shuffle Group is recommended. Shuffling Individually will usually result in a generation error unless starting_skill_item_count is set to a high value.
-  - For stratum 3+, Shuffle Individually is recommended if you are very familliar with the game, otherwise Shuffle Group
+  - For stratum 3+, Shuffle Individually is recommended if you are very familiar with the game, otherwise Shuffle Group
 - Shuffle Generic Stats Increase Skills: Enabling this makes early game much more difficult.
 - Shuffle Mastery Skills: If you want a faster early game with Individual Skill Shuffling, turn this off.
-- Shuffle Gathering Skills: If you are not very familliar with the game, this should be turned off. This is the primary method to farm money early game, and also the most reliable source of sustain items.
+- Shuffle Gathering Skills: If you are not very familiar with the game, this should be turned off. This is the primary method to farm money early game, and also the most reliable source of sustain items.
 - Remove Skills Requirements: If you want a more unique experience, or a faster early game. Recommended only with Individual Skill Shuffling, but works with all.
 - Starting Skill Item Count: This doesn't take into account the non shuffled skills. Not recommended with Group Shuffling. Recommended with Individual Shuffling to accelerate early game. Value of 5 to 10 is recommended if used.
 - Codex Sanity: Recommended to enable.
-- Compendium Sanity: Recommended if you are familliar with the game and don't mind having to look up where to obtain specific materials. Extremely recommended along individual skill shuffling.
-- CompendiumSanity Include Conditional Drops: Only recommended if you are very familliar with the game. This doesn't add a lot of locations.
+- Compendium Sanity: Recommended if you are familiar with the game and don't mind having to look up where to obtain specific materials. Extremely recommended along individual skill shuffling.
+- CompendiumSanity Include Conditional Drops: Only recommended if you are very familiar with the game. This doesn't add a lot of locations.
 - Shop Unlock Material Cost Divider: QoL option to reduce grind. Recommended at least half since this game can be very grindy.
-- Material Sell Value Multiplier: Recommended to set to between 5 to 10 if you want to remove any potential money grind.
+- Material Sell Value Multiplier: Recommended to set to between 5 and 10 if you want to remove any potential money grind.
 
 ## I found a bug!
 
-Nice! First, make sure its a bug specific to the randomizer, then go to the dedicated etrian odyssey discord channel in the Archipelago discord and let us know about it. Alternatively, you can open an issue on this github repository, but please let me (TheMasterZelda) know in the discord channel as I am not monitoring the issues actively.
+Nice! First, make sure it's a bug specific to the randomizer, then go to the dedicated Etrian Odyssey discord channel in the Archipelago discord and let us know about it. Alternatively, you can open an issue on this github repository, but please let me (TheMasterZelda) know in the discord channel as I am not monitoring the issues actively.

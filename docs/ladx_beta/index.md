@@ -5,15 +5,26 @@ Gather the 8 Instruments of the Sirens to wake the Wind Fish, so that Link can g
 
 
 ## Downloads
-- <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.0.3/ladx_beta.apworld">Latest Version (14.0.3)</a>
+- <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.1.1/ladx_beta.apworld">Latest Version (14.1.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Links Awakening DX Beta">English</a>
+- <a href="en_Links_Awakening_DX_Beta">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
-## Other Documentation files
-- <a href="location_counts_en">location_counts_en</a>
-- <a href="plando_en">plando_en</a>
+### Multiworld Setup Guide
+
+A guide to setting up Links Awakening DX for MultiWorld.
+
+- <a href="setup_en">English by zig</a>
+### Entrance/Boss/Miniboss Plando Guide
+
+Vanilla mappings for each and some tips.
+
+- <a href="plando_en">English by threeandthree</a>
+### Location Count Guide
+
+Details on how options change the location count.
+
+- <a href="location_counts_en">English by threeandthree</a>
+

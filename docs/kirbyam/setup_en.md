@@ -3,7 +3,7 @@
 ## Required Software
 
 - [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases). KirbyAM requires Archipelago 0.6.8 or later. This source fork bundles Archipelago 0.6.8.
-- A USA Kirby & The Amazing Mirror ROM. The Archipelago community cannot provide this.
+- A USA (`AGB-B8KE`) retail or Virtual Console, European (`AGB-B8KP`) retail or Virtual Console, or Japanese Rev 1 (`AGB-B8KJ`, rev 1) *Kirby & The Amazing Mirror* ROM. The Archipelago community cannot provide this.
 - [BizHawk](https://tasvideos.org/BizHawk/ReleaseHistory) 2.7 or later
 - Alternatively, standalone [mGBA](https://mgba.io/downloads.html) with scripting support; see the setup below.
 
@@ -117,7 +117,7 @@ Healthy startup indicators:
 - BizHawk Client recognizes Kirby & The Amazing Mirror without repeated disconnect spam.
 
 First troubleshooting checks:
-- Confirm BizHawk is running a Kirby & The Amazing Mirror USA GBA ROM before launching the connector.
+- Confirm BizHawk is running a Kirby & The Amazing Mirror USA (`AGB-B8KE`) or European (`AGB-B8KP`) retail or Virtual Console GBA ROM before launching the connector.
 - If the BizHawk Client says no handler was found, make sure you opened the patched KirbyAM ROM rather than the clean base ROM.
 - If the Lua Console reports the wrong ROM/system, reload the correct ROM and rerun `connector_bizhawk_generic.lua`
 - If the connector starts but the BizHawk Client does not attach, verify the Lua Console window remains open.
@@ -233,7 +233,7 @@ or every launcher/export GUI workflow.
 If `base64`/`json` cannot be found, check the three Lua files are together. A missing
 Scripting menu means the build lacks the required interface. A version mismatch
 means the wrong connector was loaded. Wrong ROM/patch metadata errors require the
-correct freshly patched USA ROM. If disconnected, unpause emulation, close the old
+correct freshly patched USA or European ROM. If disconnected, unpause emulation, close the old
 script/client connection, then reload the script and reconnect. Do not open router
 ports: the emulator interface is local only, on 127.0.0.1 ports 43055–43059.
 

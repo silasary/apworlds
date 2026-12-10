@@ -1,9 +1,12 @@
 # Kirby &amp; The Amazing Mirror
 
 ## Latest
-- <a href="https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc1/kirbyam.apworld">Latest Version (1.0.0rc1)</a>
+- <a href="https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc2/kirbyam.apworld">Latest Version (1.0.0rc2)</a>
 
 ## All Versions
+
+#### v1.0.0rc2
+- <a href="https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc2/kirbyam.apworld">https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc2/kirbyam.apworld</a>
 
 #### v1.0.0rc1
 - <a href="https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc1/kirbyam.apworld">https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc1/kirbyam.apworld</a>

@@ -1,9 +1,15 @@
 # Links Awakening DX Beta
 
 ## Latest
-- <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.0.3/ladx_beta.apworld">Latest Version (14.0.3)</a>
+- <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.1.1/ladx_beta.apworld">Latest Version (14.1.1)</a>
 
 ## All Versions
+
+#### v14.1.1
+- <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.1.1/ladx_beta.apworld">https://github.com/threeandthreee/Archipelago/releases/download/14.1.1/ladx_beta.apworld</a>
+
+#### v14.1.0
+- <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.1.0/ladx_beta.apworld">https://github.com/threeandthreee/Archipelago/releases/download/14.1.0/ladx_beta.apworld</a>
 
 #### v14.0.3
 - <a href="https://github.com/threeandthreee/Archipelago/releases/download/14.0.3/ladx_beta.apworld">https://github.com/threeandthreee/Archipelago/releases/download/14.0.3/ladx_beta.apworld</a>

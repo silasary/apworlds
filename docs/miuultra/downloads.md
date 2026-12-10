@@ -1,9 +1,12 @@
 # Marble It Up! Ultra
 
 ## Latest
-- <a href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld">Latest Version (0.4.0rc0.post0)</a>
+- <a href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld">Latest Version (0.4.0.post2)</a>
 
 ## All Versions
+
+#### v0.4.0.post2
+- <a href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld">https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld</a>
 
 #### v0.4.0rc0.post0
 - <a href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld">https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld</a>
