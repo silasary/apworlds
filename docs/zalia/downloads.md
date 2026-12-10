@@ -1,9 +1,12 @@
 # ZALiA
 
 ## Latest
-- <a href="https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld">Latest Version (1.2.0.post3)</a>
+- <a href="https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld">Latest Version (1.2.0.post4)</a>
 
 ## All Versions
+
+#### v1.2.0.post4
+- <a href="https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld">https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld</a>
 
 #### v1.2.0.post3
 - <a href="https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld">https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld</a>
