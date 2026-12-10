@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7
+- Fixed a bunch of stuff to allow compatability with the PopTracker pack
+- Updated roadmap and docs
+
 ## 0.1.6
 - Fixed trainer line-of-sight crash when blind trainers is off
 - Fixed APtransceiver flash crashing in zones with special lighting (e.g. Abyssal Ruins)

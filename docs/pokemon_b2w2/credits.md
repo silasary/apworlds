@@ -5,7 +5,7 @@
 ### Main development
 - Voltaria
 
-### Lots of advice and testing
+### PopTracker pack + Lots of advice and testing
 - palex00
 
 ### Testing and help with fixes

@@ -2,333 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-09T18:24:17.107250+00:00</updated>
+  <updated>2026-12-10T00:28:22.063491+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4</id>
-    <title>Pokemon Black 2 and White 2 v0.1.4.post2</title>
-    <updated>2026-12-05T08:56:24+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Fixed bug that causes stuttering on White 2
-- Fixed Victory Road Fly unlocking before passing the Badge Check gates
-- Added missing Strength logic to Seaside Cave B1F (Black Belt Rich north)
-- Fixed Plasma Frigate password grunts bypassing blind trainers
-- Fixed Abundant Shrine elder gift
-- Fixed APtransceiver Flash crashing the game
-- Fixed Mistralton City TM collector garbage text and broken AP check replacement when tmhm_hunt is active
-- Fixed swapped White 2 Reversal Mountain hidden item flags
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.1.18</id>
-    <title>Stardew Valley v8.1.16.post3</title>
-    <updated>2026-12-05T13:30:00+00:00</updated>
-    <author>
-      <name>Kaito Kid</name>
-    </author>
-    <author>
-      <name>Jouramie</name>
-    </author>
-    <author>
-      <name>Witchybun (Mod Support)</name>
-    </author>
-    <author>
-      <name>Noa (Entrance Randomizer)</name>
-    </author>
-    <content>- Rebalanced the Joja hold music to be more coherent with their customer base</content>
-    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.1.18"/>
-  </entry>
-  <entry>
-    <id>https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.1.0</id>
-    <title>Sekiro: Shadows Die Twice v1.1.0</title>
-    <updated>2026-12-05T13:50:21+00:00</updated>
-    <author>
-      <name>Yenix</name>
-    </author>
-    <content># Sekiro: Shadows Die Twice APWorld 1.1.0&#13;
-&#13;
-This release contains the APWorld for Sekiro, as well as a template YAML. &#13;
-This is only compatible with the [Sekiro AP Client](https://github.com/antonovanton000/SekiroArchipelagoClient/releases) by DirefulLemur0. &#13;
-If you already have the client, you will be prompted to update it upon opening.&#13;
-&#13;
-**The client hosted at the fswap repository is not supported by this APWorld at the moment. This may change at some point in the future, but currently DO NOT USE IT with this APWorld, as it will not work and is not yet supported.**&#13;
-&#13;
-## Changes from last release&#13;
-&#13;
-**New features at a glance:** &#13;
-- Traps have arrived in Sekiro, because the game is too easy, amirite?&#13;
-- Automatic hints have been added (see Client section for more detail)&#13;
-&#13;
-**APWorld:**&#13;
-- New trap items and a corresponding option have been added&#13;
-- Traps dynamically replace filler items&#13;
-- Added location group "Generic Pickups" to allow easy exclusion of most ground pickups in the game&#13;
-- Added location group "Chests" for another priority option&#13;
-- Removed miniboss drops from the "Drops" location group (they were wrongly included to begin with)&#13;
-- Added location group "Drops" as a default exclusion&#13;
-- Mask Fragments are now useful&#13;
-- Hirata 2 (HE2) now logically requires access to the first invasion (AC/I) for scaling reasons&#13;
-- Require Dragon's Tally Board for non-underwater Headless locations, if the Headless enemies are not randomized&#13;
-- Make some lore note locations given by Kuro and Emma missable in Shura and require access to the first invasion (AC/I) before considering them in logic due to their access logic being weird&#13;
-- Removed excess Treasure Carp Scales and Precious Baits from item pool&#13;
-- Update some location rules not working correctly&#13;
-- Moved relevant Tutorial locations to Ashina Reservoir to make them non-missable&#13;
-- Moved Senpou Temple item accessible from Ashina Outskirts to the Ashina Outskirts region&#13;
-- Lots of tweaking to allow for more exclusions while still having "extra item adding" options enabled&#13;
-- New Enemy Randomizer documentation courtesy of Paperkoopa!&#13;
-- Updated existing documentation&#13;
-&#13;
-**Client:**&#13;
-&#13;
-- Traps:&#13;
-&#13;
-1. Trap item support including new effects&#13;
-2. Dynamic trap effect durations based on trap difficulty&#13;
-&#13;
-- Hints:&#13;
-&#13;
-1. Add automatic hints for foreign items when entering shops for the first time&#13;
-2. Added a hint statue in Dilapidated Temple (Used for immersive in-game hints, try it out!)&#13;
-3. Added vague hints on existing inscriptions&#13;
-4. Include flavour text based on item rarity in foreign shop item descriptions&#13;
-&#13;
-- The Owl ending dialogue is now limited to the selected goal option in your YAML (no more missclicks)&#13;
-- Add background colors to foreign item pickups based on rarity&#13;
-- Add Archipelago color scheme to server text log&#13;
-- Item popups now wait for input confirmation and do not automatically close&#13;
-- Add a separate button in the client to disable the enemy randomizer temporarily (We heard you!)&#13;
-- Quest NPC invincibility to allow for more unmissables (Anayama, Doujun and Carp Attendant)&#13;
-- Fix slot persistence when switching between slots (Support for multiple slots now works)&#13;
-- Rework death detection to better support all cases of Deathlink&#13;
-- Fix the incense burner being usable before meeting all logical requirements&#13;
-- Fix SSI final deathblow not being possible in Owl rooftop arena on first encounter in specific cases&#13;
-- Fix Offering Box item detection&#13;
-- Fix some other item detections&#13;
-- Add enemy rando readme and template to presets folder&#13;
-- Add license information&#13;
-- Some updates to UI&#13;
-&#13;
-For further documentation on what is implemented, read the [game info guide](https://github.com/yenix4/ArchipelagoSekiro/blob/main/worlds/sekiro/docs/en_Sekiro%20Shadows%20Die%20Twice.md) and check out the Template YAML for an in-depth option documentation. &#13;
-Please also make sure to read the [setup instructions](https://github.com/yenix4/ArchipelagoSekiro/blob/main/worlds/sekiro/docs/setup_en.md) carefully.&#13;
-&#13;
-## Bug Reports / Suggestions&#13;
-&#13;
-Feel free to join us in the Archipelago After Dark discord (if you are not in there already). We have a channel for Sekiro in that server which serves as the central point of discussion for this implementation. &#13;
-Since this game is rated 17+ or above it shouldn't be an issue, but the server is age restricted to 18+ years. **So only join if you are 18 and above** or the mods will getcha. https://discord.gg/Sbhy4ykUKn&#13;
-&#13;
-## Acknowledgements&#13;
-&#13;
-This is only regarding the APWorld implementation. The client implementation has a separate list.&#13;
-A massive thank you goes to:&#13;
-&#13;
-- Natalie (nex3) and her predecessors of the DS3 AP implementation, as it made an excellent template to convert to the Sekiro APWorld.&#13;
-- DirefulLemur0, for spending countless hours with me debugging, testing, and just generally having a great time with the project.&#13;
-- NewSoupVi, for providing APQuest, which helped understand the basics before diving into the DS3 AP.&#13;
-- thefifthmatt, for already doing the hard work of figuring out all the in-game IDs and whatnot in his static randomizer.&#13;
-- Everyone in the discord who helped with the location and item descriptions and who gave feedback while the alpha versions were being tested. Most particularly Okkim (mkvprocrastinator), who organized the whole data maintenance sheet and put up with my mad ramblings when I started transferring it to code.&#13;
-- The many helpful people of the #apworld-dev channel who were always ready to help and fill my vast canyons of missing knowledge.&#13;
-- Again to Natalie and also to Paperkoopa, for their code reviews and spotting things I blatantly missed.&#13;
-- Anyone who plays this implementation. Enjoy it!&#13;
-&#13;
----&#13;
-Starting from here is the same info on the new APWorld/Client starting from 1.0.0 that will be present for a while&#13;
-&#13;
-## What has changed from the alpha?&#13;
-&#13;
-Pretty much all the issues that were present in the most recent working alpha version have been fixed. (Enemy randomizer issues can still happen. We use the latest published release by thefifthmatt, which can still have some rare bugs)&#13;
-&#13;
-Existing options that were not working have been fixed. This means all options you can find in the template YAML are now supported.&#13;
-&#13;
-New options / changed options:&#13;
-&#13;
-- **Goal:** Allows the choice between Shura or full game playthroughs&#13;
-- **Replacing Esoteric Texts with Skills:** Allows skills from skill trees to be added to the item pool, replacing the esoteric texts&#13;
-- **Additional Region Blockers:** Adds custom hard progression blocks to a bunch of areas to allow for more gated spheres&#13;
-- **Deathlink** now supports the choice of full death or any death&#13;
-- **Enemy Randomizer** now supports more granular choices of enemy groups to randomize</content>
-    <link href="https://github.com/yenix4/ArchipelagoSekiro/releases/tag/v1.1.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/thejoshwolfe/Archipelago/releases/tag/space-age-v5.0.0</id>
-    <title>Factorio: Space Age v5.0.0</title>
-    <updated>2026-12-05T15:17:25+00:00</updated>
-    <author>
-      <name>Berserker</name>
-    </author>
-    <author>
-      <name>Josh Wolfe</name>
-    </author>
-    <content># Factorio: Space Age apworld 5.0.0&#13;
-&#13;
-* (BREAKING) Uses the `host.yaml` setting group `factorio_space_age_options` instead of `factorio_options`. To migrate, I recommend simply copying the contents of the `factorio_options:` group into `factorio_space_age_options:`. [#32](https://github.com/thejoshwolfe/Archipelago/issues/32)&#13;
-* Factorio 2.1.x is marked stable, so this apworld release is no longer flagged as a pre-release. If you didn't read the "MAJOR FEATURE" from 4.0.0, please do so.&#13;
-* Upgrade aquilo-orbit-start version, which is used for `starting_planet: aquilo_orbit`:&#13;
-    * Now includes Tips and Tricks tutorials for creating space platforms and inserting into the ocean.&#13;
-    * Other bugfixes listed here: https://mods.factorio.com/mod/aquilo-orbit-start/changelog&#13;
-* Added logical dependencies (enabled by default) for `starting_planet: aquilo_orbit` to make additional space platforms and craft cargo bays before automating logistic science.&#13;
-* Added better error messages for some startup errors in the Client. Thanks Ginja and Teledahn for helping triage issues in Discord.&#13;
-&#13;
-download: https://github.com/thejoshwolfe/Archipelago/releases .&#13;
-general docs: https://github.com/thejoshwolfe/Archipelago/blob/space-age/worlds/factorio_space_age/docs/en_Factorio_Space_Age.md .&#13;
-setup guide: https://github.com/thejoshwolfe/Archipelago/blob/space-age/worlds/factorio_space_age/docs/setup_en.md .&#13;
-source code: https://github.com/thejoshwolfe/Archipelago/tree/space-age/worlds/factorio_space_age .</content>
-    <link href="https://github.com/thejoshwolfe/Archipelago/releases/tag/space-age-v5.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.2</id>
-    <title>Kingdom Hearts III v2.0.2</title>
-    <updated>2026-12-05T18:53:41+00:00</updated>
-    <author>
-      <name>Codex</name>
-    </author>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>__**2.0.0**__&#13;
-&#13;
-**Feature Highlights**&#13;
-0.2 added. You must own on EGS or Steam (natrually)&#13;
-The dark portal leads to 0.2 if you had the option selected. Be sure to launch the 2.8 -&gt; 0.2 game &amp; then closing at least once. __You should not have the 0.2 game open when running the KH3 AP__.&#13;
-R2 to swap to Aqua/Sora while playing, in combat, or in the death screen or in the camp menu&#13;
-R1 in the camp menu to open the accessories&#13;
-L1 to open the challenge log. (Each one is an AP check)&#13;
-Everything is AP'd in 0.2 - Challenge logs, chests, victory bonuses. I recommend not having the grinding challenges on.&#13;
-`/gameflow kh02 0` in the kh3 client *be in GOA* to reset the world just in case something goes wrong.&#13;
-&#13;
-Auto cutscene skipper&#13;
-Playable characters - Play as Kairi/Roxas/Riku/Aqua by setting it in the AP Options settings in-game, and hitting R2 while playing as Sora. Need to unlock first&#13;
-&#13;
-&#13;
-**Boss Rando**&#13;
-Fixes a few boss rando issues&#13;
-Upgraded Yozora when randomized. You've been warned :Eyes: &#13;
-&#13;
-**KH3 Client**&#13;
-Added sorting to the hint tracker&#13;
-Added filtering to the hint tracker (right click on the column)&#13;
-Added status selection in the hints tab&#13;
-The Save Manager now shows check progress for each saved run.&#13;
-Fixed a few Save Manager bugs&#13;
-&#13;
-**Misc**&#13;
-Refactored/organized most of the code + added variables for most of the magic numbers&#13;
-Fixes a Save manager bug when having 0 vanilla saves and you patch game&#13;
-Optimized a bunch of misc functions and tick ms&#13;
-Enemy/Boss/palette color randomization no longer depends on the apclient - now is entirely moved over to the dll&#13;
-Lucky emblems are remembered between deaths/saves, just like chests :slight_smile:&#13;
-Lowered APworld size by more than 50%&#13;
-Fixes chip/dale on steam not being suppressed on the space screen&#13;
-Increased the score per enemy in KG 10k heartless by x2 (so it will complete the bar at twice the speed)&#13;
-Sora collection in KG changed a bit. Only need to collect 1 sora from the first map, and then 1 more (auto collected) in the next map&#13;
-Setting the kg gameflow to 0, also resets the other extra flags related to kg (a full reset now)&#13;
-Reduced slot data size&#13;
-Fixed when the Tank Yard save point unlocks in Monstropolis's Select an Area menu.&#13;
-&#13;
-**Goal changes**&#13;
-Proofs are gone, now only heart pieces&#13;
-Heart pieces can be between 3 and 30&#13;
-{x} world completion requirement&#13;
-&#13;
-**Experimental items** (NYI)&#13;
-- Added a new Item that lets you unlock any world you want. Not sure how to implement yet, but maybe one of these ways? (it 100% breaks logic)&#13;
-1) YAML option for 'I hate BK'; After idling in GoA for 30m, give the Gate Opener item&#13;
-2) Start with {n} Gate Openers&#13;
-3) Add Gate Openers to the Pool&#13;
-- MIght add something like a keyring option that locks all chests in a map, but the item when found will give all chest loot from that world&#13;
-&#13;
-The two items are not really meant for a normal AP run, but more for like you want to run with a faster set of APworlds or just a faster game&#13;
-&#13;
-**Bug fixes**&#13;
-Can no longer die via deathlink during aethletic flow (air step) as this causes bad things to happen&#13;
-Battlegate 0 is now available + is now a check&#13;
-EXP mult + blvl sync settings are now properly set via the YAML&#13;
-Fixes ingredient logic to not be tied to chest logic (still uses its reference logic though)&#13;
-Some seed generation issues fixed&#13;
-Data fights no longer give vanilla rewards&#13;
-&#13;
-**Tracker**&#13;
-Renamed ingredient pickups to be more friendly&#13;
-&#13;
-**GoA**&#13;
- Twilight town portal is now pink based on story value, not a 'done' value&#13;
-&#13;
-**YAML**&#13;
-Added the YAML generator to the kh3 client. Also includes an easy multigen + run local server button.&#13;
-Roxas chestsanity: lets playable Roxas open oblivion/oathkeeper chests when chestsanity on. Only really takes affect when you add him to your starting inventory.&#13;
-Added a setting for skipping kairi heart pieces in scala remind (just have to go beat darkside)&#13;
-Fixed (Added?) Auto cutscene skipper. Added to the ingame settings&#13;
-Added Exclude Caribbean Ingredients for Ingredientsanity and Ingredientsanity+&#13;
-Added hints for Keyblade styles, plus the Keyblades or party members that unlock world portals&#13;
-(Generation) Removed the Rock Titan wall-run bonus check.&#13;
-Added Mixed to Portal Unlocks. Each world has a 50/50 chance to open with its Keyblade or its party member&#13;
-You can now receive items during special battles&#13;
-&#13;
-**Friends**&#13;
-All friends can now swim underwater and attack&#13;
-Friends should now teleport into the arena fine&#13;
-Xion / Kairi now heal when following outside of combat&#13;
-&#13;
-**Playable chars**&#13;
-Kairi's idle pose is now a thing. It was unused by the devs. Keyblade also vanishes on out of combat/idle timer similar to Sora.&#13;
-Added wall run for all alt characters (they borrow from Sora's wall run anim)&#13;
-Added the ability to ground slam&#13;
-Swim given to all of them via Sora anms&#13;
-Pirate ship, map, barrel, chest, ingredient, goa portal, save point reaction given to all (lmk if i missed one)&#13;
-They can also use the camera to take pics&#13;
-Added the flowmotion particle when swapping&#13;
-&#13;
-**Finish 0.2 to gain the ability to swap to Aqua at any point in the AP.&#13;
-Finish KG to play as Roxas&#13;
-Finish Remind to play as Kairi**&#13;
-&#13;
-Playable characters can now ledge grab/jump at the apex&#13;
-Adjusted camera height on kairi slightly to match sora&#13;
-Adds a bunch of remaining reactions to playable characters that initially didnt work&#13;
-Adds idle stance to Roxas&#13;
-Kairi idle/outside of combat animations pulled from other characters&#13;
-Kairi's shotlock is now x2 magic scaling&#13;
-Playable characters now gain +accessory/item/equipment/hp/mp bonuses, and gain double flight, jump, scan from sora.&#13;
-Kairi can glide once Sora has it&#13;
-They have 100 max AP&#13;
-KG/Remind now work fine with playable characters and teleport them to the correct spot after cutscenes&#13;
-&#13;
-**Traps**&#13;
-Added King Mickey Trap&#13;
-Added Betrayal Trap (friends attack you)&#13;
-&#13;
-**Game**&#13;
-Added the race marker to The Caribbean’s nautical chart&#13;
-&#13;
-**Vanilla Tweak (fix?)**&#13;
-Bix hero six friend rescue: can no longer damage the elemental goo/pole spin bots with keyblade hits.&#13;
-Red = Fire&#13;
-Blue = Blizz or Water&#13;
-Yellow = Thunder</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Cocoayashi/DressmakerArchipelago/releases/tag/v1.0.0</id>
-    <title>Dressmaker v1.1.0</title>
-    <updated>2026-12-05T19:21:26+00:00</updated>
-    <author>
-      <name>Cocoyasi</name>
-    </author>
-    <content>Updated for December 5th update&#13;
-&#13;
--added frabric checks to be turned off or on&#13;
-         - if you turn fabric checks on, you will get fabric as a reward with one fabric at a time&#13;
-         - if off, you will get fabrics in bundles of 10&#13;
--gold amount given is now configurable&#13;
--bug fix: sketchbook no longer shows blank on first launch of save&#13;
--bug fix: vanilla unlocks no longer show when you level up</content>
-    <link href="https://github.com/Cocoayashi/DressmakerArchipelago/releases/tag/v1.0.0"/>
-  </entry>
   <entry>
     <id>https://github.com/theemeraldsword85/DELTARUNEAP/releases/tag/v2.3.2%2Bhotfix1</id>
     <title>Deltarune v2.3.2+hotfix1</title>
@@ -1229,19 +907,6 @@ This APWorld expects a client of at least version 0.2.0 or greater, and will not
     <link href="https://github.com/nielrenned/PokemonSnap_Archipelago/releases/tag/v0.11.0"/>
   </entry>
   <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.6</id>
-    <title>Pokemon Black 2 and White 2 v0.1.6</title>
-    <updated>2026-12-08T09:39:31+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Fixed trainer line-of-sight crash when blind trainers is off
-- Fixed APtransceiver flash crashing in zones with special lighting (e.g. Abyssal Ruins)
-- Updated some location rules
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.6"/>
-  </entry>
-  <entry>
     <id>https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0</id>
     <title>Build a Jetpack v0.4.0</title>
     <updated>2026-12-08T12:03:43+00:00</updated>
@@ -1676,5 +1341,423 @@ Go to the server console (locally or via the Archipelago room page) and run:
 `/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`
 </content>
     <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.6</id>
+    <title>Pokemon Black 2 and White 2 v0.1.6.post2</title>
+    <updated>2026-12-09T21:25:51+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed trainer line-of-sight crash when blind trainers is off
+- Fixed APtransceiver flash crashing in zones with special lighting (e.g. Abyssal Ruins)
+- Updated some location rules
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0</id>
+    <title>Age Of Empires II: Definitive Edition v0.3.0</title>
+    <updated>2026-12-09T21:39:11+00:00</updated>
+    <author>
+      <name>dmwever</name>
+    </author>
+    <content>&gt; **Not compatible with 0.2.x seeds.** Slot data, the packet layout and the way campaign files reach&#13;
+&gt; your install have all changed. Regenerate the seed, update both halves, and run the new `/install`&#13;
+&gt; before playing.&#13;
+&#13;
+## What's Changed&#13;
+&#13;
+### New Campaign: Genghis Khan&#13;
+&#13;
+- All 6 scenarios from the original base game: Crucible, A Life of Revenge, Into China, The Horde&#13;
+  Rides West, The Promise, and Pax Mongolica.&#13;
+&#13;
+### New Setting: Techsanity&#13;
+&#13;
+- Technologies are shuffled. A shuffled technology stays researchable; researching it sends its&#13;
+  check, and the item is what applies the effect, depending on tech behavior (below).&#13;
+- 4 modes:&#13;
+&#13;
+ 1. _None:_ technologies behave as vanilla.&#13;
+ 2. _Units:_ only unit-line upgrades are shuffled, e.g. Man-At-Arms, Crossbowman, Elite Skirmisher.&#13;
+ 3. _Generic:_ every other technology is shuffled, e.g. Loom, Fletching, Wheelbarrow.&#13;
+ 4. _All:_ both.&#13;
+&#13;
+### New Setting: Tech Behavior&#13;
+&#13;
+- **Requires Techsanity.** When a shuffled technology's effect is applied.&#13;
+&#13;
+ 1. _Must Research:_ a technology's effect lands once the tech is researched in-game and the item arrives.&#13;
+ 2. _Instant:_ the item applies the effect immediately, for free.&#13;
+&#13;
+- Unit-line upgrades always behave as Must Research, so that an item can never make a unit inaccessible.&#13;
+&#13;
+### New Setting: Shuffle Unique Techs&#13;
+&#13;
+- **Requires Techsanity.** Whether civilization unique technologies join the pool.&#13;
+&#13;
+ 1. _Unshuffled:_ unique technologies behave as vanilla.&#13;
+ 2. _Shuffled:_ unique technologies are shuffled.&#13;
+ 3. _Shuffled Everywhere:_ unique technologies are shuffled, and with _instant_ tech behavior they apply&#13;
+    across civilizations. With _must research_, this setting behaves as _shuffled_.&#13;
+&#13;
+### New Setting: Existing Techs&#13;
+&#13;
+- **Requires Techsanity.** What happens to the technologies a scenario would normally start with.&#13;
+&#13;
+ 1. _Vanilla:_ a scenario starting in the Castle Age keeps every Dark and Feudal Age technology.&#13;
+ 2. _Find Items:_ a technology the scenario would have started with is not applied until its item is&#13;
+    found. Once found, it is free to research in that scenario.&#13;
+ 3. _Only Find Units:_ the same, but only units are hidden.&#13;
+ 4. _Start In Dark Age:_ every scenario opens in the Dark Age with nothing researched at all. Very difficult.&#13;
+&#13;
+### New Setting: Unitsanity&#13;
+&#13;
+- Units are shuffled. Owning a unit sends its check, and items are what let you train one.&#13;
+&#13;
+ 1. _None:_ units behave as vanilla.&#13;
+ 2. _Unit Line:_ a whole upgrade line is one location and one item, e.g. the Knight line.&#13;
+ 3. _All:_ lines are still what you unlock, but owning any single unit is its own check, e.g. Own Knight, Own&#13;
+ Cavalier, etc. Includes scenario-only units, such as Horse, Attila the Hun, or units that only appear via triggers.&#13;
+&#13;
+### New Setting: Unitsanity Items&#13;
+&#13;
+- **Requires Unitsanity.** What a unitsanity item actually is.&#13;
+&#13;
+ 1. _Unit Line:_ one item per line, e.g. Militia Line, Archer Line.&#13;
+ 2. _Upgrades:_ units need the equipment they are known for, so a Knight wants a Horse, a Sword and a&#13;
+    Shield while an Archer only wants a Bow. A unit becomes trainable once it has all of its own.&#13;
+    Adapts to techsanity.&#13;
+ 3. _Buildings:_ one item per producing building, e.g. Barracks Units, Archery Range Units. These items&#13;
+ are separate from building unlocks.&#13;
+&#13;
+### New Setting: Include Unique Units&#13;
+&#13;
+- **Requires Unitsanity.** Which civilization-restricted units join the pool.&#13;
+&#13;
+ 1. _None:_ only units (almost) every civilization can train are shuffled.&#13;
+ 2. _Regional:_ also shuffle units a handful of civilizations share, e.g. the Eagle, Camel and Steppe&#13;
+    Lancer lines.&#13;
+ 3. _Unique:_ also shuffle units one civilization has, e.g. the Tarkan or the Longboat.&#13;
+ 4. _Both:_ shuffle unique and regional units alike.&#13;
+&#13;
+- A unit is only ever obtainable while you are playing a civilization that has it.&#13;
+&#13;
+### New Setting: Shuffle Villager&#13;
+&#13;
+- **Independent of Unitsanity** - it works with Unitsanity off. Whether the villager is shuffled.&#13;
+&#13;
+ 1. _No:_ villagers behave as vanilla.&#13;
+ 2. _Yes:_ the villager is an item and a location.&#13;
+ 3. _Include Professions:_ each of the 12 jobs a villager can do is its own location - Fisherman,&#13;
+    Builder, Forager, Hunter, Lumberjack, Stone Miner, Repairer, Farmer, Gold Miner, Shepherd, Herder&#13;
+    and Oyster Gatherer. Very difficult.&#13;
+&#13;
+### New Setting: Caveman&#13;
+&#13;
+- **Requires Unitsanity, and Techsanity Units/All.** OOOK ONK. Must get unit item. Not for weak heart man. (Very difficult.)&#13;
+- Every unit you are handed is dragged down to the best tier of its own line you have unlocked, or to&#13;
+  a Militia if you have unlocked none of it, and climbs back as the line's items arrive - but never&#13;
+  past what it started as.&#13;
+- Units you trained yourself are untouched, as are villagers, heroes and mercenaries.&#13;
+- Adapts to techsanity, since an upgrade you have not researched is not unlocked.&#13;
+&#13;
+### New Setting: Shuffle Ages&#13;
+&#13;
+- Advancing to the Feudal, Castle and Imperial Ages becomes three items in the pool.&#13;
+&#13;
+### New Setting: Local Start&#13;
+&#13;
+- Place the items needed for a playable opening in your own world.&#13;
+&#13;
+ 1. _No:_ place nothing locally.&#13;
+ 2. _Base:_ place the items needed to build a town centre locally.&#13;
+ 3. _Guarantee Win First Scenario:_ place everything needed to beat one of your starting scenarios&#13;
+    locally.&#13;
+ 4. _Both:_ place both sets locally.&#13;
+&#13;
+### New Setting: Market Trade&#13;
+&#13;
+- Whether the logic may expect you to buy and sell resources at your own market. Heavily biased in logic.&#13;
+&#13;
+ 1. _Off:_ the market is never needed to afford anything.&#13;
+ 2. _On:_ a market with a steady supply of wood or food to sell can stand in for any resource.&#13;
+&#13;
+### New Setting: Partner Trade&#13;
+&#13;
+- Whether the logic may expect you to run trade carts and trade cogs to another player's market or&#13;
+  dock, and to whose.&#13;
+&#13;
+ 1. _None:_ trade with other players is never needed to afford anything.&#13;
+ 2. _Allies:_ only an ally's market or dock, and only where the scenario's ally keeps one usable.&#13;
+ 3. _Allies And Enemies:_ an enemy's too, once you can defeat its owner, straight away if it is&#13;
+    undefended, or once you can guard the route to it.&#13;
+&#13;
+### New Setting: Monks Can Counter&#13;
+&#13;
+- Whether the logic may expect monks and missionaries to counter a unit. Heavily biased in logic. Very difficult.&#13;
+&#13;
+ 1. _Off:_ monks are only considered a counter to elephants.&#13;
+ 2. _On:_ they can counter valuable unit-lines such as heavy cavalry and siege (with redemption).&#13;
+&#13;
+### New Setting: Siege Can Counter&#13;
+&#13;
+- Whether the logic may expect mangonels, bombard cannons and rocket carts to counter a unit. Does not&#13;
+  affect scorpions either way. Difficult.&#13;
+&#13;
+ 1. _Off:_ they can only counter siege.&#13;
+ 2. _On:_ they can counter all units they are typically strong against.&#13;
+&#13;
+### New Feature: Traps&#13;
+&#13;
+- Three settings drive them:&#13;
+&#13;
+ 1. _Trap Difficulty:_ No Traps, Easiest, Standard, Medium, Hard or Legendary. Scales how much each&#13;
+    trap takes; No Traps keeps them out of the item pool entirely.&#13;
+ 2. _Trap Percentage:_ the share of leftover filler slots to replace with traps. Starting resources&#13;
+    are always funded first, so a seed with no room to spare produces no traps whatever this is set to.&#13;
+ 3. _Trap Distribution:_ the relative chance of each trap, 0 to 1000, every trap defaulting to 100. A&#13;
+    trap on 200 is twice as likely as one on 100, and 0 disables that trap outright.&#13;
+&#13;
+- **Trap Percentage and Trap Distribution both require Trap Difficulty to be above No Traps.** Setting&#13;
+  every weight in Trap Distribution to 0 also produces no traps, whatever Trap Percentage says.&#13;
+- 9 traps:&#13;
+&#13;
+ 1. _Wololo Trap_&#13;
+ 2. _Nobody Expects the Spanish Inquisition Trap_&#13;
+ 3. _Long Time, No Siege Trap_&#13;
+ 4. _Ooh Ahh Trap_&#13;
+ 5. _Theologians Trap_&#13;
+ 6. _I'd Really Like To See That Trap_&#13;
+ 7. _Flemish Revolution Trap_&#13;
+ 8. _Raiding Party Trap_&#13;
+ 9. _Give Me Your Extra Resources Trap_&#13;
+&#13;
+### New Feature: Mercenaries&#13;
+&#13;
+- Troops that are normally found in a given scenario can now be spawned in _any_ scenario as a one-time bonus.&#13;
+For example, if you find the Scythian Troop, you will unlock the Scythian Manguadi that spawn in Attila 1, but&#13;
+in addition, you will be able to spawn in those mangudai one time into _any_ scenario.&#13;
+&#13;
+### New Feature: /install&#13;
+&#13;
+- `/install` sets your Age2 install up for the seed and slot you are connected to: a seed-tagged copy&#13;
+  of every campaign your yaml enabled.&#13;
+- Play the campaign carrying your own name and seed tag, e.g. `AP Joan of Arc_&lt;name&gt;_b435aa86`.&#13;
+- Re-running it is safe. It never touches the untagged originals, and installing a second seed leaves&#13;
+  the first seed's files in place. `/install full` rebuilds every campaign from scratch.&#13;
+- The client and the game both name what they expected when something is off - see the new Setup&#13;
+  section of the AP FAQ for the full table of messages.&#13;
+&#13;
+### New Feature: Ageipelago UI Mod&#13;
+&#13;
+- A local mod ships alongside the game files, carrying the names and pictures for the mercenary&#13;
+  buttons. Enable it in the Mod Centre under Local.&#13;
+- Without it the buttons still work but come up blank and with no names.&#13;
+&#13;
+### Bugfix: Victory Threats&#13;
+&#13;
+- AP scenarios do not win or lose on the vanilla victory conditions. As a result, in 0.2.x, wonders&#13;
+were no longer a threat to the player.&#13;
+- When an enemy begins a Wonder you are told and its foundation is revealed. Completing it starts a&#13;
+  countdown you must beat by destroying it. An enemy holding every relic starts the same countdown.&#13;
+- The countdown scales with the size of the map.&#13;
+&#13;
+### Updated Setting: Shuffle Buildings&#13;
+&#13;
+- The buckets have been redrawn:&#13;
+&#13;
+ 1. _All_: Shuffle all buildings.&#13;
+ 1. _Base:_ the town center and houses. New, and paired with Local Start's Base. **New**.&#13;
+ 2. _Economy:_ the market, resource buildings and farms. Includes dock.&#13;
+ 3. _Tech:_ the blacksmith and university. The monastery has moved out of this bucket.&#13;
+ 4. _Military:_ the barracks, archery range, stable, siege workshop and monastery. Includes dock.&#13;
+ 5. _Castle:_ the castle, and with Unique the krepost, fortified church and donjon (eventually). **New**.&#13;
+ 6. _Defense:_ walls, gates and towers.&#13;
+ 7. _Unique:_ unique buildings, if applicable civilizations are in the pool. Other options apply to&#13;
+    these buildings, e.g. if economy isn't shuffled, neither is folwark.&#13;
+ 8. _Wonder:_ the wonder, the wonder, the... NO!&#13;
+ 9. _Building Name_: Any building can be selectively shuffled using its name as a key, such as "Market" or "Barracks".&#13;
+ Case insensitive.&#13;
+&#13;
+### Updated Settings: Enabled Campaigns / Starting Campaigns&#13;
+&#13;
+- Leave Starting Campaigns blank for a random start: one of your enabled campaigns is chosen for you.&#13;
+&#13;
+### Changed Defaults&#13;
+&#13;
+- **A default yaml is a very different seed than it was in 0.2.x.** The new shuffles are on out of the&#13;
+  box, so read this section before reusing an old yaml.&#13;
+- _Enabled Campaigns_ and _Starting Campaigns_ now default to **Genghis Khan**, where 0.2.x defaulted&#13;
+  to Attila the Hun.&#13;
+- _Techsanity_ defaults to **All** and _Shuffle Unique Techs_ to **Shuffled**: every technology is in&#13;
+  the pool unless you turn it off.&#13;
+- _Shuffle Ages_ is **on**: Feudal, Castle and Imperial are items.&#13;
+- _Unitsanity_ defaults to **Unit Line**, _Unitsanity Items_ to **Unit Line**, and _Include Unique&#13;
+  Units_ to **Both**.&#13;
+- _Trap Difficulty_ defaults to **Standard** and _Trap Percentage_ to **20**, so a default seed carries&#13;
+  traps. Set Trap Difficulty to No Traps to keep them out entirely.&#13;
+- _Partner Trade_ defaults to **Allies**, so an ally's market or dock can be expected to afford things.&#13;
+- Off by default: _Existing Techs_ (Vanilla), _Tech Behavior_ (Must Research), _Shuffle Villager_,&#13;
+  _Caveman_, _Local Start_, _Market Trade_, _Monks Can Counter_ and _Siege Can Counter_.&#13;
+- _Shuffle Buildings_ still defaults to `[Economy, Tech, Military]`, but those three buckets hold&#13;
+  different buildings now - see above.&#13;
+&#13;
+### QOL&#13;
+&#13;
+- `/mercenaries` lists this seed's mercenaries and whether each is Missing, Unlocked, In-Pavilion or&#13;
+  Used. `/scenarios` does the same for scenarios, down to which one is Active.&#13;
+- Universal Tracker's `/explain` is supported: it answers how a location can be had, where, and what&#13;
+  is short, one block per route and one line per campaign, however many scenarios the seed has.&#13;
+- AP locations are listed in the objectives panel across all three campaigns.&#13;
+- Scenarios can be swapped in quick succession without desyncing from the client.&#13;
+- The world has an icon in the launcher and tracker.&#13;
+- Starting resources are written into the spoiler log.&#13;
+&#13;
+### Bugfixes&#13;
+&#13;
+- Buildings could stop being buildable after an age-up.&#13;
+- A scenario resumed from a mid-scenario save never saw items that arrived while another scenario was&#13;
+  running. Delivery state now lives in the game rather than in client memory, so items, ages and&#13;
+  mercenaries all survive a save, a load and a reconnect.&#13;
+- Loading a save into a different scenario printed install and version errors for the whole recovery&#13;
+  window, and the real identity checks never ran.&#13;
+- The first scenario of a session could be paid its starting resources twice.&#13;
+- The AP Pavilion could be destroyed. It is now untargettable.&#13;
+- Attila 2: freeing the Tarkans now requires destroying Cyan's Town Center **and** Castle, not either.&#13;
+&#13;
+**Full Changelog**: &lt;https://github.com/dmwever/Ageipelago/compare/v0.2.3...0.3.0&gt;</content>
+    <link href="https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7</id>
+    <title>Pokemon Black 2 and White 2 v0.1.7</title>
+    <updated>2026-12-09T21:50:27+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed a bunch of stuff to allow compatability with the PopTracker pack
+- Updated roadmap and docs
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.4</id>
+    <title>Kingdom Hearts III v2.0.4</title>
+    <updated>2026-12-09T21:50:28+00:00</updated>
+    <author>
+      <name>Codex</name>
+    </author>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## KH3 Client
+
+Run **Patch Game** after updating the APWorld to get the new runtime and Garden of Assemblage pak.
+
+## Bug fixes
+
+- Fixed the final Master Xehanort fight getting stuck in Ascension after Return to the Light. The first finisher now advances the fight and restores your swap character.
+- Fixed re-entering Monstropolis after leaving during the opening fight.
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.6</id>
+    <title>Final Fantasy Resonance v0.33.6</title>
+    <updated>2026-12-09T22:05:31+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>Another pre-release build on the way to v0.34.0. Scaling got another pass since Normal felt too easy: every strength moved up a notch, and late-game damage now tapers off like HP already does. You also get shopsanity price and restock options, instant scene skip, and new default YAML settings that drop you on foot on a random continent with a random party. You'll need a new seed for this one.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.6, build `2e1c06b9`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.6, build `e46f4c22`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Grab both the mod and the apworld from this release and keep them paired. You'll see `version 0.64.6 (build 2e1c06b9)` in `UE4SS.log` when the mod loads, and `world version 0.33.6 (build e46f4c22)` in the client on startup.&#13;
+- Close the Launcher and every client window first. Replace the whole `FFRArchipelago` folder inside `ue4ss\Mods`, and drop the new apworld into `custom_worlds`.&#13;
+- Generate a new seed. Existing YAMLs still work, though they'll hold onto whatever values you already set. Pull the new template if you want the new defaults and options (`starting_gil`, `shop_price_min`, `shop_price_max`, `restock_shop`).&#13;
+- Two location names changed—update your YAML (like `exclude_locations`) if you reference either one:&#13;
+  - `Grandshelt Castle - Lower East Wing Corridor Chest` (was Upper)&#13;
+  - `World Map Radar Treasure - Grandshelt - Plateau South of Earth Shrine` (was East)&#13;
+- For UE4SS, use a `zDEV-UE4SS_v3.0.1-...` zip from "Experimental Release Archive 2" (like `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip`). v4.0.0 works too.&#13;
+&#13;
+### What's changed since v0.33.5&#13;
+&#13;
+**Scaling.** Full breakdown is in [docs/scaling.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/scaling.md).&#13;
+&#13;
+- Every strength shifted up one tier: Casual is now what Normal used to be in v0.33.5, Normal is old Expert, and Expert is a new higher step. Custom sliders default to the new Normal.&#13;
+- Past counted level 30, enemy and boss damage now tapers off the same way HP does—enemies drop 1.5% per level (floor at 50%), and bosses drop 1% per level (floor at 60%). A tester got one-shot by basic attacks in the Crystal Tower at level 47, so this should smooth that out. On Normal at party level 40, enemy power is 103% (down from 115%), and at level 60 it's 82%.&#13;
+&#13;
+**Logic.**&#13;
+&#13;
+- Behemoth moved to tier C: four continents, four party members, plus a group heal or revive. He was previously in logic with two continents, where a level 47 tester couldn't get past him.&#13;
+&#13;
+**Options.**&#13;
+&#13;
+- New defaults: start on foot (Airship is in the item pool), start on a random continent, and randomize all four starting characters (still a party of 2). The tower requires 14 visions (up from 12), the first two Arena ranks are locations, and story bosses are priority locations.&#13;
+- `starting_gil`: starting gil for a new Archipelago run, defaulting to 5,000 (vanilla is 1,000).&#13;
+- `shop_price_min` and `shop_price_max`: sets the random price range per slot when shopsanity is on (defaults to 500–7,500). Vanilla slot prices reached 250,000, which got rough later on.&#13;
+- `restock_shop` (on by default): turning this off means a slot you buy out won't sell that item again. When off, boss logic only counts shop gear (like resist accessories) once you've actually received it.&#13;
+&#13;
+**Quality of life.**&#13;
+&#13;
+- **AP: Instant scene skip** in the Archipelago page's Settings tab (on by default): a single press skips a scene without holding the button. Turn it off if you want the hold behavior back.&#13;
+- The Seed tab now summarizes baseline seed perks at the bottom: fast travel from anywhere, Oblivion Palace safes without talking to the princess, and instant scene skip.&#13;
+- Archwitch Fina now starts with a Leather Robe like Fina so she isn't a paper doll out of the gate.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- **Scaling past level 40 on Normal:** do regular encounters and bosses still feel like real fights without plain hits one-shotting you? Do bosses feel like HP sponges? Let me know your party level and strength setting.&#13;
+- **New defaults:** generate straight from the fresh template with no tweaks. Does starting on foot feel fair on every continent, and does the random starting party work okay?&#13;
+- **Shopsanity:** do slot prices stay inside your configured min/max range, and does a bought-out slot stay gone when `restock_shop: false`?&#13;
+- **Starting gil:** do new Archipelago runs start with 5,000 gil?&#13;
+- **Instant scene skip:** does a single press skip scenes cleanly on both keyboard and controller?&#13;
+- **Archwitch Fina:** the fight starts now, though nobody has cleared it yet. If you beat her, does it send `Fina's Psyche: Archwitch Fina` and a fragment?&#13;
+- **Random battles in Fina's Psyche:** Battlefield already has them. In the forest or camp, open the UE4SS console, run `ffrap_encounters`, then `ffrap_encounters add`, and walk around for a minute. Do encounters trigger and keep the game stable? Send all `encounters:` lines—and the crash logs below if it crashes.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- Areas you only blitz through for a few seconds can stay grey on the Map screen even if fast travel works there. Stand in the area briefly to update it.&#13;
+- If you hit a crash, grab `Mods/FFRArchipelago/ap_trace.txt`, the crash folder under `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before launching the game again.&#13;
+&#13;
+Most of this code and documentation was written with Claude and manually tested; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4</id>
+    <title>DOOM Eternal v0.7.3.post2</title>
+    <updated>2026-12-09T23:01:50+00:00</updated>
+    <author>
+      <name>snowzzrra</name>
+    </author>
+    <content># DOOM Eternal Archipelago v0.7.4&#13;
+&#13;
+Bug fixes for checks that stop mid-session until you reconnect, and for the room package asking for an update that never happens after someone uses `!alias`. This is a "rewind" patch for people that are still in v0.7.3.&#13;
+&#13;
+Use **Mod 0.7.4** with **APWorld 0.7.3** and **Sentinel Core 1.1.4**. The APWorld and the Core are unchanged.&#13;
+&#13;
+## Connection&#13;
+&#13;
+- Fixed kill checks, pickups, received items and the connection itself freezing in the middle of a session on Windows, until you reconnected or restarted. A chat message with certain emoji or non-Latin characters (for example, Japanese) made the launcher stop reading the room connection, and everything stopped shortly after. The launcher now reads the connection as UTF-8, so any chat message is handled.&#13;
+- If the launcher can't read the room connection, it now shows **Room connection interrupted** and lets you reconnect, instead of looking connected while nothing gets through.&#13;
+- If you are still on v0.7.3 and checks stop: disconnect and reconnect in the launcher **without closing the game**. The checks made while it was frozen are sent after reconnecting.&#13;
+&#13;
+## Room package&#13;
+&#13;
+- Fixed **ROOM MOD UPDATE REQUIRED** showing up after a player in the multiworld changed their name with `!alias`, while **UPDATE ROOM PACKAGE** did nothing. The room package now uses each player's slot name, so aliases no longer change it.&#13;
+- **UPDATE ROOM PACKAGE** now always reinstalls the room package. If setup can't start, the launcher shows why instead of ignoring the click.&#13;
+&#13;
+**These fixes do not require a new room. Rooms that work with v0.7.3 keep working. If you installed the room package while an alias was active, the launcher asks for one update after you install v0.7.4; select UPDATE ROOM PACKAGE once.**&#13;
+</content>
+    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4"/>
   </entry>
 </feed>
