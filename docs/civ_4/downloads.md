@@ -1,12 +1,9 @@
 # Civilization IV
 
 ## Latest
-- <a href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Beta_0.5.1/civ_4.apworld">Latest Version (0.5.1)</a>
+- <a href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/0.5.1-Beta/civ_4.apworld">Latest Version (0.5.1b0)</a>
 
 ## All Versions
-
-#### v0.5.1
-- <a href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Beta_0.5.1/civ_4.apworld">https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/Beta_0.5.1/civ_4.apworld</a>
 
 #### v0.5.1b0
 - <a href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/0.5.1-Beta/civ_4.apworld">https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/download/0.5.1-Beta/civ_4.apworld</a>

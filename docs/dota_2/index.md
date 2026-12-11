@@ -9,8 +9,10 @@
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
-## Other Documentation files
-- <a href="en_dota2">en_dota2</a>
+### Multiworld Setup Guide
+
+A guide to setting up DOTA 2 for MultiWorld.
+
+- <a href="setup_en">English by CaptainBoscar</a>
+

@@ -23,20 +23,6 @@
     ]
   ],
   "versions": {
-    "Dota_2_Release": {
-      "created_at": "2026-10-07T03:04:25Z",
-      "description": "### **Dota 2 Archipelago World \u2014 v0.1.0-beta.1**\r\n\r\nInitial public beta release of the Dota 2 Archipelago world!\r\n\r\n**Included**\r\n\r\n1. Dota 2 Hero Progression groups\r\n2. Progressive Hero Group Unlocks\r\n3. Primordial Fragment Progression (required AP tracking mcguffin)\r\n4. Hero Victory Checks\r\n5. Item Buy Checks\r\n6. Item Unlocks (in the AP only not actually in the game)\r\n7. Item Unlock Requirements for most Items (in the AP only not actually in the game)\r\n8. Configurable Victory Goals\r\n9. Presistent Client Save Data\r\n\r\n**Status**\r\nThis is the first beta release. Bugs and balance issues may still be present, most notably with Client Save Data",
-      "download_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/download/Dota_2_Release/dota_2.apworld",
-      "has_manifest": false,
-      "hash_sha256": "433022e4f073863dcc7e20c85b442dc90a6b00ead265f9f157a545c97b573c19",
-      "html_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/Dota_2_Release",
-      "size": 95539,
-      "source_url": "https://api.github.com/repos/CaptainBoscar/Archipelago-DOTA2",
-      "tag": "Dota_2_Release",
-      "title": "v0.1.0-beta.1",
-      "version_simple": "2",
-      "world_version": "2.post0"
-    },
     "v.0.2.0": {
       "created_at": "2026-11-22T20:33:40Z",
       "description": "# **Dota 2 Archipelago World \u2014 v0.2.0**\r\n ## 7.42 Item Updates and New Objectives\r\n\r\n* Latest 7.42 items added.\r\n* Blood Grenade is now a locked item\r\n* Can change the number of starting heroes and hero groups. (Still recommend 30 for the smallest starting size)\r\n* New goals for single-match stats and Match objectives (net worth, aegis, etc)\r\n* New feature: Quests. Set Goals that track over the course of the entire seed. (cumulative net worth, wards placed, magic damage,\r\n[dota2.yaml](https://github.com/user-attachments/files/35244475/dota2.yaml)\r\n etc)\r\n* New methods for parsing and for tracking Quest Progress (check the setup file)\r\n\r\n**New Tracker Page and YAML generator site:** https://jchaudanson.github.io/Archipelago-DOTA2/options.html",
@@ -44,6 +30,7 @@
       "has_manifest": false,
       "hash_sha256": "6bbb3879cd503248984f243fee7803c9d78882a4e88ede6831532396f9ba8cef",
       "html_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v.0.2.0",
+      "maximum_ap_version": "0.6.99",
       "size": 162893,
       "source_url": "https://api.github.com/repos/CaptainBoscar/Archipelago-DOTA2",
       "tag": "v.0.2.0",
@@ -58,10 +45,11 @@
       "has_manifest": false,
       "hash_sha256": "7e1833df78d1f1a74e1874ab6793bfa0aacc62a83d8ecc9f51e42f82037fa399",
       "html_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.1.0",
+      "maximum_ap_version": "0.6.99",
       "size": 99732,
       "source_url": "https://api.github.com/repos/CaptainBoscar/Archipelago-DOTA2",
       "tag": "v0.1.0",
-      "title": "v0.1.0",
+      "title": "v0.1.0 - Out of date (7.41) DO NOT USE!",
       "version_simple": "0.1.0",
       "world_version": "0.1.0"
     },
@@ -72,12 +60,28 @@
       "has_manifest": false,
       "hash_sha256": "24a636a3519c45a6d3d3f742ef30d563e47523640af9537acef2e45007ded014",
       "html_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.1.0-beta.2",
+      "maximum_ap_version": "0.6.99",
       "size": 95678,
       "source_url": "https://api.github.com/repos/CaptainBoscar/Archipelago-DOTA2",
       "tag": "v0.1.0-beta.2",
       "title": "v0.1.0-beta.2",
       "version_simple": "0.1.0",
       "world_version": "0.1.0b2"
+    },
+    "v0.2.1": {
+      "created_at": "2026-12-11T03:22:21Z",
+      "description": "# **Dota 2 Archipelago World \u2014 v0.2.1**\r\n## Bex and Bogg are here !!!\r\n\r\n* Quests, Match Objectives, and Match Stats can now be unlocked as a group or individually\r\n* Can start with a random number of Quests, Match Objectives, and Match Stats unlocked from the beginning\r\n* refresh button added to tracker page plus some other minor updates\r\n* Dota client messages for longer + incomplete parsing and handling \"no [Observer_kills]\" type errors\r\n\r\n**Tracker Page and YAML generator site:** https://jchaudanson.github.io/Archipelago-DOTA2/options.html**",
+      "download_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/download/v0.2.1/dota_2.apworld",
+      "has_manifest": false,
+      "hash_sha256": "a2f731efc792d2d264cf1a02c5aaa88c3b0d9ab4e281e2ab0000f06deb40416e",
+      "html_url": "https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.2.1",
+      "maximum_ap_version": "0.6.99",
+      "size": 169287,
+      "source_url": "https://api.github.com/repos/CaptainBoscar/Archipelago-DOTA2",
+      "tag": "v0.2.1",
+      "title": "v0.2.1",
+      "version_simple": "0.2.1",
+      "world_version": "0.2.1"
     }
   },
   "webworld_theme": "stone"

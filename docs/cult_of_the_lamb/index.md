@@ -6,7 +6,7 @@ multiworld.
 
 
 ## Downloads
-- <a href="https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/download/v0.10.0/cult_of_the_lamb.apworld">Latest Version (0.10.0)</a>
+- <a href="https://github.com/IanCichy/CultOfTheLamb_Archipelago/releases/download/v0.10.1/cult_of_the_lamb.apworld">Latest Version (0.10.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

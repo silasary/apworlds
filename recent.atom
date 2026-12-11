@@ -2,126 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-11T00:25:14.428455+00:00</updated>
+  <updated>2026-12-11T06:17:24.226602+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.3</id>
-    <title>Final Fantasy Resonance v0.33.3</title>
-    <updated>2026-12-06T11:47:55+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is another tester build on the way to v0.34.0, so it's marked pre-release. It has everything from v0.33.2 (the new-game crash fix) plus everything I've built since v0.33.1. The big one is that the espers can be items now. Behemoth works, the Arena's top ranks are fairer, and there are a bunch of smaller fixes. The apworld changed, so you need a new seed.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.3, build `5080c185`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.3, build `e9f9e585`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from this release together. The mod logs `version 0.64.3 (build 5080c185)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.3 (build e9f9e585)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed. Item ids, shop slots and some locations changed, and the template yaml asks for world 0.33.3. A v0.33.1 or v0.33.2 seed won't work with this apworld.&#13;
-- For UE4SS, take a `zDEV-UE4SS_v3.0.1-...` zip from the "Experimental Release Archive 2" release, such as `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip`. v4.0.0 works too, but I've played less on it.&#13;
-&#13;
-### What's changed since v0.33.1&#13;
-&#13;
-**From the v0.33.2 hotfix.** No more crash on **New Game (Archipelago)** on a slow load. The new start waits up to 10 seconds for your character, then puts you at your starting town.&#13;
-&#13;
-**Espers as items (`include_espers`).**&#13;
-&#13;
-- With `include_espers` on, Siren, Ramuh, Titan, Ifrit, Shiva, Odin, Carbuncle and Leviathan are items. Each one you receive puts the summon on both Finas. Bahamut isn't an item yet, so his scene works the way it does in the base game.&#13;
-- Winning an esper's fight or finishing its quest no longer teaches the summon, and the game's "You can now summon ..." window is closed for you. If an esper scene ever gets stuck, `ffrap_summonpopup off` in the UE4SS console brings the window back.&#13;
-- Carbuncle's quest is a new location, "Ruby Cave: Carbuncle".&#13;
-- The Archipelago page's Seed tab lists the summons you have (`Summons: Siren, Ramuh`), since there's no key item to show them.&#13;
-- With `include_bosses` on, you don't start with Siren anymore. You get her from her fight, like the other espers.&#13;
-- A Fina who gets a summon before Siren still gets the Summon command.&#13;
-&#13;
-**Bosses and the Arena.**&#13;
-&#13;
-- Behemoth on the Crystal Tower walkway works. His fight starts, the Sworn Six's support hits land, and he takes real damage.&#13;
-- Arena ranks 3 and 4 had far more HP than a story boss of your level (up to 9 times). Their HP now follows the story bosses' curve, so they land between half and one and a half times a story boss's HP.&#13;
-- Arena clears are counted where the game actually runs them, so every real clear sends its check.&#13;
-- The Colosseum's battle list shows each battle's Archipelago item as its first-time reward.&#13;
-&#13;
-**Shops and merchant ships.**&#13;
-&#13;
-- Shopsanity only uses shops that an NPC actually opens. About 100 slots in lists nobody sells from are gone, so there are about 430 slots now.&#13;
-- A Colosseum shop slot that needs an Arena rank past your `arena_ranks` holds only filler, so you're never sent into a rank your seed didn't ask for.&#13;
-- Merchant ship offers name the Archipelago item and its player, in the item's colour.&#13;
-- No more "Bought ..." line in the item feed for shop purchases.&#13;
-&#13;
-**Other fixes.**&#13;
-&#13;
-- Fast travel from a dungeon no longer reaches places you haven't visited, including the airship before you have the Airship item.&#13;
-- The main quest tracker ("Chapter 8") is gone from the top left in the open world. A side quest you pick on the Quests screen still shows there.&#13;
-- On a seed's save the game no longer gives the "Conscience Renewed" Steam achievement just for loading. Your other saves are left alone.&#13;
-- Long item names on the chest pop-up wrap onto more lines instead of running out of the frame.&#13;
-- Less stutter after browsing the Quests screen, and from the airship.&#13;
-- On UE4SS v4.0.0 the quest tracker no longer errors.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **Espers as items:** win an esper fight (Ramuh, Titan, Ifrit, Shiva, Odin) or finish Carbuncle's or Leviathan's quest. Is there no "You can now summon" window, and does the scene play to the end? Does the Seed tab's `Summons:` line show what you have?&#13;
-- **Arena ranks 3 and 4:** at your scaling's level and on normal/normal, can a good party win them? Are ranks 1 and 2 no harder than before?&#13;
-- **Colosseum shops:** with `include_shops` on and `arena_ranks` below 4, check the spoiler log. Is there any progression item in a Colosseum slot behind a rank past your `arena_ranks`?&#13;
-- **The achievement:** if you don't have "Conscience Renewed" yet, finish a character quest on your seed. Does it stay locked? Send the `trophy:` line from the log.&#13;
-- **UE4SS v4.0.0:** play for a while (towns, dungeons, the Quests screen, shops, the Arena) and send any `[FFRAP]` line that says `failed:`.&#13;
-- **New game:** you should land in your starting town and be able to walk. If the log says `left there`, send it.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items. The quest gives them as in the base game.&#13;
-- Not in yet: Bahamut as an item or a check, merchant ship 5 (a radar part), and the Chamber of Arms pedestals without a base weapon location.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- Mt. Thunderclap's shortcut ladder is invisible. You can still let it down from the top and climb it.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.3</id>
-    <title>NSMBW v0.4.3</title>
-    <updated>2026-12-06T13:35:41+00:00</updated>
-    <author>
-      <name>Miiroun</name>
-    </author>
-    <content># New Super Mario Bros Wii v0.4.3&#13;
-&#13;
-## Features&#13;
-No new features.&#13;
-&#13;
-&#13;
-## Fixes&#13;
-- Hintmovie logic didn't require world1&#13;
-- Game froze when leaving a level (thanks @RyanCarroll7 for the fix)&#13;
-- 9-8 clear didn't send&#13;
-- Error when entering world9 from a special level.&#13;
-- Logic issue regarding order of 4-Ghosthouse&#13;
-- The wrong level showed up on the hint tab&#13;
-- You sometimes got the wrong power-up when changing depending on what was unlocked&#13;
-- Lock end of world worked in reverse&#13;
-- Random power-up could give you power-ups you didn't have unlocked&#13;
-- ?-Switch level element now works&#13;
-&#13;
-&#13;
-## Backwards compatibility&#13;
-This update is backwards compatible ONLY with 0.4.X&#13;
-&#13;
-&#13;
-## Links&#13;
-[Download](&lt;https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.3&gt;)&#13;
-[Setup Guide](&lt;https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/blob/NSMBW/worlds/nsmbw/docs/setup_en.md&gt;)</content>
-    <link href="https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.3"/>
-  </entry>
   <entry>
     <id>https://github.com/dragonchem/Puyo-Puyo-Tetris-Archipelago/releases/tag/v0.1.1</id>
     <title>Puyo Puyo Tetris v0.1.1</title>
@@ -1624,6 +1509,30 @@ This version requires the [patcher version v0.5.0](https://github.com/TheMasterZ
     <link href="https://github.com/Alchav/Archipelago/releases/tag/alttp2026-v7"/>
   </entry>
   <entry>
+    <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.2</id>
+    <title>West of Loathing v1.0.0.post3</title>
+    <updated>2026-12-10T08:38:19+00:00</updated>
+    <author>
+      <name>Xylen</name>
+    </author>
+    <author>
+      <name>TylerJG92</name>
+    </author>
+    <content># v1.0.2&#13;
+&gt; V1.0.2 of both the APWorld and Client are compatable with worlds generated in v1.0.0, with slight generation hiccups that are minor.&#13;
+&#13;
+## Client Changes:&#13;
+* Fixed a bug railcamp2 Failed to unlock as a result of either region unlocking  in the cutscene of the train moving to Region E or the early return of Soupstock unlocking instead.&#13;
+* Fixed a bug where `Deathlink` will always send (if enabled) when done talking to the Clown Hunter.&#13;
+&#13;
+## APWorld Changes:&#13;
+* Fixed the missing region table addon for `Breadwood`, causing Region D to not unlock in logic in `Chaotic Region Unlock` unless you also had Region E unlocked.&#13;
+* Adjusted a logic requirement for the location `El Vibrato Chamber (Curious False Mountain) - TIMESQUEEZE Cowsbane Seeds` showing in logic when you can also grow the seeds. (since it was sent to the missed check shop)&#13;
+* Adjusted Logic for requirements on how to get the Keystone for El Vibrato.&#13;
+* Added Addtional Location access rule for Dannys Tannery when the generator wants the player to access that Region via Circus Inside.</content>
+    <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.2"/>
+  </entry>
+  <entry>
     <id>https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1</id>
     <title>Parkitect v1.7.0.post3</title>
     <updated>2026-12-10T12:37:51+00:00</updated>
@@ -1865,5 +1774,23 @@ As a side note, the docs have been changed to recommend the latest version v4.0.
 - Melody of Memory detection now works with the Epic Games Launcher Preview.&#13;
 </content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.2.1</id>
+    <title>DOTA 2 v0.2.1</title>
+    <updated>2026-12-11T03:22:21+00:00</updated>
+    <author>
+      <name>CaptainBoscar</name>
+    </author>
+    <content># **Dota 2 Archipelago World — v0.2.1**&#13;
+## Bex and Bogg are here !!!&#13;
+&#13;
+* Quests, Match Objectives, and Match Stats can now be unlocked as a group or individually&#13;
+* Can start with a random number of Quests, Match Objectives, and Match Stats unlocked from the beginning&#13;
+* refresh button added to tracker page plus some other minor updates&#13;
+* Dota client messages for longer + incomplete parsing and handling "no [Observer_kills]" type errors&#13;
+&#13;
+**Tracker Page and YAML generator site:** https://jchaudanson.github.io/Archipelago-DOTA2/options.html**</content>
+    <link href="https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.2.1"/>
   </entry>
 </feed>

@@ -7,7 +7,7 @@ colorful cast of characters, some of whom are good, many of whom are bad, and a 
 
 
 ## Downloads
-- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v1.0.1/westofloathing.apworld">Latest Version (1.0.0.post2)</a>
+- <a href="https://github.com/TylerJG92/WOLAP/releases/download/v1.0.2/westofloathing.apworld">Latest Version (1.0.0.post3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
