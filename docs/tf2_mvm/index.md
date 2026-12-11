@@ -8,7 +8,7 @@ nobody installs a modification.
 
 
 ## Downloads
-- <a href="https://github.com/m-this/tf2-archipelago/releases/download/v1.18.12/tf2_mvm.apworld">Latest Version (1.18.12)</a>
+- <a href="https://github.com/m-this/tf2-archipelago/releases/download/v1.18.13/tf2_mvm.apworld">Latest Version (1.18.13)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

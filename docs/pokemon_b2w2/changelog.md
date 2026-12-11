@@ -3,6 +3,7 @@
 ## 0.1.7
 - Fixed a bunch of stuff to allow compatability with the PopTracker pack
 - Updated roadmap and docs
+- Fixed a boot issue with white 2
 
 ## 0.1.6
 - Fixed trainer line-of-sight crash when blind trainers is off
