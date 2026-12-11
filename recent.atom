@@ -2,81 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-11T12:19:31.200007+00:00</updated>
+  <updated>2026-12-11T18:17:11.138693+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Minapelago/world/releases/tag/v1.1.3</id>
-    <title>Mina The Hollower v1.1.3</title>
-    <updated>2026-12-06T20:10:41+00:00</updated>
-    <author>
-      <name>FyreDay, Axertin, ZXavier</name>
-    </author>
-    <link href="https://github.com/Minapelago/world/releases/tag/v1.1.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/narramoment/Archipelago/releases/tag/1.3.0</id>
-    <title>Jak II v1.3.0</title>
-    <updated>2026-12-06T23:07:28+00:00</updated>
-    <author>
-      <name>narramoment</name>
-    </author>
-    <content>- add DAXTER as an item and as a location check, including him in as an option and additional requirements in logic&#13;
-- bump the version number to not conflict with previous versions&#13;
-- updates to docs&#13;
-&#13;
-**Full Changelog**: https://github.com/narramoment/Archipelago/compare/1.2.1...1.3.0</content>
-    <link href="https://github.com/narramoment/Archipelago/releases/tag/1.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.9</id>
-    <title>Pokemon Black and White v0.4.9</title>
-    <updated>2026-12-07T01:41:23+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-- Fixed Professor Juniper not appearing in Desert Resort post-Ghetsis anymore after fighting all Darmanitan statues&#13;
-- Added some more funny dialog lines&#13;
-- Fixed patching failures when trying to plando non-existent text lines&#13;
-&#13;
-### Is this version compatible with older multiworld slots and save files?&#13;
-Yes, back to 0.4.0&#13;
-However, UT might be inaccurate when tracking worlds generated before 0.4.8</content>
-    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.9"/>
-  </entry>
-  <entry>
-    <id>https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.0</id>
-    <title>Sonic 3 &amp; Knuckles v0.2.0</title>
-    <updated>2026-12-07T03:35:32+00:00</updated>
-    <author>
-      <name>murshies</name>
-    </author>
-    <content># Make super state a progressive item in big ring hunt&#13;
-&#13;
-This only applies when the player is only doing the big ring hunt goal. Instead of giving all of the emeralds to the player at the start of the game in this mode, add two "Progressive Super State" items to the item pool for each character. So, the new item names are:&#13;
-&#13;
-- Progressive Super State - Sonic&#13;
-- Progressive Super State - Tails&#13;
-- Progressive Super State - Knuckles&#13;
-&#13;
-In game, getting one of these items will give that character the next set of emeralds. The PopTracker has been updated to show how many of each super state item have been collected.&#13;
-&#13;
-# Filler Items&#13;
-&#13;
-1 Ups are now a filler item.&#13;
-&#13;
-# Logic Changes&#13;
-&#13;
-- Angel Island 1, Item Box 12: This can be reached as Knuckles by doing a spindash jump from the right, and then gliding back towards the right wall. Climb up and then glide over to the item box. This is marked as hard difficulty.&#13;
-- Angel Island 1, Item Box 16: Super Knuckles has enough speed to glide over the spikes, towards Sonic &amp; Tails miniboss arena. This is marked as hard difficulty.&#13;
-- Lava Reef 1, Big Ring 3: Previously, I had this marked as reachable in hard mode by Hyper Sonic, using a very tight double jump. I've only ever been able to do this once, so given how difficult this is even with Hyper Sonic, I've changed the logic to mark it as reachable only by Tails.&#13;
-- Sandopolis 1, Big Ring 4: This can be reached by Knuckles by damage boosting on the spikes, and then scaling the wall. It was already marked this way in logic, but has been bumped up to hard difficulty.</content>
-    <link href="https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.0"/>
-  </entry>
   <entry>
     <id>https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1</id>
     <title>Spyro: A Hero's Tail v2.3.0.post4</title>
@@ -1735,6 +1665,83 @@ As a side note, the docs have been changed to recommend the latest version v4.0.
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5"/>
   </entry>
   <entry>
+    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.3.0</id>
+    <title>Slay the Spire II v1.5.0</title>
+    <updated>2026-12-11T03:06:59+00:00</updated>
+    <author>
+      <name>Kirbyfanner</name>
+    </author>
+    <author>
+      <name>Platano Bailando</name>
+    </author>
+    <author>
+      <name>Lyxn</name>
+    </author>
+    <author>
+      <name>MartyredG</name>
+    </author>
+    <author>
+      <name>Terairk</name>
+    </author>
+    <content>&gt; [!IMPORTANT]
+&gt; **Supports the game's beta branch v0.115.0. Main branch v0.111.1 is supported but I don't test on there as I only really have time to test for one branch but it should work.**
+
+## Setup
+
+For installation (including manual), YAML configuration, generation and connection instructions, see
+[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).
+
+Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.18+** separately.
+
+The APWorld is no longer inside the mod's ZIP. Download `spire2.apworld` from this release.
+
+The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder)
+
+# Version Information
+
+- **Archipelago Mod:** 2.3.0
+- **APWorld:** 1.5.0
+- **Slay the Spire II main branch:** v0.111.1
+- **Slay the Spire II beta branch:** v0.115.0
+
+# Changelist
+
+Since 2.2.7 (2.2.8 was a Workshop-only update):
+
+1) Supports the game's beta v0.115.0 and needs STS2-RitsuLib 0.6.18.
+2) Follows the game's new Workshop rules: the main menu's website / YAML Builder button is gone, the APWorld isn't packed inside the mod anymore, and the mod's extra DLLs are listed in its manifest so the game loads them itself.
+3) Local data (checkpoints, multiplayer campaigns, run history, exports and bug reports) now lives in the game's mod storage on v0.115.0, and in the same folder on main.
+4) Gold Sanity has Elite Gold 1-7 and Chest Gold 1-3 checks. Chests send Chest Gold instead of giving their gold, and Combat Gold is now useful instead of progression.
+5) Relic 1-10 checks are split into Chest Relic 1-3 and Elite Relic 1-7. Black Star's extra relic is a normal relic again, and White Beast Statue's potion stays a real potion.
+6) Seeded Run gives each character 3 seeds, picked from the checkpoint picker when you start a run. Seed 1 is the same seed as before.
+7) New Boons: RelicChoice (relic rewards offer 2 to choose from, singleplayer only) and Honed (AP card rewards get a 25% higher upgrade chance).
+8) Modded characters in YAMLs need their internal ID. A display name such as `Watcher` stops generation with an error naming the ID to use.
+9) AP notifications stack on screen, and repeats merge into one.
+10) The AP button in the top bar turns amber while reconnecting and red when disconnected.
+11) Fixed an error when hosting a new AP multiplayer campaign that could crash the game on some systems.
+12) Smaller download: the mod no longer ships the F# libraries.
+
+Also to note:
+Megacrit's scanner means new versions of the mod may take 15 mins to several hours (depending on the backlog) to appear on the Steam Workshop.
+
+### Version compatibility
+
+New seeds need APWorld 1.5.0, and YAMLs from this release's template ask for it. Seeds generated with APWorld 1.4.x still work with this mod: they keep the old Relic 1-10 checks and chest gold.
+
+Everyone in a multiplayer lobby should use the same mod version and game branch.
+
+Tested in singleplayer and two-player multiplayer on the beta branch.
+
+## Known Issues/Limitations
+
+- **Old local data isn't carried over:** checkpoints, saved multiplayer campaigns and run history from before this update won't show up, and the connect box starts empty once.
+- **Bug reports on v0.115.0** only hold the current game log. For a multiplayer desync, also send the newest `ritsulib_state_divergence_*.zip` from the game's logs folder.
+- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.
+- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.
+</content>
+    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.3.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.2.1</id>
     <title>DOTA 2 v0.2.1</title>
     <updated>2026-12-11T03:22:21+00:00</updated>
@@ -1898,5 +1905,129 @@ Free code signing for open source projects, provided by
 - [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZmNjNTQzMGVlMDU5MzMzYTdiOTBlZTc4NDU1MjZkNjE6MTc5Njk4OTQ0MA==/detection)
 </content>
     <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.13"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.0</id>
+    <title>Final Fantasy Resonance v1.0.0</title>
+    <updated>2026-12-11T16:19:02+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is the first full release. Every build before it was a pre-release, and from here on tester builds will be pre-releases again while releases like this one are the stable versions. The mod and the apworld also share one version number now, so the mod jumps from 0.64 to 1.0.0.&#13;
+&#13;
+Since v0.33.0 every boss is in (73 of them, espers included), and shops, the Arena, the Chamber of Arms and the merchant ships can all be locations if you turn them on. I also reworked the scaling until testers were happy with it, and the mod works on the game's 2026-12-10 update. If you skipped the tester builds (v0.33.1 to v0.33.6), everything from them is summed up below. Please send feedback in the Discord channel!&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.0.0, build `0a5c46a5`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.0.0, build `2125a856`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from the same release. The mod logs `version 1.0.0 (build 0a5c46a5)` to `UE4SS.log` when it loads, and the client prints `world version 1.0.0 (build 2125a856)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods` (coming from v0.33.0 there's a new script in it, `shops.lua`), and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed. The boss logic changed, and there are new options. Grab the new template yaml: it asks for world 1.0.0.&#13;
+- Built and tested on the game as updated on 2026-12-10, on UE4SS v3.0.1 Beta (the `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip` build from "Experimental Release Archive 2") and on UE4SS v4.0.0. Both work.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### New since v0.33.6 (the last tester build)&#13;
+&#13;
+- Every boss from tier B up needs a Vision for each party member its tier asks for: 3 for tier B, 4 for C and 5 for D. A tester met Behemoth in logic with no Visions at all and couldn't beat him. With `shuffle_visions` on, the first tier B bosses come a little later than before.&#13;
+- Behemoth is tier D now: five party members, six continents, the Airship and five Visions. The goal is behind him.&#13;
+- The game's first update (2026-12-10) works with the mod. Its new Colosseum shiny, which hands out Arena rewards the game thinks you missed, is hidden on Archipelago saves, so it can't give you a second copy of an Arena location's item.&#13;
+- The Colosseum's battle list shows each battle's Archipelago item from the first frame. Before, you could catch a Potion for a moment.&#13;
+- Clearer option text in the yaml, and `shop_price_max` defaults to 5,000.&#13;
+- The Seed tab's scaling line reads like "Scaling: on for enemies and bosses (Normal)".&#13;
+&#13;
+### What's changed since v0.33.0&#13;
+&#13;
+**More bosses.** Every story boss, cave master, optional boss and esper is a location now, each with an item and a Crystal Fragment. That's 73 bosses. New since v0.33.0: Wave Lopros, Alluvion, the Emperor of Zoldaad, Byblos, Dante, Behemoth, Ignis, Leviathan, Lazarov on the Zoldaad Castle balcony, Archwitch Fina in Fina's Psyche, and the espers Ramuh, Titan, Ifrit, Shiva, Odin's Shadow and Bahamut. Titan's rock needs the Gaia Hammer, which is a key item.&#13;
+&#13;
+**Bosses on the map.** Every story boss stands where its fight starts, drawn with its battle sprite, and you walk into it to fight. Sanctissimus's steles are marked read when you arrive.&#13;
+&#13;
+**Summons as items (`shuffle_summons`, on by default).** Siren, Ramuh, Titan, Ifrit, Shiva, Odin, Carbuncle, Leviathan and Bahamut are items, and each one you receive puts the summon on both Finas. Carbuncle's quest is a location. The game's "You can now summon" window is closed for you, and the Seed tab lists the summons you have. Turn it off to get each summon the base game's way.&#13;
+&#13;
+**Optional location groups.**&#13;
+&#13;
+- `shopsanity`: every slot of the shops an NPC opens in the open world is a location, about 430 of them. Each slot shows the Archipelago item it holds, in its item color, and buying it sends the check. `shop_price_min` and `shop_price_max` set the price range (500 to 5,000 by default), and `restock_shop` (on by default) says whether a slot sells its own item again after you buy the check.&#13;
+- `arena_ranks` (0 to 4, default 2): each Arena rank's first clear is a boss check, and so is each battle's first-time reward in those ranks. The battle list shows what each battle holds.&#13;
+- `include_chamber_of_arms`: the first awakening at each Chamber of Arms pedestal whose base weapon is an AP location. The awakened weapons go into the pool.&#13;
+- `include_merchant_ships`: what you buy from merchant ships 1 to 4. They need the Airship.&#13;
+&#13;
+Also new: Lid's three Mechabo quests are side quest checks, and the three Adamantite chests are locations.&#13;
+&#13;
+**Scaling.** Low-level runs were too soft early and too spongy late, so the curves were redone over v0.33.5 and v0.33.6. Enemy HP and damage taper off past party level 30, bosses taper less so they stay a real fight, and the Arena's top ranks follow the story bosses' HP. Casual, Normal and Expert each moved up a step, and testers say Normal feels right now. The numbers are in [docs/scaling.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/scaling.md).&#13;
+&#13;
+**Options and defaults.**&#13;
+&#13;
+- New defaults: you start on foot (the Airship is an item), on a random continent, with random starting characters. The tower needs 14 Visions, the first two Arena ranks are locations, story bosses are priority locations, and `final_boss_fragments` is 34.&#13;
+- New: `starting_gil` (5,000 by default; the game gives 1,000), `priority_espers`, and the options above.&#13;
+- Option text was rewritten throughout, and `shopsanity` sits in a new **Sanities** group.&#13;
+&#13;
+**Quality of life.**&#13;
+&#13;
+- **AP: Instant scene skip** on the Archipelago page's Settings tab (on by default): just press instead of hold!&#13;
+- Fast travel from dungeons!&#13;
+- The main quest tracker ("Chapter 8") is gone from the top left of the screen.&#13;
+- You don't have to talk to the Enigmatic Princess in the Oblivion Palace - just go loot those chests!&#13;
+- Archwitch Fina starts in a Leather Robe - you'd be surprised how squishy she is when she isn't wearing anything...&#13;
+&#13;
+**Fixes.**&#13;
+&#13;
+- No crash on an Archipelago new game on a slow load (the v0.33.2 hotfix).&#13;
+- A Progressive Radar received while flying shows its treasures right away.&#13;
+- Less stutter after browsing the Quests screen and on the airship.&#13;
+- On UE4SS v4.0.0 the quest tracker no longer errors.&#13;
+&#13;
+### Please give feedback:&#13;
+&#13;
+- Do the bosses come at a fair pace now that they want Visions? When Behemoth comes into logic, can your party beat him?&#13;
+- Tell me which scaling strength you played on and how it felt. The `scale:` and `battle: won` lines in `UE4SS.log` help a lot.&#13;
+- If you turn on shopsanity, the Arena, the Chamber of Arms or the merchant ships, tell me about any slot or fight that doesn't send its check or shows the wrong item.&#13;
+- On the updated game, there should be no shining spot at the Colosseum's reception after an Arena win.&#13;
+- With the default `start_with_airship: false`, you shouldn't be able to call the airship before you receive the Airship item.&#13;
+- If you're on UE4SS v4.0.0, send me any `[FFRAP]` line in `UE4SS.log` that says `failed:`.&#13;
+&#13;
+### Known issues:&#13;
+&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/EdricY/Bouncy-Loot-God/releases/tag/be-103</id>
+    <title>Borderlands The Pre-Sequel v103</title>
+    <updated>2026-12-11T17:40:25+00:00</updated>
+    <author>
+      <name>EdricY</name>
+    </author>
+    <content>Want to test on the frontlines? Get the latest developments here. Higher likelihood of showstopping issues.&#13;
+Good luck out there, Slab!&#13;
+&#13;
+setup instructions on the home page and [readme](https://github.com/EdricY/Bouncy-Loot-God/blob/main/README.md)&#13;
+&#13;
+[sample yamls](https://github.com/EdricY/Bouncy-Loot-God/tree/main/sample-yamls)&#13;
+&#13;
+new stuff (since 0.5.5):&#13;
+- skip generic pizza spawn if check has been received&#13;
+- new travel targets at Hunter's Grotto Lodge and Windshear Start&#13;
+- new ramps to make DLCs more completable without jump&#13;
+- big reordering of checks&#13;
+- fully unlocked mode setting&#13;
+- base game story quests in fully unlocked mode&#13;
+- Many logic fixes involving ranged combat requirement, AOL, quest chains, alternate requirements, and more&#13;
+- Fix some doors checking for the wrong travel requirement&#13;
+- Allow player to abandon story quests in FUM by using in-game "ignore" plus save-quit&#13;
+- Rename areas to match in-game sort order&#13;
+- UT Map Tracker Support&#13;
+- Location Scouting and better displaying of checks on item cards</content>
+    <link href="https://github.com/EdricY/Bouncy-Loot-God/releases/tag/be-103"/>
   </entry>
 </feed>

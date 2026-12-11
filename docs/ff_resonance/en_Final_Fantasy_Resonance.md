@@ -2,22 +2,24 @@
 
 ## What does randomization do to this game?
 
-Chests that hold consumables, equipment or gil become Archipelago locations. Their contents go into the multiworld item pool, and the chests themselves give nothing. The real reward arrives from the server, from whichever world it was placed in.
+**New Game (Archipelago)** on the title screen skips the main story and starts you in an open world, on your starting continent with your starting party. A locked continent has no airship landings, bridges or ferry routes until you receive its Unlock item.
 
-Optionally (experimental), the shining spots ("shinies") on the world map are locations too. Locations are named after the game's own maps, for example "Village of Kol Chest 1".
+These are locations, and what they held goes into the multiworld item pool: chests that hold consumables, equipment, gil or magicite, world-map shinies, Tablet Shard shinies, Sanctum crystals, every boss (story bosses, cave masters, optional bosses and espers), the one-time NPC gifts, the Research Center Ruins' key card spots, and airship radar treasures. Options add side quest rewards, Arena ranks, Chamber of Arms fights, merchant ship sales, Aileen's forge, and every open shop slot. Locations are named after the game's own maps, for example "Village of Kol Chest 1".
 
-Also experimental, and on by default: party members (Fina, Lid, Nichol, Archwitch Fina, Jake, Sakura), all 26 visions and the key items go into the item pool, one of each, in place of filler. There is no logic for them yet, and the story still hands out its own copies, so for now an item from Archipelago is an early copy. Chests and shinies that hold key items or visions keep them, so the story plays as normal.
+Continent unlocks, the Airship, the Chocobo, party members, visions, key items, esper summons and Progressive Radars can all go in the item pool.
+
+Logic only puts a boss in reach when your party can hit its weakness and heal, and for some bosses get through their worst attack. Bosses also wait for party members, open continents, Visions and, for the hardest ones, the Airship.
 
 ## What is the goal?
 
-By default, receiving the number of Tablet Shards set by the **Tablet Shards Required** option. The shards are shuffled, and the item feed counts them up. Only shards that come from Archipelago count.
+By default (`final_boss`), you collect enough party members, visions and Crystal Fragments to unseal the top of the Crystal Tower, then beat the final boss. Every boss gives a Crystal Fragment.
 
-The **Goal** option can ask for a story checkpoint instead, set by **Goal Story Checkpoint**. The game counts story progress from 1020 to 8050, and the thousands digit is the chapter. This goal is experimental: no seed has reached one yet.
+The other goal, `tablet_shards`, asks you to receive the number of Tablet Shards set by **Tablet Shards Required**. The item feed counts them up.
 
 ## What does another world's item look like in Final Fantasy Resonance?
 
-The chest gives nothing of its own, and its pop-up names the item and the player it was sent to.
+The chest gives nothing of its own. Its pop-up names the item and the player it went to, with the item's name in Archipelago's color for its class.
 
 ## What happens when the player receives an item?
 
-The mod puts it in the inventory and shows "Received ..." on screen. A party member joins the active party when there is room, and the roster otherwise. A vision received before the story gives the first ones (in the Town of Mitra) waits until then.
+The mod adds it to your game and shows it in its item feed at the bottom right of the screen.
