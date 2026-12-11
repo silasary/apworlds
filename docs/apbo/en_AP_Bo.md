@@ -1,4 +1,4 @@
-# AP_Bo
+# AP Bo
 
 AP Bo is a stockpile card game against computer opponents, for Archipelago. Items unlock tables and make you
 stronger; winning, finishing build piles and playing stockpile cards send checks.
@@ -9,7 +9,7 @@ stronger; winning, finishing build piles and playing stockpile cards send checks
 
 ## The game
 
-The deck has 162 cards: twelve each of 1-12, plus 18 wild Bo cards.
+The deck has 162 cards: 12 each of 1-12, plus 18 wild Bo cards.
 
 - **Build piles:** four shared piles, each built from 1 up to 12. A wild counts as
   whatever number the pile needs next. A pile that reaches 12 is set aside, and set-aside
@@ -18,6 +18,8 @@ The deck has 162 cards: twelve each of 1-12, plus 18 wild Bo cards.
   each turn and again whenever you play it empty; and discard piles you can play from the top of.
 - **Turns:** a turn ends when you discard a hand card onto one of your discard piles.
 - **Winning:** the first player to play their last stockpile card wins.
+- **Called games:** if the deck and the set-aside piles run out and nobody can play, the game
+  is called with nobody out. A called game is not a loss.
 
 ## How to play it
 
@@ -46,28 +48,31 @@ Each table is unlocked by its own item.
 | 10 | 3 hard | 30 | 6 |
 
 - **Opponent levels:**
-  - **Easy** players play what fits and discard at random.
+  - **Easy** players play the numbers that fit (never a wild from their hand) and discard at random.
   - **Normal** players look a few moves ahead for a way to play their stockpile card.
   - **Hard** players look further ahead, save wilds, stack their discards in order, and
     avoid setting up the next player.
 - **Starting tables:** you start with 1-3 of the easy tables (1, 2 and 4) unlocked,
   depending on `starting_tables`. Which ones is random.
-- **Power** is how many power items you hold in total, of any kind. Logic only asks for a
-  count, not specific items. The Dominant check at a table needs 2 more power than winning there.
+- **Power** is how many power items you hold in total, of any kind, except that only 2 Bo Cards
+  count. Logic only asks for a count, not specific items. The Dominant check at a table needs
+  2 more power than winning there.
 - **Where the numbers come from:** win rates measured by simulation, with the computer
-  playing your seat. With no items, Table 9 is about 22% and Table 10 about 27%; with every
-  item, both are around 76-79%.
+  playing your seat. With no items, Table 9 is about 24% and Table 10 about 23%; with every
+  power item at its cap, Table 9 is about 83% and Table 10 about 76%.
 
 ## Items
 
 ### Progression
+
+Extra Discard Pile, Hand Size Upgrade, Bo Card and Stockpile Shrink are the power items.
 
 | Item | Copies in pool (option) | Effect |
 |---|---|---|
 | Table 1-10 Unlocked | one each, minus your starting tables | Lets you sit at that table |
 | Extra Discard Pile | 0-2 (default 2) | +1 discard pile. You start with 2; max 4. |
 | Hand Size Upgrade | 0-2 (default 2) | +1 hand size. You start with 5; max 7. |
-| Bo Card | 0-4 (default 3) | One wild dealt into your hand at the start of every game, on top of your hand size |
+| Bo Card | 0-4 (default 3) | One wild dealt into your hand at the start of every game, on top of your hand size. Later refills only fill up to your hand size, so a wild you keep takes a hand slot. |
 | Stockpile Shrink | 0-3 (default 3) | Your stockpile has 2 fewer cards, down to a minimum of 5. Opponents are unaffected. |
 | AP Point | as many as the store needs | Spent in the store |
 
@@ -85,8 +90,9 @@ automatically: to at least 8 power in total with `checks_per_table: 3`, otherwis
 only your next game, then it is used up.
 
 - **Stacked Stockpile:** +3 cards on your stockpile.
-- **Locked Discard:** one of your discard piles is closed. It won't fire if you only have one pile.
-- **Rival Wild:** every opponent starts with an extra wild.
+- **Locked Discard:** one of your discard piles is locked.
+- **Rival Wild:** every opponent starts with an extra wild. Easy opponents never play a wild from
+  their hand, so it only matters at tables with normal or hard opponents.
 
 ## Locations
 
@@ -97,11 +103,13 @@ Ten tables. `checks_per_table` sets how many of these each table has, in this or
 1. **Table N - Pile Completed:** play a 12 that finishes a build pile at that table. This
    counts mid-game, even if you lose.
 2. **Table N - Won:** win at that table.
-3. **Table N - Dominant:** win while every opponent still holds at least half their stockpile.
+3. **Table N - Dominant:** win while every opponent still holds at least a third of their stockpile.
 
 ### Milestones
 
-Twenty checks, counted across all tables, with no requirements:
+Twenty checks, counted across all tables. In logic, the higher ones (Games Won 12+, Stockpile
+Cards Played 150+ and Build Piles Completed 15+) need 2 power or a table you didn't start with;
+the rest need nothing.
 
 - **Games Won:** 1, 2, 3, 5, 8, 12, 16, 20
 - **Stockpile Cards Played:** 10, 25, 50, 100, 150, 200
@@ -154,9 +162,13 @@ Presets:
 
 ## DeathLink
 
-A death is a lost game. When someone else dies, your current game is forfeited; if you are
-between games, nothing happens. When you lose a game, everyone linked dies. A game you lost
-because of an incoming death does not send one back.
+A death is a lost game: an opponent wins, or you forfeit (leaving a game for another table
+forfeits it). A game called with nobody out is not a loss and sends no death, and neither
+client sends one for a game lost while disconnected from the room.
+
+When someone else dies, your current game is forfeited; if you are between games, nothing
+happens. When you lose a game, everyone linked dies. A game you lost because of an incoming
+death does not send one back.
 
 ## Client features
 
@@ -167,7 +179,7 @@ Both the desktop client and the web client have these.
 - **Tap to play:** tap a card and the piles it fits light up; tap a pile to play there.
   Tapping the selected card again sends it to the first pile it fits.
 - **Discard to end your turn:** select a hand card, then tap one of your discard piles.
-- **Hint:** the suggested move is highlighted.
+- **Hint:** says the suggested move. The web client also highlights it.
 - **Undo:** works within your turn, but not past newly drawn cards or a discard.
 - **Auto turn / Auto game:** the computer plays your turn, or the rest of the game.
 - **Auto-stock:** plays a stockpile number card automatically whenever it fits. Wilds on your
@@ -175,14 +187,16 @@ Both the desktop client and the web client have these.
 
 ### Screen and saves
 
-- Each table button shows P / W / D marks for the checks you have done there.
+- Each table button shows its opponents and stockpile size, and P / W / D marks for the checks
+  you have done there (a dot for one not done yet).
 - The log shows every opponent move. The web client's log also shows items sent and received in the room.
 - Your stats are saved on the Archipelago server, so they carry over between sessions and
   between the desktop and web clients.
 
 ### Keyboard
 
-1-9 select hand cards, S the stockpile, H hint, U or Ctrl+Z undo, A auto turn, Esc deselect.
+1-9, 0 and - select hand cards 1-11, S the stockpile, Shift+1-4 your discard piles, B then 1-4 a
+build pile, H hint, U or Ctrl+Z undo, A auto turn, Esc deselect.
 
 ---
 

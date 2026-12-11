@@ -8,7 +8,7 @@ The initial implementation provides:
 
 
 ## Downloads
-- <a href="https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/download/1.2.3/7dtd_world.apworld">Latest Version (1.2.2.post2)</a>
+- <a href="https://github.com/OrcThrowman/7-Days-to-Die-AP/releases/download/1.2.4/7dtd_world.apworld">Latest Version (1.2.4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -41,6 +41,21 @@
       "title": "v0.2.0 \u2014 AP Bo",
       "version_simple": "0.2.0",
       "world_version": "0.2.0"
+    },
+    "v0.3.0": {
+      "created_at": "2026-12-10T19:41:15Z",
+      "description": "## Playtest fixes\n\n**Rules**\n- A game called with nobody out is no longer a loss and sends no DeathLink. It also doesn't count toward games played.\n- Forfeiting is its own result and counts as a loss.\n- An unspent Spare Wild keeps a game going when the deck runs dry.\n- Neither client sends a DeathLink for a game lost while disconnected from the room.\n- Dominant now means every opponent still holds at least a third of their stockpile.\n\n**Logic**\n- At most 2 Bo Cards count toward power.\n- Games Won 12+, Stockpile 150+ and Build Piles 15+ need 2 power or a table you didn't start with.\n- Power options set to 0 are raised strongest first when needed, and the spoiler shows the raised counts.\n\n**Clients**\n- Browser: wrong moves, connection errors and a recap of each opponent turn show next to your hand. Leaving a game or starting Auto game asks first. The header button is now \"Connection\u2026\", and its form has a Cancel button. A playable stockpile is marked. New keys: 0 and - for hand cards 10-11, Shift+1-4 for discard piles, B then 1-4 for build piles. Works at 320px wide, keeps keyboard focus when the board redraws, and gives cards and piles clearer names for screen readers.\n- Desktop: refusals, traps, results and unlocks show in the AP Bo tab, and Forfeit and Auto game ask first.\n\n**Text**\n- README, option help and setup guide updated. Win rates re-measured with every power item at its cap.\n\nSeeds generated with v0.2.0 still work with this version. Item names, locations, options and slot data are unchanged.\n\n## Install\n1. Replace `apbo.apworld` in your Archipelago `custom_worlds` folder (Archipelago 0.6.7 or newer).\n2. Use `AP_Bo.yaml` (the default template) for your player settings.\n3. Open **AP_Bo Client** from the Launcher, or play in the browser at https://lighting8282.github.io/AP-Bo/.\n\nsha256\n- apbo.apworld `75f9d0495ed14391582f6ba14bc707b26a81f7586c4c5eec33b296725ecf27ef`\n- AP_Bo.yaml `e54799e77b88eb26df24b4702e23878008f414fe210e627c1b04fe3506cd8222`\n",
+      "download_url": "https://github.com/lighting8282/AP-Bo/releases/download/v0.3.0/apbo.apworld",
+      "has_manifest": true,
+      "hash_sha256": "75f9d0495ed14391582f6ba14bc707b26a81f7586c4c5eec33b296725ecf27ef",
+      "html_url": "https://github.com/lighting8282/AP-Bo/releases/tag/v0.3.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 100786,
+      "source_url": "https://api.github.com/repos/lighting8282/AP-Bo",
+      "tag": "v0.3.0",
+      "title": "v0.3.0 \u2014 Playtest fixes",
+      "version_simple": "0.3.0",
+      "world_version": "0.3.0"
     }
   }
 }

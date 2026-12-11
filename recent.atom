@@ -2,111 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-10T18:15:40.706166+00:00</updated>
+  <updated>2026-12-11T00:25:14.428455+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/jonloveslegos/Archipelago/releases/tag/dust-1.0.2</id>
-    <title>DustAET v1.0.2</title>
-    <updated>2026-12-06T06:15:58+00:00</updated>
-    <author>
-      <name>Mewlif</name>
-    </author>
-    <content>ADDED:&#13;
-- Now supports Universal Tracker's ``/explain`` command to display item requirements&#13;
-- Now supports Universal Tracker saying if you can get certain locations out of logic&#13;
-&#13;
-FIXED:&#13;
-- Removed blueprint items that don't exist from the apworld&#13;
-- Laundry quest locations no longer need White Resonance gem, since warping from savepoints don't need warp stones, you can use the savepoint to warp out without needing the resonance gem&#13;
-- Watching the cutscene near the beginning where Dust fails to climb vines on a wall no longer removes Iron Grip from your inventory</content>
-    <link href="https://github.com/jonloveslegos/Archipelago/releases/tag/dust-1.0.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.5</id>
-    <title>Pokemon Black 2 and White 2 v0.1.5</title>
-    <updated>2026-12-06T08:06:47+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Added some customisation options:
-  - Play as Hilbert or Hilda via skip_intro_gender (overworld, battle back sprite, and VS cutins)
-  - randomise_back_sprite to randomise Nate/Rosa's battle back sprite per battle using Pokéstar Studios costumes
-- Overhauled location names again
-- Fixed a freeze at the TM/HM collector
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Dark-Listener/ArchipelagoA1800/releases/tag/release/v1.6.0</id>
-    <title>Anno 1800 v1.6.0</title>
-    <updated>2026-12-06T10:31:49+00:00</updated>
-    <author>
-      <name>DarkListener</name>
-    </author>
-    <content>This release expands the support for Universal Tracker (UT) even further: you no longer need your options yaml locally and glitched logic was added to the tracker - for normal gameplay and traders at least; items are still not covered.&#13;
-&#13;
-Apart from that, notifications for progressive items are better, there's a selection of bugfixes and a lot of backend work happened, but is invisible to the player.&#13;
-&#13;
-### Changes&#13;
-* Added support for YAML-less UT&#13;
-* Added support for glitched logic&#13;
-  * Will show as yellow in the tracker if enabled (default)&#13;
-  * Can be made required for progression, but I expect that to be a miserable experience&#13;
-* Extend UT's /explain function to allow asking about event items&#13;
-* Improved notifications for progressive items: now shows how many you have and what that got you&#13;
-* Extended version checks (incl. UT)&#13;
-* Disabled hint mode per default - backend work removed the vanilla ingame hints, so this option changed to match&#13;
-* Unlocked all lifestyle needs from the start to allow more flexibility&#13;
-* Hopefully finally fixed any occasional desyncs&#13;
-  * As a side effect, sped up how quickly items are received, up to 800 in one frame now&#13;
-* Fixed fires in Enbesa occurring while the player has no water yet&#13;
-* Fixed missing hints for skyscrapers when reaching engineers or investors&#13;
-* Fixed voice line for the lady marmelade recipe playing later than intended&#13;
-* Fixed inconsistent offers from NPC traders (vanilla bugs)&#13;
-* Fixed event items not creating multiple instances for multiple locations&#13;
-&#13;
-This release is **not** compatible with earlier versions.&#13;
-&#13;
-### [Game Page](&lt;https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/en_Anno%201800.md&gt;) | [Setup](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/setup_en.md) | [Items](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/items_en.md) | [Locations](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/locations_en.md) | [Roadmap](https://github.com/Dark-Listener/ArchipelagoA1800/blob/release/v1.6.0/worlds/a1800/docs/roadmap_en.md)&#13;
-&#13;
-Find the apworld and several template yamls below.</content>
-    <link href="https://github.com/Dark-Listener/ArchipelagoA1800/releases/tag/release/v1.6.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.2</id>
-    <title>Final Fantasy Resonance v0.33.2</title>
-    <updated>2026-12-06T11:06:39+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>* Fixes an issue where the game would crash on New Game (Archipelago) if the mod couldn't find the player's character pawn within a second.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.2</id>
-    <title>Toy Story 2 v4.0.2</title>
-    <updated>2026-12-06T11:27:51+00:00</updated>
-    <author>
-      <name>imklubb</name>
-    </author>
-    <content># New Option&#13;
- - **Late Moves**&#13;
-   - If you turn on Movesanity, you can now force some of your moves into later spheres.&#13;
-   - To ensure generation doesn't break, your first 3 listed moves are gaurenteed to go as late as they can. every move after that will progressively get closer and closer to early game.&#13;
-   - _**PLEASE NOTE**_ Some moves like Double Jump and Ledge Grab may still show up mid game because of how much those moves unlock. They will be pushed as far as they can&#13;
-&#13;
-# PS1 Bug Suppression&#13;
- - There is a bug in the PS1 game that can only happen if you glitch out of bounds. The bug makes none of the rooms load. To keep skips as similar as possible to PC and PS1, the OOB skip in Airport Infiltration has been patched on the PS1 version to not only allow the OOB skip to happen, but to make it possible for the room to load as soon as you clip back in. This is only relevant for `Insane Skips`&#13;
-&#13;
-# Logic&#13;
- - The Logic has had a major overhaul!&#13;
-   - Every level has had it's logic adjusted except for Alleys and Gullies&#13;
-   - A Total of 187 changes were made. Most of which are Insane Skips</content>
-    <link href="https://github.com/woodys-workshop/Archipelago-Toy-Story-2/releases/tag/4.0.2"/>
-  </entry>
   <entry>
     <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.3</id>
     <title>Final Fantasy Resonance v0.33.3</title>
@@ -394,9 +294,6 @@ Download the beta2 client manually, including if you tried an earlier beta2 test
     <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.3</id>
     <title>Kingdom Hearts III v2.0.3</title>
     <updated>2026-12-07T18:11:41+00:00</updated>
-    <author>
-      <name>Codex</name>
-    </author>
     <author>
       <name>Aesais</name>
     </author>
@@ -1486,9 +1383,6 @@ were no longer a threat to the player.&#13;
     <title>Kingdom Hearts III v2.0.4</title>
     <updated>2026-12-09T21:50:28+00:00</updated>
     <author>
-      <name>Codex</name>
-    </author>
-    <author>
       <name>Aesais</name>
     </author>
     <content>## KH3 Client
@@ -1740,5 +1634,236 @@ This version requires the [patcher version v0.5.0](https://github.com/TheMasterZ
 &#13;
 Fixed archipelago.json</content>
     <link href="https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12</id>
+    <title>Team Fortress 2 Mann vs Machine v1.18.12</title>
+    <updated>2026-12-10T19:20:46+00:00</updated>
+    <author>
+      <name>mathis</name>
+    </author>
+    <content>&lt;p align="center"&gt;
+  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
+    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
+  &lt;/a&gt;
+  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
+    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
+
+## Changes
+
+### Fixed
+
+- **Servers work on TF2 build 11326272.** Windows servers load SigMod
+  again on the new game update, so the community missions that need it
+  start at their first wave.
+- **Defender bots on a Windows server work again after the Smissmas update.**
+  They deal damage, walk the map and animate, and One in the Chamber, Bot
+  Surge and the sniper inaccuracy modifier take effect.
+- **A Linux server on Fedora or Bazzite no longer restarts forever at
+  "Could not load: replay_srv.so".** The game server needs a curl library
+  under a name only Debian and Arch ship. The launcher now points it at
+  Fedora's own 32-bit curl, and when that is not installed it says so before
+  starting: `sudo dnf install libcurl.i686`, or `rpm-ostree install
+  libcurl.i686` and a reboot on Bazzite.
+
+
+## Windows
+
+Download **`tf2ap.exe`** above. Run it. It installs everything else.
+
+Windows will warn you, and it is a false positive. The exe unpacks archives and
+starts a game server without a code signature, which looks like a virus to a
+scanner. Click **More info**, then **Run anyway**, or check it below first.
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
+
+## Linux
+
+Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
+
+```sh
+chmod +x tf2ap-linux-amd64
+./tf2ap-linux-amd64
+```
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
+
+## Docker
+
+Download **`compose.yaml`** and **`env.example`**:
+
+```sh
+mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
+base=https://github.com/m-this/tf2-archipelago/releases/latest/download
+curl -fsSLO "$base/compose.yaml"
+curl -fsSL -o .env "$base/env.example"
+```
+
+Set `SRCDS_RCONPW` in `.env`, then:
+
+```sh
+docker compose --profile seed run --rm seed   # writes ./seed
+docker compose up -d
+```
+
+Upload the file from `seed/` at
+[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
+port into `AP_PORT`.
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
+
+## Other assets
+
+| File | For |
+| --- | --- |
+| `tf2_mvm.apworld` | The official Archipelago app. |
+| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
+| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
+| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
+
+## Checking what you downloaded
+
+**`SHA256SUMS`** is attached to this release. It holds the hash of every file
+here, computed by the workflow that built them.
+
+```powershell
+Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
+```
+
+```sh
+sha256sum -c SHA256SUMS --ignore-missing    # Linux
+```
+
+Each binary carries a signed record of the commit and the workflow that built
+it:
+
+```sh
+gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
+```
+
+The binaries are scanned on VirusTotal, and the reports are linked at the end of
+these notes. Expect a few heuristic detections and no named malware family. The
+source is all in the repository, and `make launcher` rebuilds the exe on your
+own machine.
+
+## Code signing policy
+
+Free code signing for open source projects, provided by
+[SignPath.org](https://signpath.org), with a certificate from the
+[SignPath Foundation](https://signpath.org).
+
+&gt; [!WARNING]
+&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
+&gt; unsigned, and Windows warns about it until that changes.
+
+
+## What's Changed
+* chore(deps): SourceMod git7503, Metamod git1231, TF2Utils 1.5.1.2 for TF2 11321947 by @m-this in https://github.com/m-this/tf2-archipelago/pull/279
+* fix(bots): CBaseNPC Windows signatures for TF2 11321947 by @m-this in https://github.com/m-this/tf2-archipelago/pull/281
+* chore(deps): Go 1.27.5, golangci-lint v2.16.0, govulncheck v1.10.0, buf v1.76.0 by @m-this in https://github.com/m-this/tf2-archipelago/pull/286
+* chore(deps): bump ruff, tailscale, debian and nginx pins by @m-this in https://github.com/m-this/tf2-archipelago/pull/283
+* chore(deps): node 26.15.0 and frontend packages to latest by @m-this in https://github.com/m-this/tf2-archipelago/pull/284
+* chore(deps): bump honkit to 8.1.0 by @m-this in https://github.com/m-this/tf2-archipelago/pull/285
+* fix(bots): CBaseNPC raises EVENT_CLIENT only where it reads 5000 by @m-this in https://github.com/m-this/tf2-archipelago/pull/287
+* chore(deps): pin everything keyed to TF2 11326272 by @m-this in https://github.com/m-this/tf2-archipelago/pull/288
+* fix(launcher): give replay_srv.so a 32-bit curl on Fedora and Bazzite by @m-this in https://github.com/m-this/tf2-archipelago/pull/277
+* fix(ci): apply each extension's patch series as one unit by @m-this in https://github.com/m-this/tf2-archipelago/pull/290
+* chore(release): v1.18.12 by @m-this in https://github.com/m-this/tf2-archipelago/pull/289
+
+
+**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.11...v1.18.12
+
+## VirusTotal
+
+- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/N2FlOWMxNTJhOThmNWY2ZTBkMTM0ZTc5ZjQ2MjdmYzQ6MTc5NjkzMDg0NQ==/detection)
+- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZTAwZjZlMDI0ZjdkYzRlYTVkYWU2NjU1NDVlYjc5YzY6MTc5NjkzMDg0OA==/detection)
+</content>
+    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12"/>
+  </entry>
+  <entry>
+    <id>https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.12</id>
+    <title>Donkey Kong 64 v2.0.12</title>
+    <updated>2026-12-10T19:23:49+00:00</updated>
+    <author>
+      <name>2dos</name>
+    </author>
+    <author>
+      <name>AlmostSeagull</name>
+    </author>
+    <author>
+      <name>Ballaam</name>
+    </author>
+    <author>
+      <name>Green Bean</name>
+    </author>
+    <author>
+      <name>Killklli</name>
+    </author>
+    <author>
+      <name>Lrauq</name>
+    </author>
+    <author>
+      <name>PoryGone</name>
+    </author>
+    <author>
+      <name>Umed</name>
+    </author>
+    <content>DK64 Randomizer APWorld file for Archipelago version 2.0.12
+
+This release contains the dk64.apworld file that can be used with the Archipelago multiworld randomizer.</content>
+    <link href="https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.12"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases/tag/v0.0.2-poc</id>
+    <title>The Planet Crafter v0.0.2</title>
+    <updated>2026-12-10T19:57:07+00:00</updated>
+    <author>
+      <name>Hawkrex</name>
+    </author>
+    <content>### Fix for the trades locations&#13;
+&#13;
+Nothing else yet, sorry. Surely my last version here for the server part</content>
+    <link href="https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases/tag/v0.0.2-poc"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.2</id>
+    <title>Tetris Effect: Connected v0.2.1.post2</title>
+    <updated>2026-12-10T19:59:35+00:00</updated>
+    <author>
+      <name>ZatchyBeeps</name>
+    </author>
+    <content>Bunch of fixes!&#13;
+&#13;
+# AP World&#13;
+- Fix typo with Adventurous&#13;
+- Properly name Max Rank options for the Options Creator&#13;
+- Placed Effect options into it's own option group&#13;
+# Client&#13;
+- Prevent self deathlink upon restarting when set to Painful or Reduced&#13;
+- Fix random issue with the zone&#13;
+- Option to only display relevant messages to the text log has been added&#13;
+- Fixed game freezing and crashing when the text log is restored (for CSA mode)&#13;
+- The mod will no longer immediately self reconnect when the data package changes and will instead wait for it to load as to avoid item name display issues&#13;
+- A memory leak with the text log when in prolonged sessions or with players sending a lot of messages in a short amount of time was identified. While I implement a fix in the mod, you can press F8 to clear the text log and prevent stutters/lag&#13;
+&#13;
+This version is still compatible with previous versions! Please tell me of any issues you find!&#13;
+As a side note, the docs have been changed to recommend the latest version v4.0.0 of UE4SS and the experimental version is no longer required. It is not necessary to update however</content>
+    <link href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5</id>
+    <title>Kingdom Hearts III v2.0.5</title>
+    <updated>2026-12-10T21:55:39+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## KH3 Client&#13;
+&#13;
+- Added Fast, Medium, Long, and Extreme presets to the YAML Creator.&#13;
+- Melody of Memory detection now works with the Epic Games Launcher Preview.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5"/>
   </entry>
 </feed>

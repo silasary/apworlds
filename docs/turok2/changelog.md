@@ -1,10 +1,46 @@
 # Changelog
 This includes changes in both the mod and AP world, in reverse order of releases.
 
+## v0.7.X
+
+### v0.7.0
+- Added death link support, with options to set the % of health lost when receiving one (or random)
+- Added settings for enemy souls, which adds soul items for each enemy type
+  - This adds new checks for the first time you kill an enemy of each type
+  - Option to make enemies not appear when you don't have their soul
+  - Option to make enemies not trigger map events/work for enemy sanity checks when you don't have their soul
+  - Option to only add the checks for the first time you kill an enemy type
+- Added setting to shuffle/randomize ammo types
+- Added setting for infinite ammo upgrades
+- Added setting to shuffle talismans among each other
+- Added settings to randomize the sizes of enemies
+- Added settings to include extra mission items or to place them all locally
+- Added setting to include extra progressive warps
+- Non-excluded level completions are now checks
+- Lock mission items to vanilla locations if not shuffling them (for trackers)
+- The "Warp to Hub" button now leads to the checkpoint station instead of the Level 1 warp
+- Trap changes:
+  - Added settings to handle remote traps:
+    - Whether or not you will get pending traps that you received while offline
+    - Whether to make all traps local to your world
+  - Added "Adon Trap" to play a usually insulting voice line from Adon
+  - Removed "safe" enemy traps (wasps only) while using leap of faith, as this isn't necessary anymore
+- AP world client changes:
+  - Added support to open the patch file to auto-install it and launch the client
+  - Ping the AP client (if not in offline mode) and display a disconnected message if it doesn't respond
+  - Errors and warnings are now shown in color
+- Bug fixes:
+  - Fixed the Mag 60 from not consuming extra ammo when holding down fire
+  - Fade out randomized spawned enemies to not eat up the cap with corpses
+  - Fixed the Universal Tracker addon commands not being available
+  - Fixed the logic for the 4-1 Unlock Cave Door helper location
+  - Fixed some mislabeled enemy locations
+
 ## v0.6.X
 
 ### v0.6.1
 - Fixed the 4-V2 vent mission objective not logically requiring the Satchel Charge
+- Fixed the wrong items being affected by the "Prevent Collection" setting (in the mod) for lava jump trick in 5-E3
 
 ### v0.6.0
 - Background changes to support the poptracker and auto tabbing

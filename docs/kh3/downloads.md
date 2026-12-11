@@ -1,9 +1,12 @@
 # Kingdom Hearts III
 
 ## Latest
-- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.4/kh3.apworld">Latest Version (2.0.4)</a>
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.5/kh3.apworld">Latest Version (2.0.5)</a>
 
 ## All Versions
+
+#### v2.0.5
+- <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.5/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.5/kh3.apworld</a>
 
 #### v2.0.4
 - <a href="https://github.com/ashandarei/KH3APWorld/releases/download/2.0.4/kh3.apworld">https://github.com/ashandarei/KH3APWorld/releases/download/2.0.4/kh3.apworld</a>

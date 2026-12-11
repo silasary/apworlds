@@ -4,7 +4,7 @@
 
 
 ## Downloads
-- <a href="https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.0/zalia.apworld">Latest Version (1.2.0.post4)</a>
+- <a href="https://github.com/randomcodegen/ZALiA_ap/releases/download/1.2.1/zalia.apworld">Latest Version (1.2.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

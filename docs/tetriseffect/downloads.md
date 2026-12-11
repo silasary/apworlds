@@ -1,9 +1,12 @@
 # Tetris Effect: Connected
 
 ## Latest
-- <a href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.1/tetriseffect.apworld">Latest Version (0.2.1)</a>
+- <a href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.2/tetriseffect.apworld">Latest Version (0.2.1.post2)</a>
 
 ## All Versions
+
+#### v0.2.1.post2
+- <a href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.2/tetriseffect.apworld">https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.2/tetriseffect.apworld</a>
 
 #### v0.2.1
 - <a href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.1/tetriseffect.apworld">https://github.com/ZatchyBeeps/Archipelago-TEC/releases/download/V0.2.1/tetriseffect.apworld</a>
