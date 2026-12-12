@@ -1,9 +1,12 @@
 # Librarian Tidy Up the Arcane Library
 
 ## Latest
-- <a href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld">Latest Version (3.0.4)</a>
+- <a href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.5/librarian.apworld">Latest Version (3.0.5)</a>
 
 ## All Versions
+
+#### v3.0.5
+- <a href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.5/librarian.apworld">https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.5/librarian.apworld</a>
 
 #### v3.0.4
 - <a href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld">https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld</a>

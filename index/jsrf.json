@@ -104,6 +104,21 @@
       "title": "v1.4a",
       "version_simple": "1.0.0",
       "world_version": "1.0.0.post5"
+    },
+    "v1.5a": {
+      "created_at": "2026-11-27T03:19:47Z",
+      "description": "## New\r\n\r\n- **Death Link (option, off by default):** when your health runs out or you lose a rival gang battle, everyone else with Death Link goes down too. When someone else goes down, you get a game over and go back to the main menu. Whether you Continue or start a New Game, the client puts back everything you did in this seed. A death that arrives while you're in the Garage waits until you skate into an area. To use it, generate a new seed with Death Link turned on.\r\n\r\n## Bug fixes\r\n\r\n- **JSRF Unleashed installs that aren't portable:** the client now finds the game and its cache from JSRF Unleashed's own settings and log. This works when the cache is in `%LOCALAPPDATA%\\JSRF Unleashed` or the game is in a different folder. Before, the client's changes never reached the game on these installs. Mystery Tapes didn't appear in their level after their item arrived, and Corn only had his normal lines, without the Gouji's Tower question.\r\n- **Mystery Tape checks not sending:** a tape picked up while the client wasn't watching now still sends its check.\r\n- **Game files thrown away by the game:** the client now checks its game files each time you change areas and writes them again if they're gone. This happened when an earlier write to the game's cache was cut short.\r\n- **Progress after a game over:** whether you Continue or start a New Game, the client now puts back everything you did in this seed. That includes Mystery Tape pickups and checks you collected in an area that's still locked.\r\n- **Two Corns in the Garage:** once Corn was received as a character, a second Corn also stood at his usual crew spot with his normal dialogue. You could talk to that one and never get the Gouji's Tower question. Now there's only one Corn in the Garage, and he's the one who asks about the Tower.\r\n\r\n**To update:** replace `jsrf.apworld` in your Archipelago `custom_worlds` folder and reopen the JSRF client. Existing seeds get all the fixes; Death Link needs a new seed.",
+      "download_url": "https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.5a/jsrf.apworld",
+      "has_manifest": true,
+      "hash_sha256": "bc3fc0555fe949cb687be4e1a4c82359e9978b3aa00d1bc0a1bd47b02825e239",
+      "html_url": "https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.5a",
+      "minimum_ap_version": "0.6.8",
+      "size": 128114,
+      "source_url": "https://api.github.com/repos/rvanmatre50/JSRF-Archipelago-Randomizer",
+      "tag": "v1.5a",
+      "title": "v1.5a",
+      "version_simple": "1.0.0",
+      "world_version": "1.0.0.post6"
     }
   }
 }

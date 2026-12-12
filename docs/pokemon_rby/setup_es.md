@@ -80,7 +80,7 @@ Y los siguientes caracteres especiales (cada uno ocupa un carácter):
 
 1. Crea tu archivo de opciones (YAML).
 2. Sigue las instrucciones generales de Archipelago para [generar un juego](/tutorial/Archipelago/setup_en#generating-a-game).
-Haciendo esto se generará un archivo de salida. Tu parche tendrá la extensión de archivo `.apred` o `.apblue`.
+Haciendo esto se generará un archivo de salida. Tu parche tendrá la extensión de archivo `.aprbyred`, `.aprbyblue` o `.aprbyyellow`.
 3. Abre `ArchipelagoLauncher.exe`
 4. Selecciona "Open Patch" en el lado izquierdo y selecciona tu parche.
 5. Si es tu primera vez parchando, se te pedirá que selecciones tu ROM original.

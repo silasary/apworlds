@@ -8,7 +8,7 @@ chest; the chest opening fires the AP location check.
 
 
 ## Downloads
-- <a href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.4/librarian.apworld">Latest Version (3.0.4)</a>
+- <a href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/download/3.0.5/librarian.apworld">Latest Version (3.0.5)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

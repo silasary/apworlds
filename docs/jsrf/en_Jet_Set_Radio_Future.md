@@ -44,6 +44,13 @@ talk to Corn in the Garage and say Yes. Beat the final boss to finish.
 Garage offers an area's three Test Runs once you hold every Graffiti Soul of that area, Street Challenge souls included.
 In a Jet Ranks seed Gouji's Tower is optional.
 
+## Does it support Death Link?
+
+Yes, with the Death Link option. You send a death when your health runs out or when you lose a rival gang battle. A
+death from someone else knocks you out the game's own way: game over and back to the main menu. Continue or start a New
+Game; the client puts back everything you had done in this seed. A death that arrives while you are in the Garage waits
+until you skate into an area.
+
 ## What does another world's item look like in this game?
 
 Items have no shape in the game itself. When you collect a check, the client window shows what you found and who it

@@ -7,11 +7,15 @@ the player must manually refrain from using these gathered items until the track
 
 
 ## Downloads
-- <a href="https://github.com/WolfBoi008/Block-Tales/releases/download/pre-6.1.0-1/manual_blocktales_wolfboi008.apworld">Latest Version (6.1.0.post1)</a>
+- <a href="https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.0/manual_blocktales_wolfboi008.apworld">Latest Version (6.1.0.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up manual game integration for Archipelago multiworld games.
+
+- <a href="setup_en">English by WolfBoi008</a>
 

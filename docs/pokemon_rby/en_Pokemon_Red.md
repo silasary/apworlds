@@ -1,4 +1,4 @@
-# Pokémon Blue
+# Pokémon Red
 
 ## Where is the options page?
 

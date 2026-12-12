@@ -1,4 +1,4 @@
-# Pokémon Yellow
+# Pokémon Blue
 
 ## Where is the options page?
 
@@ -17,6 +17,7 @@ depending on your yaml options.
 Many baseline changes are made to the game, including:
 
 * Bag item space increased to 128 slots (up from 20).
+* PC item storage increased to 64 slots (up from 50).
 * You can hold B to run (or bike extra fast!). If Auto-Run is enabled, you instead hold B to move at normal speed.
 * You can hold select while talking to a trainer to re-battle them.
 * You can select "Pallet Warp" below the "Continue" option to warp to Pallet Town as you load your save.
@@ -67,7 +68,7 @@ and Safari Zone. Adds 4 extra item locations to Rock Tunnel B1F
 * Split Card Key: Splits the Card Key into 10 different Card Keys, one for each floor of Silph Co that has locked doors.
 Adds 9 location checks to friendly NPCs in Silph Co. You can also choose Progressive Card Keys to always obtain the
 keys in order from Card Key 2F to Card Key 11F.
-* Trainersanity: Adds location checks to trainers. You may choose between 0 and 330 trainersanity checks. Trainers
+* Trainersanity: Adds location checks to trainers. You may choose between 0 and 331 trainersanity checks. Trainers
 will be randomly selected to be given checks. Does not include scripted trainers, most of which disappear
 after battling them, but also includes Gym Leaders. You must talk to the trainer after defeating them to receive
 your prize. Adds random filler items to the item pool.

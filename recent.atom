@@ -2,297 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-11T18:17:11.138693+00:00</updated>
+  <updated>2026-12-12T00:22:47.809727+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1</id>
-    <title>Spyro: A Hero's Tail v2.3.0.post4</title>
-    <updated>2026-12-07T03:39:25+00:00</updated>
-    <author>
-      <name>PhoenixAki</name>
-    </author>
-    <author>
-      <name>mayaxtg</name>
-    </author>
-    <author>
-      <name>ebbeaht</name>
-    </author>
-    <content># Spyro: A Hero's Tail v2.3.1: oops&#13;
-This is a small hotfix that addresses a concern that absolutely boggles my mind how it went undetected during the entire nearly-month-long v2.3.0 prerelease phase. C'est la vie...&#13;
-&#13;
-There are 2 .apworld files included below:&#13;
-1) `spyro_aht.apworld`, which is v2.3.1. This has the fix described below, which I expect to be incompatible with pre-existing v2.3.0 seeds.&#13;
-2) `spyro_aht.fixed.apworld`, which is a modified version of v2.3.0 that adds a custom client command `/unlock_cannons`. This command emulates the fix, but in a way that should make it still compatible with pre-existing v2.3.0 seeds. Install this (rename it to `spyro_aht.apworld` once downloaded) if you are playing a pre-existing v2.3.0 seed that is affected by this issue, and then use the normal `spyro_aht.apworld` from this release for all future seeds to entirely avoid the issue.&#13;
-&#13;
-[Setup Guide](&lt;https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&amp;-FAQ&gt;)&#13;
-&#13;
-# Changelog (compared to v2.3.0)&#13;
-- Fixed cannons staying locked in-game even when `cannon_lock` is disabled in YAML. This is now fixed by having the generator always create the "Cannon Unlock" item, and simply giving it to players in their starting inventory if `cannon_lock` is disabled.&#13;
-&#13;
-## What's Changed&#13;
-* v2.3.1 (Cannon Lock issue) by @PhoenixAki in https://github.com/PhoenixAki/PhoenixAP/pull/16&#13;
-**Full Changelog**: https://github.com/PhoenixAki/PhoenixAP/compare/AHT-v2.3.0...AHT-v2.3.1</content>
-    <link href="https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.2</id>
-    <title>Banjo Tooie v4.13.2</title>
-    <updated>2026-12-07T16:39:14+00:00</updated>
-    <author>
-      <name>jjjj12212</name>
-    </author>
-    <author>
-      <name>g0goTBC</name>
-    </author>
-    <author>
-      <name>Austin</name>
-    </author>
-    <content># 4.13.2&#13;
-  - (Hopefully) Fix better memory detection for PJ64 and Bizhawk</content>
-    <link href="https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta2</id>
-    <title>Crash Team Racing v0.3.0b2</title>
-    <updated>2026-12-07T17:48:03+00:00</updated>
-    <author>
-      <name>Dowlle</name>
-    </author>
-    <content>## Discord
-
-Come race with us or tell us how your seed went in [Appie's Games Discord](https://discord.com/invite/HxXy4mKQ5E).
-
-- Starting from Play Solo or opening a room link brings the CPU racers back to the grid. Winning the race sends your check again.
-- Two large custom-track seeds that failed to generate in beta1 now generate. In a multiworld, a partner can find one of your opening upgrades.
-- Thanks to Dex for reporting a generation failure with Sly 3. Other games can hold your racer unlocks, and a racer's own locked pad keeps that unlock off its checks.
-- Thanks to BEXUS for showing the route to Wumpa crate 2 on North Pole 1.1.0. In new rooms the lake crate requires Boost 2 on hard, or Blue Fire and Boost 3 on easy and medium. The on-track check of this change is still pending.
-
-Download the beta2 client manually, including if you tried an earlier beta2 test build. The in-game updater follows stable releases. v0.2.4 is still the stable release. The Windows ZIP and Linux x86 tarball both include the matching APWorld for Play Solo. Multiworld hosts should install the standalone `ctr.apworld` from this release before generating. Each CTR player should use the matching client.
-
-[Setup instructions for this build](https://github.com/dowlle/ctr-native-ap/blob/09ee1c2b9cb6ebc4ea6a607f397aa6606005c10d/SETUP.md) · [CTR release notes on AP-Pie](https://beta.ap-pie.com/ctr/releases)
-</content>
-    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.3</id>
-    <title>Kingdom Hearts III v2.0.3</title>
-    <updated>2026-12-07T18:11:41+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>## KH3 Client&#13;
-&#13;
-Run **Patch Game** after updating the APWorld to get the new runtime and Garden of Assemblage pak.&#13;
-&#13;
-## Bug fixes&#13;
-&#13;
-- Fixed randomized party members showing up twice.&#13;
-- Fixed party members getting left behind after some cutscenes.&#13;
-- Fixed Sora getting stuck in Shotlock if you paused during Drill Dive.&#13;
-&#13;
-## Map&#13;
-&#13;
-- Takes .5 seconds to open the map with L3 in a boss fight/special battle instead of .25s &#13;
-&#13;
-## Performance&#13;
-&#13;
-- Reduced a hitch when changing areas.&#13;
-- Optimized minimap markers and character tracking.&#13;
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.0</id>
-    <title>Ratchet &amp; Clank 3 v0.8.0</title>
-    <updated>2026-12-07T18:27:19+00:00</updated>
-    <author>
-      <name>Taoshi</name>
-    </author>
-    <author>
-      <name>1theory</name>
-    </author>
-    <author>
-      <name>AmondoVagyok</name>
-    </author>
-    <author>
-      <name>Myth197</name>
-    </author>
-    <author>
-      <name>Yuxia228</name>
-    </author>
-    <content>## RaC3 APWorld v0.8.0&#13;
-&#13;
-**Branch:** main  &#13;
-**Date:** 2026-12-07 18:31 UTC&#13;
-&#13;
-&lt;details&gt;&#13;
-&lt;summary&gt;&lt;strong&gt;📜 Summary (305 changes since v0.7.5)&lt;/strong&gt;&lt;/summary&gt;&#13;
-&#13;
-- RAC3: Fix flaky Agents of Doom Infobot test (2d1098a63)&#13;
-- RAC3: Change goal address for Scorpio to match location (2244f3aa2)&#13;
-- RAC3: Update challenge descriptions to say that the challenge has been completed (da604e0b4)&#13;
-- RAC3: Explain in the yaml that AN1 and AN2 infobots only count once for Annihilation Nation for the ship vendor (c369e1837)&#13;
-- RAC3: Ranger missions in any order and clean out old speedup for it (27cc101e9)&#13;
-- RAC3: Phoenix VR in any order (22d34ccc9)&#13;
-- RAC3: Split AN1 and AN2 and make open challenge selection (43f4c4253)&#13;
-- RAC3: RuleBuilder refactor (ab5ed4818)&#13;
-- RAC3: Add museum vendor offset (0f8ec3027)&#13;
-- RAC3: Fix solo start checks and the Florana fallback if there are more than 1 player in the multiworld (d4d5851a1)&#13;
-- RAC3: Enable ngplus items rather than OptionError if goal museum is enabled (8ea87175a)&#13;
-- RAC3: Prevent collect from making sequence break handler end up not blocking a softlock for boss goals (6d809359b)&#13;
-- RAC3: Use the effective Command Center lock for goal requirements (b9dd3e454)&#13;
-- RAC3: Use planet completion flags for victory and goal status rather than visited planets (3a2e18cbe)&#13;
-- RAC3: Cap the Planet Completion goal at the eligible planet count (67cda9656)&#13;
-- RAC3: Fix Skill Point goal softlock by counting vanilla Skill Points (128ef5e0b)&#13;
-- RAC3: Fix Stay Squeaky Clean and Flee Flawlessly on 1HP Challenge (4a1c606cf)&#13;
-- RAC3: Only undo flags related to locations that are in your seed (f1e43692c)&#13;
-- RAC3: Sanitize nanotech goal if ngplus start is disabled (75b6b9082)&#13;
-- RAC3: Tiny cleanup of overwrite planet location counts (5040f1ac5)&#13;
-- RAC3: Clarify real datatype of the aim model tuples in gadgetdef (18dafea16)&#13;
-- RAC3: Change V5 RY3N0 damage from x3 to x5 (05df62e29)&#13;
-- RAC3: Add weapon balance yaml option (253e87d01)&#13;
-- RAC3: Add weapon balancing cycler (c6dc4cb19)&#13;
-- RAC3: Import gadgetdef data from Ghidra (e180f7e60)&#13;
-- RAC3: Finally fix main menu check being able to say "GAME READY" before proper game boot (27ecc8958)&#13;
-- RAC3: Don't reapply skin when changing planets if using default skin (d757a0e02)&#13;
-- RAC3: Unlock yaml player skin in the skin menu (1ad24f82a)&#13;
-- RAC3: Reapply skin when changing planets (ab7d83105)&#13;
-- RAC3: Move the sleep outside the main loop (3f40a6085)&#13;
-- RAC3: Let GUI finish loading before we attempt to connect for the first time (8ded2361a)&#13;
-- RAC3: Save Quick Select on the server (54642d946)&#13;
-- RAC3: Raise option error if ngplus items are disabled and goal museum is enabled because of omega arsenal trophy becoming unreachable (46bb5ab1c)&#13;
-- RAC3: build an index for locations per region for faster lookup when creating regions (5f4158367)&#13;
-- RAC3: Stop completion percentage count as soon as we reach the number in the settings (e4f169abc)&#13;
-- RAC3: Call can_reach directly using cached locations (ce036e389)&#13;
-- RAC3: Only add rules to locations that are present in the multiworld for increased performance (5d6e6ded3)&#13;
-- RAC3: Make the lists used in should_skip_location be constant for 2% performance increase (11ed5a602)&#13;
-- RAC3: Fix galactic map tracker not working on phoenix rescue (d4237de8e)&#13;
-- RAC3: Make ngplus vendor put mega weapons in the vendor and add mega upgrade item that makes V5 weapons go to V6 (85b43aeba)&#13;
-- RAC3: Add sewer gravity command (6c4aa0ca1)&#13;
-- RAC3: Fix wording (4176da9e0)&#13;
-- RAC3: Add bolt and exp dimishing returns removal yaml options (a1ceea3bb)&#13;
-- RAC3: Fix sewers not opening if aquatos base was collected (8bb7c4915)&#13;
-- RAC3: Fix using wrong class for aquatos base (ed122cd9d)&#13;
-- RAC3: Unlock sewers if Nefarious' Base has been collected to prevent softlocks (2c527c529)&#13;
-- RAC3: Add weapon damages Dict (313a830f3)&#13;
-- RAC3: Add weapon balancing function stub + example (68e7e5b9c)&#13;
-- RAC3: GadgetDef stuff. Prevent leveling up of locked weapons and weapon levels (98f880f9b)&#13;
-- RAC3: Update Progressive Wrench description and fix capitalization of progressive omniwrench (f2c4a015b)&#13;
-- RAC3: Add backwards compatibility with 0.6.7 (717aaf849)\n- ...and 105 more commits.&#13;
-&#13;
-&lt;/details&gt;&#13;
-&#13;
-**Full changelog and compare**: https://github.com/Taoshix/Archipelago-RaC3/compare/v0.7.5...v0.8.0&#13;
-&#13;
-### [Setup Guide](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/setup_en.md)&#13;
-&#13;
-### Notes&#13;
-This release was automatically generated from the **main** branch.  &#13;
-Latest (main) releases are recommended, as pre-releases (staging) may contain experimental or in-progress changes.&#13;
-&#13;
-### If a location is broken and does not get sent out&#13;
-Go to the server console (locally or via the Archipelago room page) and run:  &#13;
-`/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`&#13;
-</content>
-    <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.4</id>
-    <title>Final Fantasy Resonance v0.33.4</title>
-    <updated>2026-12-07T21:10:12+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is another tester build on the way to v0.34.0, so it's marked pre-release. The main change: bosses and espers are always in now, and there are three new story bosses plus Bahamut. Summons are their own on/off switch. The options changed, so you need a new seed.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.4, build `0b44554f`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.4, build `05c3d94f`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from this release together. The mod logs `version 0.64.4 (build 0b44554f)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.4 (build 05c3d94f)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed from the new template yaml. Options were renamed and removed, and the locations changed, so a v0.33.3 seed won't work with this apworld.&#13;
-&#13;
-### What's changed since v0.33.3&#13;
-&#13;
-**Options.**&#13;
-&#13;
-- `include_espers` is gone. Every story boss, cave master, optional boss and esper is always a location with a Crystal Fragment, so a default seed has 57 fragments to find. The Arena (`arena_ranks`) and the Chamber of Arms (`include_chamber_of_arms`) are still behind their own options.&#13;
-- New `shuffle_summons` (under **Items**, on by default). On, the summons are items and Carbuncle's quest is a location. Off, you get each summon the base game's way, from its esper fight or quest.&#13;
-- New `priority_espers` (under **Locations**, on by default), next to `priority_bosses` and `priority_story_bosses`.&#13;
-- `include_shops` is now `shopsanity`, in a new **Sanities** group.&#13;
-- `final_boss_fragments` defaults to 34 (was 14) and goes up to 72.&#13;
-&#13;
-**New bosses.**&#13;
-&#13;
-- Bahamut is an esper location ("Airship: Bahamut"), and with `shuffle_summons` on his summon is an item too. His scene starts in the airship cabin once you've done the other esper fights and quests, like in the base game.&#13;
-- Ignis in the Weapons Factory, on the corridor before the east door. It's his second fight there, the one you can actually win.&#13;
-- Leviathan in Lake Dorr, by the lake. His fight's background loads properly now (it was black).&#13;
-- Lazarov on the Zoldaad Castle balcony, behind the Throne Room Key. Walk up to him to start the fight.&#13;
-- That makes 72 bosses in all so far.&#13;
-&#13;
-**Boss fixes.**&#13;
-&#13;
-- Boss sprites show up about 1 second after you arrive on a map (it was 4 or 5), and Lazarov's fight starts as you reach him.&#13;
-- A boss's sprite no longer stands behind its own battle (Lazarov's and Wave Lopros's did).&#13;
-- Adrastea's fight only starts from its zone on the shipyard's ground floor, next to its sprite.&#13;
-- Sephiroth's logic updated: you need Light, a group heal and a revive, plus either Lid's Mechamog Scan or magic with three of the Water, Fire, Earth and Ice weaknesses.&#13;
-&#13;
-**Windows.**&#13;
-&#13;
-- The "You can now summon ..." window after an esper fight actually closes now. In v0.33.3 it still showed.&#13;
-- After a Chamber of Arms fight that's a location, the "regained its strength" window shows the Archipelago item, the note after it closes by itself, and no Potion goes in your bag.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **New options:** check the Launcher or template yaml. Is `shuffle_summons` under **Items** and `priority_espers` under **Locations**? Try a seed with `shuffle_summons: false` too: do esper wins and Carbuncle's and Nichol's Duty quests give the summon the normal way?&#13;
-- **The new bosses:** Bahamut, Ignis in the Weapons Factory, Leviathan in Lake Dorr and Lazarov on the balcony. Does each one start, and does the win send its check and fragment?&#13;
-- **Boss sprites:** does each one show soon after you arrive? Are they gone from behind their battles? After a menu, do they come back within half a second, without a white square?&#13;
-- **Chamber of Arms:** does the first window show your item, does the second not show, and does the scene end normally?&#13;
-- **Arena ranks 3 and 4** on normal/normal at your scaling's level, if you haven't tried them yet.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- A boss sprite blinks out while a menu or scene is open and comes back half a second after.&#13;
-- Not in yet: Merchant ship 5 (a radar part), and the Chamber of Arms pedestals whose base weapon no location holds.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/qwint/APMinit/releases/tag/v0.8.0</id>
-    <title>Minit v0.8.0</title>
-    <updated>2026-12-07T23:04:16+00:00</updated>
-    <author>
-      <name>qwint</name>
-    </author>
-    <content>as part of the new(er) minit patch I'm now able to use websockets internally instead of restful polling, which means now i have cool new technology like:&#13;
-* Actually getting an item when you get sent it instead of needing to die first&#13;
-* [KnockbackLink](https://archipelago.miraheze.org/wiki/Knockback_Link)&#13;
-* maybe some other things later&#13;
-&#13;
-Notes:&#13;
-&#13;
-DeathLink (and now KnockbackLink) are now explicitly toggles in the Proxy Client. You can use the `F1` settings menu to enable and disable them.&#13;
-&#13;
-This does mean though that this release client **is not compatible with previous mod releases (v0.1.1 and earlier)**&#13;
-And will require v0.2.0+&#13;
-&#13;
-But as long as client+mod are kept matching the apworld version used to generate should not matter&#13;
-</content>
-    <link href="https://github.com/qwint/APMinit/releases/tag/v0.8.0"/>
-  </entry>
   <entry>
     <id>https://github.com/Silvris/Archipelago/releases/tag/mm11_0.2.0</id>
     <title>Mega Man 11 v0.2.0</title>
@@ -1434,6 +1148,39 @@ Fixed archipelago.json</content>
     <link href="https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.1"/>
   </entry>
   <entry>
+    <id>https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.5</id>
+    <title>Librarian Tidy Up the Arcane Library v3.0.5</title>
+    <updated>2026-12-10T16:56:15+00:00</updated>
+    <author>
+      <name>Str8UpWHITE64</name>
+    </author>
+    <content># Librarian-AP 3.0.5&#13;
+&#13;
+A new trap and fixes. The Return to Origin trap sends loose books back to their own spots, a Librarian slot that is locked by SlotLock no longer puts its checks in sphere 1, the Steam achievements stay quiet during an Archipelago run, and books sent home no longer end up in the air or under scenery.&#13;
+&#13;
+**Seeds:** seeds made with 3.0.4 keep working with 3.0.5, so there is no need to restart a run in progress. **Hosts:** the apworld has a change, so replace `librarian.apworld` with the 3.0.5 one. The SlotLock fix only applies to seeds made with it. Old seeds still work, but keep the old behaviour.&#13;
+&#13;
+## Install / upgrade&#13;
+&#13;
+Download `Librarian-AP_v3.0.5.zip` and `librarian.apworld`. Merge the zip's `Librarian/` folder over the game folder, and replace `librarian.apworld` in `custom_worlds/`.&#13;
+&#13;
+The zip carries a fresh `ap_config.json`, so merging replaces your saved server and slot. Back up `Librarian/Binaries/Win64/Mods/Librarian-AP/Scripts/ap_config.json` first if you want them back, or just type them in again.&#13;
+&#13;
+## New&#13;
+&#13;
+- **New trap: Return to Origin.** Up to 10 random loose books lying away from their own spot go back to it, the way the Recall Stone sends them. Books you are holding, books on a shelf and books you have not unlocked are never touched, so no check is lost. It joins the trap weights (`trap_weights`, default 2); seeds need the new `librarian.apworld` to include it.&#13;
+- **No Steam achievements during an Archipelago run.** While you play a seed, the game no longer unlocks Steam achievements, so a run can't hand out achievements you didn't earn the normal way. Playing the base game without Archipelago is unchanged and keeps its achievements.&#13;
+- **A notice when versions differ.** If the seed was made with a different apworld version than your mod, the game now tells you when you connect.&#13;
+- **The F8 report lists what each waiting series still needs.** For every series that is still locked, it shows how many more bundles it needs.&#13;
+&#13;
+## Fixes&#13;
+&#13;
+- **SlotLock: a locked Librarian slot no longer puts its checks in sphere 1.** With SlotLock on, a Librarian slot that is meant to be locked could still have its checks counted as reachable at the very start. They now wait until the slot is unlocked, as intended. This is fixed in the apworld, so host with the new `librarian.apworld`. It affects new seeds only.&#13;
+- **A book sent home no longer hangs in the air or lands under scenery.** Books sent back by the Recall Stone now settle on the floor where they belong.&#13;
+</content>
+    <link href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.5"/>
+  </entry>
+  <entry>
     <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12</id>
     <title>Team Fortress 2 Mann vs Machine v1.18.12</title>
     <updated>2026-12-10T19:20:46+00:00</updated>
@@ -2029,5 +1776,118 @@ new stuff (since 0.5.5):&#13;
 - UT Map Tracker Support&#13;
 - Location Scouting and better displaying of checks on item cards</content>
     <link href="https://github.com/EdricY/Bouncy-Loot-God/releases/tag/be-103"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Alchav/Archipelago/releases/tag/rby-7b2</id>
+    <title>Pokemon Yellow v7b2</title>
+    <updated>2026-12-11T18:21:06+00:00</updated>
+    <author>
+      <name>Alchav</name>
+    </author>
+    <content>- Entrance shuffle fixes and improvements. Mapped entrance shuffle might work correctly now.&#13;
+- Changed patch extensions to .aprbyred, .aprbyblue, and .aprbyyellow, preventing conflicts with the older Pokémon Red/Blue apworld.&#13;
+- Fixed Pokémon availability logic involving static encounters and evolutions.&#13;
+- Universal Tracker fixes.</content>
+    <link href="https://github.com/Alchav/Archipelago/releases/tag/rby-7b2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.6</id>
+    <title>Kingdom Hearts III v2.0.6</title>
+    <updated>2026-12-11T19:15:41+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## KH3 Client
+
+- The YAML Creator remembers your player name the next time you open it.
+- Double-click a Melody of Memory song to add or remove it from the whitelist or blacklist. Editing the list keeps your scroll position.
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/WolfBoi008/Block-Tales/releases/tag/6.1.0</id>
+    <title>Manual_BlockTales_WolfBoi008 v6.1.0.post2</title>
+    <updated>2026-12-11T19:34:47+00:00</updated>
+    <author>
+      <name>WolfBoi008</name>
+    </author>
+    <content># Known Issues&#13;
+#111: The logic for *many* Checks is hard to understand due to overlaps between the Checks and the amount of logic that's already handled by the Regions and/or Events. Fixing all of these would take a long time, but would make the logic more legible and understandable at a glance. May want some help with this.&#13;
+# Changelog (since last Stable)&#13;
+- **Updated the Manual to the new Unstable version for testing purposes.**&#13;
+  - As a result of this, the `BUX Shop Hints` Option has been removed and has been replaced with the new `scoutable` feature.&#13;
+  - This also required some of the BUX Checks to have their logic slightly rewritten due to a known bug with Manual. It shouldn't change anything for Players, though.&#13;
+- **Finished the Chatsanity Checks for Chapters 4 and 5.**&#13;
+- Added a few missing NPCs from Chapter 2 + fixed a few NPC typos that were spotted. (@IveBenGamin)&#13;
+- Added a Check for the Pirate Spirit Enemy Captain Trotter can spawn during his fight.&#13;
+- Made the Call: Brad Thaniyel Card exclusive to the Pure of heart.&#13;
+- Made the Gold Bar Robur gifts the Player exclusive to the Pure of heart.&#13;
+- Placed the Chapter Complete Checks in the rooms where the Chapters are completed for convenience.&#13;
+- Moved the Cultist Noob Check to Meadows [2].&#13;
+- Moved the Mold Man Check to Avarice [2]. (@FNatFmaster)&#13;
+- Moved all of the YAML Options to the Options.json file.&#13;
+- Moved the Checks that are in The Firebrand room to be in that room and not Mount Red Sun.&#13;
+- Renamed `The Magnificent` to `Opticus the Magnificent`.&#13;
+- Updated the wording on some of the internal hooks.&#13;
+# Bug Fixes&#13;
+- Fixed the Ghostwalker...? Check not requiring Hyperball or Bounce when it should. (@tomtherockstar)&#13;
+- Fixed some other Checks not logically requiring Bounce when they should.&#13;
+  - This includes the Speed Spin in Caves Check, which was also not logically requiring Train Ticket.&#13;
+- Fixed the Tree NPC in the Blackrock Mountains not requiring Bomb when it should, if not mistaken.&#13;
+  - This may fix the issue of the Bomb Item being placed past the Spiky Killbot in some cases, but please [submit an Issue](https://github.com/WolfBoi008/Block-Tales/issues) if this happens again!</content>
+    <link href="https://github.com/WolfBoi008/Block-Tales/releases/tag/6.1.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.13</id>
+    <title>Donkey Kong 64 v2.0.13</title>
+    <updated>2026-12-11T19:50:29+00:00</updated>
+    <author>
+      <name>2dos</name>
+    </author>
+    <author>
+      <name>AlmostSeagull</name>
+    </author>
+    <author>
+      <name>Ballaam</name>
+    </author>
+    <author>
+      <name>Green Bean</name>
+    </author>
+    <author>
+      <name>Killklli</name>
+    </author>
+    <author>
+      <name>Lrauq</name>
+    </author>
+    <author>
+      <name>PoryGone</name>
+    </author>
+    <author>
+      <name>Umed</name>
+    </author>
+    <content>DK64 Randomizer APWorld file for Archipelago version 2.0.13
+
+This release contains the dk64.apworld file that can be used with the Archipelago multiworld randomizer.</content>
+    <link href="https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.13"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Alchav/Archipelago/releases/tag/rby-7b3</id>
+    <title>Pokemon Yellow v7b3</title>
+    <updated>2026-12-11T21:28:53+00:00</updated>
+    <author>
+      <name>Alchav</name>
+    </author>
+    <content>- Hopefully fixes a crash with Viridian Pokémart.</content>
+    <link href="https://github.com/Alchav/Archipelago/releases/tag/rby-7b3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Wakamu/Archipelago/releases/tag/0.4.1</id>
+    <title>Archipelago Visual Tracker v0.4.1</title>
+    <updated>2026-12-11T22:03:36+00:00</updated>
+    <author>
+      <name>Wakamu</name>
+    </author>
+    <content>- Fixed clear_mapping_state when cts.use_split is now tracker_core.use_split (UT 0.3.9)</content>
+    <link href="https://github.com/Wakamu/Archipelago/releases/tag/0.4.1"/>
   </entry>
 </feed>
