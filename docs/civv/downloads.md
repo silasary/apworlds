@@ -1,9 +1,12 @@
 # Civilization V
 
 ## Latest
-- <a href="https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.10/civv.apworld">Latest Version (0.10.10)</a>
+- <a href="https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.11/civv.apworld">Latest Version (0.10.11)</a>
 
 ## All Versions
+
+#### v0.10.11
+- <a href="https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.11/civv.apworld">https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.11/civv.apworld</a>
 
 #### v0.10.10
 - <a href="https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.10/civv.apworld">https://github.com/1313e/Civ-V-AP-World/releases/download/v0.10.10/civv.apworld</a>

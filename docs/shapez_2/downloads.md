@@ -1,9 +1,12 @@
 # shapez 2
 
 ## Latest
-- <a href="https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.4/shapez_2.apworld">Latest Version (1.1.3.post2)</a>
+- <a href="https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.5/shapez_2.apworld">Latest Version (1.1.3.post3)</a>
 
 ## All Versions
+
+#### v1.1.3.post3
+- <a href="https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.5/shapez_2.apworld">https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.5/shapez_2.apworld</a>
 
 #### v1.1.3.post2
 - <a href="https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.4/shapez_2.apworld">https://github.com/BlastSlimey/2hapezipelago/releases/download/1.1.4/shapez_2.apworld</a>

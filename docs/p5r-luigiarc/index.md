@@ -1,6 +1,6 @@
 # Persona 5 Royal (luigiarc)
 
-
+An integration test for P5R chests, Palace clears, and confidant abilities.
 
 
 ## Downloads
@@ -9,9 +9,12 @@
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
+### Persona 5 AP Setup Guide
+
+A guide to testing Persona 5 Royal Palace checks and goals with Archipelago.
+
+- <a href="setup_en">English by luigiarc</a>
 
 ## Other Documentation files
 - <a href="en_Persona_5_Royal">en_Persona_5_Royal</a>
