@@ -163,6 +163,21 @@
       "title": "Perfect Dark (PC) AP v0.7.0",
       "version_simple": "0.7.0",
       "world_version": "0.7.0"
+    },
+    "pd-v0.8.0": {
+      "created_at": "2026-12-11T05:42:45Z",
+      "description": "This update fixes a lot of issues and adds other requested features. There is currently only a build for Windows. It can be played on Linux with Wine.\r\n\r\nIf you are updating, download and drag all the files inside the new build folder to your old pd-ap folder and replace the files. For more info on setting up, check out the [setup guide](https://github.com/ajeloom/Perfect-Dark-PC-AP/blob/main/worlds/perfect_dark/docs/setup_en.md).\r\n\r\nThe new client is only compatible with v0.8.0 apworld. Any multiworlds started before this update will not work with the new client.\r\n\r\n## New Features\r\n- Cheese Hunt Goal\r\n  - Collect a set amount of cheese.\r\n- Glassanity\r\n  - Checks for destroying glass in missions.\r\n- Mission Unlock Item option\r\n  - Three options:\r\n    - Start with all missions.\r\n    - Each mission is one item that unlocks every difficulty you set.\r\n    - Each mission is separated into items for each difficulty you set.\r\n- Cloak Trap\r\n- Starting Items option\r\n- Added the random options to the YAML\r\n## Changes\r\n- Combined all the difficulty options into one option.\r\n- Removed the Complete Missions and Challenges goal.\r\n- Removed Start with Mission and Weapon options.\r\n- Removed Excluded Challenges option.\r\n- Multiplayer Unlocks are now part of the the challenge option.\r\n- It can now show multiple textboxes when you receive or sent an item.\r\n- Replaced the console with an in-game console.\r\n- Pick ups required for Pickupsanity will be highlighted green if they have not been picked up.\r\n- Renamed Challenges In Item Pool option to Challenge Unlock Item.\r\n- Made some options automatically enabled to prevent failed generations.\r\n- Made Prog. One Gun have infinite ammo again.\r\n- Skedar Ruins checks will only have filler items on Complete Skedar Ruins goal.\r\n- You can now cancel connection while it is trying to connect in the Connection Info menu.\r\n## Logic Adjustments\r\n- Changed the logic on the later challenges to require less weapons for Normal challenge logic.\r\n- Alien Medpack and Suitcase are no longer needed for Agent.\r\n- In Prog. Weapon/One Gun, some checks that required a specific weapon in missions (e.g. RC-P120 in CI Defense) can now be done without unlocking that weapon.\r\n- Changed the logic for Crash Site to require less weapons.\r\n- Changed the logic so you do not need DY357-LX on Perfect logic for Maian SOS.\r\n- Fixed logic on Maian SOS so you can leave the room without the hover bed.\r\n- Fixed issue where it did not require Elvis for the proximity mine pick up check on Deep Sea.\r\n- Fixed logic to include any explosive for certain checks.\r\n- Made harder missions require better weapons for Prog. Types.\r\n- Fixed issue where you still needed X-Ray Scanner on Perfect logic for Pelagic II.\r\n## Bug Fixes\r\n- Fixed a bug where there was duplicate items in the item pool.\r\n- Fixed a bug where it would remove weapons you needed during a mission when getting a Progressive Weapon in Prog. One Gun.\r\n- Fixed a bug where ammo refills did not work for normal weapon progression.\r\n- Fixed a bug where the server address text would overlap in the connection info menu.\r\n- Fixed a bug where it did not show text for the item you sent to another player.\r\n- Fixed a bug where the cinema was not showing cutscenes for completed missions.",
+      "download_url": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.0/perfect_dark.apworld",
+      "has_manifest": true,
+      "hash_sha256": "fbae667ecfd9ffad5a89d6f0711cdbb23c6b82adb648af01406979ff418c5e3e",
+      "html_url": "https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/tag/pd-v0.8.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 69319,
+      "source_url": "https://api.github.com/repos/ajeloom/Perfect-Dark-PC-AP",
+      "tag": "pd-v0.8.0",
+      "title": "Perfect Dark (PC) AP v0.8.0",
+      "version_simple": "0.8.0",
+      "world_version": "0.8.0"
     }
   },
   "webworld_theme": "grass"

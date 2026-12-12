@@ -4,11 +4,17 @@
 
 
 ## Downloads
-- <a href="https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.7.0/perfect_dark.apworld">Latest Version (0.7.0)</a>
+- <a href="https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.0/perfect_dark.apworld">Latest Version (0.8.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
+### Multiworld Setup Guide
+
+A guide to setting up Perfect Dark for MultiWorld.
+
+- <a href="setup_en">English by ajeloom</a>
+
+## Other Documentation files
+- <a href="game_info">game_info</a>
