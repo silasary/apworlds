@@ -79,9 +79,13 @@ for world in index_manager.files:
                 if "unready" not in manifest.setdefault("flags", []):
                     manifest["flags"].append("unready")
 
+            any_have_manifest = any(v.get("has_manifest", False) for v in versions)
             for version in versions:
                 if version.get("ignore", False):
                     continue
+                # if any_have_manifest and not version.get("has_manifest", False):
+                #     continue
+
                 tag_str = version["world_version"]
                 if tag_str.lower().startswith(world.stem):
                     tag_str = tag_str[len(world.stem) :].lstrip("-_")
