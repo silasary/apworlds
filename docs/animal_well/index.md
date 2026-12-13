@@ -6,12 +6,16 @@ helpful and ominous as you discover unconventional upgrades and unravel the well
 
 
 ## Downloads
-- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/0.5.5/animal_well.apworld">Latest Version (0.5.5)</a>
+- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.6/animal_well.apworld">Latest Version (0.5.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_ANIMAL WELL">English</a>
+- <a href="en_ANIMAL_WELL">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the ANIMAL WELL Randomizer for Archipelago multiworld games.
+
+- <a href="setup_en">English by Scipio Wright</a>
 

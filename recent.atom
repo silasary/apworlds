@@ -2,310 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-12T18:16:42.541651+00:00</updated>
+  <updated>2026-12-13T00:22:54.725205+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.1</id>
-    <title>Manual_FantasyLife_JBtheShadow v1.3.1</title>
-    <updated>2026-12-08T13:47:37+00:00</updated>
-    <author>
-      <name>JBtheShadow</name>
-    </author>
-    <content># Changes:&#13;
-* Logic for Master licenses was tweaked so custom rule `has_license` requires Chapter 6 instead of Chapter 7;&#13;
-* Level and Skill packs had their names and categories renamed to conform with unit tests;&#13;
-* Item rarity locations have been readded to reduce the number of failed world gens; &#13;
-# Fixes:&#13;
-* Rules validating chapter requirement for licenses, levels and skill levels has been rewritten to be deterministic;&#13;
-  * There were edge cases where the same rank could also require a different number of chapters;&#13;
-# TODO:&#13;
-* [ ] Same as previous releases&#13;
-&#13;
-There shouldn't be any changes in the yaml from v1.3.0. Use the launcher's Options Creator or Generate Template Options for an up-to-date yaml.</content>
-    <link href="https://github.com/JBtheShadow/APManuals/releases/tag/v1.3.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wilsonao/ff8_arch/releases/tag/v0.11.0</id>
-    <title>Final Fantasy VIII v0.11.0</title>
-    <updated>2026-12-08T20:19:52+00:00</updated>
-    <author>
-      <name>ff8_arch</name>
-    </author>
-    <content>## Install
-
-1. Archipelago **Launcher** → **Install APWorld** → pick `ff8.apworld` (or copy it into `custom_worlds/`), then restart the Launcher.
-2. Optional: drop `ff8_ap_tracker.zip` into PopTracker's `packs/` folder.
-3. Optional: `ff8_visual_tracker.zip` is a map preset for the [Archipelago Visual Tracker](https://github.com/Wakamu/Archipelago/releases/latest) — see **Visual Tracker** below.
-
-### Visual Tracker
-
-`ff8_visual_tracker.zip` pins every FF8 check on clickable world / extras / GF-ability maps inside the Archipelago Visual Tracker client. To use it:
-
-1. Install [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker) (`tracker.apworld`) and [`visualtracker.apworld`](https://github.com/Wakamu/Archipelago/releases/latest) via **Launcher → Install APWorld**, then restart the Launcher.
-2. Copy `ff8_visual_tracker.zip` into the `visual_packs/` folder of your Archipelago install (create it next to `custom_worlds/` if missing). Do **not** unzip it.
-3. Launcher → **Visual Tracker**, connect to your server/slot; the FF8 preset is picked up automatically.
-
-Visual Tracker support grew out of a community map layout contributed by **caedesender** (Discord) — thank you!
-
-Requires Archipelago 0.6.7+ and *Final Fantasy VIII* Steam 2013 (`FF8_EN.exe`). Setup guide: the **Final Fantasy VIII** page on your WebHost, or the [Player Guide](https://github.com/wilsonao/ff8_arch/blob/main/docs/player-guide.md).
-
-
-## What's Changed
-* Release v0.11.0: unearnable-check fixes, magic ledger floor, cameo GFs, Ragnarok hold, magic tuning by @wilsonao in https://github.com/wilsonao/ff8_arch/pull/13
-
-
-**Full Changelog**: https://github.com/wilsonao/ff8_arch/compare/v0.10.0...v0.11.0</content>
-    <link href="https://github.com/wilsonao/ff8_arch/releases/tag/v0.11.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.10</id>
-    <title>PokePark v1.2.10</title>
-    <updated>2026-12-08T21:01:20+00:00</updated>
-    <author>
-      <name>Joe Mama (Mekurushi)</name>
-    </author>
-    <content>- fixed in-game text buffer truncation&#13;
-**Full Changelog**: https://github.com/Mekurushi/Archipelago_Pokepark/compare/1.2.9...1.2.10</content>
-    <link href="https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.10"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.5</id>
-    <title>Final Fantasy Resonance v0.33.5</title>
-    <updated>2026-12-08T21:51:00+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>Another tester build on the way to v0.34.0, so it's marked pre-release. The big one here is scaling: you all said v0.33.4 was too easy, and I found it too spongy late, so Normal hits harder early and enemies lose HP as you level past 30. There's also a new boss, Archwitch Fina, and a fix for Leviathan's black battle. She's a new location, so you need a new seed.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.5, build `44ea9ff5`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.5, build `bd759a82`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from this release together. The mod logs `version 0.64.5 (build 44ea9ff5)` to `UE4SS.log` when it loads, and the client prints `world version 0.33.5 (build bd759a82)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed. The options are the same as v0.33.4 (only `final_boss_fragments` now goes up to 73), so your old yaml works, but a v0.33.4 seed won't have Archwitch Fina.&#13;
-- For UE4SS, take a `zDEV-UE4SS_v3.0.1-...` zip from the "Experimental Release Archive 2" release, such as `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip`. v4.0.0 works too.&#13;
-&#13;
-### What's changed since v0.33.4&#13;
-&#13;
-**Scaling.** Nothing in scaling had changed since v0.33.0, but low-level runs showed the problem: too soft early, too spongy late. The full numbers are in [docs/scaling.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/scaling.md).&#13;
-&#13;
-- On Normal, enemies sit at 95% to 100% of your party's level (was 92%) with 85% to 100% HP (was 70% to 85%). So early fights take a few more hits.&#13;
-- Past party level 30, enemy HP tapers off: 4.5% less for each level, down to a floor. At party level 40 a Normal enemy has about 71% HP, at 60 about 36%. Bosses taper much less (1% a level), so they stay a real fight. Enemy and boss damage don't taper.&#13;
-- Expert is a step harder than the new Normal: enemies at 100% to 103% of your level with up to 115% HP and power, and bosses up a bit too.&#13;
-- Casual and Normal bosses are the same as before.&#13;
-- The Custom sliders default to the new Normal (enemy level and HP 100).&#13;
-&#13;
-**New boss.**&#13;
-&#13;
-- Archwitch Fina on the Battlefield in Fina's Psyche. Walk up to her sprite to start the fight. Winning sends "Fina's Psyche: Archwitch Fina" and gives a Crystal Fragment. That's 73 bosses, and a default seed has 58 fragments to find.&#13;
-&#13;
-**Fixes.**&#13;
-&#13;
-- Leviathan's battle was black again if you loaded a save that was already in Lake Dorr. The battle stage is set before the map loads now, so it shouldn't matter where you load.&#13;
-&#13;
-**For testing only.**&#13;
-&#13;
-- A console command, `ffrap_encounters`, for random battles in Fina's Psyche. More below.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **Scaling, on Normal:** under party level 20, do field fights take a few more hits now without being a slog? Past 40, do enemies and bosses go down faster than on v0.33.4 while still hitting hard? Try Expert for a while too: is it a step harder? Tell me your party level and strength when you report.&#13;
-- **Leviathan:** save in Lake Dorr, quit to the title, load that save and go straight to him. Does the battle show the lake, and can you finish it?&#13;
-- **Archwitch Fina:** does her sprite stand on the Battlefield, does walking up start the fight, and does the win send her check and a fragment?&#13;
-- **Random battles in Fina's Psyche:**&#13;
-  - On the Battlefield with random battles on: do you get any? If not, open the UE4SS console there, run `ffrap_encounters`, and send me the `encounters:` line.&#13;
-  - In the Psyche's forest or camp, run `ffrap_encounters`, then `ffrap_encounters add`, and walk around for a minute. Do battles start? Does the game stay up? If nothing happens, leave the map, come back, and run `ffrap_encounters add` again. Send me every `encounters:` line either way, and if it crashes, the crash files below.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- A story boss win shows no item pop-up. That's expected: the check goes out and the item comes in the feed.&#13;
-- When two checks come at once (a chest right after a boss win), the second pop-up can show the game's own item. The check is still sent.&#13;
-- A boss sprite blinks out while a menu or scene is open and comes back half a second after.&#13;
-- Not in yet: Gilgamesh and the character-quest bosses, merchant ship 5 (a radar part), and the Chamber of Arms pedestals whose base weapon no location holds.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/tag/V3.0.3</id>
-    <title>Hunie Pop v3.0.3</title>
-    <updated>2026-12-09T00:44:19+00:00</updated>
-    <author>
-      <name>Dotsofdarkness</name>
-    </author>
-    <content>- (APWorld) added ability to hint girl names to find their unlock item&#13;
-- (Client) fixed some debug messages being sent to layers console&#13;
-- (Client) Added codes "$voidfiller" to remove filer items that still need to be processed and "$rebuild" to rebuild the save game from locations obtained&#13;
-&#13;
-&#13;
-V3.0.2 Changelog&#13;
-- (Client) Fixed locations checked in main menu not correctly showing&#13;
-- (Client) Fixed shop items reappearing after save/quit&#13;
-- (Client) Fixes issue with save game not saving at correct time resulting in missing locations/items in game&#13;
-&#13;
-V3.0.1 Changelog&#13;
-- (APWorld) Fixed Issue with connecting with Universal Tracker&#13;
-- (APWorld) fixed typos in hunie_to_muney YMAL option&#13;
-- (Client) Fixed Errors if save file was not present after connecting to a slot&#13;
-- (Client) Added Connecting screen while trying to connect to a server&#13;
-- (Client) fixed sending locations causing game freezing&#13;
-- (Client) properly send goal location in case server has auto release disabled&#13;
-&#13;
-V3.0.0 Changelog&#13;
-- (Client) Swapped networking from DotsWebsocket/CursedArchipelagoClient to Archipelago.MultiClient.Net/c-wspp-websocket-sharp&#13;
-- - playing on Linux should now work through wine/proton (will work on trying to get native Linux to work later)&#13;
-- (Apworld/Client) added option/logic for disabling girl questions&#13;
-- (Apworld/Client) added option/logic for disabling girl gifts&#13;
-- (Apworld/Client) added option/logic for locking shop slots behind getting "Shop Pass" items&#13;
-- (APWorld) moved logic over to Rule Builder&#13;
-- (Client) Save file is now stored server side through datastorage&#13;
-- (Client) added the ability to convert hunie to money through the shop the ratio can be changed through YMAL option&#13;
-- (Client) when talking to a girl you have a &gt;50% change to be asked a question if you haven't learned all their details&#13;
-- (Client) Added code "$toggledeathlink" to toggle deathlink off/on&#13;
-HOTFIX&#13;
-- disable cheats used in dev&#13;
-&#13;
-&lt;br&gt;&lt;/br&gt;&#13;
-CLIENT INSTALLATION INSTRUCTIONS:&#13;
-- Have Hunie Pop Installed&#13;
-- Download Hunie Pop Archipelago plugin (See Releases for latest version)&#13;
-- Extract and copy the contents of "Hunie Pop Archipelago plugin.zip" to the directory where "HuniePop.exe" is if it asks you to overwrite files click yes&#13;
-- NOTE if you get a game crash when starting the game make sure that in "{huniepop game directory}/BepInEx/config/BepInEx.cfg" the 2nd last option is "type = MonoBehaviour" not "type = Application"&#13;
-&#13;
-&#13;
-&#13;
-APWORLD INSTALLATION INSTRUCTIONS:&#13;
-- Have Archipelago Launcher Installed (latest release found here: https://github.com/ArchipelagoMW/Archipelago/releases/latest )&#13;
-- Download Huniepop APWorld (See Releases for latest version)&#13;
-- Select "Install APWorld" in launcher and select Huniepop APWorld you downloaded&#13;
-- Restart launcher for APWorld to properly install&#13;
-- (Optional but Recomended)Select "Generate Template Options" to generate default Huniepop YMAL&#13;
-&#13;
-&#13;
-&#13;
-POPTRACKER INSTALLATION INSTRUCTIONS:&#13;
-- copy "Hunie Pop Archipelago poptracker.zip" to your poptracker "packs" folder</content>
-    <link href="https://github.com/DotsofdarknessArchipelago/HuniePopArchipelago/releases/tag/V3.0.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.1</id>
-    <title>DOOM Eternal v0.8.1</title>
-    <updated>2026-12-09T01:52:56+00:00</updated>
-    <author>
-      <name>snowzzrra</name>
-    </author>
-    <content># DOOM Eternal Archipelago v0.8.1 — Setup Fixes and Clearer Options&#13;
-&#13;
-v0.8.1 is a fix release focused on the launcher. Setup now asks before downloading tools, waits for DOOM Eternal to close before confirming an install, and explains each failure in plain words. Linux/Proton setup, the Check Setup doctor and Support Reports were fixed, the first zombies of the campaign stay vanilla (so you don't get absolutely blown up), and the difficulty options have clearer descriptions.&#13;
-&#13;
-Use **Mod 0.8.1** with **Sentinel Core 2.0.0**. The Core is unchanged.&#13;
-&#13;
-## Compatibility&#13;
-&#13;
-- **Updating the APWorld is optional.** Rooms generated with **APWorld 0.8.0** work with **Mod 0.8.1**, and you can keep playing them. All launcher fixes apply to them.&#13;
-- **APWorld 0.8.1** only matters for new rooms: it keeps the opening zombies vanilla and has the clearer option descriptions below. Create Player in the 0.8.1 launcher already shows the new descriptions. A 0.8.0 room keeps the enemies it was generated with.&#13;
-- Your YAMLs from 0.8.0 still work without changes.&#13;
-&#13;
-## Setup and installation&#13;
-&#13;
-- Before downloading a tool it needs, the launcher asks first and shows its name, version, purpose and source. Choosing **Not now** pauses setup until you allow the download.&#13;
-- After EternalModInjector closes, the launcher asks whether it finished without errors. **Yes** stays disabled while DOOM Eternal is running, because the game must stay closed until **SETUP READY**.&#13;
-- If DOOM Eternal is opened before the room's save is ready, the launcher warns you that this session won't have the room's enemies or items, and tells you to restart the game after **SETUP READY**.&#13;
-- Each setup failure now says what happened and what to do next. Examples: the save folder is missing, the settings file couldn't be written, the game is still running, or the installation stopped to protect your files (with the reason).&#13;
-- **SETUP READY** is shown once per room setup, with a reminder that **Continue** and **New Game** use the room's AP save, not your normal slots.&#13;
-- Rooms build correctly in deep Windows folders: map packing uses short temporary paths. If a path is still too long, setup stops with a clear message instead of a broken build.&#13;
-- Installing a room removes leftover Archipelago enemy entries from a previous room before patching the game's enemy resources.&#13;
-- Typing `ap_finish_encounter` in the launcher chat now explains that it is a game console command (open the console with **~**) instead of sending it to the room.&#13;
-&#13;
-## Linux/Proton&#13;
-&#13;
-- Setup under Proton reads the game and save paths from the launcher's settings instead of stopping to ask for them.&#13;
-- Disconnecting or closing the launcher also closes the previous session's client, so it no longer lingers and blocks the next setup.&#13;
-&#13;
-## Check Setup and recovery&#13;
-&#13;
-- An unfinished installation record from a different room is archived automatically when you set up a new room. Check Setup also offers **Archive the unfinished installation record** when one is in the way.&#13;
-- Check Setup no longer reports an old setup failure after a later setup succeeded.&#13;
-- The mod-building tool is only offered for repair when its verification fails. On platforms where it can't run, the only action is to remove it.&#13;
-&#13;
-## Enemies&#13;
-&#13;
-- The first zombies of **Hell on Earth**, in the opening tutorial fight, now always stay vanilla. Requires a room generated with **APWorld 0.8.1**.&#13;
-&#13;
-## Options&#13;
-&#13;
-- **Enemy Preset** now describes each preset with its real numbers: the share of weak, heavy and super-heavy enemies at the start and end of the campaign, how many special enemies can fight you at once, how many extra enemies each fight gets, and the health and damage ranges. **Piñata Party** was described wrong: it favors Maykr Drones and Blood Maykrs, not Lost Souls and Buff Totems.&#13;
-- Rewrote the descriptions of **Campaign Difficulty**, **Logic Difficulty**, **Progressive Difficulty**, **Enhanced Melee Damage**, **Easier Secret Encounters** and **Mastery Requirements** to say what they do.&#13;
-- The difficulty names match the game: **I'm Too Young to Die** and **Ultra-Violence**. YAML values are unchanged.&#13;
-- The error for an invalid Logic Difficulty lists the right values: **0 (Expert), 1 (Standard), 2 (Relaxed)**.&#13;
-&#13;
-## Launcher&#13;
-&#13;
-- The new setup dialogs and failure messages, the new option descriptions and Check Setup actions are translated to **Português (Brasil)**.&#13;
-&#13;
-## Support Reports&#13;
-&#13;
-- Always include the session client's logs.&#13;
-- Include larger map package specs (up to 2 MiB).&#13;
-- Spawn positions keep the rows of the map you're on, and say when the list may have been capped.&#13;
-- Encounters are grouped per map, and warnings keep their real severity.&#13;
-- The launcher log rotates instead of growing forever.&#13;
-- Ammo Refill requests are logged step by step with an ID, so a refill that doesn't arrive can be traced.&#13;
-&#13;
-**v0.8.1 works with rooms from APWorld 0.8.0 and 0.8.1. Update the APWorld only if you want the vanilla opening zombies and the new option descriptions in new rooms.**&#13;
-</content>
-    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/247Tossing/cyberpunk_archipelago/releases/tag/v0.7.7</id>
-    <title>Cyberpunk 2077 v0.7.7</title>
-    <updated>2026-12-09T14:03:58+00:00</updated>
-    <author>
-      <name>247Tossing</name>
-    </author>
-    <content>**Cyberpunk Archipelago v0.7.7 (Bugfix &amp; Stability Update)**&#13;
-&#13;
-**Goal &amp; Ending Fixes**&#13;
-• Fixed **"Complete Any Ending W/ All Side Quests"** completing the run early as soon as an ending was reached — it now waits until all required side quests are finished (#57)&#13;
-• Fixed the **Phantom Liberty ending** (*Things Done Changed*) not triggering run completion when credits roll (#56)&#13;
-• Fixed **"Complete Only Phantom Liberty Questline"** allowing base-game endings to finish the run&#13;
-• Run completion now properly retries on reconnect if you finished an ending or final side quest while offline&#13;
-&#13;
-**Progression &amp; Multiworld Generation Fixes**&#13;
-• Fixed a generation bug that could place all checks into Sphere 1 instead of properly gating districts behind access tokens&#13;
-• Fixed district restrictions missing **5 Badlands subdistricts** (Laguna Bend, Sierra Sonora, SoCal Badlands, Yucca, Morro Rock)&#13;
-• Fixed missing quest prerequisites, **The Beast In Me** / **Archer Quartz "Bandit"** region logic, and **Tarot 23–26** checks&#13;
-• Added **Marty Jenklow** (Aldecaldos camp gunsmith) to the checks automatically released when the camp moves after *Queen of the Highway*&#13;
-• Fixed progressive **Overheat**, **Short Circuit**, and **Reboot Optics** quickhack tier upgrades&#13;
-&#13;
-**Connection, Save &amp; Gameplay Fixes**&#13;
-• Fixed items and Eddies duplicating when reconnecting to a room&#13;
-• Fixed items leaking across different saves or being skipped when starting a new seed on an existing character&#13;
-• Fixed items and Eddies being lost if received during loading screens or cutscenes, and sped up syncing large item backlogs on reconnect&#13;
-• Fixed **Tarot** pickups done offline not syncing when reconnecting&#13;
-• Fixed **Vendor Sanity** checks letting you spend Eddies while disconnected without sending the check (vendor checks are now hidden until connected)&#13;
-• Fixed **DeathLink** posting death messages in chat even when forgiven by DeathLink Amnesty, and fixed DeathLink getting stuck disabled after revivals&#13;
-• Improved connection stability, TLS/certificate reliability (including Linux/Proton), disconnect reliability, and reduced in-game stutter and log spam&#13;
-&#13;
-**Compatibility**&#13;
-• Includes updates to **both** the APWorld and the in-game mod (`CyberpunkAP.dll` + RedScript + CET bridge). Please update both together.&#13;
-• Generating new seeds with `0.7.7` is recommended for the generation/progression fixes, though the updated client remains compatible with existing `0.7.5`/`0.7.6` rooms.&#13;
-</content>
-    <link href="https://github.com/247Tossing/cyberpunk_archipelago/releases/tag/v0.7.7"/>
-  </entry>
   <entry>
     <id>https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.0-rc2</id>
     <title>Kirby &amp; The Amazing Mirror v1.0.0rc2</title>
@@ -863,6 +564,17 @@ Use **Mod 0.7.4** with **APWorld 0.7.3** and **Sentinel Core 1.1.4**. The APWorl
 **These fixes do not require a new room. Rooms generated with APWorld 0.7.1, 0.7.2 and 0.7.3 work with v0.7.4. If you installed the room package while an alias was active, the launcher asks for one update after you install v0.7.4; select UPDATE ROOM PACKAGE once.**&#13;
 </content>
     <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ScipioWright/Archipelago-SW/releases/tag/v0.5.6</id>
+    <title>ANIMAL WELL v0.5.6</title>
+    <updated>2026-12-10T01:28:20+00:00</updated>
+    <author>
+      <name>ScipioWright</name>
+    </author>
+    <content>Updates from qwint to fix the Mock Disc swapping back to your inventory when continuing the game.&#13;
+Also, Disc Spike bunny no longer shows up on the tracker if it isn't a check (also fixed by qwint).</content>
+    <link href="https://github.com/ScipioWright/Archipelago-SW/releases/tag/v0.5.6"/>
   </entry>
   <entry>
     <id>https://github.com/threeandthreee/Archipelago/releases/tag/14.1.0</id>
@@ -1906,5 +1618,205 @@ Each individual location has its own logic, including each relic.&#13;
 **Full Changelog**: https://github.com/1-800-thewolf/AoM-Archipelago/compare/v1.3.7...v1.4.0&#13;
 </content>
     <link href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.2</id>
+    <title>DOOM Eternal v0.8.1.post2</title>
+    <updated>2026-12-12T18:43:43+00:00</updated>
+    <author>
+      <name>snowzzrra</name>
+    </author>
+    <content># DOOM Eternal Archipelago v0.8.2&#13;
+&#13;
+Bug fixes for checks that stop mid-session, Progressive Ammo Upgrades stuck on "Waiting for the game", setup on PCs with several Steam accounts, and a clearer launcher.&#13;
+&#13;
+Use **Mod 0.8.2** with **Sentinel Core 2.0.1**. Mod 0.8.2 still runs with Core 2.0.0, but the Fortress of Doom fix needs Core 2.0.1.&#13;
+&#13;
+## Compatibility&#13;
+&#13;
+- **APWorld 0.8.1 is unchanged.** Rooms generated with APWorld 0.8.0 and 0.8.1 work with Mod 0.8.2.&#13;
+- Your YAMLs still work without changes.&#13;
+&#13;
+## Connection&#13;
+&#13;
+- Fixed kill checks, pickups, received items and the connection itself freezing in the middle of a session on Windows, until you reconnected or restarted. A chat message with certain emoji or non-Latin characters (for example, Japanese) made the launcher stop reading the room connection, and everything stopped shortly after. The launcher now reads the connection as UTF-8, so any chat message is handled.&#13;
+- If the launcher can't read the room connection, it now reports an error instead of looking connected while nothing gets through.&#13;
+- If you are still on v0.8.1 and checks stop: disconnect and reconnect in the launcher **without closing the game**. The checks made while it was frozen are sent after reconnecting.&#13;
+&#13;
+## Items&#13;
+&#13;
+- Fixed Progressive Ammo Upgrades stuck on "Waiting for the game" after the first one ([#11](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/11)). Only the first ammo level was applied. Upgrades you already received are applied in order when you reconnect, without repeating a level you already have.&#13;
+- Progressive Ammo Upgrades beyond the fourth show as delivered instead of waiting forever. There are only four ammo levels.&#13;
+- Weapon masteries that arrive before their base mod ([#11](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/11)) now wait for it, and the Items tab shows "Waiting for &lt;mod&gt;" instead of "Waiting for the game". The mastery is applied as soon as the mod arrives.&#13;
+&#13;
+## Fortress of Doom&#13;
+&#13;
+- Fixed Fortress of Doom progression commands running without a player, which left some of their effects unapplied (Core 2.0.1).&#13;
+&#13;
+## Setup&#13;
+&#13;
+- On PCs with more than one Steam account that has DOOM Eternal saves, the launcher now picks the account with the most recent save and remembers it ([#12](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/12)). Before, the AP save could fail to prepare with a generic "couldn't be prepared" message.&#13;
+- If DOOM Eternal hasn't created its save folder yet, the launcher now tells you to start the game once from Steam, reach the main menu and connect again, instead of asking for a save folder.&#13;
+- While DOOM Eternal is still starting, the launcher now shows "Waiting for the game to finish loading." instead of "setup failed". The error only appears if the game connection really fails, or if loading takes longer than 2 minutes.&#13;
+- Installing a room no longer stops with "a safety check failed (recovery_pending)" when the launcher switches to a different Sentinel Core during the install.&#13;
+&#13;
+## Launcher&#13;
+&#13;
+- Dropdowns in Create Player no longer jump in size when you resize or maximize the window.&#13;
+- Info tooltips are easier to read: wider, with paragraphs, bullet lists and a larger font.&#13;
+- Buttons fit their text instead of stretching across the whole panel, and disabled buttons look disabled.&#13;
+- Keyboard navigation shows a clear green outline on the focused control. It only appears when you use Tab, not when you click.&#13;
+- Selected text in fields is readable, and field borders, switches and scrollbars stand out more from the background.&#13;
+- Help: the setup status sits next to its label, the "What's wrong?" list is tighter and looks clickable, and Check Setup results appear right below the buttons.&#13;
+- Play: received items have more spacing, the chat Send button is disabled until you join the room, and actions like Try again, Repair and Copy show a short confirmation next to the button.&#13;
+- Create Player: the "?" sits right next to each option name and shows the description when clicked.&#13;
+- Create Player: checkbox lists (victory requirements, traps, item lists) keep full-height rows at any window size, and Local/Non-local Items fit the window without a sideways scrollbar.&#13;
+- Create Player: Bestiary and Attributes start collapsed, Other settings comes before Multiworld, and DeathLink sits with Progression Balancing and Accessibility.&#13;
+&#13;
+**These fixes do not require a new room. Rooms that work with v0.8.1 keep working.**</content>
+    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.0.0</id>
+    <title>Refunct v2.0.0</title>
+    <updated>2026-12-12T19:49:57+00:00</updated>
+    <author>
+      <name>Spineraks</name>
+    </author>
+    <content># Version 2.0.0!&#13;
+&#13;
+# Brand new gamemode: Object Rando! &#13;
+&lt;img width="690" height="324" alt="image" src="https://github.com/user-attachments/assets/1b97a4b1-3784-409e-b3c9-69305bd9c648" /&gt;&#13;
+&#13;
+- Unlock every single object individually and touch platforms and cubes to get points. Reach certain scores to send checks. It is on by default, and you can choose if you want if off, play it in one go, or have it unlocked in 10 parts.&#13;
+  - I've just deleted that one platform you have to dive to to get to :)&#13;
+- In the yaml you can add this game mode. You can add it so you can complete it in one go, or so that 10 items are shuffled in the multiworld to progress.&#13;
+- The logic is very limited currently. That will mean you will probably surpass the score in logic quite easily. But at least currently we are super sure you can logically beat your game!&#13;
+- There might be plans to upgrade the game mode, maybe have every object be a check, or add more objects so you can tweak how many checks there are. Happy to hear your feedback!&#13;
+- This gamemode is included by default :3&#13;
+&#13;
+# Rename of downloads and executables&#13;
+- Instead of the weird `practice-windows` and `refunct-tas`, the standard new download name is now `archipelago-windows` and the executable is `refunct-archipelago.exe`. &#13;
+- Linux people, hi! o/ Make sure to double-check your launch command since the zip is now called `archipelago-linux.zip`&#13;
+- I updated the readme too.&#13;
+&#13;
+# Yaml&#13;
+- As long as I don't change major stuff, you can use your current yaml for all future version of the game!&#13;
+- When I add a minigame, it won't be included by default. &#13;
+- You can now remove lines from the `minigames_likeliness` option now, these minigames won't show up at all. You can also still put `:0` to disable them.&#13;
+  - Except when you can set the number of minigames to -1: in that case all minigames, even those missing, will be present. Only minigames with likeliness 0 will be excluded.&#13;
+- If you delete the *entire* `minigames_likeliness` option, all minigames will have the default weights and all of them might appear.&#13;
+&#13;
+# Other stuff&#13;
+- Relocate now has holiday cards :)&#13;
+- Added some logic paths to the main rando&#13;
+- Many small fixes since 1.8.0 (released separately as 1.8.0a-1.8.0f)&#13;
+- Changed initialization of data storage for block minigames, should be more efficient now</content>
+    <link href="https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.3</id>
+    <title>Lego Batman: The Video Game v1.0.3</title>
+    <updated>2026-12-12T20:00:47+00:00</updated>
+    <author>
+      <name>ZAPaDASH04</name>
+    </author>
+    <content>- Fixed Stealin the Show Minikit on the roof logic&#13;
+- Fixed Bat Boat Battle Red Brick Logic&#13;
+- Reimplement True Status Shuffle&#13;
+- Add Level ID to location names&#13;
+- Add APWorld version to slot data</content>
+    <link href="https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0</id>
+    <title>Kingdom Hearts III v2.1.0</title>
+    <updated>2026-12-12T22:07:51+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>Note: This is a new minor update where it is not recommended to be used on a current seed genned with 2.0.x; Gen a new seed/room for this one.&#13;
+&#13;
+## Bug fixes&#13;
+&#13;
+- Aqua's Spellweaver combo can now awaken the gears in 0.2.&#13;
+- Aqua and Mickey's team attack now works normally in the final fight in 0.2.&#13;
+- The Mickey Trap blocks other traps until it's finished.&#13;
+- The Mickey Trap is now disabled underwater.&#13;
+&#13;
+## Added&#13;
+&#13;
+- Added Level Lock, on by default in the YAML. Each of the first five qualifying worlds you unlock raises Sora's level cap by 7. Once you unlock all 6, the cap is lifted. XP earned at the cap is banked and applied when the cap goes up. This spreads level-up checks across progression spheres without making leveling feel like a grind.&#13;
+- Added support for the Epic Games Launcher Preview.&#13;
+&#13;
+## Misc&#13;
+&#13;
+- Refactored some code and removed unnecessary work.&#13;
+- Pak generation is about 20–30% faster.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Arcadia64/sotn-recomp-archipelago/releases/tag/0.6.1</id>
+    <title>Symphony of the Night (Recomp) v0.6.1</title>
+    <updated>2026-12-12T23:09:36+00:00</updated>
+    <author>
+      <name>Arcadia64</name>
+    </author>
+    <author>
+      <name>fdelduque</name>
+    </author>
+    <content>- Test build. Made for SymphonyRecomp v1.2.0p. v1.1.2p still works. Needs Archipelago 0.6.7 or newer
+- Logic fixes: the Entrance's attic above the mermans (Holy mail) needs flying, not the Gravity boots; the upper item in the Caverns' waterfall (Shiitake) needs the Leap stone or flying, or nothing with `tricks_in_logic`; the alcove in the Caverns' ice area (Onyx) doesn't take mid-air Gravity boots jumps; the Clock Tower past the bridge is in reach from the Castle Keep with the Gravity boots
+- Seeds made with 0.6.0 keep their map logic with this mod, which now has the rules of earlier versions too. For seeds made with this apworld, update the mod
+
+**Downloads**
+- [sotn-archipelago-mod.zip](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/sotn-archipelago-mod.zip): goes in recomp's `/mods/` folder
+- [sotn_recomp.apworld](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/sotn_recomp.apworld)
+- [Symphony-of-the-Night-Recomp.yaml](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/Symphony-of-the-Night-Recomp.yaml): default options
+
+**Setup**: 
+- See the [README](https://github.com/Arcadia64/sotn-recomp-archipelago#setup).
+</content>
+    <link href="https://github.com/Arcadia64/sotn-recomp-archipelago/releases/tag/0.6.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta</id>
+    <title>Civilization IV v0.5.2b0</title>
+    <updated>2026-12-13T00:00:09+00:00</updated>
+    <author>
+      <name>VincentSIFTD</name>
+    </author>
+    <content>This is mostly a boring security-related release (now that I'm coming closer to making this more public), but I also fixed a minor error in the victory handling.&#13;
+&#13;
+### Changelog:&#13;
+- Hardened the communications between the game and the client, you shouldn't notice any differences on the user side.&#13;
+- Fixed some of the victory conditions from the YAML not being recognized by the game&#13;
+&#13;
+### Installation Instructions:&#13;
+1. Unzip Civ4-Archipelago-Mod into your Beyond the Sword mod folder (I've been testing it in the My Games one, but theoretically it should also work in the installation folder one; let me know if one or both work or don't work!), make sure the structure is Beyond the Sword/Mods/Civ4-Archipelago-Mod and that there isn't an extra folder in that structure.&#13;
+2. Install the APWorld as normal.&#13;
+&#13;
+### Play Instructions:&#13;
+1. Run the Civilization IV client from Archipelago, but **do not connect from the client**; you'll do so in-game (and eventually I want to remove the ability to connect from the client)&#13;
+2. Start a new Civ4 Beyond the Sword game as normal--**I highly recommend playing in windowed mode**, since this is an alpha and if the game freezes it can be difficult/impossible to close out of it if it's in full screen mode.&#13;
+3. When you load in you'll get a popup saying to connect to the Archipelago Server: you do this by opening up the BUG options (the little dragon in the upper-right corner), entering in your information, then clicking "Save and Connect." If the connection is successful you'll get a popup that says "Successfully Connected," and you can play as normal. If you get an error, try connecting again, it most often means you don't have the client open or you're already connected in the client. Occasionally however the connection will be slow and you connect in the client but get an error in-game; in that case disconnect in the client and try again. **If this happens a lot to you let me know!**&#13;
+&#13;
+### Gameplay Issues:&#13;
+1. The settings are lacking balance (though they are technically logical), and it may make you do things like get 9 Great Scientists when all you have is the library or research Satellites before you have any economic techs. The Techsanity Era Gates setting should help the latter, and I'd highly recommend against large GPsanity numbers unless you have a lot of time to kill (though the added Great People in the pool will help).&#13;
+2. When you're trying to select an "obsolete" wonder to build in the city screen, the building options will jump to the top of the building list due to the hacky way I've implemented that ability. I want to fix it eventually, but for now the easiest way to mitigate it is to use the wonder filter on the right side of the city list (the star), which will have it jump back to the start of the wonders, which hopefully won't make it jump. You can also use the "choose what to build next" dialog, or just select it without moving your mouse (use the scroll wheel).&#13;
+3. The "AP" Unique Units can't be upgraded into, though they can be upgraded themselves. This is planned to be fixed in an upcoming update.&#13;
+4. AP Unique Buildings are programmed assuming you don't have a "natural" Unique Building for your Civilization for purposes like avoiding duplicates of the same class of building, so if you use a Civilization other than AP World things could break.&#13;
+5. If a building has a requirement to be built (such as the University), and you build an AP Unique Building version of it (such as the Seowon), you aren't able to build the original version anymore. There's no reason why you'd need to do this (the only vanilla building that's not strictly worse than the UB alternatives is the Theatre/Hippodrome, and that doesn't suffer the bug), but it's weird behavior.&#13;
+6. I've had some unexpected behavior with Wonders at times: a wonder getting the "cannot be continued" message (even though it can be, and it even retains its production), and a wonder sending both its check and another wonder's check. They seem to be minor and/or in the player's favor, but watch for them.&#13;
+&#13;
+### Technical Issues:&#13;
+1. Whenever you close and reopen the game/a save file, you need to disconnect the client, and you should close and reopen the client to avoid missing checks. I plan to try and automate this in future updates.&#13;
+2. If you add Unique Buildings to the itempool, it causes a noticeable amount of lag when entering the city screen in some cases (due to the coding I need to make them work how I want them to). I think it is more likely to happen if you get a lot of new buildings at once (most often if you start a new game), but I haven't pinpointed the exact cause yet. If you experience this lag (or don't and think you would), let me know!&#13;
+&#13;
+If you have any questions, bug reports, or things I forgot to mention, let me know in [the Civilization IV thread in the Archipelago Discord server](https://discord.com/channels/731205301247803413/1326231506682904576).&#13;
+&#13;
+Github for the APWorld: https://github.com/VincentBorchardt/Archipelago/blob/main/worlds/civ_4/</content>
+    <link href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta"/>
   </entry>
 </feed>

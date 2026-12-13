@@ -1,9 +1,12 @@
 # Refunct
 
 ## Latest
-- <a href="https://github.com/spinerak/refunct-tas-archipelago/releases/download/v1.8.0f/refunct.apworld">Latest Version (1.8.0.post3)</a>
+- <a href="https://github.com/spinerak/refunct-tas-archipelago/releases/download/v2.0.0/refunct.apworld">Latest Version (2.0.0)</a>
 
 ## All Versions
+
+#### v2.0.0
+- <a href="https://github.com/spinerak/refunct-tas-archipelago/releases/download/v2.0.0/refunct.apworld">https://github.com/spinerak/refunct-tas-archipelago/releases/download/v2.0.0/refunct.apworld</a>
 
 #### v1.8.0.post3
 - <a href="https://github.com/spinerak/refunct-tas-archipelago/releases/download/v1.8.0f/refunct.apworld">https://github.com/spinerak/refunct-tas-archipelago/releases/download/v1.8.0f/refunct.apworld</a>

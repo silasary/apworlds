@@ -5,13 +5,16 @@ The fun of LEGO, the drama of Batman and the uniqueness of the combination makes
 
 
 ## Downloads
-- <a href="https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/download/v1.0.2/lego_batman_1.apworld">Latest Version (1.0.2)</a>
+- <a href="https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/download/v1.0.3/lego_batman_1.apworld">Latest Version (1.0.3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Lego_Batman_The_Video_Game">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
-## Other Documentation files
-- <a href="en_Lego Batman The Video Game">en_Lego Batman The Video Game</a>
+### Multiworld Setup Guide
+
+A guide to setting up the Lego Batman: The Videogame for Archipelago.
+
+- <a href="setup_en">English by ZAPaDASH04, jrad, Snolid Ice</a>
+

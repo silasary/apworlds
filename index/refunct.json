@@ -876,6 +876,21 @@
       "title": "Refunct for Archipelago v1.8.0f",
       "version_simple": "1.8.0",
       "world_version": "1.8.0.post3"
+    },
+    "v2.0.0": {
+      "created_at": "2026-12-12T19:49:57Z",
+      "description": "# Version 2.0.0!\r\n\r\n# Brand new gamemode: Object Rando! \r\n<img width=\"690\" height=\"324\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1b97a4b1-3784-409e-b3c9-69305bd9c648\" />\r\n\r\n- Unlock every single object individually and touch platforms and cubes to get points. Reach certain scores to send checks. It is on by default, and you can choose if you want if off, play it in one go, or have it unlocked in 10 parts.\r\n  - I've just deleted that one platform you have to dive to to get to :)\r\n- In the yaml you can add this game mode. You can add it so you can complete it in one go, or so that 10 items are shuffled in the multiworld to progress.\r\n- The logic is very limited currently. That will mean you will probably surpass the score in logic quite easily. But at least currently we are super sure you can logically beat your game!\r\n- There might be plans to upgrade the game mode, maybe have every object be a check, or add more objects so you can tweak how many checks there are. Happy to hear your feedback!\r\n- This gamemode is included by default :3\r\n\r\n# Rename of downloads and executables\r\n- Instead of the weird `practice-windows` and `refunct-tas`, the standard new download name is now `archipelago-windows` and the executable is `refunct-archipelago.exe`. \r\n- Linux people, hi! o/ Make sure to double-check your launch command since the zip is now called `archipelago-linux.zip`\r\n- I updated the readme too.\r\n\r\n# Yaml\r\n- As long as I don't change major stuff, you can use your current yaml for all future version of the game!\r\n- When I add a minigame, it won't be included by default. \r\n- You can now remove lines from the `minigames_likeliness` option now, these minigames won't show up at all. You can also still put `:0` to disable them.\r\n  - Except when you can set the number of minigames to -1: in that case all minigames, even those missing, will be present. Only minigames with likeliness 0 will be excluded.\r\n- If you delete the *entire* `minigames_likeliness` option, all minigames will have the default weights and all of them might appear.\r\n\r\n# Other stuff\r\n- Relocate now has holiday cards :)\r\n- Added some logic paths to the main rando\r\n- Many small fixes since 1.8.0 (released separately as 1.8.0a-1.8.0f)\r\n- Changed initialization of data storage for block minigames, should be more efficient now",
+      "download_url": "https://github.com/spinerak/refunct-tas-archipelago/releases/download/v2.0.0/refunct.apworld",
+      "has_manifest": true,
+      "hash_sha256": "391bf8f8f225962958ccc20340c95e8d3cd8a238ef8f9547a684cc1a6c9ceb98",
+      "html_url": "https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.0.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 26742,
+      "source_url": "https://api.github.com/repos/spinerak/refunct-tas-archipelago",
+      "tag": "v2.0.0",
+      "title": "Refunct for Archipelago v2.0.0",
+      "version_simple": "2.0.0",
+      "world_version": "2.0.0"
     }
   }
 }

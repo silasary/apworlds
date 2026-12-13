@@ -1,9 +1,12 @@
 # ANIMAL WELL
 
 ## Latest
-- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/0.5.5/animal_well.apworld">Latest Version (0.5.5)</a>
+- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.6/animal_well.apworld">Latest Version (0.5.6)</a>
 
 ## All Versions
+
+#### v0.5.6
+- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.6/animal_well.apworld">https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.6/animal_well.apworld</a>
 
 #### v0.5.5
 - <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/0.5.5/animal_well.apworld">https://github.com/ScipioWright/Archipelago-SW/releases/download/0.5.5/animal_well.apworld</a>
