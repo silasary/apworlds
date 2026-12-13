@@ -7,10 +7,11 @@ you can explore the areas freely, and the Chozo seals provide hints instead.
 
 
 ## Downloads
-- <a href="https://github.com/lilDavid/AP-SamusReturns/releases/download/0.4.0/msr.apworld">Latest Version (0.4.0)</a>
+- <a href="https://github.com/lilDavid/AP-SamusReturns/releases/download/0.5.0/msr.apworld">Latest Version (0.5.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Metroid_Samus_Returns">English</a>
 
 
 ### Multiworld Setup Guide
@@ -19,5 +20,3 @@ A guide to setting up the Samus Returns randomizer connected to an Archipelago M
 
 - <a href="setup_en">English by lil David</a>
 
-## Other Documentation files
-- <a href="en_Metroid_Samus_Returns">en_Metroid_Samus_Returns</a>

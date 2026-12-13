@@ -221,6 +221,21 @@
       "title": "v0.6.0 : New options and some fixes",
       "version_simple": "0.6.0",
       "world_version": "0.6.0"
+    },
+    "v0.7.0": {
+      "created_at": "2026-12-11T16:22:44Z",
+      "description": "The last big update of the beta phase is here!\r\nThis one adds support for the Map Page feature when using Universal Tracker as well as some logic fixes.\r\n\r\n- Added map tracker support: instructions for downloading and using the maps pack [can be found here](https://github.com/ZigzagAwaka/DQ3AP#is-there-a-location-tracker-available-)\r\n- Added a `skip_personality_quiz` option: this can be used to skip the \"personality quiz\" scene at the start of the game and teleports the player near Aliahan Caslte with a randomly selected personality\r\n- Added 3 shiny spots locations (3 or 8 checks depending on the options) located in the ocean of Alefgard that were missing in the list of randomized checks (when shiny spots sanity got added)\r\n- Getting a Fading Jenny item from an AP check is now considered optional, as a \"glitch logic\" for trackers, if you instead collect one from a low enemy drop chance\r\n- The `shuffle_pandorabox` option is now false by default, as Pandora's Box traps can only be found in the postgame and postgame areas are excluded by default\r\n- Fixed the Drawer check in West Tantegel Harbour wrongly being vanilla instead of being randomized\r\n- Fixed key and access logic for checks in Nordy's Grotto\r\n- Fixed key logic for various houses in Tantegel, Cantlin and Rimuldar\r\n- Removed the Barrel check in Pit of Giaga as it was missable after defeating Baramos (it is now always vanilla)\r\n- Other minor changes\r\n\r\nIf updating from v0.6.0 : replace `DQ3AP.asi`, `Game-WindowsNoEditor_P_DQ3AP.pak` and `dq3.apworld` by the new versions.\r\nOr else, follow the setup [here](https://github.com/ZigzagAwaka/DQ3AP#setup-guide).",
+      "download_url": "https://github.com/ZigzagAwaka/DQ3AP/releases/download/v0.7.0/dq3.apworld",
+      "has_manifest": true,
+      "hash_sha256": "f625fa87535fd08042b38ed94178a1de0945cde7f9ebe894589d5441a68379a4",
+      "html_url": "https://github.com/ZigzagAwaka/DQ3AP/releases/tag/v0.7.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 76902,
+      "source_url": "https://api.github.com/repos/ZigzagAwaka/DQ3AP",
+      "tag": "v0.7.0",
+      "title": "v0.7.0 : Map Tracker update",
+      "version_simple": "0.7.0",
+      "world_version": "0.7.0"
     }
   },
   "webworld_theme": "grassFlowers"
