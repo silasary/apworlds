@@ -4,7 +4,7 @@
 
 
 ## Downloads
-- <a href="https://github.com/WCutePy/ArchipelagoAlmia/releases/download/ranger-v0.1.2/pokemon_ranger_soa.apworld">Latest Version (0.1.2)</a>
+- <a href="https://github.com/WCutePy/ArchipelagoAlmia/releases/download/ranger-v0.1.3/pokemon_ranger_soa.apworld">Latest Version (0.1.3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

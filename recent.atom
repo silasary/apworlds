@@ -2,110 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-13T00:22:54.725205+00:00</updated>
+  <updated>2026-12-13T06:19:18.268286+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.0-rc2</id>
-    <title>Kirby &amp; The Amazing Mirror v1.0.0rc2</title>
-    <updated>2026-12-09T15:48:29+00:00</updated>
-    <author>
-      <name>Harrison Sherwin</name>
-    </author>
-    <content>## What's Changed&#13;
-* KirbyAM: Show area boss progress in /goal by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1133&#13;
-* Add 38 Kirby palettes and an in-game color gallery by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1135&#13;
-* KirbyAM: Play native cues when Archipelago items are received by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1136&#13;
-* KirbyAM: Document the optional Mustard Mountain 4-11 Hammer crossing by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1143&#13;
-* KirbyAM: Add trap controls, Narcolepsy, and Random Teleport by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1142&#13;
-* KirbyAM: Require Archipelago 0.6.8 by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1158&#13;
-* KirbyAM: Fix exhausted Room 4-16 Shuffled seeds by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1159&#13;
-* Keep the native save menu and restrict selection to File 1 by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1157&#13;
-* KirbyAM: Randomize the starting Central Circle mirror by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1156&#13;
-* KirbyAM: Add item sprites for location checks and incoming multiworld rewards by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1137&#13;
-* KirbyAM: Keep earned Area Keys and Hub Connections usable offline by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1145&#13;
-* KirbyAM: Model verified ranged routes to Candy Constellation 9-12’s small chest by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1160&#13;
-* KirbyAM: Show randomized ability statues and custom unlock sprites by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1141&#13;
-* KirbyAM: Add custom Area Key and Copy Ability Room unlock sprites by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1164&#13;
-* KirbyAM: Guarantee a route to Candy 9-12’s Small Chest by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1166&#13;
-* Show the Archipelago badge on the Kirby title screen by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1168&#13;
-* KirbyAM: add Capture the Flag goal and Improve /goal command by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1175&#13;
-* KirbyAM: Overhaul JSON logic, verified traversal, and seed generation by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1170&#13;
-* KirbyAM: Improve generation and client diagnostic logs by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1180&#13;
-* KirbyAM v1.0.0 preparation: Harden generation, client, and release testing by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1181&#13;
-* Allow release workflow to attach verified assets to published releases by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1182&#13;
-* KirbyAM: Move Moonlight Mansion 2-07 Spray Paint #11 chest to lower compartment by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1183&#13;
-* KirbyAM: Add Retain Ability on Hit option (#1132) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1184&#13;
-* refactor(kirbyam): parameterize ROM addresses and payload via regional profiles (#96) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1185&#13;
-* feat(kirbyam): add EU ROM profile and generate base_patch_eu.bsdiff4 (#96) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1186&#13;
-* feat(kirbyam): enable dynamic USA/EU ROM selection (#96) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1187&#13;
-* Implement verified ability-check traversal logic from #1058, #1043, #1112, #1179, and #1090 carry rollout by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1188&#13;
-* KirbyAM: Move Goal options into Goal Options group and clarify option wording (#1192) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1197&#13;
-* KirbyAM: Speed up initial and backlog item delivery (#1194) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1198&#13;
-* kirbyam: reduce in-game frame lag via EWRAM caching and engine optimizations by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1199&#13;
-* fix(kirbyam): use boards-only overlay for all locked Area Key mirrors by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1200&#13;
-* feat(kirbyam): add us-vc and eu-vc Virtual Console ROM support (#96) by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1202&#13;
-* feat(kirbyam): add jp-rev1 ROM support and rename usa profile to us by @hasherwi in https://github.com/hasherwi/Archipelago-kirbyam/pull/1203&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/hasherwi/Archipelago-kirbyam/compare/kirbyam-v0.6.0...kirbyam-v1.0.0-rc2</content>
-    <link href="https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.0-rc2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.54</id>
-    <title>Mental Omega v1.54.0</title>
-    <updated>2026-12-09T16:18:06+00:00</updated>
-    <author>
-      <name>Mental Omega Randomizer contributors</name>
-    </author>
-    <content>- Fixed Archipelago exclusions for units, buildings, powers, and buffs. Local Shop rewards now respect the same filters.&#13;
-- Fixed Support Doctrine effects and restored Brute buffs.&#13;
-- Retired range upgrades for both Kirov variants so they fly over their targets before bombing.&#13;
-- Fixed Conquest map generation when source maps contain objects from other modes.&#13;
-- Fixed Grid Mode’s faction picker so Standard skirmishes no longer offer Foehn.</content>
-    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.54"/>
-  </entry>
-  <entry>
-    <id>https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.2</id>
-    <title>Pokemon Ranger Shadows of Almia v0.1.2</title>
-    <updated>2026-12-09T16:45:08+00:00</updated>
-    <author>
-      <name>WCutePy</name>
-    </author>
-    <content>## Changelog:&#13;
-- Soft logic now caps beatable mons at vanilla HP amounts for each mission.&#13;
-- Universal tracker displays glitched logic&#13;
-- Capture card sanity Quests no longer play capture card received&#13;
-- Capture card sanity items only option&#13;
-- Partner sanity items only option&#13;
-- Traps can now be buffered until they can be given (applies to invisibility only)&#13;
-- Invisibility trap&#13;
-- Customizable glow colour (does not apply to all yet)&#13;
-- Universal tracker option has been added such that possible pokemon captures beyond your current mission are either shown as out of logic or not at all (deferred events)&#13;
-&#13;
-## Bugfix:&#13;
-- Progressive Energy now gives you health&#13;
-- Vientown Operator now always heals&#13;
-- The charmander at school is now only considered in logic after completing mission 8&#13;
-- Quest complete no longer crashes if the capture cards have already been obtained as item&#13;
-- auto advance no longer disabled from scripts if the setting is turned off&#13;
-- Traps and filler now use weights instead of cum_weights&#13;
-- Wild pokemon encounters that drop from the sky now spawn on the ground instead when the game is randomized&#13;
-- Static encounters where Pokémon drop from the sky should no longer crash the game when a flying/floating/swimming Pokémon is randomized into them&#13;
-- The ship no longer spawns at Ascension Square before the mission&#13;
-- The teach at school mission no longer infinitely loops forcing you into a softlock if you enter it without talking to the principle first.&#13;
-&#13;
-## Known bugs&#13;
-- Partners show up weird/not in partner farm&#13;
-- Some maps have glitchy sprites (from too many unique mons, please report these on the discord)&#13;
-- Free mon can be a bit weird / buggy&#13;
-- Abomasnow might have logic issues&#13;
-- Celebi and regigigas overworld issues (uncatchable)&#13;
-</content>
-    <link href="https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.2"/>
-  </entry>
   <entry>
     <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.1</id>
     <title>Ratchet &amp; Clank 3 v0.8.1</title>
@@ -1818,5 +1719,80 @@ If you have any questions, bug reports, or things I forgot to mention, let me kn
 &#13;
 Github for the APWorld: https://github.com/VincentBorchardt/Archipelago/blob/main/worlds/civ_4/</content>
     <link href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.6</id>
+    <title>Monster Hunter Rise v0.5.6</title>
+    <updated>2026-12-13T02:04:58+00:00</updated>
+    <author>
+      <name>SolomonW</name>
+    </author>
+    <author>
+      <name>LittleLudroth</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/LittleLudroth/MHRise-APWorld/compare/v0.5.5...v0.5.6</content>
+    <link href="https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.0</id>
+    <title>Crash2 v0.5.0</title>
+    <updated>2026-12-13T02:35:49+00:00</updated>
+    <author>
+      <name>Sim10XXX</name>
+    </author>
+    <author>
+      <name>alexdass</name>
+    </author>
+    <content>## Ability Lock&#13;
+- Add 10 of Crash's abilities to the item pool to unlock&#13;
+  - Slide, Slide Jump, Crouch Jump, Crawl, Ground Spin, Jump Spin, Slide Spin, High Jump Spin, Slam, Dig&#13;
+## Deathlink Improvements&#13;
+- Deathlink Amnesty Option: Set an x amount of deaths required to send a deathlink to the server&#13;
+- Deathlink now sends a custom message&#13;
+## Other Stuff&#13;
+- Trap duration randomization&#13;
+  - Every trap has an adjustable min and max&#13;
+  - New option to stack duration when receiving copies of a trap that is already active&#13;
+- Client / Connection settings now save when connecting&#13;
+- Unstuck button&#13;
+- /warps command&#13;
+- A lot of client improvements and bug fixes with traps, deathlink, and more (details can be found in the notes for the v0.5.0 pre releases)&#13;
+### Bug fixes since the latest pre-release&#13;
+- A lot of various Ability Lock logic fixes&#13;
+- Fixed a generation error with ability lock and exit locations&#13;
+- Fixed the client printing a million errors when loading save states from other sessions or resetting the console (it still prints a lot but doesn't completely lag out the client anymore)&#13;
+- Known issues and ideas can be found on the [Issues page](https://github.com/Sim10XXX/C2AP/issues)</content>
+    <link href="https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.3</id>
+    <title>Pokemon Ranger Shadows of Almia v0.1.3</title>
+    <updated>2026-12-13T02:42:31+00:00</updated>
+    <author>
+      <name>WCutePy</name>
+    </author>
+    <content>Fixes a couple of the bugs that were in the last distributed apworld. This should be a beatable game (all 16 missions), without any crashes*. There are chances of certain mons like bronzor not being accessible. Universal tracker might not be backwards compatible with older seeds, and minor visual glitches are sometimes still present.&#13;
+&#13;
+## Changelog:&#13;
+- Field_moves client command that displays all current unlocked field moves levels&#13;
+- an additional guaranteed drifblim is placed before the red gem mission&#13;
+- when fly is excluded, the free fly at oil field hideout is no longer given&#13;
+- bastiodon can be freed at any point between entering chroma highlands and completing mission 9. Or you never free him, that's up to you :)&#13;
+&#13;
+## Bugfix:&#13;
+- celebi now runs away normally and is catchable&#13;
+- regigigas now walks at you and is no longer intangible&#13;
+- completing mission 8 no longer crashes the game&#13;
+- generation no longer places a randomized houndoom wrong, crashing the game when entering Hia Valley&#13;
+- Archipelago no longer thinks Rampardos during mission 6 is a pikachu&#13;
+- The Charmander in quest 13 is now properly randomized.&#13;
+- no more fake eevee and drifblim, riolu that don't work when needed&#13;
+- Softlock removed in hippowdown temple when entering without Tunnel in vine room by changing where bottom vine leads&#13;
+- Shaymin check should now be sent&#13;
+- dark defense now properly gives dark defense, no longer flying defense&#13;
+- flying defense no longer gives rock defense&#13;
+- Using demist before freeing the Skarmory no longer makes it possible to infinitely rebattle the first goon, nor skip the third goon&#13;
+- crash after quest complete fisher</content>
+    <link href="https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.3"/>
   </entry>
 </feed>

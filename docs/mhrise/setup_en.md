@@ -198,4 +198,4 @@ The default quest pools only include urgent and key quests required for progress
   with the quest randomizer. If a Sunbreak monster is in your hunter's notes
   too early on it will crash the game when looking at them. I'm trying to find
   a fix for this but no luck yet, so just don't look at them for now.
-  In the meantime, [this database](https://mhrise.kiranico.com/data/monsters) is a great resource for hitzone and loot information. 
+  In the meantime, [this database](https://mhrise.kiranico.com/data/monsters) is a great resource for hitzone and loot information.

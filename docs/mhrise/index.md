@@ -7,12 +7,16 @@ more items (including more licenses). Standard hunt-for-keys loop.
 
 
 ## Downloads
-- <a href="https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.5/mhrise.apworld">Latest Version (0.5.5)</a>
+- <a href="https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.6/mhrise.apworld">Latest Version (0.5.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Monster Hunter Rise">English</a>
+- <a href="en_Monster_Hunter_Rise">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up Monster Hunter Rise for MultiWorld.
+
+- <a href="setup_en">English by SolomonW</a>
 

@@ -4,10 +4,15 @@
 
 
 ## Downloads
-- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.1/rhythm_heaven_fever.apworld">Latest Version (1.1.1)</a>
+- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.2/rhythm_heaven_fever.apworld">Latest Version (1.1.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up the Rhythm Heaven Fever randomizer connected to an Archipelago Multiworld.
+
+- <a href="setup_en">English by CallMeZero, xMcacutt, Beble</a>
 
