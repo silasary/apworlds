@@ -2,39 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-14T12:26:01.639420+00:00</updated>
+  <updated>2026-12-14T18:22:19.421544+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.2</id>
-    <title>Wynncraft v0.5.2</title>
-    <updated>2026-12-10T17:06:21+00:00</updated>
-    <author>
-      <name>EpicPuppy613</name>
-    </author>
-    <content>**Compatible with Wynnpelago v0.5.3+**&#13;
-&#13;
-- Add raid goal support</content>
-    <link href="https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/tag/v0.5.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TRRT004/Shugun_Showdown_Archipelago/releases/tag/v0.2.1</id>
-    <title>Shogun Showdown v0.2.1</title>
-    <updated>2026-12-10T17:06:46+00:00</updated>
-    <author>
-      <name>trrt004</name>
-    </author>
-    <content>## What's Changed
-- Moved 12 natural combat/stamp feats (Triple Combo, Quadruple Combo, Puppet Master, Stingy, Max Out Tile, Sniper, Colossal Attack, Honorable Death, and the 4 single-hero stamp achievements) to always-on checks in both the APWorld and BepInEx plugin.
-- Added fine-grained default LocationProgressType classifications (PRIORITY for main-path progression, main-path bosses, and the first 3 Meta-Shop unlocks; EXCLUDED for ultra-late/grindy checks, Total Obliteration Black Stamps, off-path branch bosses/enemies, mastery achievements, and Random Tileset Unlock when progressive_days is disabled).
-- Added local F9 chat commands: /resync, /status, /goal, and /help (server ! commands continue to work as normal).
-- Updated documentation and unit tests.
-
-&gt; **AI Usage Disclosure:** Parts of this update were written with AI coding assistance and reviewed and tested by the repository owner.</content>
-    <link href="https://github.com/TRRT004/Shugun_Showdown_Archipelago/releases/tag/v0.2.1"/>
-  </entry>
   <entry>
     <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.3-beta</id>
     <title>yokai_watch_1 v0.3.3b0</title>
@@ -1508,5 +1480,94 @@ This should be compatible with pre-existing seeds from v2.3.1 because the only c
 - Fixed issue in groups.py that caused errors loading on Linux
 </content>
     <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.1</id>
+    <title>Age Of Mythology Retold v1.3.7.post3</title>
+    <updated>2026-12-14T14:44:25+00:00</updated>
+    <author>
+      <name>1.800.thewolf</name>
+    </author>
+    <content>## Improvements&#13;
+&#13;
+- New `total_missions` yaml option to choose seed size in a more straightforward way&#13;
+- Instead of choosing seed size and number of scenarios manually, new `beat_75_percent_of_missions` setting opens Atlantis after 75% of scenarios are beaten.&#13;
+- New items including Chiron's Swimming Lessons and Favor-on-kill.&#13;
+- Ap Client automatically sets up the subscribed mod as a local mod to allow for in-game campaign list updates.&#13;
+&#13;
+## Logic, Progression, and Routing&#13;
+&#13;
+- Short seeds focus on fewer civilizations&#13;
+- New rare alternate logic rout to winning A Place in My Dreams via Wonder Items&#13;
+- Rebalance around progression to take into account more items when determining which checks players can beat. This means several items are promoted from Useful to Progression, such as hero items and starting myth unit army items.&#13;
+&#13;
+## Bug Fixes related to&#13;
+&#13;
+- In-game campaign mission display list showing the wrong missions as in seed.&#13;
+- Regeneration Relic showing the wrong value&#13;
+&#13;
+## 👍 Fully compatible with current games v1.1+&#13;
+&#13;
+Please update apworld and in-game mod</content>
+    <link href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.0</id>
+    <title>Final Fantasy Resonance v1.1.0</title>
+    <updated>2026-12-14T14:57:03+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This build adds Deathlink! DeathLink started as a PR from SoriiOnABudget, who wrote the option, the client side and the wipe detection. Thank you! I changed how a received DeathLink hits your party so the game does it itself, and added three modes to pick from.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.0, build `d29bddc0`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.0, build `c3ffc909`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from the same release. The mod logs `version 1.1.0 (build d29bddc0)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.0 (build c3ffc909)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed to use DeathLink. The new template yaml asks for world 1.1.0.&#13;
+- I tested this build on the game as updated on 2026-12-10, on UE4SS v4.0.0. Nothing in it should behave differently on v3.0.1 Beta, but tell me if it does.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### What's new since v1.0.0: DeathLink&#13;
+&#13;
+DeathLink is off by default. Turn on `death_link` in your yaml, or type `/deathlink` in the client to switch it on or off mid-game.&#13;
+&#13;
+When your whole party is wiped out in a battle, everyone else in the multiworld with DeathLink on dies too. One member going down doesn't count, and you send at most one per battle.&#13;
+&#13;
+When someone else dies, an enemy in your battle hits your party. `death_link_mode` picks how:&#13;
+&#13;
+- `death` is the default. An enemy casts Execution on your party and you lose the battle.&#13;
+- `doom` has an enemy cast Doom on your party. Each member falls after three of their own turns unless you win the fight or have gear to protect from death.&#13;
+- `hp_loss` has the next enemy to act use Knockdown, which takes `death_link_hp_loss` percent of each member's max HP (1 to 99, default 30). A member with less HP than that is knocked out. If the battle ends before any enemy acts, it carries over to your next battle.&#13;
+&#13;
+If one arrives while you're on the field, in a town, a menu or a scene, it waits and hits about 2 seconds into your next battle. The skill shows as "DeathLink: Execution" (or Doom, or Knockdown) in the battle, so you can tell where it came from. If you lose a battle because of Deathlink, Retry is greyed out on the game over screen and you load a save or go back to the title.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- Play with DeathLink on in a multiworld with at least one other DeathLink game. Does your wipe kill the other players, and do their deaths hit you? I tested with console commands, so real-life examples are bet here&#13;
+- Try each `death_link_mode`, and with `hp_loss`, a few `death_link_hp_loss` values.&#13;
+- Get one while out of battle and check that it hits early in the next battle.&#13;
+- After a DeathLink loss, Retry should be greyed out and do nothing. After a wipe of your own, Retry should work.&#13;
+- `/deathlink` in the client should switch it on and off.&#13;
+- Send `UE4SS.log` for anything odd. DeathLink's lines start with `[FFRAP] deathlink:`.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts seems fine. This is on my list to fix later since it's not a big deal.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.0"/>
   </entry>
 </feed>

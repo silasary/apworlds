@@ -34,3 +34,20 @@ The client finds the mod folder through `ff_resonance_options.mod_folder` in `ho
 - `/modfolder [path]`: show or set the mod folder.
 - `/bind`: link the save loaded in the game to this seed.
 - `/resync`: ask the mod to report every chest and shiny the save says is looted, and resend all checks.
+- `/deathlink`: turn DeathLink on or off for this session.
+
+## DeathLink
+
+Set `death_link: true` in your player options. When your whole party falls in a battle, every
+other DeathLink player dies too. When one of them dies, an enemy hits your party in a battle. If
+you are not in a battle at the time, it happens when your next battle starts. `death_link_mode`
+picks the hit:
+
+- `death` (the default): an enemy casts Execution, and you lose the battle.
+- `doom`: an enemy casts Doom. Each party member falls after three of their own turns, unless you
+  win the battle first. Nullify Doom protects a member.
+- `hp_loss`: an enemy's attack takes `death_link_hp_loss` percent (30 by default) of each member's
+  max HP. A member with less HP than that is knocked out.
+
+When a DeathLink costs you the battle, Retry is greyed out on the game over screen, so you load a
+save or go back to the title. Your game sends at most one DeathLink per battle.
