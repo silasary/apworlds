@@ -1,9 +1,12 @@
 # Rhythm Heaven Fever
 
 ## Latest
-- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.2/rhythm_heaven_fever.apworld">Latest Version (1.1.2)</a>
+- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.3/rhythm_heaven_fever.apworld">Latest Version (1.1.3)</a>
 
 ## All Versions
+
+#### v1.1.3
+- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.3/rhythm_heaven_fever.apworld">https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.3/rhythm_heaven_fever.apworld</a>
 
 #### v1.1.2
 - <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.2/rhythm_heaven_fever.apworld">https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.2/rhythm_heaven_fever.apworld</a>

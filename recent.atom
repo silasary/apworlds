@@ -2,286 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-13T18:16:12.586168+00:00</updated>
+  <updated>2026-12-14T00:20:06.282587+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0</id>
-    <title>Age Of Empires II: Definitive Edition v0.3.0</title>
-    <updated>2026-12-09T21:39:11+00:00</updated>
-    <author>
-      <name>dmwever</name>
-    </author>
-    <content>&gt; **Not compatible with 0.2.x seeds.** Slot data, the packet layout and the way campaign files reach&#13;
-&gt; your install have all changed. Regenerate the seed, update both halves, and run the new `/install`&#13;
-&gt; before playing.&#13;
-&#13;
-## What's Changed&#13;
-&#13;
-### New Campaign: Genghis Khan&#13;
-&#13;
-- All 6 scenarios from the original base game: Crucible, A Life of Revenge, Into China, The Horde&#13;
-  Rides West, The Promise, and Pax Mongolica.&#13;
-&#13;
-### New Setting: Techsanity&#13;
-&#13;
-- Technologies are shuffled. A shuffled technology stays researchable; researching it sends its&#13;
-  check, and the item is what applies the effect, depending on tech behavior (below).&#13;
-- 4 modes:&#13;
-&#13;
- 1. _None:_ technologies behave as vanilla.&#13;
- 2. _Units:_ only unit-line upgrades are shuffled, e.g. Man-At-Arms, Crossbowman, Elite Skirmisher.&#13;
- 3. _Generic:_ every other technology is shuffled, e.g. Loom, Fletching, Wheelbarrow.&#13;
- 4. _All:_ both.&#13;
-&#13;
-### New Setting: Tech Behavior&#13;
-&#13;
-- **Requires Techsanity.** When a shuffled technology's effect is applied.&#13;
-&#13;
- 1. _Must Research:_ a technology's effect lands once the tech is researched in-game and the item arrives.&#13;
- 2. _Instant:_ the item applies the effect immediately, for free.&#13;
-&#13;
-- Unit-line upgrades always behave as Must Research, so that an item can never make a unit inaccessible.&#13;
-&#13;
-### New Setting: Shuffle Unique Techs&#13;
-&#13;
-- **Requires Techsanity.** Whether civilization unique technologies join the pool.&#13;
-&#13;
- 1. _Unshuffled:_ unique technologies behave as vanilla.&#13;
- 2. _Shuffled:_ unique technologies are shuffled.&#13;
- 3. _Shuffled Everywhere:_ unique technologies are shuffled, and with _instant_ tech behavior they apply&#13;
-    across civilizations. With _must research_, this setting behaves as _shuffled_.&#13;
-&#13;
-### New Setting: Existing Techs&#13;
-&#13;
-- **Requires Techsanity.** What happens to the technologies a scenario would normally start with.&#13;
-&#13;
- 1. _Vanilla:_ a scenario starting in the Castle Age keeps every Dark and Feudal Age technology.&#13;
- 2. _Find Items:_ a technology the scenario would have started with is not applied until its item is&#13;
-    found. Once found, it is free to research in that scenario.&#13;
- 3. _Only Find Units:_ the same, but only units are hidden.&#13;
- 4. _Start In Dark Age:_ every scenario opens in the Dark Age with nothing researched at all. Very difficult.&#13;
-&#13;
-### New Setting: Unitsanity&#13;
-&#13;
-- Units are shuffled. Owning a unit sends its check, and items are what let you train one.&#13;
-&#13;
- 1. _None:_ units behave as vanilla.&#13;
- 2. _Unit Line:_ a whole upgrade line is one location and one item, e.g. the Knight line.&#13;
- 3. _All:_ lines are still what you unlock, but owning any single unit is its own check, e.g. Own Knight, Own&#13;
- Cavalier, etc. Includes scenario-only units, such as Horse, Attila the Hun, or units that only appear via triggers.&#13;
-&#13;
-### New Setting: Unitsanity Items&#13;
-&#13;
-- **Requires Unitsanity.** What a unitsanity item actually is.&#13;
-&#13;
- 1. _Unit Line:_ one item per line, e.g. Militia Line, Archer Line.&#13;
- 2. _Upgrades:_ units need the equipment they are known for, so a Knight wants a Horse, a Sword and a&#13;
-    Shield while an Archer only wants a Bow. A unit becomes trainable once it has all of its own.&#13;
-    Adapts to techsanity.&#13;
- 3. _Buildings:_ one item per producing building, e.g. Barracks Units, Archery Range Units. These items&#13;
- are separate from building unlocks.&#13;
-&#13;
-### New Setting: Include Unique Units&#13;
-&#13;
-- **Requires Unitsanity.** Which civilization-restricted units join the pool.&#13;
-&#13;
- 1. _None:_ only units (almost) every civilization can train are shuffled.&#13;
- 2. _Regional:_ also shuffle units a handful of civilizations share, e.g. the Eagle, Camel and Steppe&#13;
-    Lancer lines.&#13;
- 3. _Unique:_ also shuffle units one civilization has, e.g. the Tarkan or the Longboat.&#13;
- 4. _Both:_ shuffle unique and regional units alike.&#13;
-&#13;
-- A unit is only ever obtainable while you are playing a civilization that has it.&#13;
-&#13;
-### New Setting: Shuffle Villager&#13;
-&#13;
-- **Independent of Unitsanity** - it works with Unitsanity off. Whether the villager is shuffled.&#13;
-&#13;
- 1. _No:_ villagers behave as vanilla.&#13;
- 2. _Yes:_ the villager is an item and a location.&#13;
- 3. _Include Professions:_ each of the 12 jobs a villager can do is its own location - Fisherman,&#13;
-    Builder, Forager, Hunter, Lumberjack, Stone Miner, Repairer, Farmer, Gold Miner, Shepherd, Herder&#13;
-    and Oyster Gatherer. Very difficult.&#13;
-&#13;
-### New Setting: Caveman&#13;
-&#13;
-- **Requires Unitsanity, and Techsanity Units/All.** OOOK ONK. Must get unit item. Not for weak heart man. (Very difficult.)&#13;
-- Every unit you are handed is dragged down to the best tier of its own line you have unlocked, or to&#13;
-  a Militia if you have unlocked none of it, and climbs back as the line's items arrive - but never&#13;
-  past what it started as.&#13;
-- Units you trained yourself are untouched, as are villagers, heroes and mercenaries.&#13;
-- Adapts to techsanity, since an upgrade you have not researched is not unlocked.&#13;
-&#13;
-### New Setting: Shuffle Ages&#13;
-&#13;
-- Advancing to the Feudal, Castle and Imperial Ages becomes three items in the pool.&#13;
-&#13;
-### New Setting: Local Start&#13;
-&#13;
-- Place the items needed for a playable opening in your own world.&#13;
-&#13;
- 1. _No:_ place nothing locally.&#13;
- 2. _Base:_ place the items needed to build a town centre locally.&#13;
- 3. _Guarantee Win First Scenario:_ place everything needed to beat one of your starting scenarios&#13;
-    locally.&#13;
- 4. _Both:_ place both sets locally.&#13;
-&#13;
-### New Setting: Market Trade&#13;
-&#13;
-- Whether the logic may expect you to buy and sell resources at your own market. Heavily biased in logic.&#13;
-&#13;
- 1. _Off:_ the market is never needed to afford anything.&#13;
- 2. _On:_ a market with a steady supply of wood or food to sell can stand in for any resource.&#13;
-&#13;
-### New Setting: Partner Trade&#13;
-&#13;
-- Whether the logic may expect you to run trade carts and trade cogs to another player's market or&#13;
-  dock, and to whose.&#13;
-&#13;
- 1. _None:_ trade with other players is never needed to afford anything.&#13;
- 2. _Allies:_ only an ally's market or dock, and only where the scenario's ally keeps one usable.&#13;
- 3. _Allies And Enemies:_ an enemy's too, once you can defeat its owner, straight away if it is&#13;
-    undefended, or once you can guard the route to it.&#13;
-&#13;
-### New Setting: Monks Can Counter&#13;
-&#13;
-- Whether the logic may expect monks and missionaries to counter a unit. Heavily biased in logic. Very difficult.&#13;
-&#13;
- 1. _Off:_ monks are only considered a counter to elephants.&#13;
- 2. _On:_ they can counter valuable unit-lines such as heavy cavalry and siege (with redemption).&#13;
-&#13;
-### New Setting: Siege Can Counter&#13;
-&#13;
-- Whether the logic may expect mangonels, bombard cannons and rocket carts to counter a unit. Does not&#13;
-  affect scorpions either way. Difficult.&#13;
-&#13;
- 1. _Off:_ they can only counter siege.&#13;
- 2. _On:_ they can counter all units they are typically strong against.&#13;
-&#13;
-### New Feature: Traps&#13;
-&#13;
-- Three settings drive them:&#13;
-&#13;
- 1. _Trap Difficulty:_ No Traps, Easiest, Standard, Medium, Hard or Legendary. Scales how much each&#13;
-    trap takes; No Traps keeps them out of the item pool entirely.&#13;
- 2. _Trap Percentage:_ the share of leftover filler slots to replace with traps. Starting resources&#13;
-    are always funded first, so a seed with no room to spare produces no traps whatever this is set to.&#13;
- 3. _Trap Distribution:_ the relative chance of each trap, 0 to 1000, every trap defaulting to 100. A&#13;
-    trap on 200 is twice as likely as one on 100, and 0 disables that trap outright.&#13;
-&#13;
-- **Trap Percentage and Trap Distribution both require Trap Difficulty to be above No Traps.** Setting&#13;
-  every weight in Trap Distribution to 0 also produces no traps, whatever Trap Percentage says.&#13;
-- 9 traps:&#13;
-&#13;
- 1. _Wololo Trap_&#13;
- 2. _Nobody Expects the Spanish Inquisition Trap_&#13;
- 3. _Long Time, No Siege Trap_&#13;
- 4. _Ooh Ahh Trap_&#13;
- 5. _Theologians Trap_&#13;
- 6. _I'd Really Like To See That Trap_&#13;
- 7. _Flemish Revolution Trap_&#13;
- 8. _Raiding Party Trap_&#13;
- 9. _Give Me Your Extra Resources Trap_&#13;
-&#13;
-### New Feature: Mercenaries&#13;
-&#13;
-- Troops that are normally found in a given scenario can now be spawned in _any_ scenario as a one-time bonus.&#13;
-For example, if you find the Scythian Troop, you will unlock the Scythian Manguadi that spawn in Attila 1, but&#13;
-in addition, you will be able to spawn in those mangudai one time into _any_ scenario.&#13;
-&#13;
-### New Feature: /install&#13;
-&#13;
-- `/install` sets your Age2 install up for the seed and slot you are connected to: a seed-tagged copy&#13;
-  of every campaign your yaml enabled.&#13;
-- Play the campaign carrying your own name and seed tag, e.g. `AP Joan of Arc_&lt;name&gt;_b435aa86`.&#13;
-- Re-running it is safe. It never touches the untagged originals, and installing a second seed leaves&#13;
-  the first seed's files in place. `/install full` rebuilds every campaign from scratch.&#13;
-- The client and the game both name what they expected when something is off - see the new Setup&#13;
-  section of the AP FAQ for the full table of messages.&#13;
-&#13;
-### New Feature: Ageipelago UI Mod&#13;
-&#13;
-- A local mod ships alongside the game files, carrying the names and pictures for the mercenary&#13;
-  buttons. Enable it in the Mod Centre under Local.&#13;
-- Without it the buttons still work but come up blank and with no names.&#13;
-&#13;
-### Bugfix: Victory Threats&#13;
-&#13;
-- AP scenarios do not win or lose on the vanilla victory conditions. As a result, in 0.2.x, wonders&#13;
-were no longer a threat to the player.&#13;
-- When an enemy begins a Wonder you are told and its foundation is revealed. Completing it starts a&#13;
-  countdown you must beat by destroying it. An enemy holding every relic starts the same countdown.&#13;
-- The countdown scales with the size of the map.&#13;
-&#13;
-### Updated Setting: Shuffle Buildings&#13;
-&#13;
-- The buckets have been redrawn:&#13;
-&#13;
- 1. _All_: Shuffle all buildings.&#13;
- 1. _Base:_ the town center and houses. New, and paired with Local Start's Base. **New**.&#13;
- 2. _Economy:_ the market, resource buildings and farms. Includes dock.&#13;
- 3. _Tech:_ the blacksmith and university. The monastery has moved out of this bucket.&#13;
- 4. _Military:_ the barracks, archery range, stable, siege workshop and monastery. Includes dock.&#13;
- 5. _Castle:_ the castle, and with Unique the krepost, fortified church and donjon (eventually). **New**.&#13;
- 6. _Defense:_ walls, gates and towers.&#13;
- 7. _Unique:_ unique buildings, if applicable civilizations are in the pool. Other options apply to&#13;
-    these buildings, e.g. if economy isn't shuffled, neither is folwark.&#13;
- 8. _Wonder:_ the wonder, the wonder, the... NO!&#13;
- 9. _Building Name_: Any building can be selectively shuffled using its name as a key, such as "Market" or "Barracks".&#13;
- Case insensitive.&#13;
-&#13;
-### Updated Settings: Enabled Campaigns / Starting Campaigns&#13;
-&#13;
-- Leave Starting Campaigns blank for a random start: one of your enabled campaigns is chosen for you.&#13;
-&#13;
-### Changed Defaults&#13;
-&#13;
-- **A default yaml is a very different seed than it was in 0.2.x.** The new shuffles are on out of the&#13;
-  box, so read this section before reusing an old yaml.&#13;
-- _Enabled Campaigns_ and _Starting Campaigns_ now default to **Genghis Khan**, where 0.2.x defaulted&#13;
-  to Attila the Hun.&#13;
-- _Techsanity_ defaults to **All** and _Shuffle Unique Techs_ to **Shuffled**: every technology is in&#13;
-  the pool unless you turn it off.&#13;
-- _Shuffle Ages_ is **on**: Feudal, Castle and Imperial are items.&#13;
-- _Unitsanity_ defaults to **Unit Line**, _Unitsanity Items_ to **Unit Line**, and _Include Unique&#13;
-  Units_ to **Both**.&#13;
-- _Trap Difficulty_ defaults to **Standard** and _Trap Percentage_ to **20**, so a default seed carries&#13;
-  traps. Set Trap Difficulty to No Traps to keep them out entirely.&#13;
-- _Partner Trade_ defaults to **Allies**, so an ally's market or dock can be expected to afford things.&#13;
-- Off by default: _Existing Techs_ (Vanilla), _Tech Behavior_ (Must Research), _Shuffle Villager_,&#13;
-  _Caveman_, _Local Start_, _Market Trade_, _Monks Can Counter_ and _Siege Can Counter_.&#13;
-- _Shuffle Buildings_ still defaults to `[Economy, Tech, Military]`, but those three buckets hold&#13;
-  different buildings now - see above.&#13;
-&#13;
-### QOL&#13;
-&#13;
-- `/mercenaries` lists this seed's mercenaries and whether each is Missing, Unlocked, In-Pavilion or&#13;
-  Used. `/scenarios` does the same for scenarios, down to which one is Active.&#13;
-- Universal Tracker's `/explain` is supported: it answers how a location can be had, where, and what&#13;
-  is short, one block per route and one line per campaign, however many scenarios the seed has.&#13;
-- AP locations are listed in the objectives panel across all three campaigns.&#13;
-- Scenarios can be swapped in quick succession without desyncing from the client.&#13;
-- The world has an icon in the launcher and tracker.&#13;
-- Starting resources are written into the spoiler log.&#13;
-&#13;
-### Bugfixes&#13;
-&#13;
-- Buildings could stop being buildable after an age-up.&#13;
-- A scenario resumed from a mid-scenario save never saw items that arrived while another scenario was&#13;
-  running. Delivery state now lives in the game rather than in client memory, so items, ages and&#13;
-  mercenaries all survive a save, a load and a reconnect.&#13;
-- Loading a save into a different scenario printed install and version errors for the whole recovery&#13;
-  window, and the real identity checks never ran.&#13;
-- The first scenario of a session could be paid its starting resources twice.&#13;
-- The AP Pavilion could be destroyed. It is now untargettable.&#13;
-- Attila 2: freeing the Tarkans now requires destroying Cyan's Town Center **and** Castle, not either.&#13;
-&#13;
-**Full Changelog**: &lt;https://github.com/dmwever/Ageipelago/compare/v0.2.3...0.3.0&gt;</content>
-    <link href="https://github.com/dmwever/Ageipelago/releases/tag/v0.3.0"/>
-  </entry>
   <entry>
     <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.4</id>
     <title>Kingdom Hearts III v2.0.4</title>
@@ -1772,5 +1497,47 @@ Github for the APWorld: https://github.com/VincentBorchardt/Archipelago/blob/mai
     <content># Wargroove 2 - 1.1.15 Map Fixes&#13;
 - Fixed Giant Issue where the bridges would fall even without the Bridges Event.</content>
     <link href="https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.15"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Alchav/Archipelago/releases/tag/rby-7b4</id>
+    <title>Pokemon Yellow v7b4</title>
+    <updated>2026-12-13T20:16:19+00:00</updated>
+    <author>
+      <name>Alchav</name>
+    </author>
+    <content>- Trainersanity now selects exactly the requested number of trainers.&#13;
+- Stacked starting Progressive Card Keys and coin items now grant the full quantity. Starting inventory also removes the correct items from the randomized pool.&#13;
+- In Red/Blue, the Fighting Dojo gift and Eevee evolution Dexsanity checks now correctly hold local items.&#13;
+- Catch ’Em All encounter placement better protects required species from being overwritten. The HM compatibility fallback now counts existing learners, so vanilla compatibility no longer grants unnecessary extra learners.&#13;
+- Fixed logic for Victory Road 3F female Cooltrainers, Elite Four guard final requirement is one Pokémon and Require Pokédex is enabled.&#13;
+- Various Entrance Shuffle fixes.&#13;
+- Bank withdrawals now stop at the wallet cap instead of overflowing and reducing the player’s money.&#13;
+- Fixed unsafe characters in in-game text and title-screen slot names.&#13;
+- Restored missing Cinnabar quiz trivia and removed duplicate starter question.&#13;
+- Renamed `Route16 - Biker` to `Route 16 - Biker 1`.&#13;
+- Updated Dexsanity option description.&#13;
+- Slot data now includes the final Elite Four and Cerulean Cave key-item counts.&#13;
+&#13;
+Pokémon Yellow specific changes:&#13;
+- The Nugget Bridge Rocket Trainersanity check should work now.&#13;
+- The Rocket Hideout grunt should drop the Lift Key check immediately after battle, as in vanilla Yellow.&#13;
+- Fixed logic for Super Rod encounters and Silph Co Jessie and James encounters.&#13;
+- Route 4's Super Rod encounter table has been removed from Archipelago logic as they cannot be encountered.&#13;
+- Silph Co trainers remain available after defeating Giovanni, so their Trainersanity checks aren’t lost.&#13;
+- The Pokédex shows HM compatibility for seen Pokémon.</content>
+    <link href="https://github.com/Alchav/Archipelago/releases/tag/rby-7b4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.1</id>
+    <title>Kingdom Hearts III v2.1.1</title>
+    <updated>2026-12-13T20:31:21+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>Adds extra heart pieces setting
+Fixes EGS preview launcher
+Adds a fix (kh3 config tab) if you are on Steam and get the save file issue popup&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.1"/>
   </entry>
 </feed>
