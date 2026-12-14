@@ -15,7 +15,16 @@ from common import filtered_url, get_or_add_github_repo, update_index_from_githu
 from manifest_manager import index_manager
 from worlds.apworld_manager.world_manager import RepositoryManager
 
-REPO_REGEX = r"(https://github\.com/[a-zA-Z0-9_\-\.]+/[a-zA-Z0-9_\-\.]+)"
+REPO_REGEX = re.compile(
+    r"""
+    (https://
+    (?:
+    github\.com|
+    codeberg\.org)
+    /[a-zA-Z0-9_\-\.]+/[a-zA-Z0-9_\-\.]+)
+""",
+    re.VERBOSE | re.IGNORECASE,
+)
 
 
 class TextWithHyperlink(NamedTuple):
@@ -168,7 +177,7 @@ if spreadsheet:
         elif row["Game"] is None:
             continue
         if wheretofind := extract_apworld_link(row):
-            repolinks = re.findall(REPO_REGEX, wheretofind)
+            repolinks = REPO_REGEX.findall(wheretofind)
             for link in repolinks:
                 queue.append(link + f"[{row['Game'].strip()}]")
             if not repolinks:
@@ -184,7 +193,7 @@ if args.scan_file:
     print(f"Scanning {args.scan_file} for repo URLs")
     with open(args.scan_file) as f:
         text = f.read()
-        matches = re.findall(REPO_REGEX, text)
+        matches = REPO_REGEX.findall(text)
         if matches:
             for match in matches:
                 queue.append(match)
