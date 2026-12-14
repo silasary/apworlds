@@ -1,0 +1,46 @@
+# None
+
+## Latest
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.4.1-beta/yokai_watch_1.apworld">Latest Version (0.4.1b0)</a>
+
+## All Versions
+
+#### v0.4.1b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.4.1-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.4.1-beta/yokai_watch_1.apworld</a>
+
+#### v0.4.0b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.4.0-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.4.0-beta/yokai_watch_1.apworld</a>
+
+#### v0.3.5b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.5-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.5-beta/yokai_watch_1.apworld</a>
+
+#### v0.3.4b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.4-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.4-beta/yokai_watch_1.apworld</a>
+
+#### v0.3.3b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.3-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.3-beta/yokai_watch_1.apworld</a>
+
+#### v0.3.2b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.2-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.2-beta/yokai_watch_1.apworld</a>
+
+#### v0.3.1b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.1-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.1-beta/yokai_watch_1.apworld</a>
+
+#### v0.3.0b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.0-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.3.0-beta/yokai_watch_1.apworld</a>
+
+#### v0.2.3b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.3-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.3-beta/yokai_watch_1.apworld</a>
+
+#### v0.2.2b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.2-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.2-beta/yokai_watch_1.apworld</a>
+
+#### v0.2.1b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.1-Beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.1-Beta/yokai_watch_1.apworld</a>
+
+#### v0.2.0b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.0-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.2.0-beta/yokai_watch_1.apworld</a>
+
+#### v0.1.0b0
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.1.0-beta/yokai_watch_1.apworld">https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.1.0-beta/yokai_watch_1.apworld</a>
+

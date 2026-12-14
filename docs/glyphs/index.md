@@ -7,10 +7,15 @@ willingly searches for true knowledge. Your determination dictates where this st
 
 
 ## Downloads
-- <a href="https://github.com/BuffYoda21/ap-glyphs/releases/download/v1.3.1/glyphs.apworld">Latest Version (1.3.1)</a>
+- <a href="https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.0/glyphs.apworld">Latest Version (2.0.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to setting up (the game you are randomizing) for Archipelago. This guide covers single-player, multiworld, and related software.
+
+- <a href="setup_en">English by BuffYoda21</a>
 
