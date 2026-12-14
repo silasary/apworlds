@@ -2,253 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-14T00:20:06.282587+00:00</updated>
+  <updated>2026-12-14T06:23:42.542777+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.4</id>
-    <title>Kingdom Hearts III v2.0.4</title>
-    <updated>2026-12-09T21:50:28+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>## KH3 Client
-
-Run **Patch Game** after updating the APWorld to get the new runtime and Garden of Assemblage pak.
-
-## Bug fixes
-
-- Fixed the final Master Xehanort fight getting stuck in Ascension after Return to the Light. The first finisher now advances the fight and restores your swap character.
-- Fixed re-entering Monstropolis after leaving during the opening fight.
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.6</id>
-    <title>Final Fantasy Resonance v0.33.6</title>
-    <updated>2026-12-09T22:05:31+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>Another pre-release build on the way to v0.34.0. Scaling got another pass since Normal felt too easy: every strength moved up a notch, and late-game damage now tapers off like HP already does. You also get shopsanity price and restock options, instant scene skip, and new default YAML settings that drop you on foot on a random continent with a random party. You'll need a new seed for this one.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v0.64.6, build `2e1c06b9`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v0.33.6, build `e46f4c22`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Grab both the mod and the apworld from this release and keep them paired. You'll see `version 0.64.6 (build 2e1c06b9)` in `UE4SS.log` when the mod loads, and `world version 0.33.6 (build e46f4c22)` in the client on startup.&#13;
-- Close the Launcher and every client window first. Replace the whole `FFRArchipelago` folder inside `ue4ss\Mods`, and drop the new apworld into `custom_worlds`.&#13;
-- Generate a new seed. Existing YAMLs still work, though they'll hold onto whatever values you already set. Pull the new template if you want the new defaults and options (`starting_gil`, `shop_price_min`, `shop_price_max`, `restock_shop`).&#13;
-- Two location names changed—update your YAML (like `exclude_locations`) if you reference either one:&#13;
-  - `Grandshelt Castle - Lower East Wing Corridor Chest` (was Upper)&#13;
-  - `World Map Radar Treasure - Grandshelt - Plateau South of Earth Shrine` (was East)&#13;
-- For UE4SS, use a `zDEV-UE4SS_v3.0.1-...` zip from "Experimental Release Archive 2" (like `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip`). v4.0.0 works too.&#13;
-&#13;
-### What's changed since v0.33.5&#13;
-&#13;
-**Scaling.** Full breakdown is in [docs/scaling.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/scaling.md).&#13;
-&#13;
-- Every strength shifted up one tier: Casual is now what Normal used to be in v0.33.5, Normal is old Expert, and Expert is a new higher step. Custom sliders default to the new Normal.&#13;
-- Past counted level 30, enemy and boss damage now tapers off the same way HP does—enemies drop 1.5% per level (floor at 50%), and bosses drop 1% per level (floor at 60%). A tester got one-shot by basic attacks in the Crystal Tower at level 47, so this should smooth that out. On Normal at party level 40, enemy power is 103% (down from 115%), and at level 60 it's 82%.&#13;
-&#13;
-**Logic.**&#13;
-&#13;
-- Behemoth moved to tier C: four continents, four party members, plus a group heal or revive. He was previously in logic with two continents, where a level 47 tester couldn't get past him.&#13;
-&#13;
-**Options.**&#13;
-&#13;
-- New defaults: start on foot (Airship is in the item pool), start on a random continent, and randomize all four starting characters (still a party of 2). The tower requires 14 visions (up from 12), the first two Arena ranks are locations, and story bosses are priority locations.&#13;
-- `starting_gil`: starting gil for a new Archipelago run, defaulting to 5,000 (vanilla is 1,000).&#13;
-- `shop_price_min` and `shop_price_max`: sets the random price range per slot when shopsanity is on (defaults to 500–7,500). Vanilla slot prices reached 250,000, which got rough later on.&#13;
-- `restock_shop` (on by default): turning this off means a slot you buy out won't sell that item again. When off, boss logic only counts shop gear (like resist accessories) once you've actually received it.&#13;
-&#13;
-**Quality of life.**&#13;
-&#13;
-- **AP: Instant scene skip** in the Archipelago page's Settings tab (on by default): a single press skips a scene without holding the button. Turn it off if you want the hold behavior back.&#13;
-- The Seed tab now summarizes baseline seed perks at the bottom: fast travel from anywhere, Oblivion Palace safes without talking to the princess, and instant scene skip.&#13;
-- Archwitch Fina now starts with a Leather Robe like Fina so she isn't a paper doll out of the gate.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- **Scaling past level 40 on Normal:** do regular encounters and bosses still feel like real fights without plain hits one-shotting you? Do bosses feel like HP sponges? Let me know your party level and strength setting.&#13;
-- **New defaults:** generate straight from the fresh template with no tweaks. Does starting on foot feel fair on every continent, and does the random starting party work okay?&#13;
-- **Shopsanity:** do slot prices stay inside your configured min/max range, and does a bought-out slot stay gone when `restock_shop: false`?&#13;
-- **Starting gil:** do new Archipelago runs start with 5,000 gil?&#13;
-- **Instant scene skip:** does a single press skip scenes cleanly on both keyboard and controller?&#13;
-- **Archwitch Fina:** the fight starts now, though nobody has cleared it yet. If you beat her, does it send `Fina's Psyche: Archwitch Fina` and a fragment?&#13;
-- **Random battles in Fina's Psyche:** Battlefield already has them. In the forest or camp, open the UE4SS console, run `ffrap_encounters`, then `ffrap_encounters add`, and walk around for a minute. Do encounters trigger and keep the game stable? Send all `encounters:` lines—and the crash logs below if it crashes.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- Areas you only blitz through for a few seconds can stay grey on the Map screen even if fast travel works there. Stand in the area briefly to update it.&#13;
-- If you hit a crash, grab `Mods/FFRArchipelago/ap_trace.txt`, the crash folder under `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before launching the game again.&#13;
-&#13;
-Most of this code and documentation was written with Claude and manually tested; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/0.33.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4</id>
-    <title>DOOM Eternal v0.7.3.post3</title>
-    <updated>2026-12-09T23:12:03+00:00</updated>
-    <author>
-      <name>snowzzrra</name>
-    </author>
-    <content># DOOM Eternal Archipelago v0.7.4&#13;
-&#13;
-Bug fixes for checks that stop mid-session until you reconnect, and for the room package asking for an update that never happens after someone uses `!alias`. This is a "rewind" patch for people that are still in v0.7.3.&#13;
-&#13;
-Use **Mod 0.7.4** with **APWorld 0.7.3** and **Sentinel Core 1.1.4**. The APWorld and the Core are unchanged.&#13;
-&#13;
-## Connection&#13;
-&#13;
-- Fixed kill checks, pickups, received items and the connection itself freezing in the middle of a session on Windows, until you reconnected or restarted. A chat message with certain emoji or non-Latin characters (for example, Japanese) made the launcher stop reading the room connection, and everything stopped shortly after. The launcher now reads the connection as UTF-8, so any chat message is handled.&#13;
-- If the launcher can't read the room connection, it now shows **Room connection interrupted** and lets you reconnect, instead of looking connected while nothing gets through.&#13;
-- If you are still on v0.7.3 and checks stop: disconnect and reconnect in the launcher **without closing the game**. The checks made while it was frozen are sent after reconnecting.&#13;
-&#13;
-## Room compatibility&#13;
-&#13;
-- Fixed rooms generated with **APWorld 0.7.1 or 0.7.2** being refused with **Room version mismatch** since v0.7.3. Those rooms connect again, and their Tentacles are still replaced by a mobile enemy when the launcher prepares the room package.&#13;
-&#13;
-## Room package&#13;
-&#13;
-- Fixed **ROOM MOD UPDATE REQUIRED** showing up after a player in the multiworld changed their name with `!alias`, while **UPDATE ROOM PACKAGE** did nothing. The room package now uses each player's slot name, so aliases no longer change it.&#13;
-- **UPDATE ROOM PACKAGE** now always reinstalls the room package. If setup can't start, the launcher shows why instead of ignoring the click.&#13;
-&#13;
-**These fixes do not require a new room. Rooms generated with APWorld 0.7.1, 0.7.2 and 0.7.3 work with v0.7.4. If you installed the room package while an alias was active, the launcher asks for one update after you install v0.7.4; select UPDATE ROOM PACKAGE once.**&#13;
-</content>
-    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.7.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ScipioWright/Archipelago-SW/releases/tag/v0.5.6</id>
-    <title>ANIMAL WELL v0.5.6</title>
-    <updated>2026-12-10T01:28:20+00:00</updated>
-    <author>
-      <name>ScipioWright</name>
-    </author>
-    <content>Updates from qwint to fix the Mock Disc swapping back to your inventory when continuing the game.&#13;
-Also, Disc Spike bunny no longer shows up on the tracker if it isn't a check (also fixed by qwint).</content>
-    <link href="https://github.com/ScipioWright/Archipelago-SW/releases/tag/v0.5.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/threeandthreee/Archipelago/releases/tag/14.1.0</id>
-    <title>Links Awakening DX Beta v14.1.0</title>
-    <updated>2026-12-10T01:51:59+00:00</updated>
-    <author>
-      <name>zig</name>
-    </author>
-    <author>
-      <name>threeandthree</name>
-    </author>
-    <content>- The new AP icon was overwriting some of bowwow's sprite, fixes that.&#13;
-- Boss plando was broken, fixed it.&#13;
-- 14.0.x had too much happening in the multiworld handling loop on the gameboy, which caused pit buffers to not quite work right. Reworks that block to be much slimmer when no multiworld stuff is happening.&#13;
-- Fixed a bug that generally was keeping book/owl statue hints from being generated.&#13;
-- With boss shuffle, if D7 had a boss other than Evil Eagle, collecting the boss reward would send the item for wherever Evil Eagle is actually located, instead of the correct one. Fixes that.&#13;
-- 5 and 10 seashell rewards weren't getting sent into the multiworld, fixes that.&#13;
-- Fixes game lockup when certain items are on mad batter. All filler should be safe to use now.&#13;
-- Allow for local override of follower setting.&#13;
-- Foreign item icons are determined at patch time now, so the setting is available for local override.</content>
-    <link href="https://github.com/threeandthreee/Archipelago/releases/tag/14.1.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Arcadia64/sotn-recomp-archipelago/releases/tag/0.6.0</id>
-    <title>Symphony of the Night (Recomp) v0.6.0</title>
-    <updated>2026-12-10T03:17:21+00:00</updated>
-    <author>
-      <name>Arcadia64</name>
-    </author>
-    <author>
-      <name>fdelduque</name>
-    </author>
-    <content>- Test build. Made for SymphonyRecomp v1.2.0p. v1.1.2p still works. Needs Archipelago 0.6.7 or newer
-- New `tricks_in_logic` option, off by default: the logic no longer expects mid-air Gravity boots jumps, dive kicks off enemies or the Clock Tower bridge with only the Gravity boots. Flying means Soul of bat, or Form of mist with Power of mist. Turn it on for fdelduque's logic
-- Logic fixes: the items under the clock room always need the Cube of zoe, and so do the four under the inverted one; the Osafune katana can't be reached as mist; the Life Vessel left of the clock room is in reach with a jump when the Colosseum's back door is open; the Castle Keep's attic over the save room (Falchion) is in reach with the Leap stone or the Gravity boots
-- New `all_bosses` option: the goal also takes every boss of the castles in your seed. The Items window counts them
-- Presets: "Generate Template Options" now also writes a start with the movement relics, a start with the wolf relics (both after sotn.io's presets), an open castle, the first castle only, and all bosses
-- New "On death" setting in the Connection window: reload your save right after the death animation, without the Game Over screen. On for DeathLink deaths by default
-- A DeathLink that arrives while you're dying or loading no longer kills you again once you're back
-- Slot data is much smaller: about 1.4 KB for a default seed instead of 34 KB. A seed sends only its random rolls now, and the mod works out item placement and option tweaks itself
-- The logic is written with Archipelago's Rule Builder, and the map uses the mod's own copy of it
-- Fixed the apworld's manifest. It's now packaged with Archipelago's Build APWorlds
-- Shorter text in all the windows
-- Seeds made with 0.5 still work with this mod. Seeds made with this apworld need this mod
-
-**Downloads**
-- [sotn-archipelago-mod.zip](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.0/sotn-archipelago-mod.zip): goes in recomp's `/mods/` folder
-- [sotn_recomp.apworld](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.0/sotn_recomp.apworld)
-- [Symphony-of-the-Night-Recomp.yaml](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.0/Symphony-of-the-Night-Recomp.yaml): default options
-
-**Setup**: 
-- See the [README](https://github.com/Arcadia64/sotn-recomp-archipelago#setup).
-</content>
-    <link href="https://github.com/Arcadia64/sotn-recomp-archipelago/releases/tag/0.6.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases/tag/v0.5.0</id>
-    <title>Etrian Odyssey v0.5.0</title>
-    <updated>2026-12-10T04:23:18+00:00</updated>
-    <author>
-      <name>TheMasterZelda</name>
-    </author>
-    <content># Etrian Odyssey v0.5.0 [Beta]&#13;
-&#13;
-The Shortcuts Update.&#13;
-&#13;
-This version is compatible with Archipelago 0.6.7 or greater.&#13;
-&#13;
-This update must be installed for both the host and the client to function properly.&#13;
-&#13;
-Report any issues to the Etrian Odyssey (DS) channel in the AP discord server.&#13;
-&#13;
-This version requires the [patcher version v0.5.0](https://github.com/TheMasterZelda/etrian-odyssey-1-archipelago-patcher/releases/tag/v0.5.0).&#13;
-&#13;
-&#13;
-## New&#13;
-&#13;
-- Pause Menu now indicates the goal.&#13;
-- The quest item Pearl now properly gets removed from the player inventory when clearing its related quest.&#13;
-- Quest completion reward hints now have a colorblind friendly indicator. Check the release yaml for more details.&#13;
-- New option to reduce the required backtracking for progressing the main story.&#13;
-- New option to enable custom shortcuts on most floors to accelerate playthroughs and boss fight attempts. Check the release yaml for a link to all the custom shortcuts.&#13;
-&#13;
-## Fixes&#13;
-&#13;
-- Possibly game breaking bug specific to B30F, corrupting the AP items reception.&#13;
-- Location softlock with Pondclaw becoming impossible to fight between floor 21 and 25.&#13;
-- Logic not accounting for (previously unknown) respawn condition of some enemies.&#13;
-&#13;
-## Misc&#13;
-&#13;
-- Filler Items Classification were reviewed: most of them are not only `Filler` instead of `Useful`&#13;
-- Consumable items weight rebalanced for a better player experience.&#13;
-- Money filler item weight rebalanced for a better player experience.&#13;
-- Money filler item now scales with the goal - no more unsolicited excessive money for short goal, sorry.&#13;
-</content>
-    <link href="https://github.com/TheMasterZelda/Etrian_Odyssey_1_Archipelago/releases/tag/v0.5.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/threeandthreee/Archipelago/releases/tag/14.1.1</id>
-    <title>Links Awakening DX Beta v14.1.1</title>
-    <updated>2026-12-10T05:26:19+00:00</updated>
-    <author>
-      <name>zig</name>
-    </author>
-    <author>
-      <name>threeandthree</name>
-    </author>
-    <content>Refresh the upstream flavor.&#13;
-- upstream endscreen cats&#13;
-- more upstream marin text</content>
-    <link href="https://github.com/threeandthreee/Archipelago/releases/tag/14.1.1"/>
-  </entry>
   <entry>
     <id>https://github.com/Alchav/Archipelago/releases/tag/alttp2026-v7</id>
     <title>A Link to the Past Beta v6.0.7</title>
@@ -331,6 +89,21 @@ The zip carries a fresh `ap_config.json`, so merging replaces your saved server 
 - **A book sent home no longer hangs in the air or lands under scenery.** Books sent back by the Recall Stone now settle on the floor where they belong.&#13;
 </content>
     <link href="https://github.com/Str8UpWHITE64/Librarian-AP/releases/tag/3.0.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.3-beta</id>
+    <title>yokai_watch_1 v0.3.3b0</title>
+    <updated>2026-12-10T17:29:16+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>### **Fixes**&#13;
+Story item spots stayed hidden when you already had the item. The game hides the spot that hands over the Pretty Rib, the Sheet Music or the Love Poetry once you hold that item. With Archipelago the item can arrive first, and then the check could never be taken. In chapter 9 it also stopped the story: Rattelle waits for the desk's scene. These spots now show whether or not you have the item.&#13;
+&#13;
+The time of day was frozen in chapters 6 and 9. The clock stopped, and Nate's bed only offered a nap instead of the day/night choice. From chapter 5 on, the clock runs and the bed changes the time again. Saves already in those chapters are fixed at the next map change.&#13;
+&#13;
+Crash at the Mount Wildwood festival stalls. On a well-advanced save the client refused to read the shop purchases ("flag read failed ... re-measure CONTAINER_TO_FLAGS") and could then take an Archipelago item out of your bag while a shop menu was open, which crashed the game. The client reads those saves now, and never takes an item out while a menu is open. Purchases made while the message showed are sent when you reconnect.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.3-beta"/>
   </entry>
   <entry>
     <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12</id>
@@ -548,6 +321,33 @@ Nothing else yet, sorry. Surely my last version here for the server part</conten
 This version is still compatible with previous versions! Please tell me of any issues you find!&#13;
 As a side note, the docs have been changed to recommend the latest version v4.0.0 of UE4SS and the experimental version is no longer required. It is not necessary to update however</content>
     <link href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.4-beta</id>
+    <title>yokai_watch_1 v0.3.4b0</title>
+    <updated>2026-12-10T20:05:01+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.3.3-beta...v0.3.4-beta&#13;
+### **⚠️ The time-of-day fix in v0.3.3 did not work**&#13;
+v0.3.3 announced that chapters 6 and 9 no longer froze the clock. That fix never took effect in game: the rule that lifts the lock sat in a table the game does not read for that kind of rule, so in those chapters the clock stayed frozen and the bed still only offered a nap. It is fixed for real in this version (see below), and was tested in game in chapter 9. With a v0.3.3 seed the clock is still frozen: generate a new seed.&#13;
+&#13;
+### **New options**&#13;
+Boss Sanity (boss_sanity, off by default): every boss is a check, sent when you beat it (its Medallium page fills). A boss the story makes you fight is in logic from the chapter after its own. The Infinite Inferno's bosses can be reached from chapter 4 with the Shack Key, but are only in logic at the end game, like the Inferno's chests. The goal boss and the three Terror Time oni only hold filler.&#13;
+&#13;
+### **Optional Boss Filler Count** &#13;
+(optional_boss_filler_count, 0 to 10, default 5): how many of the 10 optional bosses (Duwheel, Chirpster, the 8 of the Infinite Inferno with Wobblewok) only hold filler. Story bosses can always hold anything.&#13;
+&#13;
+### **Evolution Level** (evolution_level, 2 to 99, default 20): the level at which a Yo-kai evolves into its pair with evolution_randomization: pairs. The logic follows the level (level 20: chapter 6, 30: chapter 8...). pairs_at_level_20 in older YAMLs still works and means pairs.&#13;
+&#13;
+### **Fixes :**&#13;
+### **The Infinite Inferno's bosses can be fought before chapter 12**. &#13;
+You can get there with the shack key early, but the bosses (Eyedra and the others, up to Wobblewok) only fought in chapter 12: before it you walked through them. Their fights now start in any chapter, from the Inferno's entrance, circle after circle, Terror Time runs included. They are in chap 12 logic though&#13;
+&#13;
+### **Changing the time works again in chapters 6 and 9.** &#13;
+Those chapters lock the clock, and the bed only offered a nap. Entering your room or a town map now lifts the lock (never during Terror Time), so the bed offers to sleep to day or night again. A save already in those chapters is fixed as soon as you go into another map.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.4-beta"/>
   </entry>
   <entry>
     <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5</id>
@@ -804,6 +604,23 @@ Free code signing for open source projects, provided by
 - [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZmNjNTQzMGVlMDU5MzMzYTdiOTBlZTc4NDU1MjZkNjE6MTc5Njk4OTQ0MA==/detection)
 </content>
     <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.13"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.5-beta</id>
+    <title>yokai_watch_1 v0.3.5b0</title>
+    <updated>2026-12-11T12:37:52+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.3.4-beta...v0.3.5-beta&#13;
+### **Fixes**&#13;
+L**eadoni never showed up in Abandoned Tunnel West**. The mod had cut the scene where he appears, and with it the flag his fight waits for, so the fight could never start: no Leadoni Wheel check, no Duwheel. The scene stays cut, but now sets its flag. A save already stuck there is fixed: walk through the tunnel again and Leadoni appears.&#13;
+**A search spot on Mount Wildwood** could never be used, for the same reason: the cut scene in the Settle In Bookstore did not set the flag that spot waits for. It does now.&#13;
+### **PopTracker**&#13;
+**The bosses are on the board**. With Boss Sanity, each boss is a square on the map where you fight it, with the apworld's logic: a story boss from the chapter after its own; an optional boss when the base game expects it beaten (Duwheel at chapter 8 with rank A, Chirpster at chapter 11, the Infinite Inferno at the end game), shown out of logic as soon as you can reach it. The Infinite Inferno page now has its 8th circle, for Wobblewok. Sproink and the three Terror Time oni have no square yet.&#13;
+### **Documentation**&#13;
+The README's boss_sanity row now says when each optional boss is in logic.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.5-beta"/>
   </entry>
   <entry>
     <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.0</id>
@@ -1290,6 +1107,39 @@ Use **Mod 0.8.2** with **Sentinel Core 2.0.1**. Mod 0.8.2 still runs with Core 2
     <link href="https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.3"/>
   </entry>
   <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.4.0-beta</id>
+    <title>yokai_watch_1 v0.4.0b0</title>
+    <updated>2026-12-12T21:57:36+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.3.5-beta...v0.4.0-beta&#13;
+### _New options_&#13;
+**Boss Randomization** (boss_randomization, off by default): the story bosses, Duwheel, Chirpster and the Infinite Inferno's bosses (Wobblewok aside) are shuffled. Each boss brings its helpers, parts, mechanics and arena, scaled to the stats of the fight it takes. The EXP, money and drops stay those of the fight.&#13;
+&#13;
+- **In Chirpster's map**, every battle uses the arena of the boss put there.&#13;
+&#13;
+- **The second Slimamander fight** puts up a copy of whoever took the first one.&#13;
+&#13;
+- **With Boss Sanity**, checks and PopTracker squares follow the fights.&#13;
+&#13;
+**Boss Model Swap** (boss_model_swap, with Boss Randomization only): in cutscenes and on maps too, a boss looks like the one that took its fight, and plays the old boss's animations on its own bones. Expect ridiculous moves.&#13;
+&#13;
+**Boss Health** (boss_health, 25 to 400%, default 100): every boss's HP, with or without Boss Randomization.&#13;
+&#13;
+### **Fixes**&#13;
+&#13;
+The **Infinite Inferno's** bosses can be fought in chapters 3 and 10.&#13;
+&#13;
+**Leadon**i shows up again in Abandoned Tunnel West (no Leadoni Wheel or Duwheel before). A stuck save is fixed by walking through the tunnel again.&#13;
+&#13;
+A **Mount Wildwood** search spot that could never be used now works.&#13;
+&#13;
+### **PopTracker**&#13;
+With Boss Sanity, each boss is a square on the map where you fight it, with the apworld's logic. The Infinite Inferno page gains its 8th circle, for Wobblewok.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.4.0-beta"/>
+  </entry>
+  <entry>
     <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0</id>
     <title>Kingdom Hearts III v2.1.0</title>
     <updated>2026-12-12T22:07:51+00:00</updated>
@@ -1499,6 +1349,24 @@ Github for the APWorld: https://github.com/VincentBorchardt/Archipelago/blob/mai
     <link href="https://github.com/FlySniper/Archipelago/releases/tag/wargroove2-1.1.15"/>
   </entry>
   <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.4.1-beta</id>
+    <title>yokai_watch_1 v0.4.1b0</title>
+    <updated>2026-12-13T16:36:11+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.4.0-beta...v0.4.1-beta&#13;
+### **Boss Randomization**&#13;
+Each boss fight uses its own arena again. Dr. Maddiman in Sproink's fight is fought in the Hot Spring. In Chirpster's room, the other battles keep their usual arena.&#13;
+### **Boss Model Swap**&#13;
+Speech bubbles carry the name of the boss now standing there.&#13;
+In cutscene dialogue, the old boss's name is replaced by the new boss's ("Dr. Maddiman loves a hot soak").&#13;
+Two texts keep the original name: the quest journal and the Yo-kai Lens message ("You found Sproink!").&#13;
+### **PopTracker**&#13;
+With Boss Randomization, the seed's pack names each boss square after the boss you actually fight there. It does the same for the "Reward for Beating [boss]" checks.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.4.1-beta"/>
+  </entry>
+  <entry>
     <id>https://github.com/Alchav/Archipelago/releases/tag/rby-7b4</id>
     <title>Pokemon Yellow v7b4</title>
     <updated>2026-12-13T20:16:19+00:00</updated>
@@ -1539,5 +1407,150 @@ Fixes EGS preview launcher
 Adds a fix (kh3 config tab) if you are on Steam and get the save file issue popup&#13;
 </content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.0</id>
+    <title>Blue Prince v0.2.0</title>
+    <updated>2026-12-14T02:02:43+00:00</updated>
+    <author>
+      <name>deefdragon</name>
+    </author>
+    <author>
+      <name>BatmenzDW</name>
+    </author>
+    <content># Important: this APWorld uses AP 0.6.8, make sure you are on that version or later&#13;
+**This is not a breaking/major update** &#13;
+**Updated version numbering to 0.2.\* bc I forgot to do that last release**&#13;
+## Patch Notes:&#13;
+### UT Tracker Support: Added "soft" logic to allow UT to show when a location is obtainable, but out of logic, most often due to item_logic_mode. When this happens, UT will show the location in yellow.&#13;
+&#13;
+- Added Alzara Prophecies as locations.&#13;
+- Added Alzara Prophecies as a trap.&#13;
+&#13;
+- Trap Lose Item now works correctly.&#13;
+- Updated which locations are currently working on the mod-side.&#13;
+- Fixed an issue that rarely happened when multiple threads were being used to check if a seed was beatable.&#13;
+- Fixed SledgeHammerNotFromToolshed rule for Outer Entrance Hall Vase/Smash Coffers locations not requiring Sledge Hammer.&#13;
+&#13;
+As this is an Alpha, expect issues and please report them when you encounter them on GitHub Issues or in the appropriate Discord Channel/Thread.</content>
+    <link href="https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.0</id>
+    <title>GLYPHS v2.0.0</title>
+    <updated>2026-12-14T02:03:18+00:00</updated>
+    <author>
+      <name>BuffYoda21</name>
+    </author>
+    <content>## Apworld Changes&#13;
+- Added shard bundles which act as many individual button shards packed into one item&#13;
+- Sorted options based on option group&#13;
+- Moderate codebase refactoring&#13;
+- Various bug fixes&#13;
+- Various logic improvements&#13;
+## Mod Changes&#13;
+- Major code clean up and refactoring&#13;
+- Various optimizations&#13;
+- Updated AP logo to use the official sprite&#13;
+- Implemented custom text rendering system&#13;
+- Added map pins to uncollected AP items (Press TAB to toggle their visibility)&#13;
+- Added trap grace period when logging in&#13;
+- Updated [Archipelago.MultiClient.NET](https://github.com/ArchipelagoMW/Archipelago.MultiClient.Net) to v6.7.1&#13;
+- Added fully custom in game text client with custom commands (Press T in game to open it and ESC to close)&#13;
+- Fixed yellow buttons&#13;
+- Disabled the water droplet puzzle&#13;
+- Fixed yellow buttons for real&#13;
+- Adjusted a parry bullet spawner to prevent cheese&#13;
+- Packaged dependency assemblies in with the mod so that single file distribution is possible&#13;
+### Note:&#13;
+Archipelago.MultiClient.NET.dll is now bundled with the mod it's self and is no longer required to keep in your mods folder alongside the mod. Keeping it around should not cause any issues for now but I can't guarantee that it won't in the future. I recommend removing this file from your mods folder when updating.</content>
+    <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.0</id>
+    <title>Ratchet &amp; Clank: Size Matters v0.7.0</title>
+    <updated>2026-12-14T02:42:53+00:00</updated>
+    <author>
+      <name>Pangu</name>
+    </author>
+    <author>
+      <name>Amondo</name>
+    </author>
+    <author>
+      <name>ImJustATester</name>
+    </author>
+    <content>## Installation &amp; Setup&#13;
+&#13;
+- Requires [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest). Make sure you are up-to-date.&#13;
+- Download the `.apworld` file below and double-click it to install. Restart Archipelago after installation.&#13;
+- Use **Options Creator** or **Generate Template Options** in the Archipelago Launcher to create player option YAML files.&#13;
+- Place your edited player option YAML files in the `Players` folder. Use **Browse Files...** in the Launcher to open the Archipelago directory.&#13;
+- Make sure you have all required `.apworld` files, your player YAMLs, and any desired `host.yaml` settings ready before generating. (`server_password` is recommended for admin login.)&#13;
+- Click **Generate** to create a multiworld `.zip` in the `output` folder.&#13;
+- Upload the generated `.zip` to https://archipelago.gg/uploads or self-host it. Self-hosting requires port forwarding.&#13;
+- For detailed setup instructions and game-specific documentation, see [game-specific documentation](https://github.com/Panguu/Archipelago-RaCSM/tree/SM-Main/worlds/rac_size_matters/docs).&#13;
+- If you encounter errors, run `ArchipelagoLauncherDebug.exe` or launch Archipelago from a terminal and check the `logs` folder.&#13;
+- Need help? Join the Archipelago Discord: https://discord.gg/8Z65BR2&#13;
+&#13;
+&#13;
+&#13;
+## standalone_skins&#13;
+&#13;
+Download the files you need from the assets below:&#13;
+&#13;
+- `README.md`&#13;
+- `SCES-55019_FCB981D5.pnach`&#13;
+- `SCPS-15120_9ADCF7AF.pnach`&#13;
+- `SCUS-97615_8661F7BA.pnach`&#13;
+&#13;
+&#13;
+## Changelog&#13;
+&#13;
+&lt;details&gt;&#13;
+&lt;summary&gt;&lt;strong&gt;📜 Summary (3 changes since v0.6.0)&lt;/strong&gt;&lt;/summary&gt;&#13;
+&#13;
+- Release rac_size_matters v0.7.0 (a6fdccdb1)&#13;
+- fix(SM): added check for locations caused by more items than locations for SM (f2ceab215)&#13;
+- feat(SM): removed experimental skins pcsx2 patch required for mp skins, game menus show locations and counts, new goals and otto lock, additional traps and stability fixes (7b3d0b59f)&#13;
+&#13;
+&lt;/details&gt;&#13;
+&#13;
+&lt;details&gt;&#13;
+&lt;summary&gt;&lt;strong&gt;🧩 standalone_skins (1 change since v0.6.0)&lt;/strong&gt;&lt;/summary&gt;&#13;
+&#13;
+- feat(SM): removed experimental skins pcsx2 patch required for mp skins, game menus show locations and counts, new goals and otto lock, additional traps and stability fixes (7b3d0b59f)&#13;
+&#13;
+&lt;/details&gt;&#13;
+&#13;
+Full comparison:&#13;
+https://github.com/Panguu/Archipelago-RaCSM/compare/rac_size_matters-v0.6.0...rac_size_matters-v0.7.0</content>
+    <link href="https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.2</id>
+    <title>Spyro: A Hero's Tail v2.3.0.post5</title>
+    <updated>2026-12-14T05:02:48+00:00</updated>
+    <author>
+      <name>PhoenixAki</name>
+    </author>
+    <author>
+      <name>mayaxtg</name>
+    </author>
+    <author>
+      <name>ebbeaht</name>
+    </author>
+    <content># Spyro: A Hero's Tail v2.3.2: `auto_hinting` Fix for `minigame_checks`&#13;
+Another small hotfix, this time for an option interaction I missed. in v2.3.0 and v2.3.1, if `auto_hinting` is enabled for minigames, the client would error and briefly disconnect if talking to an NPC whose Light Gem challenge is disabled via `minigame_checks`. The client would try to hint for the Light Gem location but fail to since it doesn't exist. v2.3.2 fixes this :)&#13;
+&#13;
+This should be compatible with pre-existing seeds from v2.3.1 because the only changes made to the codebase are in the client.&#13;
+&#13;
+[Setup Guide](&lt;https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&amp;-FAQ&gt;)&#13;
+&#13;
+# Changelog (compared to v2.3.1)&#13;
+- Fixed a client error (which resulted in a disconnection from the server) that would occur if a minigame's Light Gem challenge attempts to be hinted via `auto_hinting` while that minigame is partially disabled via `minigame_checks`.&#13;
+&#13;
+## What's Changed (auto-generated by GitHub)&#13;
+**Full Changelog**: https://github.com/PhoenixAki/PhoenixAP/compare/AHT-v2.3.1...AHT-v2.3.2</content>
+    <link href="https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.2"/>
   </entry>
 </feed>

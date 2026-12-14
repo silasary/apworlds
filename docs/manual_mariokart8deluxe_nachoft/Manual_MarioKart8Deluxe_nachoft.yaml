@@ -1,0 +1,257 @@
+name: Player{number}
+description: Default Manual_MarioKart8Deluxe_nachoft Template
+
+game: Manual_MarioKart8Deluxe_nachoft
+requires:
+  version: 0.6.8
+
+Manual_MarioKart8Deluxe_nachoft:
+
+  ##################
+  #: GAME OPTIONS :#
+  ##################
+
+  progression_balancing:
+    # A system that can move progression earlier, to try and prevent the player from getting stuck and bored early.
+    # Range: 0 - 99.
+    50: 1
+
+  accessibility:
+    # [full] Ensure everything can be reached and acquired.
+    full: 1
+    # [minimal] Ensure what is needed to reach your goal can be acquired.
+    minimal: 0
+
+  ##################
+  #: GOAL OPTIONS :#
+  ##################
+
+  trophy_count:
+    # If not enough locations are available, this will be reduced (see Trophy Overflow).
+    # At least 1 Trophy is guaranteed to be in the pool.
+    # Range: 1 - 1000.
+    24: 1
+
+  trophy_goal_percent:
+    # Range: 1 - 100.
+    64: 1
+
+  trophy_overflow:
+    # [none] Only defined locations can be chosen.
+    none: 0
+    # [as_filler] Place extra Trophies only if filler items are needed. Trophies are prioritised over normal filler.
+    as_filler: 1
+    # [remove_non_progression] Trophies are prioritised over non-progression items (characters/vehicles), which are removed from the pool.
+    remove_non_progression: 0
+    # [move_progression] Trophies are prioritised over progression items (cup/class/GP unlocks), which are moved to your starting inventory.
+    move_progression: 0
+    # [maximum] Trophies are prioritised over non-progression and progression items.
+    maximum: 0
+
+  final_grand_prix:
+    # [off] Automatically goal once enough Trophies are collected.
+    off: 0
+    # [trophies] Only Trophies are needed to unlock the goal location.
+    trophies: 1
+    # [additive] Both the normal unlock items and Trophies are needed to unlock the goal location.
+    additive: 0
+
+  ####################
+  #: ENGINE CLASSES :#
+  ####################
+
+  # Completing a class DOES NOT count for slower classes.
+
+  enabled_classes: # Cannot be empty.
+    - 50cc
+    - 100cc
+    - 150cc
+    # Mirror
+    # 200cc
+
+  trophy_classes: #[]
+    # 50cc
+    # 100cc
+    - 150cc
+    # Mirror
+    # 200cc
+
+  class_count:
+    # The number of engine classes to enable at random from Enabled Classes. Prioritises options in Trophy Classes.
+    # Setting this to a number larger than the number of Enabled Classes will not add more.
+    # Range: 1 - 5.
+    3: 1
+
+  ##########
+  #: CUPS :#
+  ##########
+
+  enabled_cups: # Cannot be empty.
+    - Mushroom Cup
+    - Flower Cup
+    - Star Cup
+    - Special Cup
+    - Shell Cup
+    - Banana Cup
+    - Leaf Cup
+    - Lightning Cup
+    - Egg Cup
+    - Triforce Cup
+    - Crossing Cup
+    - Bell Cup
+    - Golden Dash Cup
+    - Lucky Cat Cup
+    - Turnip Cup
+    - Propeller Cup
+    - Rock Cup
+    - Moon Cup
+    - Fruit Cup
+    - Boomerang Cup
+    - Feather Cup
+    - Cherry Cup
+    - Acorn Cup
+    - Spiny Cup
+
+  trophy_cups: #[]
+    - Mushroom Cup
+    - Flower Cup
+    - Star Cup
+    - Special Cup
+    - Shell Cup
+    - Banana Cup
+    - Leaf Cup
+    - Lightning Cup
+    - Egg Cup
+    - Triforce Cup
+    - Crossing Cup
+    - Bell Cup
+    - Golden Dash Cup
+    - Lucky Cat Cup
+    - Turnip Cup
+    - Propeller Cup
+    - Rock Cup
+    - Moon Cup
+    - Fruit Cup
+    - Boomerang Cup
+    - Feather Cup
+    - Cherry Cup
+    - Acorn Cup
+    - Spiny Cup
+
+  cup_count:
+    # The number of engine cups to enable at random from Enabled Cups. Prioritises options in Trophy Cups.
+    # Setting this to a number larger than the number of Enabled Cups will not add more.
+    # Range: 1 - 24.
+    8: 1
+
+  ######################
+  #: GRAND PRIX RANKS :#
+  ######################
+
+  # Achieving a rank DOES count for all ranks below it.
+
+  enabled_grand_prix_ranks: #[]
+    # Finish
+    - First Place
+    - 1 Star
+    - 2 Stars
+    # 3 Stars
+
+  trophy_grand_prix_ranks: #[]
+    # Finish
+    # First Place
+    # 1 Star
+    - 2 Stars
+    # 3 Stars
+
+  #####################
+  #: TRACK LOCATIONS :#
+  #####################
+
+  enabled_track_locations: #[]
+    - Hold 10 Coins
+    # Finish
+    # Finish With 10 Coins
+    - First Place
+
+  trophy_track_locations: []
+    # Hold 10 Coins
+    # Finish
+    # Finish With 10 Coins
+    # First Place
+
+  track_locations_by_class:
+    # [true] Tracks will have locations for every enabled engine class.
+    'true': 1
+    # [false] Tracks will have one general set of locations.
+    'false': 0
+
+  #############
+  #: UNLOCKS :#
+  #############
+
+  # Set both cup and class unlocks to none to make every grand prix have its own item, e.g. "Mushroom Cup 50cc".
+
+  grand_prix_class_unlocks:
+    # How grand prix engine class unlock items should be divided.
+    # [none] No engine class unlock items. Only cup unlocks are needed.
+    none: 0
+    # [single] Unlocking an engine class makes all grand prixes available for that class, e.g. "50cc".
+    single: 0
+    # [single_progressive] Same as single but engine classes are unlocked in order, e.g. "Progressive Engine Class".
+    single_progressive: 1
+    # [all_progressive] Unlocking an engine class makes the next cup available for that class, e.g. "Progressive 50cc".
+    all_progressive: 0
+    # [all_progressive_random] Same as all_progressive but cup order is random.
+    all_progressive_random: 0
+
+  grand_prix_cup_unlocks:
+    # How grand prix cup unlock items should be divided.
+    # [none] No cup unlock items. Only engine class unlocks are needed.
+    none: 0
+    # [single] Unlocking a cup makes its grand prixes available on all engine classes, e.g. "Mushroom Cup".
+    single: 1
+    # [single_progressive] Same as single but cups are unlocked in order, e.g. "Progressive Cup".
+    single_progressive: 0
+    # [all_progressive] Unlocking a cup makes it available on the next engine class, e.g. "Progressive Mushroom Cup".
+    all_progressive: 0
+    # [all_progressive_random] Same as all_progressive but engine class order is random.
+    all_progressive_random: 0
+
+  minimum_starting_unlocks:
+    # The minimum number of grand prixes unlocked by default. May end up higher based on other settings.
+    # Range: 1 - 120.
+    3: 1
+
+  starting_roster_by_type:
+    # [true] Starting roster will include one character of each weight and one vehicle body of each type.
+    true: 1
+    # [false] Starting roster will include one character and one vehicle body.
+    false: 0
+
+  ##########
+  #: MISC :#
+  ##########
+
+  auto_hint_defined_trophies:
+    # [true] Create starting hints for defined locations if they are known to all be Trophies.
+    true: 0
+    # [false] No automatic starting hints.
+    false: 1
+
+  #############################
+  #: ITEM & LOCATION OPTIONS :#
+  #############################
+
+  local_items: []
+  non_local_items: []
+  item_links: []
+
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+
+  exclude_locations: []
+  priority_locations: []
+
+  plando_items: []

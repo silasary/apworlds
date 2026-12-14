@@ -7,11 +7,15 @@ discover a hidden 46th room within the mansion thereon to secure his inheritance
 
 
 ## Downloads
-- <a href="https://github.com/BatmenzDW/Archipelago/releases/download/v0.1.4/blueprince.apworld">Latest Version (0.1.4)</a>
+- <a href="https://github.com/BatmenzDW/Archipelago/releases/download/v0.2.0/blueprince.apworld">Latest Version (0.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up Blue Prince for MultiWorld.
+
+- <a href="setup_en">English by deefdragon</a>
 
