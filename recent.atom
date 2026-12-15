@@ -2,240 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-15T00:22:38.724693+00:00</updated>
+  <updated>2026-12-15T06:17:05.845829+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.3.0</id>
-    <title>Slay the Spire II v1.5.0</title>
-    <updated>2026-12-11T03:06:59+00:00</updated>
-    <author>
-      <name>Kirbyfanner</name>
-    </author>
-    <author>
-      <name>Platano Bailando</name>
-    </author>
-    <author>
-      <name>Lyxn</name>
-    </author>
-    <author>
-      <name>MartyredG</name>
-    </author>
-    <author>
-      <name>Terairk</name>
-    </author>
-    <content>&gt; [!IMPORTANT]
-&gt; **Supports the game's beta branch v0.115.0. Main branch v0.111.1 is supported but I don't test on there as I only really have time to test for one branch but it should work.**
-
-## Setup
-
-For installation (including manual), YAML configuration, generation and connection instructions, see
-[the Slay the Spire II setup guide](https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/blob/setup-docs-do-not-delete/world/spire2/docs/setup_en.md).
-
-Archipelago **Launcher v0.6.7+** is required for generation. Install **STS2-RitsuLib 0.6.18+** separately.
-
-The APWorld is no longer inside the mod's ZIP. Download `spire2.apworld` from this release.
-
-The newest YAML Builder is at [sts2ap.terairk.dev](https://sts2ap.terairk.dev/#/builder)
-
-# Version Information
-
-- **Archipelago Mod:** 2.3.0
-- **APWorld:** 1.5.0
-- **Slay the Spire II main branch:** v0.111.1
-- **Slay the Spire II beta branch:** v0.115.0
-
-# Changelist
-
-Since 2.2.7 (2.2.8 was a Workshop-only update):
-
-1) Supports the game's beta v0.115.0 and needs STS2-RitsuLib 0.6.18.
-2) Follows the game's new Workshop rules: the main menu's website / YAML Builder button is gone, the APWorld isn't packed inside the mod anymore, and the mod's extra DLLs are listed in its manifest so the game loads them itself.
-3) Local data (checkpoints, multiplayer campaigns, run history, exports and bug reports) now lives in the game's mod storage on v0.115.0, and in the same folder on main.
-4) Gold Sanity has Elite Gold 1-7 and Chest Gold 1-3 checks. Chests send Chest Gold instead of giving their gold, and Combat Gold is now useful instead of progression.
-5) Relic 1-10 checks are split into Chest Relic 1-3 and Elite Relic 1-7. Black Star's extra relic is a normal relic again, and White Beast Statue's potion stays a real potion.
-6) Seeded Run gives each character 3 seeds, picked from the checkpoint picker when you start a run. Seed 1 is the same seed as before.
-7) New Boons: RelicChoice (relic rewards offer 2 to choose from, singleplayer only) and Honed (AP card rewards get a 25% higher upgrade chance).
-8) Modded characters in YAMLs need their internal ID. A display name such as `Watcher` stops generation with an error naming the ID to use.
-9) AP notifications stack on screen, and repeats merge into one.
-10) The AP button in the top bar turns amber while reconnecting and red when disconnected.
-11) Fixed an error when hosting a new AP multiplayer campaign that could crash the game on some systems.
-12) Smaller download: the mod no longer ships the F# libraries.
-
-Also to note:
-Megacrit's scanner means new versions of the mod may take 15 mins to several hours (depending on the backlog) to appear on the Steam Workshop.
-
-### Version compatibility
-
-New seeds need APWorld 1.5.0, and YAMLs from this release's template ask for it. Seeds generated with APWorld 1.4.x still work with this mod: they keep the old Relic 1-10 checks and chest gold.
-
-Everyone in a multiplayer lobby should use the same mod version and game branch.
-
-Tested in singleplayer and two-player multiplayer on the beta branch.
-
-## Known Issues/Limitations
-
-- **Old local data isn't carried over:** checkpoints, saved multiplayer campaigns and run history from before this update won't show up, and the connect box starts empty once.
-- **Bug reports on v0.115.0** only hold the current game log. For a multiplayer desync, also send the newest `ritsulib_state_divergence_*.zip` from the game's logs folder.
-- **Main branch:** largely untested and gets no new features. Main-branch multiplayer might not be supported in a future release.
-- In multiplayer, AP menu rewards can only be claimed outside combat; Death Fragments are disabled. **Anytime** Ancient rewards are recommended.
-</content>
-    <link href="https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.2.1</id>
-    <title>DOTA 2 v0.2.1</title>
-    <updated>2026-12-11T03:22:21+00:00</updated>
-    <author>
-      <name>CaptainBoscar</name>
-    </author>
-    <content># **Dota 2 Archipelago World — v0.2.1**&#13;
-## Bex and Bogg are here !!!&#13;
-&#13;
-* Quests, Match Objectives, and Match Stats can now be unlocked as a group or individually&#13;
-* Can start with a random number of Quests, Match Objectives, and Match Stats unlocked from the beginning&#13;
-* refresh button added to tracker page plus some other minor updates&#13;
-* Dota client messages for longer + incomplete parsing and handling "no [Observer_kills]" type errors&#13;
-&#13;
-**Tracker Page and YAML generator site:** https://jchaudanson.github.io/Archipelago-DOTA2/options.html**</content>
-    <link href="https://github.com/CaptainBoscar/Archipelago-DOTA2/releases/tag/v0.2.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.13</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.13</title>
-    <updated>2026-12-11T11:32:42+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Fixed
-
-- **Servers work on TF2 build 11331831.** Windows servers load SigMod
-  again on the new game update, so the community missions that need it
-  start at their first wave.
-- **Defender bots on a Windows server no longer raise "Entity -1 is invalid"
-  after a spy is kicked.** The spy check dropped its target on the kick but
-  kept looking at it.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* chore(deps): bump tf2-mvm-bots-go to v0.19.4 by @m-this in https://github.com/m-this/tf2-archipelago/pull/291
-* chore(deps): pin everything keyed to TF2 11331831 by @m-this in https://github.com/m-this/tf2-archipelago/pull/294
-* fix(waveprobe): wait out a scripted uber before wearing a robot down by @m-this in https://github.com/m-this/tf2-archipelago/pull/295
-* chore(release): v1.18.13 by @m-this in https://github.com/m-this/tf2-archipelago/pull/293
-
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.12...v1.18.13
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/ZDQ4OGYxOTg3NDczNDhjZTg3Mzk3OWU0YzQ0YzcxNjA6MTc5Njk4OTQzNw==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZmNjNTQzMGVlMDU5MzMzYTdiOTBlZTc4NDU1MjZkNjE6MTc5Njk4OTQ0MA==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.13"/>
-  </entry>
   <entry>
     <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.5-beta</id>
     <title>yokai_watch_1 v0.3.5b0</title>
@@ -1519,7 +1290,8 @@ Free code signing for open source projects, provided by
     <author>
       <name>alexdass</name>
     </author>
-    <content>## Bug Fixes / Improvements&#13;
+    <content>v0.5.2 is available with some bug fixes so get that one instead: https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.2&#13;
+## Bug Fixes / Improvements&#13;
 - Fixed the system that prevents checks from being accidentally released (via connecting into a vanilla game that has some progress or from loading a save state into a vanilla game or a game from another session)&#13;
   - NOTE: this system does not prevent checks from being released when loading a save file within the game&#13;
 - Updated lunatic-level ability lock logic for 2 checks&#13;
@@ -1613,5 +1385,64 @@ Most of this project's code and docs were written with Claude and tested by hand
 - Fixed folder structure&#13;
 - Fixed a bug that caused the wizard boss trigger to disappear prematurely</content>
     <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.2</id>
+    <title>GLYPHS v2.0.2</title>
+    <updated>2026-12-15T00:21:10+00:00</updated>
+    <author>
+      <name>BuffYoda21</name>
+    </author>
+    <content># Hotfix&#13;
+## Mod Changes&#13;
+- Fixed map pins disappearing prematurely</content>
+    <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.2</id>
+    <title>Age Of Mythology Retold v1.3.7.post4</title>
+    <updated>2026-12-15T01:02:41+00:00</updated>
+    <author>
+      <name>1.800.thewolf</name>
+    </author>
+    <content>## Small improvements for sending items mid-game and tiny scenarios&#13;
+&#13;
+- Better handling tiny scenarios with more usable items&#13;
+- Local mod mirrored from subscribed and prompt to reboot aom if items won't send/receive mid-mission&#13;
+- Traps fire immediately when received mid-game, but many traps received at once go into queue.</content>
+    <link href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.2</id>
+    <title>Crash2 v0.5.2</title>
+    <updated>2026-12-15T01:04:28+00:00</updated>
+    <author>
+      <name>Sim10XXX</name>
+    </author>
+    <author>
+      <name>alexdass</name>
+    </author>
+    <content>## Fixes&#13;
+- Fixed various ways the client could crash when trying to connect&#13;
+- Some minor lunatic ability lock logic updates</content>
+    <link href="https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.3</id>
+    <title>Banjo Tooie v4.13.3</title>
+    <updated>2026-12-15T03:44:45+00:00</updated>
+    <author>
+      <name>jjjj12212</name>
+    </author>
+    <author>
+      <name>g0goTBC</name>
+    </author>
+    <author>
+      <name>Austin</name>
+    </author>
+    <content># 4.13.3&#13;
+  - fixed the autostart and rom patching&#13;
+  - fixed bug where if you leave BTClient open and switch slots, items will transfer to new slot (emulators only) </content>
+    <link href="https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.3"/>
   </entry>
 </feed>

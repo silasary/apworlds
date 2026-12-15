@@ -1,9 +1,12 @@
 # GLYPHS
 
 ## Latest
-- <a href="https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.1/glyphs.apworld">Latest Version (2.0.1)</a>
+- <a href="https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.2/glyphs.apworld">Latest Version (2.0.2)</a>
 
 ## All Versions
+
+#### v2.0.2
+- <a href="https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.2/glyphs.apworld">https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.2/glyphs.apworld</a>
 
 #### v2.0.1
 - <a href="https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.1/glyphs.apworld">https://github.com/BuffYoda21/ap-glyphs/releases/download/v2.0.1/glyphs.apworld</a>

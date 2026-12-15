@@ -1,9 +1,12 @@
 # ARK Survival Evolved
 
 ## Latest
-- <a href="https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.4/ark_ase.apworld">Latest Version (1.0.0.post14)</a>
+- <a href="https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.5/ark_ase.apworld">Latest Version (1.0.0.post15)</a>
 
 ## All Versions
+
+#### v1.0.0.post15
+- <a href="https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.5/ark_ase.apworld">https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.5/ark_ase.apworld</a>
 
 #### v1.0.0.post14
 - <a href="https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.4/ark_ase.apworld">https://github.com/Jbaker16163/Ark-Survival-Archipelago/releases/download/v0.3.4/ark_ase.apworld</a>
