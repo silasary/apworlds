@@ -5,7 +5,8 @@
 - Archipelago 0.6.0 or newer
 - Dolphin
 - One Piece Unlimited Cruise Part 1, **European (PAL) version, game ID `ROUPAF`**, unmodified. Any disc format
-  works (ISO, WBFS, RVZ, ...). The US and Japanese versions are not supported.
+  works (ISO, WBFS, RVZ, ...). The US and Japanese versions are not supported. The client checks this and won't
+  connect to any other copy (it says so in its log).
 - The `dolphin-memory-engine` Python package (see below)
 - Optional: Universal Tracker. The client uses it automatically when it is installed.
 

@@ -4,7 +4,7 @@
 
 
 ## Downloads
-- <a href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.3/nine_sols.apworld">Latest Version (0.7.3)</a>
+- <a href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.4/nine_sols.apworld">Latest Version (0.7.4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -649,6 +649,21 @@
       "title": "0.7.3",
       "version_simple": "0.7.3",
       "world_version": "0.7.3"
+    },
+    "0.7.4": {
+      "created_at": "2026-12-14T21:13:08Z",
+      "description": "For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).\r\n\r\n- When using UT with coupled ER and deferred entrances, whenever you walk through an entrance in-game, nine_sols.apworld will not only \"un-defer\"/reconnect the entrance you actually walked through, but now it will also reconnect the reverse entrance. That means you no longer need to walk back-and-forth through the same pair of entrances just to get UT to mark both sides as gray/\"passed\".\r\n- Rewrote Prison logic so it can now handle arriving via the top elevator due to ER, instead of assuming the usual Factory (GH) Jiequan fight.\r\n- Previously, GD_LEFT_PORTAL would have a red marker in UT even after arriving at it, despite the fact that you can simply turn around and walk back through it. This has been fixed.\r\n- UT glitch logic will now treat \"conditionally progression\" items like Dark Steel, Swift Runner, and arrows as progression when your slot is on `logic_difficulty: vanilla`. This means squares on UT map pages that always should have been yellow due to barrier break tricks or Swift Runner jumps will actually be yellow now.\r\n- `medium` and `ledge_storage` logic for ED (Living Area) now allows bow or parry hovering from the Opera Theater Roofs to the \"Tao Fruit\" region in the upper right corner.\r\n- Some technical changes to the mod in preparation for trap items. These should have no noticeable effect yet, I just wanted to ship them before the feature is ready to make sure this implementation strategy doesn't cause unexpected problems on other people's machines.",
+      "download_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.4/nine_sols.apworld",
+      "has_manifest": true,
+      "hash_sha256": "19245aa455eef7b8759bbd80f9d8bba6f83643d18a448935074801029911b818",
+      "html_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.4",
+      "minimum_ap_version": "0.6.7",
+      "size": 3671078,
+      "source_url": "https://api.github.com/repos/IxrecsRandomizers/NineSolsArchipelagoRandomizer",
+      "tag": "0.7.4",
+      "title": "0.7.4",
+      "version_simple": "0.7.4",
+      "world_version": "0.7.4"
     }
   },
   "webworld_theme": "ocean"

@@ -22,11 +22,11 @@ Every island is in every seed, whatever the goal.
 - Usopp's Workshop, Sanji's Kitchen and Chopper's Pharmacy
 - The islands: "Gorge Isle, The Cliff Ruins", "Iceberg Isle, Unexplored Ice Region" and "Central Isle, New
   Beginnings" (the Wooded Isle is always open)
-- Gabri levels, shrine and build site access, "The Final Door", treasure map fragments
+- Gabri levels, shrine and build site access (including "Central Isle Shrine Access" for The Final Door), treasure map fragments
 - Filler: food, medicine (also in packages of 3 and 5), Kuwagata and Orbs
 
 **Goal** (option): defeat "God" Eneru, Gecko Moria, Aokiji, or the Doom Guardian on Central Isle (default; needs
-"The Final Door" and all 13 Gabri levels). With any other goal the Doom Guardian fight is left out.
+"Central Isle Shrine Access" and all 13 Gabri levels). With any other goal the Doom Guardian fight is left out.
 
 ## What does another world's item look like?
 

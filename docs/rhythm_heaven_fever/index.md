@@ -4,7 +4,7 @@
 
 
 ## Downloads
-- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.3/rhythm_heaven_fever.apworld">Latest Version (1.1.3)</a>
+- <a href="https://github.com/Newtboy/RHF-Archipelago/releases/download/RHF-Beta-1.1.4/rhythm_heaven_fever.apworld">Latest Version (1.1.4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

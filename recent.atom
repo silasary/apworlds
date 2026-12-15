@@ -2,284 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-14T18:22:19.421544+00:00</updated>
+  <updated>2026-12-15T00:22:38.724693+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.3-beta</id>
-    <title>yokai_watch_1 v0.3.3b0</title>
-    <updated>2026-12-10T17:29:16+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>### **Fixes**&#13;
-Story item spots stayed hidden when you already had the item. The game hides the spot that hands over the Pretty Rib, the Sheet Music or the Love Poetry once you hold that item. With Archipelago the item can arrive first, and then the check could never be taken. In chapter 9 it also stopped the story: Rattelle waits for the desk's scene. These spots now show whether or not you have the item.&#13;
-&#13;
-The time of day was frozen in chapters 6 and 9. The clock stopped, and Nate's bed only offered a nap instead of the day/night choice. From chapter 5 on, the clock runs and the bed changes the time again. Saves already in those chapters are fixed at the next map change.&#13;
-&#13;
-Crash at the Mount Wildwood festival stalls. On a well-advanced save the client refused to read the shop purchases ("flag read failed ... re-measure CONTAINER_TO_FLAGS") and could then take an Archipelago item out of your bag while a shop menu was open, which crashed the game. The client reads those saves now, and never takes an item out while a menu is open. Purchases made while the message showed are sent when you reconnect.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.3-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.12</title>
-    <updated>2026-12-10T19:20:46+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Fixed
-
-- **Servers work on TF2 build 11326272.** Windows servers load SigMod
-  again on the new game update, so the community missions that need it
-  start at their first wave.
-- **Defender bots on a Windows server work again after the Smissmas update.**
-  They deal damage, walk the map and animate, and One in the Chamber, Bot
-  Surge and the sniper inaccuracy modifier take effect.
-- **A Linux server on Fedora or Bazzite no longer restarts forever at
-  "Could not load: replay_srv.so".** The game server needs a curl library
-  under a name only Debian and Arch ship. The launcher now points it at
-  Fedora's own 32-bit curl, and when that is not installed it says so before
-  starting: `sudo dnf install libcurl.i686`, or `rpm-ostree install
-  libcurl.i686` and a reboot on Bazzite.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* chore(deps): SourceMod git7503, Metamod git1231, TF2Utils 1.5.1.2 for TF2 11321947 by @m-this in https://github.com/m-this/tf2-archipelago/pull/279
-* fix(bots): CBaseNPC Windows signatures for TF2 11321947 by @m-this in https://github.com/m-this/tf2-archipelago/pull/281
-* chore(deps): Go 1.27.5, golangci-lint v2.16.0, govulncheck v1.10.0, buf v1.76.0 by @m-this in https://github.com/m-this/tf2-archipelago/pull/286
-* chore(deps): bump ruff, tailscale, debian and nginx pins by @m-this in https://github.com/m-this/tf2-archipelago/pull/283
-* chore(deps): node 26.15.0 and frontend packages to latest by @m-this in https://github.com/m-this/tf2-archipelago/pull/284
-* chore(deps): bump honkit to 8.1.0 by @m-this in https://github.com/m-this/tf2-archipelago/pull/285
-* fix(bots): CBaseNPC raises EVENT_CLIENT only where it reads 5000 by @m-this in https://github.com/m-this/tf2-archipelago/pull/287
-* chore(deps): pin everything keyed to TF2 11326272 by @m-this in https://github.com/m-this/tf2-archipelago/pull/288
-* fix(launcher): give replay_srv.so a 32-bit curl on Fedora and Bazzite by @m-this in https://github.com/m-this/tf2-archipelago/pull/277
-* fix(ci): apply each extension's patch series as one unit by @m-this in https://github.com/m-this/tf2-archipelago/pull/290
-* chore(release): v1.18.12 by @m-this in https://github.com/m-this/tf2-archipelago/pull/289
-
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.11...v1.18.12
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/N2FlOWMxNTJhOThmNWY2ZTBkMTM0ZTc5ZjQ2MjdmYzQ6MTc5NjkzMDg0NQ==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZTAwZjZlMDI0ZjdkYzRlYTVkYWU2NjU1NDVlYjc5YzY6MTc5NjkzMDg0OA==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.12"/>
-  </entry>
-  <entry>
-    <id>https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.12</id>
-    <title>Donkey Kong 64 v2.0.12</title>
-    <updated>2026-12-10T19:23:49+00:00</updated>
-    <author>
-      <name>2dos</name>
-    </author>
-    <author>
-      <name>AlmostSeagull</name>
-    </author>
-    <author>
-      <name>Ballaam</name>
-    </author>
-    <author>
-      <name>Green Bean</name>
-    </author>
-    <author>
-      <name>Killklli</name>
-    </author>
-    <author>
-      <name>Lrauq</name>
-    </author>
-    <author>
-      <name>PoryGone</name>
-    </author>
-    <author>
-      <name>Umed</name>
-    </author>
-    <content>DK64 Randomizer APWorld file for Archipelago version 2.0.12
-
-This release contains the dk64.apworld file that can be used with the Archipelago multiworld randomizer.</content>
-    <link href="https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.12"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases/tag/v0.0.2-poc</id>
-    <title>The Planet Crafter v0.0.2</title>
-    <updated>2026-12-10T19:57:07+00:00</updated>
-    <author>
-      <name>Hawkrex</name>
-    </author>
-    <content>### Fix for the trades locations&#13;
-&#13;
-Nothing else yet, sorry. Surely my last version here for the server part</content>
-    <link href="https://github.com/Hawkrex/Archipelago-ThePlanetCrafter/releases/tag/v0.0.2-poc"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.2</id>
-    <title>Tetris Effect: Connected v0.2.1.post2</title>
-    <updated>2026-12-10T19:59:35+00:00</updated>
-    <author>
-      <name>ZatchyBeeps</name>
-    </author>
-    <content>Bunch of fixes!&#13;
-&#13;
-# AP World&#13;
-- Fix typo with Adventurous&#13;
-- Properly name Max Rank options for the Options Creator&#13;
-- Placed Effect options into it's own option group&#13;
-# Client&#13;
-- Prevent self deathlink upon restarting when set to Painful or Reduced&#13;
-- Fix random issue with the zone&#13;
-- Option to only display relevant messages to the text log has been added&#13;
-- Fixed game freezing and crashing when the text log is restored (for CSA mode)&#13;
-- The mod will no longer immediately self reconnect when the data package changes and will instead wait for it to load as to avoid item name display issues&#13;
-- A memory leak with the text log when in prolonged sessions or with players sending a lot of messages in a short amount of time was identified. While I implement a fix in the mod, you can press F8 to clear the text log and prevent stutters/lag&#13;
-&#13;
-This version is still compatible with previous versions! Please tell me of any issues you find!&#13;
-As a side note, the docs have been changed to recommend the latest version v4.0.0 of UE4SS and the experimental version is no longer required. It is not necessary to update however</content>
-    <link href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/V0.2.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.4-beta</id>
-    <title>yokai_watch_1 v0.3.4b0</title>
-    <updated>2026-12-10T20:05:01+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.3.3-beta...v0.3.4-beta&#13;
-### **⚠️ The time-of-day fix in v0.3.3 did not work**&#13;
-v0.3.3 announced that chapters 6 and 9 no longer froze the clock. That fix never took effect in game: the rule that lifts the lock sat in a table the game does not read for that kind of rule, so in those chapters the clock stayed frozen and the bed still only offered a nap. It is fixed for real in this version (see below), and was tested in game in chapter 9. With a v0.3.3 seed the clock is still frozen: generate a new seed.&#13;
-&#13;
-### **New options**&#13;
-Boss Sanity (boss_sanity, off by default): every boss is a check, sent when you beat it (its Medallium page fills). A boss the story makes you fight is in logic from the chapter after its own. The Infinite Inferno's bosses can be reached from chapter 4 with the Shack Key, but are only in logic at the end game, like the Inferno's chests. The goal boss and the three Terror Time oni only hold filler.&#13;
-&#13;
-### **Optional Boss Filler Count** &#13;
-(optional_boss_filler_count, 0 to 10, default 5): how many of the 10 optional bosses (Duwheel, Chirpster, the 8 of the Infinite Inferno with Wobblewok) only hold filler. Story bosses can always hold anything.&#13;
-&#13;
-### **Evolution Level** (evolution_level, 2 to 99, default 20): the level at which a Yo-kai evolves into its pair with evolution_randomization: pairs. The logic follows the level (level 20: chapter 6, 30: chapter 8...). pairs_at_level_20 in older YAMLs still works and means pairs.&#13;
-&#13;
-### **Fixes :**&#13;
-### **The Infinite Inferno's bosses can be fought before chapter 12**. &#13;
-You can get there with the shack key early, but the bosses (Eyedra and the others, up to Wobblewok) only fought in chapter 12: before it you walked through them. Their fights now start in any chapter, from the Inferno's entrance, circle after circle, Terror Time runs included. They are in chap 12 logic though&#13;
-&#13;
-### **Changing the time works again in chapters 6 and 9.** &#13;
-Those chapters lock the clock, and the bed only offered a nap. Entering your room or a town map now lifts the lock (never during Terror Time), so the bed offers to sleep to day or night again. A save already in those chapters is fixed as soon as you go into another map.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.4-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5</id>
-    <title>Kingdom Hearts III v2.0.5</title>
-    <updated>2026-12-10T21:55:39+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>## KH3 Client&#13;
-&#13;
-- Added Fast, Medium, Long, and Extreme presets to the YAML Creator.&#13;
-- Melody of Memory detection now works with the Epic Games Launcher Preview.&#13;
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.0.5"/>
-  </entry>
   <entry>
     <id>https://github.com/dlueben1/Slay-the-Spire-2-Archipelago/releases/tag/2.3.0</id>
     <title>Slay the Spire II v1.5.0</title>
@@ -1569,5 +1296,322 @@ If one arrives while you're on the field, in a town, a menu or a scene, it waits
 &#13;
 Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
     <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.4</id>
+    <title>One Piece Unlimited Cruise 1 v1.1.4</title>
+    <updated>2026-12-14T18:28:01+00:00</updated>
+    <author>
+      <name>CaptPurpleHeart</name>
+    </author>
+    <content>Client fixes &amp; shrine messages!&#13;
+No option changes: existing YAMLs and seeds still work. Update the PopTracker pack to **1.0.1** together with this version.&#13;
+## **Changes**&#13;
+- **Locked Shrines Say What They Need** - Walking up to a shrine or build site that isn't open yet now shows an on-screen message telling you what it needs, e.g. "Requires Wooded Isle Shrine 2 Access", "Requires Franky" (with Franky Is Required for Build Sites), or for The Final Door, the bosses the Extra Final Door Requirement asks for.&#13;
+- **"The Final Door" item renamed "Central Isle Shrine Access"**, to match the other access items. Same item, so older seeds keep working (they still show the old name).&#13;
+- **PopTracker 1.0.1: Bosses Defeated** - a boss portrait only lights up once that boss has actually been beaten in your save, not when its location gets collected (e.g. by another player goaling). Needs the 1.1.4 client.&#13;
+## **Fixes**&#13;
+- **Releases on a new game** - fixed a client bug where starting a new game could send a finished game's checks and the goal. The client now waits until the game has properly loaded, stops if a different seed's save shows up mid-session, and only sends the Doom Guardian goal when the game is actually cleared during play.</content>
+    <link href="https://github.com/captpurpleheart/opuc1-archipelago/releases/tag/v1.1.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.1</id>
+    <title>Final Fantasy Resonance v1.1.1</title>
+    <updated>2026-12-14T18:30:23+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is the second tester build on the 1.1 line and it adds shuffled party skills, the feature people asked for most. Every skill a character learns by level can become a check, and the skill itself becomes an item somewhere in the multiworld. There's also a chaos mode that deals the skills out among the characters, so Sakura might end up with Rain's Tackle.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.1, build `6271b384`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.1, build `cba5b5a0`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from the same release. The mod logs `version 1.1.1 (build 6271b384)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.1 (build cba5b5a0)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Generate a new seed to use the new options. The new template yaml asks for world 1.1.1.&#13;
+- I tested this build on the game as updated on 2026-12-10, on UE4SS v4.0.0. Nothing in it should behave differently on v3.0.1 Beta, but tell me if it does.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### What's new since v1.1.0: shuffled party skills&#13;
+&#13;
+Shuffled skills are off by default. Set `shuffle_party_skills` in your yaml:&#13;
+&#13;
+- `off` is the default. Characters learn their skills by level, as in the base game.&#13;
+- `vanilla` turns each skill a character learns by level into a check. When Rain reaches level 3, the "Rain Level 3" check goes out, and Rain can only use Tackle once the "Rain: Tackle" item arrives. The skills Lid gets from the Mechabo quests become items too.&#13;
+- `chaos` works like vanilla, but the skills are dealt out among the characters first. "Sakura: Tackle" teaches Sakura Rain's Tackle. Everyone keeps as many skills as before, and nobody gets the same one twice.&#13;
+&#13;
+Limit Bursts are never shuffled, in either mode. In chaos, the Mechabo quest skills and Archwitch Fina's Witching Hour also stay with their character.&#13;
+&#13;
+Two more options go with it:&#13;
+&#13;
+- `party_skill_level_cutoff` (1 to 61, default 40). Skills learned past this level aren't shuffled, and characters learn them by level as usual. 61 shuffles every skill.&#13;
+- `party_skill_items` picks `one_per_skill` (the default, such as "Rain: Tackle") or `progressive`, where each character has a "Progressive Rain Skill" item and each copy teaches their next skill in level order. In chaos, that's the skill dealt to their next slot.&#13;
+&#13;
+A few other things that come with it:&#13;
+&#13;
+- After a battle, the Level Up window lists what each of a character's skill checks holds, colored and named like the chest pop-ups ("Link's Hookshot"). Levels you reached in that battle are marked New.&#13;
+- Logic: levels up to 10 are in logic from the start, and each ten levels after that needs one more continent open. Bosses that need healing, reviving or an element count the skill items you've received.&#13;
+- `early_healing_vision` also counts a starting character's healing skill, so with skills shuffled you still get a heal early.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- Play a seed with `shuffle_party_skills: vanilla` and one with `chaos`. Do checks go out when a character reaches the level, and do skills show up on the right character (in the Abilities menu and in battle) once their item arrives?&#13;
+- Watch for a character showing a skill you haven't received, including a character who joins at a high level.&#13;
+- Try `party_skill_items: progressive`, and a few `party_skill_level_cutoff` values.&#13;
+- Check the Level Up window after battles: are the rows colored right away, and does the field stay smooth afterward?&#13;
+- If you use Universal Tracker, does the skill logic match what you can actually reach?&#13;
+- Send `UE4SS.log` for anything odd. Skill lines start with `[FFRAP] skills:` and the Level Up window's with `[FFRAP] level up:`.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine. I'll fix it after the 1.1 feature work.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.14</id>
+    <title>Team Fortress 2 Mann vs Machine v1.18.14</title>
+    <updated>2026-12-14T18:44:39+00:00</updated>
+    <author>
+      <name>mathis</name>
+    </author>
+    <content>&lt;p align="center"&gt;
+  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
+    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
+  &lt;/a&gt;
+  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
+    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
+
+## Changes
+
+### Fixed
+
+- **A seed with `mission_ticket_importance: disabled` connects again.** The
+  bridge refused it as an unknown setting. It now reads it like the apworld
+  does: every mission of the run is open from the start.
+
+
+## Windows
+
+Download **`tf2ap.exe`** above. Run it. It installs everything else.
+
+Windows will warn you, and it is a false positive. The exe unpacks archives and
+starts a game server without a code signature, which looks like a virus to a
+scanner. Click **More info**, then **Run anyway**, or check it below first.
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
+
+## Linux
+
+Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
+
+```sh
+chmod +x tf2ap-linux-amd64
+./tf2ap-linux-amd64
+```
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
+
+## Docker
+
+Download **`compose.yaml`** and **`env.example`**:
+
+```sh
+mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
+base=https://github.com/m-this/tf2-archipelago/releases/latest/download
+curl -fsSLO "$base/compose.yaml"
+curl -fsSL -o .env "$base/env.example"
+```
+
+Set `SRCDS_RCONPW` in `.env`, then:
+
+```sh
+docker compose --profile seed run --rm seed   # writes ./seed
+docker compose up -d
+```
+
+Upload the file from `seed/` at
+[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
+port into `AP_PORT`.
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
+
+## Other assets
+
+| File | For |
+| --- | --- |
+| `tf2_mvm.apworld` | The official Archipelago app. |
+| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
+| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
+| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
+
+## Checking what you downloaded
+
+**`SHA256SUMS`** is attached to this release. It holds the hash of every file
+here, computed by the workflow that built them.
+
+```powershell
+Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
+```
+
+```sh
+sha256sum -c SHA256SUMS --ignore-missing    # Linux
+```
+
+Each binary carries a signed record of the commit and the workflow that built
+it:
+
+```sh
+gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
+```
+
+The binaries are scanned on VirusTotal, and the reports are linked at the end of
+these notes. Expect a few heuristic detections and no named malware family. The
+source is all in the repository, and `make launcher` rebuilds the exe on your
+own machine.
+
+## Code signing policy
+
+Free code signing for open source projects, provided by
+[SignPath.org](https://signpath.org), with a certificate from the
+[SignPath Foundation](https://signpath.org).
+
+&gt; [!WARNING]
+&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
+&gt; unsigned, and Windows warns about it until that changes.
+
+
+## What's Changed
+* fix(bridge): accept mission_ticket_importance disabled by @m-this in https://github.com/m-this/tf2-archipelago/pull/296
+* chore(release): v1.18.14 by @m-this in https://github.com/m-this/tf2-archipelago/pull/297
+
+
+**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.13...v1.18.14
+
+## VirusTotal
+
+- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/MzFlZmM4ZDExYWJiNmIwMmEwNjA2Y2Y4N2Q3MTM4NDA6MTc5NzI3NDI2OA==/detection)
+- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/YjM1ZDhkNDYxMzE0YWFmMjU3MmQyMTkwMWZiZDg3Zjc6MTc5NzI3NDI3MQ==/detection)
+</content>
+    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.14"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.1</id>
+    <title>Crash2 v0.5.1</title>
+    <updated>2026-12-14T18:57:20+00:00</updated>
+    <author>
+      <name>Sim10XXX</name>
+    </author>
+    <author>
+      <name>alexdass</name>
+    </author>
+    <content>## Bug Fixes / Improvements&#13;
+- Fixed the system that prevents checks from being accidentally released (via connecting into a vanilla game that has some progress or from loading a save state into a vanilla game or a game from another session)&#13;
+  - NOTE: this system does not prevent checks from being released when loading a save file within the game&#13;
+- Updated lunatic-level ability lock logic for 2 checks&#13;
+- Ability lock now refreshes when the client detects the loading of a save state&#13;
+- Saved connection info now hides the password</content>
+    <link href="https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.2</id>
+    <title>Final Fantasy Resonance v1.1.2</title>
+    <updated>2026-12-14T19:34:57+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is the third tester build on the 1.1 line, - it adds a music shuffle, contributed by SoriiOnABudget (PR #2). It's off by default and only changes music, so seeds without it play the same as v1.1.1.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.2, build `f19e2e31`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.2, build `3f837b4a`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from the same release. The mod logs `version 1.1.2 (build f19e2e31)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.2 (build 3f837b4a)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- Your v1.1.1 yamls still work. Generate a new seed if you want the music shuffle.&#13;
+- I tested this build on the game as updated on 2026-12-10, on UE4SS v3.0.1 Beta and v4.0.0.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### What's new since v1.1.1: music shuffle&#13;
+&#13;
+Set `music_shuffle` in your yaml. It's in a new Cosmetics group.&#13;
+&#13;
+- `off` is the default and keeps the game's own music.&#13;
+- `per_track` swaps each track for another one for the whole game. A track gets the same replacement wherever it plays, so every town that used the same theme still shares one.&#13;
+- `every_area` rolls new music each time you enter an area, so going back and forth between two places plays something different each time. Battles in an area share one battle theme, and the next area rolls again.&#13;
+&#13;
+Map music only swaps with other map music, and battle music only with other battle music, so a town never gets a boss theme. Only your Archipelago save is changed. Load one of your own saves and the game's music comes back.&#13;
+&#13;
+The game picks up a map's music when the map loads, so the first map after loading a save still plays its usual track. The shuffle shows from the next map on.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- Play a seed with `music_shuffle: per_track` and one with `every_area`. Does the music change from the second map on, and do battles stay on battle themes?&#13;
+- In `every_area`, walk back and forth between two areas a few times. Watch for stutter when you arrive.&#13;
+- Load one of your own saves after the Archipelago one and check you get the game's music back.&#13;
+- Send `UE4SS.log` for anything odd. The shuffle's lines start with `[FFRAP] music:`, and the `music: map 2003: ...` lines list what each area got.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- Some story event themes are in the map pool, so a town can end up playing one of the tense event tracks. I left them in for now. Tell me if it bugs you.&#13;
+- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine. I'll fix it after the 1.1 feature work.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.&#13;
+</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.4</id>
+    <title>Nine Sols v0.7.4</title>
+    <updated>2026-12-14T21:13:08+00:00</updated>
+    <author>
+      <name>IxrecsRandomizers</name>
+    </author>
+    <content>For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).&#13;
+&#13;
+- When using UT with coupled ER and deferred entrances, whenever you walk through an entrance in-game, nine_sols.apworld will not only "un-defer"/reconnect the entrance you actually walked through, but now it will also reconnect the reverse entrance. That means you no longer need to walk back-and-forth through the same pair of entrances just to get UT to mark both sides as gray/"passed".&#13;
+- Rewrote Prison logic so it can now handle arriving via the top elevator due to ER, instead of assuming the usual Factory (GH) Jiequan fight.&#13;
+- Previously, GD_LEFT_PORTAL would have a red marker in UT even after arriving at it, despite the fact that you can simply turn around and walk back through it. This has been fixed.&#13;
+- UT glitch logic will now treat "conditionally progression" items like Dark Steel, Swift Runner, and arrows as progression when your slot is on `logic_difficulty: vanilla`. This means squares on UT map pages that always should have been yellow due to barrier break tricks or Swift Runner jumps will actually be yellow now.&#13;
+- `medium` and `ledge_storage` logic for ED (Living Area) now allows bow or parry hovering from the Opera Theater Roofs to the "Tao Fruit" region in the upper right corner.&#13;
+- Some technical changes to the mod in preparation for trap items. These should have no noticeable effect yet, I just wanted to ship them before the feature is ready to make sure this implementation strategy doesn't cause unexpected problems on other people's machines.</content>
+    <link href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.1</id>
+    <title>GLYPHS v2.0.1</title>
+    <updated>2026-12-14T23:58:24+00:00</updated>
+    <author>
+      <name>BuffYoda21</name>
+    </author>
+    <content># Hotfix&#13;
+## Mod Changes&#13;
+- Fixed folder structure&#13;
+- Fixed a bug that caused the wizard boss trigger to disappear prematurely</content>
+    <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.1"/>
   </entry>
 </feed>
