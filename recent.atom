@@ -2,152 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-15T06:17:05.845829+00:00</updated>
+  <updated>2026-12-15T12:22:19.667390+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.5-beta</id>
-    <title>yokai_watch_1 v0.3.5b0</title>
-    <updated>2026-12-11T12:37:52+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.3.4-beta...v0.3.5-beta&#13;
-### **Fixes**&#13;
-L**eadoni never showed up in Abandoned Tunnel West**. The mod had cut the scene where he appears, and with it the flag his fight waits for, so the fight could never start: no Leadoni Wheel check, no Duwheel. The scene stays cut, but now sets its flag. A save already stuck there is fixed: walk through the tunnel again and Leadoni appears.&#13;
-**A search spot on Mount Wildwood** could never be used, for the same reason: the cut scene in the Settle In Bookstore did not set the flag that spot waits for. It does now.&#13;
-### **PopTracker**&#13;
-**The bosses are on the board**. With Boss Sanity, each boss is a square on the map where you fight it, with the apworld's logic: a story boss from the chapter after its own; an optional boss when the base game expects it beaten (Duwheel at chapter 8 with rank A, Chirpster at chapter 11, the Infinite Inferno at the end game), shown out of logic as soon as you can reach it. The Infinite Inferno page now has its 8th circle, for Wobblewok. Sproink and the three Terror Time oni have no square yet.&#13;
-### **Documentation**&#13;
-The README's boss_sanity row now says when each optional boss is in logic.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.3.5-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.0</id>
-    <title>Final Fantasy Resonance v1.0.0</title>
-    <updated>2026-12-11T16:19:02+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the first full release. Every build before it was a pre-release, and from here on tester builds will be pre-releases again while releases like this one are the stable versions. The mod and the apworld also share one version number now, so the mod jumps from 0.64 to 1.0.0.&#13;
-&#13;
-Since v0.33.0 every boss is in (73 of them, espers included), and shops, the Arena, the Chamber of Arms and the merchant ships can all be locations if you turn them on. I also reworked the scaling until testers were happy with it, and the mod works on the game's 2026-12-10 update. If you skipped the tester builds (v0.33.1 to v0.33.6), everything from them is summed up below. Please send feedback in the Discord channel!&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.0.0, build `0a5c46a5`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.0.0, build `2125a856`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from the same release. The mod logs `version 1.0.0 (build 0a5c46a5)` to `UE4SS.log` when it loads, and the client prints `world version 1.0.0 (build 2125a856)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods` (coming from v0.33.0 there's a new script in it, `shops.lua`), and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Generate a new seed. The boss logic changed, and there are new options. Grab the new template yaml: it asks for world 1.0.0.&#13;
-- Built and tested on the game as updated on 2026-12-10, on UE4SS v3.0.1 Beta (the `zDEV-UE4SS_v3.0.1-1212-gd4aebbf0.zip` build from "Experimental Release Archive 2") and on UE4SS v4.0.0. Both work.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### New since v0.33.6 (the last tester build)&#13;
-&#13;
-- Every boss from tier B up needs a Vision for each party member its tier asks for: 3 for tier B, 4 for C and 5 for D. A tester met Behemoth in logic with no Visions at all and couldn't beat him. With `shuffle_visions` on, the first tier B bosses come a little later than before.&#13;
-- Behemoth is tier D now: five party members, six continents, the Airship and five Visions. The goal is behind him.&#13;
-- The game's first update (2026-12-10) works with the mod. Its new Colosseum shiny, which hands out Arena rewards the game thinks you missed, is hidden on Archipelago saves, so it can't give you a second copy of an Arena location's item.&#13;
-- The Colosseum's battle list shows each battle's Archipelago item from the first frame. Before, you could catch a Potion for a moment.&#13;
-- Clearer option text in the yaml, and `shop_price_max` defaults to 5,000.&#13;
-- The Seed tab's scaling line reads like "Scaling: on for enemies and bosses (Normal)".&#13;
-&#13;
-### What's changed since v0.33.0&#13;
-&#13;
-**More bosses.** Every story boss, cave master, optional boss and esper is a location now, each with an item and a Crystal Fragment. That's 73 bosses. New since v0.33.0: Wave Lopros, Alluvion, the Emperor of Zoldaad, Byblos, Dante, Behemoth, Ignis, Leviathan, Lazarov on the Zoldaad Castle balcony, Archwitch Fina in Fina's Psyche, and the espers Ramuh, Titan, Ifrit, Shiva, Odin's Shadow and Bahamut. Titan's rock needs the Gaia Hammer, which is a key item.&#13;
-&#13;
-**Bosses on the map.** Every story boss stands where its fight starts, drawn with its battle sprite, and you walk into it to fight. Sanctissimus's steles are marked read when you arrive.&#13;
-&#13;
-**Summons as items (`shuffle_summons`, on by default).** Siren, Ramuh, Titan, Ifrit, Shiva, Odin, Carbuncle, Leviathan and Bahamut are items, and each one you receive puts the summon on both Finas. Carbuncle's quest is a location. The game's "You can now summon" window is closed for you, and the Seed tab lists the summons you have. Turn it off to get each summon the base game's way.&#13;
-&#13;
-**Optional location groups.**&#13;
-&#13;
-- `shopsanity`: every slot of the shops an NPC opens in the open world is a location, about 430 of them. Each slot shows the Archipelago item it holds, in its item color, and buying it sends the check. `shop_price_min` and `shop_price_max` set the price range (500 to 5,000 by default), and `restock_shop` (on by default) says whether a slot sells its own item again after you buy the check.&#13;
-- `arena_ranks` (0 to 4, default 2): each Arena rank's first clear is a boss check, and so is each battle's first-time reward in those ranks. The battle list shows what each battle holds.&#13;
-- `include_chamber_of_arms`: the first awakening at each Chamber of Arms pedestal whose base weapon is an AP location. The awakened weapons go into the pool.&#13;
-- `include_merchant_ships`: what you buy from merchant ships 1 to 4. They need the Airship.&#13;
-&#13;
-Also new: Lid's three Mechabo quests are side quest checks, and the three Adamantite chests are locations.&#13;
-&#13;
-**Scaling.** Low-level runs were too soft early and too spongy late, so the curves were redone over v0.33.5 and v0.33.6. Enemy HP and damage taper off past party level 30, bosses taper less so they stay a real fight, and the Arena's top ranks follow the story bosses' HP. Casual, Normal and Expert each moved up a step, and testers say Normal feels right now. The numbers are in [docs/scaling.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/scaling.md).&#13;
-&#13;
-**Options and defaults.**&#13;
-&#13;
-- New defaults: you start on foot (the Airship is an item), on a random continent, with random starting characters. The tower needs 14 Visions, the first two Arena ranks are locations, story bosses are priority locations, and `final_boss_fragments` is 34.&#13;
-- New: `starting_gil` (5,000 by default; the game gives 1,000), `priority_espers`, and the options above.&#13;
-- Option text was rewritten throughout, and `shopsanity` sits in a new **Sanities** group.&#13;
-&#13;
-**Quality of life.**&#13;
-&#13;
-- **AP: Instant scene skip** on the Archipelago page's Settings tab (on by default): just press instead of hold!&#13;
-- Fast travel from dungeons!&#13;
-- The main quest tracker ("Chapter 8") is gone from the top left of the screen.&#13;
-- You don't have to talk to the Enigmatic Princess in the Oblivion Palace - just go loot those chests!&#13;
-- Archwitch Fina starts in a Leather Robe - you'd be surprised how squishy she is when she isn't wearing anything...&#13;
-&#13;
-**Fixes.**&#13;
-&#13;
-- No crash on an Archipelago new game on a slow load (the v0.33.2 hotfix).&#13;
-- A Progressive Radar received while flying shows its treasures right away.&#13;
-- Less stutter after browsing the Quests screen and on the airship.&#13;
-- On UE4SS v4.0.0 the quest tracker no longer errors.&#13;
-&#13;
-### Please give feedback:&#13;
-&#13;
-- Do the bosses come at a fair pace now that they want Visions? When Behemoth comes into logic, can your party beat him?&#13;
-- Tell me which scaling strength you played on and how it felt. The `scale:` and `battle: won` lines in `UE4SS.log` help a lot.&#13;
-- If you turn on shopsanity, the Arena, the Chamber of Arms or the merchant ships, tell me about any slot or fight that doesn't send its check or shows the wrong item.&#13;
-- On the updated game, there should be no shining spot at the Colosseum's reception after an Arena win.&#13;
-- With the default `start_with_airship: false`, you shouldn't be able to call the airship before you receive the Airship item.&#13;
-- If you're on UE4SS v4.0.0, send me any `[FFRAP]` line in `UE4SS.log` that says `failed:`.&#13;
-&#13;
-### Known issues:&#13;
-&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/EdricY/Bouncy-Loot-God/releases/tag/be-103</id>
-    <title>Borderlands The Pre-Sequel v103</title>
-    <updated>2026-12-11T17:40:25+00:00</updated>
-    <author>
-      <name>EdricY</name>
-    </author>
-    <content>Want to test on the frontlines? Get the latest developments here. Higher likelihood of showstopping issues.&#13;
-Good luck out there, Slab!&#13;
-&#13;
-setup instructions on the home page and [readme](https://github.com/EdricY/Bouncy-Loot-God/blob/main/README.md)&#13;
-&#13;
-[sample yamls](https://github.com/EdricY/Bouncy-Loot-God/tree/main/sample-yamls)&#13;
-&#13;
-new stuff (since 0.5.5):&#13;
-- skip generic pizza spawn if check has been received&#13;
-- new travel targets at Hunter's Grotto Lodge and Windshear Start&#13;
-- new ramps to make DLCs more completable without jump&#13;
-- big reordering of checks&#13;
-- fully unlocked mode setting&#13;
-- base game story quests in fully unlocked mode&#13;
-- Many logic fixes involving ranged combat requirement, AOL, quest chains, alternate requirements, and more&#13;
-- Fix some doors checking for the wrong travel requirement&#13;
-- Allow player to abandon story quests in FUM by using in-game "ignore" plus save-quit&#13;
-- Rename areas to match in-game sort order&#13;
-- UT Map Tracker Support&#13;
-- Location Scouting and better displaying of checks on item cards</content>
-    <link href="https://github.com/EdricY/Bouncy-Loot-God/releases/tag/be-103"/>
-  </entry>
   <entry>
     <id>https://github.com/Alchav/Archipelago/releases/tag/rby-7b2</id>
     <title>Pokemon Yellow v7b2</title>
@@ -1444,5 +1303,132 @@ Most of this project's code and docs were written with Claude and tested by hand
   - fixed the autostart and rom patching&#13;
   - fixed bug where if you leave BTClient open and switch slots, items will transfer to new slot (emulators only) </content>
     <link href="https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.12</id>
+    <title>HydraUTBridge v0.7.0b12</title>
+    <updated>2026-12-15T05:57:33+00:00</updated>
+    <author>
+      <name>SWCreeperKing</name>
+    </author>
+    <content>## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled&#13;
+&#13;
+Added:&#13;
+- Slot View: Filter slots based on progress&#13;
+- A button to refresh slots&#13;
+- More instances of telling the slot view to reorganize&#13;
+- Ability to change the target runnable for the circle tracker (doesn't need to be changed for 99.99% of users)&#13;
+&#13;
+Changed:&#13;
+- Updated Godot to 4.8 Stable&#13;
+- Slight improvement to hint table: item sorting&#13;
+- Improved images display in text&#13;
+- Enabled threading for RichTextLabels&#13;
+- Map Tracker: Hover popup now sorts by in/out of logic and uses in/out of logic colors&#13;
+&#13;
+Fixed:&#13;
+- A LONG TIME BUG: TEXT CLIENT SCROLL NOT STAYING AT THE BOTTOM&#13;
+- Entrance copy uses the correct compare against&#13;
+- Map Tracker: if a data key was ""&#13;
+- Changing a slot's main name not deleting the old one&#13;
+&#13;
+Follow the [readme](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md&gt;) for instructions and feature list&#13;
+[v0.7.0 Release blockers](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2&gt;)</content>
+    <link href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.12"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.1</id>
+    <title>Hollow Knight: Silksong v0.6.1</title>
+    <updated>2026-12-15T06:58:15+00:00</updated>
+    <author>
+      <name>BatAtVideoGames</name>
+    </author>
+    <content>This release works with the latest Silksong game patch **but Sea of Sorrow content is not supported in the randomizer yet**. This is mostly so people don't have to downpatch their game to play. We're working hard on mapping out all the new areas (and old areas that got adjustments. Did you know over 50 places don't support Silk Soar anymore, and that dashing out of Cling Grip timing is changed? I also had to adjust mini-map, death cocoon and rosary-link behavior because so much even outside of new areas got changed) so it'll take a good while but we have a lot of fun plans for new rando options with the next big release. &#13;
+As per usual I'm not against being supported in the form of [being bought a coffee](https://streamlabs.com/batatvideogames/tip).&#13;
+&#13;
+## Mini Changelog&#13;
+&#13;
+- 2 logic errors in Far Fields fixed&#13;
+- (beta feature) Naked starts no longer need to own a crest to have journal entries in logic&#13;
+- Unrandomized vesticrest slots are now accounted for in-game map logic&#13;
+- Cogwork Dancers boss credit is now properly accounted for for Verdania entrance logic&#13;
+- Better phrasing for mod/APWorld mismatches&#13;
+- Even more paranoid safeguards so Garmond in boss journal rando doesn't leave&#13;
+- Added Seafarer crest as starting crest and in crest randomization as a cute bonus/preview for those who like it&#13;
+   - If you randomize crest slots the extra slots are locked so dumbasses don't softlock themselves. Also it's not supported in mapping yet, it's just a bonus. Any report about "why is this pogo route not supporting Seafarer as only crest" should get you boiled alive&#13;
+- [Website option creator](https://batatvideo.games/projects/silksong-archipelago-randomizer/options) now supports 0.6.1 &#13;
+&#13;
+Have fun ✌</content>
+    <link href="https://github.com/Batatvideogames/silksong-archipelago-randomizer/releases/tag/v0.6.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.3</id>
+    <title>Kingdom Hearts III v2.1.3</title>
+    <updated>2026-12-15T07:39:26+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## Features&#13;
+&#13;
+- Added Boosted+. This is the old Boosted setting for a run where you can be worry free. Boosted now gives about ~25% stat increase. Balanced -20/+20%. Boosted+ about 600%.&#13;
+- Added Chaos to Palettesanity. It randomizes character colors, scenery, props and lighting.&#13;
+- Items you send to other players now use AP colors for progression, useful, trap and filler items.&#13;
+&#13;
+## YAML Creator&#13;
+&#13;
+- Added estimates for checks, fixed rewards, shuffled items and the item pool breakdown.&#13;
+- Added Plando → Manage placements so you can choose which items go at specific checks in your world.&#13;
+&#13;
+## 0.2&#13;
+&#13;
+- Turned down Flutterings and Flame Cores.&#13;
+- Fixed music cutting out in the Depths after skipping the Demon Tower cutscene or loading an autosave.&#13;
+- Fixed missing or incorrect music during both phases of Demon Tide on Destiny Islands.&#13;
+- Removed the blank reaction command in the Depths.&#13;
+&#13;
+## Bug fixes&#13;
+&#13;
+- Fixed a crash that could happen when a party member left.&#13;
+- Fixed Aqua's portrait staying on the HUD after switching back to Sora too quickly.&#13;
+- Fixed a camera jump when swapping characters in combat.&#13;
+- Fixed a black screen when manually skipping the cutscene on your first visit to Thebes.&#13;
+- Fixed getting stuck if you skipped the Castle Town opening while it was still loading.&#13;
+&#13;
+## Misc&#13;
+&#13;
+- Updated the song titles shown in Now Playing.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6</id>
+    <title>Super Mario Sunshine v0.6.6</title>
+    <updated>2026-12-15T08:09:31+00:00</updated>
+    <author>
+      <name>MrsMarinaRose</name>
+    </author>
+    <author>
+      <name>Joshark</name>
+    </author>
+    <content># SMS V0.6.6 - The Fix Fludd Update&#13;
+ &#13;
+## Fixes&#13;
+* Fludd was having a bad day and wouldnt appear when he was supposed to, either on the airport or while in some stages, that should be fixed again.&#13;
+* No more double deathlink (you receiving deathlink should no longer send a deathlink...). Note: this was fixed previously but was reverted in one of the last client updates apologies.&#13;
+* Being killed would sometimes cause the delfino plaza state to do some weird and funky stuff, such as play the jail cutscene. that should be solved now as well.&#13;
+&#13;
+## Changes&#13;
+* If you start in ticket mode regardless of fludd, you will now start in Delfino plaza rather than the airstrip.&#13;
+* You didnt ask but that didnt stop me, Deathlinks now queue up so if you receive one while you are paused or in a shine get, it will wait until mario is in a playable state, then you will get your subscribed deathlink death :chrisGrin:&#13;
+&#13;
+(including 0.6.3's because its still relevant and hasnt been that long)&#13;
+* Fixes Memory Leaks that were in the client, updated several of the existing functionality of the client to feel smoother / handle a few bugs that were otherwise being ignored quietly behind the scenes.&#13;
+* Fixes some DeathLinks issues that were raised in certain scenarios.&#13;
+* Several Logic issues that were raised in the chat over the last 4 months.&#13;
+&#13;
+[Setup Guide](&lt;https://github.com/Joshark/archipelago-sms/blob/main/worlds/sms/docs/setup_en.md&gt;)&#13;
+[Dolphin GC/Wii Emulator](&lt;https://dolphin-emu.org/download/&gt;)&#13;
+[AP World Download](&lt;https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6&gt;)</content>
+    <link href="https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6"/>
   </entry>
 </feed>

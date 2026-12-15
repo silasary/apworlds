@@ -5,11 +5,15 @@ as a jetpack), Mario must clean the graffiti off of Delfino Isle and return ligh
 
 
 ## Downloads
-- <a href="https://github.com/Joshark/archipelago-sms/releases/download/0.6.5/sms.apworld">Latest Version (0.6.3.post3)</a>
+- <a href="https://github.com/Joshark/archipelago-sms/releases/download/0.6.6/sms.apworld">Latest Version (0.6.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Archipelago Super Mario Sunshine software on your computer. This guide coverssingle-player, multiworld, and related software.
+
+- <a href="setup_en">English by Joshark</a>
 

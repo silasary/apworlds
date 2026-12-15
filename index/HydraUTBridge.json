@@ -316,7 +316,7 @@
     },
     "v0.7.0-beta.10": {
       "created_at": "2026-10-11T23:29:34Z",
-      "description": "## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled\r\n\r\nAdded:\r\n- Map: Tab Indicators\r\n- Map Editor: Right Clicking a node has normal right click actions\r\n\r\nChanged:\r\n- Godot 4.8 dev.4 -> dev.6\r\n- NEAREST FILTER EVERYWHERE\r\n- Map Editor: node's color is now white if a node has no locations\r\n- Slightly improved slot sorting\r\n\r\nFixed:\r\n- (hopefully) Slot Switching Problems\r\n- (hopefully) New Items Received popup when you get your first item\r\n- Slot reordering happens on cache clear too\r\n- Item Link Hints\r\n- Map Editor: New nodes not following remembered size setting\r\n- Updated Custom Assets handling\r\n- DRPC null checks\r\n- Hint Table: Divide by 0\r\n- Math.Min for check count and max checks\r\n\r\n-# Follow the [readme](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md>) for instructions and feature list\r\n-# [v0.7.0 Release blockers](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2>)",
+      "description": "## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled\r\n\r\nAdded:\r\n- Map: Tab Indicators\r\n- Map Editor: Right Clicking a node has normal right click actions\r\n\r\nChanged:\r\n- Godot 4.8 dev.4 -> dev.6\r\n- NEAREST FILTER EVERYWHERE\r\n- Map Editor: node's color is now white if a node has no locations\r\n- Slightly improved slot sorting\r\n\r\nFixed:\r\n- (hopefully) Slot Switching Problems\r\n- (hopefully) New Items Received popup when you get your first item\r\n- Slot reordering happens on cache clear too\r\n- Item Link Hints\r\n- Map Editor: New nodes not following remembered size setting\r\n- Updated Custom Assets handling\r\n- DRPC null checks\r\n- Hint Table: Divide by 0\r\n- Math.Min for check count and max checks\r\n\r\nFollow the [readme](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md>) for instructions and feature list\r\n[v0.7.0 Release blockers](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2>)",
       "download_url": "https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.10/HydraUTBridge.apworld",
       "has_manifest": false,
       "hash_sha256": "a2d59f49ec29d28b80308b383eaca4ba0ee846fd25cdf18fc0ab1afbd75fa4b9",
@@ -331,7 +331,7 @@
     },
     "v0.7.0-beta.11": {
       "created_at": "2026-11-25T01:16:16Z",
-      "description": "## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled\r\n\r\nAdded:\r\n- Map Editor: All Locations visible while adding locations\r\n\r\nChanged:\r\n- Godot to 4.8 beta 5\r\n- Split hint copy messages into 2, making entrance its own copy\r\n\r\nFixed:\r\n- (mostly) Custom Assets caching\r\n- Playerlist thinking every command is !status\r\n- Hint table player sorting (thanks Selene)\r\n- (actually this time) New Item popup\r\n\r\n-# Follow the [readme](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md>) for instructions and feature list\r\n-# [v0.7.0 Release blockers](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2>)",
+      "description": "## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled\r\n\r\nAdded:\r\n- Map Editor: All Locations visible while adding locations\r\n\r\nChanged:\r\n- Godot to 4.8 beta 5\r\n- Split hint copy messages into 2, making entrance its own copy\r\n\r\nFixed:\r\n- (mostly) Custom Assets caching\r\n- Playerlist thinking every command is !status\r\n- Hint table player sorting (thanks Selene)\r\n- (actually this time) New Item popup\r\n\r\nFollow the [readme](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md>) for instructions and feature list\r\n[v0.7.0 Release blockers](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2>)",
       "download_url": "https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.11/HydraUTBridge.apworld",
       "has_manifest": false,
       "hash_sha256": "a2d59f49ec29d28b80308b383eaca4ba0ee846fd25cdf18fc0ab1afbd75fa4b9",
@@ -343,6 +343,21 @@
       "title": "v0.7.0-beta.11",
       "version_simple": "0.7.0",
       "world_version": "0.7.0b11"
+    },
+    "v0.7.0-beta.12": {
+      "created_at": "2026-12-15T05:57:33Z",
+      "description": "## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled\r\n\r\nAdded:\r\n- Slot View: Filter slots based on progress\r\n- A button to refresh slots\r\n- More instances of telling the slot view to reorganize\r\n- Ability to change the target runnable for the circle tracker (doesn't need to be changed for 99.99% of users)\r\n\r\nChanged:\r\n- Updated Godot to 4.8 Stable\r\n- Slight improvement to hint table: item sorting\r\n- Improved images display in text\r\n- Enabled threading for RichTextLabels\r\n- Map Tracker: Hover popup now sorts by in/out of logic and uses in/out of logic colors\r\n\r\nFixed:\r\n- A LONG TIME BUG: TEXT CLIENT SCROLL NOT STAYING AT THE BOTTOM\r\n- Entrance copy uses the correct compare against\r\n- Map Tracker: if a data key was \"\"\r\n- Changing a slot's main name not deleting the old one\r\n\r\nFollow the [readme](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md>) for instructions and feature list\r\n[v0.7.0 Release blockers](<https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2>)",
+      "download_url": "https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.12/HydraUTBridge.apworld",
+      "has_manifest": false,
+      "hash_sha256": "a2d59f49ec29d28b80308b383eaca4ba0ee846fd25cdf18fc0ab1afbd75fa4b9",
+      "html_url": "https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.12",
+      "prerelease": true,
+      "size": 5712,
+      "source_url": "https://api.github.com/repos/SWCreeperKing/HydraTextClient_Rewrite",
+      "tag": "v0.7.0-beta.12",
+      "title": "v0.7.0-beta.12",
+      "version_simple": "0.7.0",
+      "world_version": "0.7.0b12"
     },
     "v0.7.0-beta.2": {
       "created_at": "2026-09-01T00:25:08Z",

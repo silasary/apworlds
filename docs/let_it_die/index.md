@@ -4,7 +4,7 @@ Archipelago implementation for LET IT DIE Offline Edition.
 
 
 ## Downloads
-- <a href="https://github.com/Neo-Prod/Let-it-Die-Archipelago/releases/download/V1.4/let_it_die.apworld">Latest Version (1.4)</a>
+- <a href="https://github.com/Neo-Prod/Let-it-Die-Archipelago/releases/download/V1.5/let_it_die.apworld">Latest Version (1.5)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
