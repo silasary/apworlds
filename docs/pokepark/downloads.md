@@ -1,9 +1,12 @@
 # PokePark
 
 ## Latest
-- <a href="https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.10/pokepark.apworld">Latest Version (1.2.10)</a>
+- <a href="https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.11/pokepark.apworld">Latest Version (1.2.11)</a>
 
 ## All Versions
+
+#### v1.2.11
+- <a href="https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.11/pokepark.apworld">https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.11/pokepark.apworld</a>
 
 #### v1.2.10
 - <a href="https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.10/pokepark.apworld">https://github.com/Mekurushi/Archipelago_Pokepark/releases/download/1.2.10/pokepark.apworld</a>

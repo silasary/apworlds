@@ -78,6 +78,20 @@
       "title": "v0.2.0",
       "version_simple": "0.2.0",
       "world_version": "0.2.0"
+    },
+    "v0.2.1": {
+      "created_at": "2026-12-15T13:48:11Z",
+      "description": "# PopTracker Improvements\r\n\r\n## Performance\r\nA few things have been done to help improve the performance of the PopTracker:\r\n- Defer some processing until after the client connects to the AP server\r\n- Do most initialization in a bulk update\r\n- Fix an issue where items were being loaded twice, creating (and processing) duplicate items\r\n\r\n## Zone Tracking Simplification\r\nThe PopTracker zone tracking was more of a direct item-to-tracker element translation, where there were a set of icons for character unlocks, zone-only unlocks, and zones & character unlocks. Now, there is a single set of zone unlock icons per character on the item tab, which gets updated regardless of which zone unlock mode is being used. Each individual act tab now also has a section which shows which characters are unlocked for that act, to avoid having to flip back and forth between the acts and the item tab. Each unlock uses the character life HUD icon.\r\n\r\n# Logic Fixes\r\n- Fix Hydrocity Zone Act 1, Item Box 22 type: It was marked as a super ring when it should be marked as invincibility.\r\n- Fix Hydrocity Zone Act 2, Item Box 15 type: & logic: This was incorrectly marked as a water shield, when it is really an\r\ninvincibility item box. It is also reachable by Knuckles by gliding from the top of the slide that would\r\nnormally launch the player towards this item box.\r\n- Remove Sonic from Ice Cap Zone Act 2, Item Box 4 logic\r\n- Fix Marble Garden Zone Act 1, Item Box 6 type & logic: It was listed as a super ring by accident, when it should be a 1 up. It is also reachable by Knuckles via the spinning top below it.\r\n- Fix Marble Garden Zone Act 1 Big Ring 3 logic: Knuckles can reach big ring 3 using the spinning top below it.\r\n\r\n# Misc\r\n- Zone items now have \"Zone\" appended to the end of their name\r\n- Fix a bug in world gen where hard mode was not be translated correctly into AP rules",
+      "download_url": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.2.1/s3k.apworld",
+      "has_manifest": false,
+      "hash_sha256": "b586023ce58bed6ccb7d2a1352c7fce205081945f6dfe54f5f92fffa41b12dba",
+      "html_url": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.1",
+      "size": 333039,
+      "source_url": "https://api.github.com/repos/murshies/S3K_Archipelago",
+      "tag": "v0.2.1",
+      "title": "v0.2.1",
+      "version_simple": "0.2.1",
+      "world_version": "0.2.1"
     }
   },
   "webworld_theme": "grass"
