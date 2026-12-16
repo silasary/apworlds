@@ -356,12 +356,16 @@ def check_manifest_has_github_url(manifest, github_url, name):
     if github_url not in manifest.get("github", []):
         versions = [v for v in manifest.get("versions", {}).values()]
         versions.sort(key=lambda v: parse_version(v.get("world_version", "0.0.0")), reverse=True)
-        source_url = versions[0].get("source_url").replace("https://api.github.com/repos", "https://github.com") if versions else None
+        source_url = (
+            versions[0].get("source_url").replace("https://api.github.com/repos", "https://github.com").replace("https://codeberg.org/api/v1/repos/", "https://codeberg.org/") if versions else None
+        )
         if source_url and source_url == github_url:
             print(f"Adding {source_url} to {name} manifest")
             if isinstance(manifest.get("github", []), str):
                 if manifest["github"].startswith("https://api.github.com/repos"):
                     manifest["github"] = manifest["github"].replace("https://api.github.com/repos", "https://github.com")
+                if manifest["github"].startswith("https://codeberg.org/api/v1/repos/"):
+                    manifest["github"] = manifest["github"].replace("https://codeberg.org/api/v1/repos/", "https://codeberg.org/")
                 if manifest["github"].lower() == source_url.lower():
                     return
 
@@ -372,6 +376,8 @@ def check_manifest_has_github_url(manifest, github_url, name):
             manifest["github"] = list(set(manifest["github"]))
         if len(manifest["github"]) == 1:
             manifest["github"] = manifest["github"][0]
+        else:
+            manifest["github"].sort()
 
 
 def parse_version_from_release(release: dict, raw_version: str, prefer_version_from_title: bool) -> Version:
