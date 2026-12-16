@@ -4,13 +4,16 @@ Candy Box 2 is a text-based browser RPG that features beautiful ASCII art
 
 
 ## Downloads
-- <a href="https://github.com/vicr123/Archipelago/releases/download/20261104-1/candybox2.apworld">Latest Version (1.20261104.1)</a>
+- <a href="https://github.com/vicr123/Archipelago/releases/download/20261216-1/candybox2.apworld">Latest Version (1.20261216.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Candy Box 2">English</a>
+- <a href="en_Candy_Box_2">English</a>
 
-## Setup Guide
 
-## Other Documentation files
-- <a href="guide_en">guide_en</a>
+### Multiworld Setup Guide
+
+A guide to setting up Candy Box 2 for Archipelago.
+
+- <a href="guide_en">English by Victor Tran</a>
+
