@@ -1,7 +1,21 @@
 {
-  "game": null,
+  "description": "Playrooms is a cozy-horror game about collecting hundreds of thousands of plastic balls,\nfilling ball pits and spending your pay on tools and upgrades - until the lights go out.",
+  "game": "Playrooms",
   "github": "https://github.com/IncidiousJacob/Playrooms-AP",
+  "license": "MIT",
   "manifest_fields": [],
+  "tutorials": [
+    [
+      "Multiworld Setup Guide",
+      "Setting up Playrooms for Archipelago.",
+      "English",
+      "setup_en.md",
+      "setup/en",
+      [
+        "Playrooms AP"
+      ]
+    ]
+  ],
   "versions": {
     "0.3.4": {
       "created_at": "2026-12-02T20:47:59Z",
@@ -44,6 +58,21 @@
       "title": "0.4.1",
       "version_simple": "0.4.1",
       "world_version": "0.4.1"
+    },
+    "0.4.2": {
+      "created_at": "2026-12-04T17:11:26Z",
+      "description": "Version 0.4.2\r\n\r\nBackwards compatible with seeds generated on 0.4.1\r\n\r\nAdded:\r\n\r\n- Ap Saves, When connecting to a room for the first time you will be prompted in the connection window to start a new save, or to copy an existing save (For Games already in progress)\r\n- Randomized Ballie, Ballie is now an item in the itempool, and can be made required for goal in the yaml\r\n- Random Equipment colours, Can be completely random, or set to match Ball random colours\r\n- Added Scare Trap, Triggers a random scare event in the room your in. It will favor scae events that have yet to be triggered in your run, and respective scare locations will be sent\r\n- Changed bonus balls filler item, now it fills 10% of your remaining ball inventory capacity (minimum of 1 ball)\r\n\r\nKnown bugs\r\n- Coffee machine and fruit basket will infinitely return to the gift boxes they arrive in.",
+      "download_url": "https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.2/playrooms.apworld",
+      "has_manifest": false,
+      "hash_sha256": "8533a586de2aebec4f78cac6dd6b23d69dc1aa33022af2aaeae76dbc98d386ef",
+      "html_url": "https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.2",
+      "size": 29294,
+      "source_url": "https://api.github.com/repos/IncidiousJacob/Playrooms-AP",
+      "tag": "0.4.2",
+      "title": "0.4.2",
+      "version_simple": "0.4.2",
+      "world_version": "0.4.2"
     }
-  }
+  },
+  "webworld_theme": "partyTime"
 }
