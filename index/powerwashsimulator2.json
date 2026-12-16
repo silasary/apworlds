@@ -1,0 +1,47 @@
+{
+  "authors": [
+    "BennyDreamly"
+  ],
+  "flags": [
+    "unready"
+  ],
+  "game": "PowerWash Simulator 2",
+  "github": "https://git.dreamly.ca/bennydreamly/PWS2AP",
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "versions": {
+    "v0.1.0": {
+      "created_at": "2026-12-16T07:52:21-07:00",
+      "description": "## [0.1.0] - 2026-12-16\r\n\r\nInitial proof-of-concept release.\r\n\r\n### Added\r\n- MelonLoader mod for PowerWash Simulator 2 (IL2CPP) with Archipelago connectivity.\r\n- APWorld (`powerwashsimulator2`, v0.1.0) for Archipelago generation.\r\n- Job unlock gating based on Archipelago items (`<Job UniqueName> Unlock`).\r\n- Location checks for:\r\n  - Percentsanity (configurable interval)\r\n  - Objectsanity\r\n  - Stagesanity\r\n  - Bonustasksanity\r\n- Goal support:\r\n  - McGuffin hunt (`A Job Well Done`)\r\n  - Level-hunt goal levels / completion condition\r\n- `$WashCoin` item support (grants in-game muck coins).\r\n- In-game F8 status/connect panel (MelonPreferences-based config; no in-game text input).\r\n- Runtime game data dump for DLC/apworld updates (`jobs_raw.json`, `names.json`, `shop_raw.json`, `washables.json`).\r\n- Helper script to convert dump data into apworld `data.py` entries (`apworld/gen_data_from_dump.py`).\r\n\r\n### Notes / Known limitations\r\n- Proof of concept; expect rough edges.\r\n- AP/job names currently use the game's internal UniqueNames (human-friendly display names planned for a future update).\r\n- Stagesanity/Bonustasksanity are implemented but not as thoroughly play-tested as percentsanity/objectsanity.\r\n- Connection settings are edited via `UserData/MelonPreferences.cfg` (use F8 panel to reload/connect).\r\n- APWorld job data currently includes base game + Adventure Time + Star Wars jobs; new/DLC jobs can be added via the dump workflow.\r\n- Shop/equipment shuffling is not implemented yet.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.1.0/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "2c9899c80fd888e82e932553c62ffa46fcfe0d7981be98d9a4a5eb56089da09f",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.1.0",
+      "minimum_ap_version": "0.6.4",
+      "size": 30311,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.1.0",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.1.0",
+      "version_simple": "0.1.0",
+      "world_version": "0.1.0"
+    },
+    "v0.2.0": {
+      "created_at": "2026-12-16T10:11:05-07:00",
+      "description": "## [0.2.0] - 2026-12-16\r\n\r\nTo set up, download the apworld and PWS2AP.zip (extract this zip into your game folder)\r\n\r\n### Changed\r\n- **Breaking (AP names):** APWorld/mod now use human-friendly job display names for location/item names, YAML option keys, and slot data (e.g. `Removals Van 100%`, `Removals Van Unlock`) instead of internal UniqueNames.\r\n- The mod accepts both display names and UniqueNames for compatibility (old slot data / stored progress), but new generated multiworlds/YAMLs should use the new display names.\r\n\r\n### Fixed\r\n- Fixed progression checks not sending when jobs are launched via FreePlay/BonusJob mode (reporting was incorrectly limited to Career mode).\r\n- Fixed AP window F8 hide/show being unreliable in some IL2CPP input setups by adding an IMGUI F8 fallback and on-screen `Hide` / `PWS2AP` buttons.\r\n\r\n### Added\r\n- APWorld setup and game info docs (`apworld/powerwashsimulator2/docs/`).\r\n- Updated sample YAML template (`PowerWash Simulator 2.yaml`) with display-name keys.\r\n\r\n### Notes / Known limitations\r\n- Proof of concept; expect rough edges.\r\n- Stagesanity/Bonustasksanity are implemented but not as thoroughly play-tested as percentsanity/objectsanity.\r\n- Connection settings are edited via `UserData/MelonPreferences.cfg` (use the F8 panel to reload/connect/save toggles).\r\n- APWorld job data currently includes base game + Adventure Time + Star Wars jobs; new/DLC jobs can be added via the dump workflow.\r\n- Shop/equipment shuffling is not implemented yet.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.2.0/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "48eb5546982a7d1cac5582eae6a66e12cf0ab395d5e5afb4f9f93e39552c2d9a",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.2.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 32815,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.2.0",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.2.0",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
+    }
+  }
+}
