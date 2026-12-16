@@ -22,7 +22,8 @@ Every purchase and milestone sends a check instead of giving its vanilla reward:
 
 Buying something in game never gives you the vanilla item; it only comes from the multiworld.
 
-Filler items are Cash Bundles, Bonus Balls, Coffee Breaks, Fruit Snacks and **Ball Pick Ups**. A Ball Pick Up
+Filler items are Cash Bundles, Bonus Balls (fill 10% of the empty space in your carried balls, rounded up; the
+hand vacuum tank is not touched), Coffee Breaks, Fruit Snacks and **Ball Pick Ups**. A Ball Pick Up
 takes 20 balls from a random room and drops them into the ball pit the game would fill next; they pay out and
 count toward room % and pit checks like balls you deposited yourself.
 
@@ -60,6 +61,11 @@ Coffee Special Blend and Fruit Fresh Picked levels. Each buff has its own timer.
 In every mode except `skills`, Coffee Strong Brew and Fruit Fresh Picked aren't randomized: they have no items or
 checks, and skills.exe sells them normally (they then only affect the real coffee machine and fruit basket).
 
+## Scare Trap
+
+The Scare Trap fires a horror event in the room you're standing in, picking one you haven't seen yet when it
+can. Like any scare, it sends that scare's check if Scaresanity is on. It isn't in the pool in cozy mode.
+
 ## Scares
 
 Scares happen at random, a few per in-game day, and some only at night or in one spot. A full playthrough
@@ -72,6 +78,18 @@ players stuck for a long time. Scares whose room isn't known yet (the "Cleanroom
 *Ball Palette* recolours every ball (cosmetic only): the game's own colours, a theme picked by the randomizer,
 completely random colours, or a named theme (pastel, neon, sunset, ocean, forest, candy, monochrome, autumn,
 galaxy, retro, rainbow, ice, fire, halloween, festive, earth, royal, bubblegum, toxic, vaporwave).
+
+## Ballie
+
+Ballie, the mascot on the in-game computer, is an item. Until it is received he does not appear at all: not on
+the desktop between days, not on the lock screen, and his Locker (the costume program) stays hidden. Costume
+unlocks still count in the background. With *Ballie Required for Goal* on (the default) the goal is only sent once he has been received; turned off, he is a filler item and the goal does not need him.
+
+## Equipment colours
+
+*Equipment Colors* recolours the robot vacuums, charging stations, ball vacuums and the hand vacuum (cosmetic
+only). Every copy gets its own colour, and a seed always uses the same colours. *random_colors* picks random colours;
+*match_ball_palette* uses the seed's ball palette; *vanilla* keeps the game's own colours.
 
 ## Logic notes
 
