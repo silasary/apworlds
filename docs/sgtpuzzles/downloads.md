@@ -15,7 +15,7 @@
 - <a href="https://github.com/ishanpm/ap-sgtpuzzles-web/releases/download/v0.1.17-prealpha/sgtpuzzles.apworld">https://github.com/ishanpm/ap-sgtpuzzles-web/releases/download/v0.1.17-prealpha/sgtpuzzles.apworld</a>
 
 #### v0.1.16rc0
-- <a href="https://github.com/ishanpm/Archipelago-sgtpuzzles/releases/download/v0.1.16-prealpha/sgtpuzzles.apworld">https://github.com/ishanpm/Archipelago-sgtpuzzles/releases/download/v0.1.16-prealpha/sgtpuzzles.apworld</a>
+- <a href="https://github.com/ishanpm/ap-sgtpuzzles-web/releases/download/v0.1.16-prealpha/sgtpuzzles.apworld">https://github.com/ishanpm/ap-sgtpuzzles-web/releases/download/v0.1.16-prealpha/sgtpuzzles.apworld</a>
 
 #### v0.1.11.post5
 - <a href="https://github.com/ishanpm/ap-sgtpuzzles-web/releases/download/v0.1.15-prealpha/sgtpuzzles.apworld">https://github.com/ishanpm/ap-sgtpuzzles-web/releases/download/v0.1.15-prealpha/sgtpuzzles.apworld</a>

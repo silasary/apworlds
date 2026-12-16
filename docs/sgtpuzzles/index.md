@@ -11,5 +11,5 @@ puzzles to unlock the boss puzzles and win.
 
 ## Game Information
 
-## Setup Guide
+
 

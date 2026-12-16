@@ -1,6 +1,6 @@
-# None
+# Yo-kai Watch 1
 
-
+Yo-kai Watch 1 for the Nintendo 3DS, played through the Azahar emulator.
 
 
 ## Downloads
@@ -10,4 +10,9 @@
 ## Game Information
 
 
+### Multiworld Setup Guide
+
+A guide to playing Yo-kai Watch 1 with Archipelago.
+
+- <a href="setup_en">English by ANT</a>
 

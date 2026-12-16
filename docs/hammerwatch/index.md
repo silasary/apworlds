@@ -12,6 +12,10 @@ or the Temple of the Sun to stop the evil Sun Guardian Sha&#x27;Rand.
 ## Game Information
 - <a href="en_Hammerwatch">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Hammerwatch randomizer on your computer.
+
+- <a href="setup_en">English by Parcosmic</a>
 

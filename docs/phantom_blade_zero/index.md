@@ -1,6 +1,7 @@
-# None
+# Phantom Blade Zero
 
-
+Phantom Blade Zero is a dark-fantasy action game set in a martial-arts world.
+Item pickups, chests and key items across the map become Archipelago checks.
 
 
 ## Downloads
@@ -8,10 +9,12 @@
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-
-## Setup Guide
-- <a href="setup_en">English</a>
+- <a href="en_Phantom_Blade_Zero">English</a>
 
 
-## Other Documentation files
-- <a href="en_Phantom_Blade_Zero">en_Phantom_Blade_Zero</a>
+### Multiworld Setup Guide
+
+How to set up Phantom Blade Zero for Archipelago.
+
+- <a href="setup_en">English by community</a>
+

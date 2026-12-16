@@ -1,4 +1,4 @@
-# None
+# Playrooms
 
 ## Latest
 - <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.2/playrooms.apworld">Latest Version (0.4.2)</a>

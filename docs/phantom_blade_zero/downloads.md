@@ -1,4 +1,4 @@
-# None
+# Phantom Blade Zero
 
 ## Latest
 - <a href="https://github.com/DisasterPBZ/Phantom-Blade-Zero-APWorld-0.9.2-Alpha/releases/download/v.9.0.8/phantom_blade_zero.apworld">Latest Version (9.0.8)</a>
