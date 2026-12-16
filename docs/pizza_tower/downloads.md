@@ -1,9 +1,12 @@
 # Pizza Tower
 
 ## Latest
-- <a href="https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.0/pizza_tower.apworld">Latest Version (4.0.0)</a>
+- <a href="https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.1/pizza_tower.apworld">Latest Version (4.0.1)</a>
 
 ## All Versions
+
+#### v4.0.1
+- <a href="https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.1/pizza_tower.apworld">https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.1/pizza_tower.apworld</a>
 
 #### v4.0.0
 - <a href="https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.0/pizza_tower.apworld">https://github.com/unsafetyskizzers/Archipelago/releases/download/4.0.0/pizza_tower.apworld</a>

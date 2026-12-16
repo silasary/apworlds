@@ -2,7 +2,7 @@
 
 ## How do I obtain my options file?
 
-When you have the Pizza Tower APWorld installed you can generate one by clicking "Generate Template Options" or using the "Options Creator" inside of the Archipelago Launcher.
+After you install the Pizza Tower APWorld, you can generate one by clicking "Generate Template Options" or using the "Options Creator" inside of the Archipelago Launcher.
 
 ## What does randomization do to this game?
 
@@ -16,8 +16,8 @@ Just like a normal playthrough of Pizza Tower: defeat Pizzaface, bring down the 
 
 Completing levels, collecting Toppins, and defeating bosses will each provide an item. Additionally, the following can be enabled as locations if desired:
 - Tower Secret Treasures
-- Secrets
-- Secret Completions
+- Entering secrets
+- Completing secrets
 - S Ranks
 - P Ranks
 - Chef Tasks (Achievements)
@@ -36,7 +36,3 @@ You will receive the item immediately, and you'll be notified in-game via a mess
 ## Will my save files be affected?
 
 Nope! The client mod creates temporary save files specifically for Archipelago and will never try to access or change your vanilla save files. You can clear your  Archipelago savefiles from the in-game main menu as well.
-
-## Are there plans for adding modded content to the randomizer?
-
-There are currently no plans on including any modded features such as lap 3 or custom levels in this randomizer, we're primarily focusing on developing features that stay in-line with content from the vanilla game.
