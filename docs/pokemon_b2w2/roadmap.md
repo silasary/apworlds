@@ -26,12 +26,12 @@
 
 ### Sanities and Content
 
-* Pokédex Sanities: Dexsanity, Seensanity, Dexcountsanity, and Dexareasanity (Habitat List checks).
-* World and Battle Sanities: Shopsanity, Trainersanity (with visual indicators), and Grottosanity (Hidden Grottos).
-* Side Content and Story: PWT integration, Pokéstar Studios sanity, and Memory Link/N's Pokémon goal.
+* Dexsanity, Dexcountsanity, and Dexareasanity (Habitat List checks).
+* Shopsanity and Grottosanity (Hidden Grottos).
+* PWT integration, Pokéstar Studios sanity, and Memory Link/N's Pokémon goal.
 
 ### Map, Randomisation and Misc
 
-* Map Randomisation: Entrance randomiser (dungeons, gyms, interiors, gates; coupled/uncoupled/plando) and randomised Fly unlocks.
-* Data Randomisation: Base stats, types, evolutions, breeding, type chart, and TM compatibility.
-* Cosmetics: Classification-coloured item balls, randomised music, multiworld Wonder Trading.
+* Entrance randomiser (dungeons, gyms, interiors, gates; coupled/uncoupled/plando) and randomised Fly unlocks.
+* Base stats, types, evolutions, breeding, type chart, and TM compatibility.
+* Cosmetics; Classification-coloured item balls, randomised music, multiworld Wonder Trading.

@@ -2,215 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-16T12:24:56.144795+00:00</updated>
+  <updated>2026-12-16T18:22:12.164207+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.2</id>
-    <title>DOOM Eternal v0.8.1.post2</title>
-    <updated>2026-12-12T18:43:43+00:00</updated>
-    <author>
-      <name>snowzzrra</name>
-    </author>
-    <content># DOOM Eternal Archipelago v0.8.2&#13;
-&#13;
-Bug fixes for checks that stop mid-session, Progressive Ammo Upgrades stuck on "Waiting for the game", setup on PCs with several Steam accounts, and a clearer launcher.&#13;
-&#13;
-Use **Mod 0.8.2** with **Sentinel Core 2.0.1**. Mod 0.8.2 still runs with Core 2.0.0, but the Fortress of Doom fix needs Core 2.0.1.&#13;
-&#13;
-## Compatibility&#13;
-&#13;
-- **APWorld 0.8.1 is unchanged.** Rooms generated with APWorld 0.8.0 and 0.8.1 work with Mod 0.8.2.&#13;
-- Your YAMLs still work without changes.&#13;
-&#13;
-## Connection&#13;
-&#13;
-- Fixed kill checks, pickups, received items and the connection itself freezing in the middle of a session on Windows, until you reconnected or restarted. A chat message with certain emoji or non-Latin characters (for example, Japanese) made the launcher stop reading the room connection, and everything stopped shortly after. The launcher now reads the connection as UTF-8, so any chat message is handled.&#13;
-- If the launcher can't read the room connection, it now reports an error instead of looking connected while nothing gets through.&#13;
-- If you are still on v0.8.1 and checks stop: disconnect and reconnect in the launcher **without closing the game**. The checks made while it was frozen are sent after reconnecting.&#13;
-&#13;
-## Items&#13;
-&#13;
-- Fixed Progressive Ammo Upgrades stuck on "Waiting for the game" after the first one ([#11](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/11)). Only the first ammo level was applied. Upgrades you already received are applied in order when you reconnect, without repeating a level you already have.&#13;
-- Progressive Ammo Upgrades beyond the fourth show as delivered instead of waiting forever. There are only four ammo levels.&#13;
-- Weapon masteries that arrive before their base mod ([#11](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/11)) now wait for it, and the Items tab shows "Waiting for &lt;mod&gt;" instead of "Waiting for the game". The mastery is applied as soon as the mod arrives.&#13;
-&#13;
-## Fortress of Doom&#13;
-&#13;
-- Fixed Fortress of Doom progression commands running without a player, which left some of their effects unapplied (Core 2.0.1).&#13;
-&#13;
-## Setup&#13;
-&#13;
-- On PCs with more than one Steam account that has DOOM Eternal saves, the launcher now picks the account with the most recent save and remembers it ([#12](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/12)). Before, the AP save could fail to prepare with a generic "couldn't be prepared" message.&#13;
-- If DOOM Eternal hasn't created its save folder yet, the launcher now tells you to start the game once from Steam, reach the main menu and connect again, instead of asking for a save folder.&#13;
-- While DOOM Eternal is still starting, the launcher now shows "Waiting for the game to finish loading." instead of "setup failed". The error only appears if the game connection really fails, or if loading takes longer than 2 minutes.&#13;
-- Installing a room no longer stops with "a safety check failed (recovery_pending)" when the launcher switches to a different Sentinel Core during the install.&#13;
-&#13;
-## Launcher&#13;
-&#13;
-- Dropdowns in Create Player no longer jump in size when you resize or maximize the window.&#13;
-- Info tooltips are easier to read: wider, with paragraphs, bullet lists and a larger font.&#13;
-- Buttons fit their text instead of stretching across the whole panel, and disabled buttons look disabled.&#13;
-- Keyboard navigation shows a clear green outline on the focused control. It only appears when you use Tab, not when you click.&#13;
-- Selected text in fields is readable, and field borders, switches and scrollbars stand out more from the background.&#13;
-- Help: the setup status sits next to its label, the "What's wrong?" list is tighter and looks clickable, and Check Setup results appear right below the buttons.&#13;
-- Play: received items have more spacing, the chat Send button is disabled until you join the room, and actions like Try again, Repair and Copy show a short confirmation next to the button.&#13;
-- Create Player: the "?" sits right next to each option name and shows the description when clicked.&#13;
-- Create Player: checkbox lists (victory requirements, traps, item lists) keep full-height rows at any window size, and Local/Non-local Items fit the window without a sideways scrollbar.&#13;
-- Create Player: Bestiary and Attributes start collapsed, Other settings comes before Multiworld, and DeathLink sits with Progression Balancing and Accessibility.&#13;
-&#13;
-**These fixes do not require a new room. Rooms that work with v0.8.1 keep working.**</content>
-    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.0.0</id>
-    <title>Refunct v2.0.0</title>
-    <updated>2026-12-12T19:49:57+00:00</updated>
-    <author>
-      <name>Spineraks</name>
-    </author>
-    <content># Version 2.0.0!&#13;
-&#13;
-# Brand new gamemode: Object Rando! &#13;
-&lt;img width="690" height="324" alt="image" src="https://github.com/user-attachments/assets/1b97a4b1-3784-409e-b3c9-69305bd9c648" /&gt;&#13;
-&#13;
-- Unlock every single object individually and touch platforms and cubes to get points. Reach certain scores to send checks. It is on by default, and you can choose if you want if off, play it in one go, or have it unlocked in 10 parts.&#13;
-  - I've just deleted that one platform you have to dive to to get to :)&#13;
-- In the yaml you can add this game mode. You can add it so you can complete it in one go, or so that 10 items are shuffled in the multiworld to progress.&#13;
-- The logic is very limited currently. That will mean you will probably surpass the score in logic quite easily. But at least currently we are super sure you can logically beat your game!&#13;
-- There might be plans to upgrade the game mode, maybe have every object be a check, or add more objects so you can tweak how many checks there are. Happy to hear your feedback!&#13;
-- This gamemode is included by default :3&#13;
-&#13;
-# Rename of downloads and executables&#13;
-- Instead of the weird `practice-windows` and `refunct-tas`, the standard new download name is now `archipelago-windows` and the executable is `refunct-archipelago.exe`. &#13;
-- Linux people, hi! o/ Make sure to double-check your launch command since the zip is now called `archipelago-linux.zip`&#13;
-- I updated the readme too.&#13;
-&#13;
-# Yaml&#13;
-- As long as I don't change major stuff, you can use your current yaml for all future version of the game!&#13;
-- When I add a minigame, it won't be included by default. &#13;
-- You can now remove lines from the `minigames_likeliness` option now, these minigames won't show up at all. You can also still put `:0` to disable them.&#13;
-  - Except when you can set the number of minigames to -1: in that case all minigames, even those missing, will be present. Only minigames with likeliness 0 will be excluded.&#13;
-- If you delete the *entire* `minigames_likeliness` option, all minigames will have the default weights and all of them might appear.&#13;
-&#13;
-# Other stuff&#13;
-- Relocate now has holiday cards :)&#13;
-- Added some logic paths to the main rando&#13;
-- Many small fixes since 1.8.0 (released separately as 1.8.0a-1.8.0f)&#13;
-- Changed initialization of data storage for block minigames, should be more efficient now</content>
-    <link href="https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.3</id>
-    <title>Lego Batman: The Video Game v1.0.3</title>
-    <updated>2026-12-12T20:00:47+00:00</updated>
-    <author>
-      <name>ZAPaDASH04</name>
-    </author>
-    <content>- Fixed Stealin the Show Minikit on the roof logic&#13;
-- Fixed Bat Boat Battle Red Brick Logic&#13;
-- Reimplement True Status Shuffle&#13;
-- Add Level ID to location names&#13;
-- Add APWorld version to slot data</content>
-    <link href="https://github.com/ZAPaDASH04/LEGO-Batman-APworld/releases/tag/v1.0.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TRRT004/Shugun_Showdown_Archipelago/releases/tag/v0.2.2</id>
-    <title>Shogun Showdown v0.2.2</title>
-    <updated>2026-12-12T20:35:18+00:00</updated>
-    <author>
-      <name>trrt004</name>
-    </author>
-    <content>Add missing version/compatible_version keys to the apworld manifest so Archipelago reads it correctly (previously reported as 0.0.0).</content>
-    <link href="https://github.com/TRRT004/Shugun_Showdown_Archipelago/releases/tag/v0.2.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.4.0-beta</id>
-    <title>Yo-kai Watch 1 v0.4.0b0</title>
-    <updated>2026-12-12T21:57:36+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.3.5-beta...v0.4.0-beta&#13;
-### _New options_&#13;
-**Boss Randomization** (boss_randomization, off by default): the story bosses, Duwheel, Chirpster and the Infinite Inferno's bosses (Wobblewok aside) are shuffled. Each boss brings its helpers, parts, mechanics and arena, scaled to the stats of the fight it takes. The EXP, money and drops stay those of the fight.&#13;
-&#13;
-- **In Chirpster's map**, every battle uses the arena of the boss put there.&#13;
-&#13;
-- **The second Slimamander fight** puts up a copy of whoever took the first one.&#13;
-&#13;
-- **With Boss Sanity**, checks and PopTracker squares follow the fights.&#13;
-&#13;
-**Boss Model Swap** (boss_model_swap, with Boss Randomization only): in cutscenes and on maps too, a boss looks like the one that took its fight, and plays the old boss's animations on its own bones. Expect ridiculous moves.&#13;
-&#13;
-**Boss Health** (boss_health, 25 to 400%, default 100): every boss's HP, with or without Boss Randomization.&#13;
-&#13;
-### **Fixes**&#13;
-&#13;
-The **Infinite Inferno's** bosses can be fought in chapters 3 and 10.&#13;
-&#13;
-**Leadon**i shows up again in Abandoned Tunnel West (no Leadoni Wheel or Duwheel before). A stuck save is fixed by walking through the tunnel again.&#13;
-&#13;
-A **Mount Wildwood** search spot that could never be used now works.&#13;
-&#13;
-### **PopTracker**&#13;
-With Boss Sanity, each boss is a square on the map where you fight it, with the apworld's logic. The Infinite Inferno page gains its 8th circle, for Wobblewok.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.4.0-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0</id>
-    <title>Kingdom Hearts III v2.1.0</title>
-    <updated>2026-12-12T22:07:51+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>Note: This is a new minor update where it is not recommended to be used on a current seed genned with 2.0.x; Gen a new seed/room for this one.&#13;
-&#13;
-## Bug fixes&#13;
-&#13;
-- Aqua's Spellweaver combo can now awaken the gears in 0.2.&#13;
-- Aqua and Mickey's team attack now works normally in the final fight in 0.2.&#13;
-- The Mickey Trap blocks other traps until it's finished.&#13;
-- The Mickey Trap is now disabled underwater.&#13;
-&#13;
-## Added&#13;
-&#13;
-- Added Level Lock, on by default in the YAML. Each of the first five qualifying worlds you unlock raises Sora's level cap by 7. Once you unlock all 6, the cap is lifted. XP earned at the cap is banked and applied when the cap goes up. This spreads level-up checks across progression spheres without making leveling feel like a grind.&#13;
-- Added support for the Epic Games Launcher Preview.&#13;
-&#13;
-## Misc&#13;
-&#13;
-- Refactored some code and removed unnecessary work.&#13;
-- Pak generation is about 20–30% faster.&#13;
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Arcadia64/sotn-recomp-archipelago/releases/tag/0.6.1</id>
-    <title>Symphony of the Night (Recomp) v0.6.1</title>
-    <updated>2026-12-12T23:09:36+00:00</updated>
-    <author>
-      <name>Arcadia64</name>
-    </author>
-    <author>
-      <name>fdelduque</name>
-    </author>
-    <content>- Test build. Made for SymphonyRecomp v1.2.0p. v1.1.2p still works. Needs Archipelago 0.6.7 or newer
-- Logic fixes: the Entrance's attic above the mermans (Holy mail) needs flying, not the Gravity boots; the upper item in the Caverns' waterfall (Shiitake) needs the Leap stone or flying, or nothing with `tricks_in_logic`; the alcove in the Caverns' ice area (Onyx) doesn't take mid-air Gravity boots jumps; the Clock Tower past the bridge is in reach from the Castle Keep with the Gravity boots
-- Seeds made with 0.6.0 keep their map logic with this mod, which now has the rules of earlier versions too. For seeds made with this apworld, update the mod
-
-**Downloads**
-- [sotn-archipelago-mod.zip](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/sotn-archipelago-mod.zip): goes in recomp's `/mods/` folder
-- [sotn_recomp.apworld](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/sotn_recomp.apworld)
-- [Symphony-of-the-Night-Recomp.yaml](https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/Symphony-of-the-Night-Recomp.yaml): default options
-
-**Setup**: 
-- See the [README](https://github.com/Arcadia64/sotn-recomp-archipelago#setup).
-</content>
-    <link href="https://github.com/Arcadia64/sotn-recomp-archipelago/releases/tag/0.6.1"/>
-  </entry>
   <entry>
     <id>https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta</id>
     <title>Civilization IV v0.5.2b0</title>
@@ -609,20 +405,6 @@ This should be compatible with pre-existing seeds from v2.3.1 because the only c
 ## What's Changed (auto-generated by GitHub)&#13;
 **Full Changelog**: https://github.com/PhoenixAki/PhoenixAP/compare/AHT-v2.3.1...AHT-v2.3.2</content>
     <link href="https://github.com/PhoenixAki/PhoenixAP/releases/tag/AHT-v2.3.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7</id>
-    <title>Pokemon Black 2 and White 2 v0.1.7.post3</title>
-    <updated>2026-12-14T08:05:06+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Fixed a bunch of stuff to allow compatability with the PopTracker pack
-- Updated roadmap and docs
-- Fixed a boot issue with white 2
-- Fixed issue in groups.py that caused errors loading on Linux
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7"/>
   </entry>
   <entry>
     <id>https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.1</id>
@@ -1125,6 +907,21 @@ Bugfixes:&#13;
     <link href="https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.3"/>
   </entry>
   <entry>
+    <id>https://github.com/nmize1/Archipelago/releases/tag/v0.5.6-b</id>
+    <title>The Simpsons Hit And Run v0.5.5</title>
+    <updated>2026-12-15T05:21:17+00:00</updated>
+    <author>
+      <name>nmize1</name>
+    </author>
+    <content>Added BreakableSanity&#13;
+Fixed some logic errors&#13;
+Renamed some locations&#13;
+Changed Shuffle EBrake and Shuffle Cards defaults to False &#13;
+Added Choose Starting Level option&#13;
+Change EBrakes to Useful </content>
+    <link href="https://github.com/nmize1/Archipelago/releases/tag/v0.5.6-b"/>
+  </entry>
+  <entry>
     <id>https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.12</id>
     <title>HydraUTBridge v0.7.0b12</title>
     <updated>2026-12-15T05:57:33+00:00</updated>
@@ -1351,6 +1148,43 @@ Use apworld 0.5.1 together with mod 0.5.1. Seeds from apworld 0.5.0 keep working
 - **Fixed:** a save made in front of Death's Door no longer loads without the player: it now loads at the Lost Cemetery door.&#13;
 </content>
     <link href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.6</id>
+    <title>Death's Door v0.5.1.post2</title>
+    <updated>2026-12-15T13:54:23+00:00</updated>
+    <author>
+      <name>rose.as.romeo</name>
+    </author>
+    <author>
+      <name>ChrisIsAwesome</name>
+    </author>
+    <content># Death's Door Archipelago 0.5.6&#13;
+&#13;
+Use apworld 0.5.6 together with mod 0.5.6. Seeds from apworld 0.5.5 keep working with both (Universal Tracker included).&#13;
+&#13;
+## Logic (apworld deaths_door 0.5.6)&#13;
+- **Garden of Love pot puzzle** (the way to the secret garden, the Rusty Garden Trowel, the hidden pots and the Green Tablet door): the five pots can now be broken with the Rogue Daggers or the Hookshot as well as the bow. With Start With Bow off you no longer need the Reaper's Bow for it.&#13;
+- **New option: Randomize Pot Puzzle** (off by default): the Garden of Love chessboard wants five other pots in another order, and the Old Photograph's diagram is redrawn to show them. The Old Photograph is then a progression item that the secret garden (Rusty Garden Trowel, hidden pots, Green Tablet door) needs in logic. Needs mod 0.5.1.&#13;
+- **Furnace Observation Rooms - Cart Puzzle Vitality Shard Shrine** needs Fire, Bomb or the bow to hit the cart over.&#13;
+- **Flooded Fortress bridge area** (Breakable Bridges Pot, Bridge Lever, Bridge Pot, Bridge Life Seed, North West Lever, Exit Pot) needs the bow. The glitched route into the Flooded Fortress entrance needs it too.&#13;
+- **Grove of Spirits:** the way back from inside the Grove to its door (to the Hall of Doors) is in logic. Before, arriving from the Lost Cemetery side left the door marked as unreachable.&#13;
+- **Universal Tracker and Jefferson:** a Lost Cemetery Pink Key door you have opened (Central to Steadhone, Summit to Belltower) also counts as open when Jefferson comes from the other side.&#13;
+&#13;
+## Mod (ArchipelagoRandomizer 0.5.6)&#13;
+- **Goal and progress tracker:** the pause tracker (Tab / Y while paused) now opens on a page with your goal (how many goals are done and needed) and what you've collected: Life Seeds planted (with the Green Tablet door's number and the next planting check), shrines visited, Shiny Things found and Ancient Tablet locations checked, each marked when it counts for your goal, the Pink, Yellow and Green Keys you've received, plus the Ancient Tablets of Knowledge you've received, colour-coded so you can see which are missing. It's there on every seed now, not only with randomized entrances or Shop Upgrades. The panel now fully covers the pause menu behind it. With randomized entrances it opens on the door page of the area you're in; Page Up / Page Down or the triggers go to the next or previous page.&#13;
+- **Show Goal Progress** (Options Menu, on by default): a short goal list in the bottom right corner while you play.&#13;
+- **Randomize Pot Puzzle:** sets the Garden of Love chessboard to the seed's order and redraws the diagram on the back of the Old Photograph to match.&#13;
+- **Skip Cutscenes now also covers boss fights:** after the Demonic Forest Spirit, the Urn Witch, the Frog King and Betty, the cutscene that follows is cut short. You still get the souls, the Giant Soul and the way out. The Grave Digger's intro before his own fight is skipped. Intros before the other fights still play.&#13;
+- **Lord of Doors and True Ending that don't complete your goal:** their cutscenes are fast-forwarded. After the Lord of Doors you arrive at the Lost Cemetery door; after the True Ending you're back in the Camp of the Free Crows instead of on the title screen. When the ending completes your goal it plays in full.&#13;
+- **Frog King Title Trap** now stays on screen for 45 seconds (about 9 before).&#13;
+- **Lost controls:** if the game ever leaves you unable to move or open the menu, press F8 or hold both sticks (L3 + R3) for two seconds to get control back, instead of closing the game. The log notes what was holding the controls.&#13;
+- **Faster loading:** the preload behind the white screen when loading a save (Enemy Randomizer, Frog King Title Trap) now happens once per game session; loading again after returning to the title screen skips it.&#13;
+- **Fixed:** with Enemy Randomizer on, the first load of a save could drop you from the sky into the map instead of at your spawn point.&#13;
+- **Fixed:** after beating the Lord of Doors with the True Ending already done, you no longer fall into the void above the Lost Cemetery.&#13;
+- **Fixed:** a save made in front of Death's Door no longer loads without the player: it now loads at the Lost Cemetery door.&#13;
+</content>
+    <link href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.6"/>
   </entry>
   <entry>
     <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.0-beta</id>
@@ -1595,5 +1429,164 @@ Tested on AP 0.6.8, YMMV on later versions. Requires AP 0.6.8 or later.&#13;
 &#13;
 Game client available at: https://candybox2-ap.vicr123.com/20261216-1/</content>
     <link href="https://github.com/vicr123/Archipelago/releases/tag/20261216-1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.1</id>
+    <title>Ratchet &amp; Clank: Size Matters v0.7.1</title>
+    <updated>2026-12-16T13:44:23+00:00</updated>
+    <author>
+      <name>Pangu</name>
+    </author>
+    <author>
+      <name>Amondo</name>
+    </author>
+    <author>
+      <name>ImJustATester</name>
+    </author>
+    <content>## Installation &amp; Setup
+
+- Requires [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest). Make sure you are up-to-date.
+- Download the `.apworld` file below and double-click it to install. Restart Archipelago after installation.
+- Use **Options Creator** or **Generate Template Options** in the Archipelago Launcher to create player option YAML files.
+- Place your edited player option YAML files in the `Players` folder. Use **Browse Files...** in the Launcher to open the Archipelago directory.
+- Make sure you have all required `.apworld` files, your player YAMLs, and any desired `host.yaml` settings ready before generating. (`server_password` is recommended for admin login.)
+- Click **Generate** to create a multiworld `.zip` in the `output` folder.
+- Upload the generated `.zip` to https://archipelago.gg/uploads or self-host it. Self-hosting requires port forwarding.
+- For detailed setup instructions and game-specific documentation, see [game-specific documentation](https://github.com/Panguu/Archipelago-RaCSM/tree/SM-Main/worlds/rac_size_matters/docs).
+- If you encounter errors, run `ArchipelagoLauncherDebug.exe` or launch Archipelago from a terminal and check the `logs` folder.
+- Need help? Join the Archipelago Discord: https://discord.gg/8Z65BR2
+
+
+
+## Changelog
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📜 Summary (3 changes since v0.7.0)&lt;/strong&gt;&lt;/summary&gt;
+
+- fix(SM): tight sphere zero slots open some more reachable checks (f6446d888)
+- fix(SM): text colours (b981f8dd6)
+- fix(SM): workflow and empty world fix (f7ca98b7c)
+
+&lt;/details&gt;
+
+Full comparison:
+https://github.com/Panguu/Archipelago-RaCSM/compare/rac_size_matters-v0.7.0...rac_size_matters-v0.7.1</content>
+    <link href="https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dmwever/Ageipelago/releases/tag/v0.3.1</id>
+    <title>Age Of Empires II: Definitive Edition v0.3.1</title>
+    <updated>2026-12-16T14:59:54+00:00</updated>
+    <author>
+      <name>dmwever</name>
+    </author>
+    <content>&gt; Compatible back to 0.3.0. For existing playthroughs, Update the apworld, unzip the new age 2 files over your user folder, then run `/install`.&#13;
+&#13;
+&gt; Many item and location names have changed (see below). Any yaml option that names an item or location&#13;
+must use the new names, or generation fails: `start_inventory`, `start_inventory_from_pool`, `plando_items`,&#13;
+`exclude_locations`, `priority_locations`, `local_items`, `non_local_items`, `start_hints`, `start_location_hints`&#13;
+and item links.&#13;
+&#13;
+## What's Changed&#13;
+&#13;
+### New Setting: Spies Behavior&#13;
+&#13;
+- **Requires Techsanity Generic or All.** When Spies/Treason's effect is applied, independently of&#13;
+  Tech Behavior.&#13;
+&#13;
+ 1. _Must Research:_ you research Spies/Treason as usual, and its effect lands once the item has arrived.&#13;
+ 2. _Instant:_ the item applies the effect immediately, for free.&#13;
+&#13;
+- Every other technology still follows Tech Behavior.&#13;
+- A 0.3.0 seed has no Spies Behavior, so Spies/Treason follows Tech Behavior there, as before.&#13;
+&#13;
+### New Feature: Item and Location Groups&#13;
+&#13;
+- Hint, plando or exclude whole groups at once by name. Each group exists for both items and locations:&#13;
+&#13;
+ 1. _Campaign:_ "Attila the Hun", "Joan of Arc", "Genghis Khan".&#13;
+ 2. _Scenario:_ by number ("Attila 1" ... "Genghis 6") or by title ("A Barbarian Betrothal").&#13;
+ 3. _Kind:_ "Tech", "Unit", "Building".&#13;
+ 4. _Age:_ "Feudal Age Unlocks", "Castle Age Unlocks", "Imperial Age Unlocks".&#13;
+ 5. _Civilization:_ "Huns", "Franks", "Mongols".&#13;
+&#13;
+### Changed: Item and Location Names&#13;
+&#13;
+- Scenario items, mercenaries and scenario locations no longer carry their campaign and scenario:&#13;
+  "Attila, The Scourge of God: Bleda's Camp" is now "Bleda's Camp". A name shared by two scenarios&#13;
+  keeps its scenario title, e.g. "An Unlikely Messiah: Transport Ships", "The Maid of Orleans: Dock",&#13;
+  and every "\&lt;Scenario\&gt;: Victory".&#13;
+- Unit upgrade items are now tagged. "Horse" is now "Horse (Unit Upgrade)".&#13;
+- `/mercenaries` still lists each mercenary with its scenario, e.g. "The Scourge of God: Scythian Mangudai".&#13;
+- **On a 0.3.0 seed**, the server and its hints keep the old names, while `/explain` and `/mercenaries`&#13;
+  in the 0.3.1 client show the new ones.&#13;
+&#13;
+### Bugfixes&#13;
+&#13;
+- Attila 1: A starting TC, such as in Bleda's Camp, no longer brings Own Hunnic Horse into logic.&#13;
+- Attila 5: the Deathmatch Resources can no longer be paid out twice.&#13;
+&#13;
+**Full Changelog**: &lt;https://github.com/dmwever/Ageipelago/compare/v0.3.0...0.3.1&gt;&#13;
+</content>
+    <link href="https://github.com/dmwever/Ageipelago/releases/tag/v0.3.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7</id>
+    <title>Pokemon Black 2 and White 2 v0.1.7.post4</title>
+    <updated>2026-12-16T16:02:24+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed a bunch of stuff to allow compatability with the PopTracker pack
+- Added live map transition bounces and active season data storage
+- Updated roadmap and docs
+- Fixed a boot issue with white 2
+- Fixed issue in groups.py that caused errors loading on Linux
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.1.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.4</id>
+    <title>Kingdom Hearts III v2.1.4</title>
+    <updated>2026-12-16T16:47:26+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## Bug fixes
+
+- Fixed a Re Mind softlock where you could return to the Garden from Prepare &amp; Retry and have no save point to go back to. Return to Garden is now disabled during Dark Inferno χ, Dark Aqua and Terra-Xehanort until you unlock the first save point in the Skein of Severance.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.1-beta</id>
+    <title>Yo-kai Watch 1 v0.5.1b0</title>
+    <updated>2026-12-16T17:04:34+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.0-beta...v0.5.1-beta&#13;
+&#13;
+A small update: the final boss now waits for the rest of your goal, and the shops only sell what Archipelago put there.&#13;
+&#13;
+---&#13;
+&#13;
+### **The goal boss waits for the rest of the goal**&#13;
+- **Wobblewok**, or **McKraken's second fight**, can only be fought once the other goal conditions are done: the **Goal Items**, the **Medallium count** and **Orcanos**, whichever your YAML asks for.&#13;
+- Until then, walking up to the fight shows **"Not yet! Finish your other Archipelago goals first."** and turns you back. Come back once it is done: the fight starts as before.&#13;
+- This holds in **every chapter** for Wobblewok (the Infinite Inferno with the Shack Key too). **McKraken's first fight is never blocked.**&#13;
+- The client opens the fight, so it must be **connected**. Loading an older save closes it again if that save has not done the rest of the goal.&#13;
+- Archipelago itself still only finishes when **every** goal condition is met.&#13;
+&#13;
+---&#13;
+&#13;
+### **Pushed back the right way**&#13;
+- The refusal in front of **Wobblewok** and the one before **SV Snaggerjag** (Mount Wildwood) used to walk you **toward** the boss, so walking away crossed the zone again and you could not leave. They now walk you **back the way you came**.&#13;
+&#13;
+---&#13;
+&#13;
+### **Shops: no more vanilla items**&#13;
+- Some lines of the shops only appear later in the story (from chapter 4, chapter 7, after the credits...): the **Leaf Rice Ball** and the **Roe Rice Ball** of the Everymart, among 32 lines in 11 shops. They were never checks and showed up as plain vanilla items between the checks. They are **never offered** now; the checks are unchanged.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.1-beta"/>
   </entry>
 </feed>

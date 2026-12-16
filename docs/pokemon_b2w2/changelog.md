@@ -2,6 +2,7 @@
 
 ## 0.1.7
 - Fixed a bunch of stuff to allow compatability with the PopTracker pack
+- Added live map transition bounces and active season data storage
 - Updated roadmap and docs
 - Fixed a boot issue with white 2
 - Fixed issue in groups.py that caused errors loading on Linux

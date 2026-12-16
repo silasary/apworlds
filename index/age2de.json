@@ -241,6 +241,21 @@
       "title": "v0.3.0-beta3",
       "version_simple": "0.3.0",
       "world_version": "0.3.0b3"
+    },
+    "v0.3.1": {
+      "created_at": "2026-12-16T14:59:54Z",
+      "description": "> Compatible back to 0.3.0. For existing playthroughs, Update the apworld, unzip the new age 2 files over your user folder, then run `/install`.\r\n\r\n> Many item and location names have changed (see below). Any yaml option that names an item or location\r\nmust use the new names, or generation fails: `start_inventory`, `start_inventory_from_pool`, `plando_items`,\r\n`exclude_locations`, `priority_locations`, `local_items`, `non_local_items`, `start_hints`, `start_location_hints`\r\nand item links.\r\n\r\n## What's Changed\r\n\r\n### New Setting: Spies Behavior\r\n\r\n- **Requires Techsanity Generic or All.** When Spies/Treason's effect is applied, independently of\r\n  Tech Behavior.\r\n\r\n 1. _Must Research:_ you research Spies/Treason as usual, and its effect lands once the item has arrived.\r\n 2. _Instant:_ the item applies the effect immediately, for free.\r\n\r\n- Every other technology still follows Tech Behavior.\r\n- A 0.3.0 seed has no Spies Behavior, so Spies/Treason follows Tech Behavior there, as before.\r\n\r\n### New Feature: Item and Location Groups\r\n\r\n- Hint, plando or exclude whole groups at once by name. Each group exists for both items and locations:\r\n\r\n 1. _Campaign:_ \"Attila the Hun\", \"Joan of Arc\", \"Genghis Khan\".\r\n 2. _Scenario:_ by number (\"Attila 1\" ... \"Genghis 6\") or by title (\"A Barbarian Betrothal\").\r\n 3. _Kind:_ \"Tech\", \"Unit\", \"Building\".\r\n 4. _Age:_ \"Feudal Age Unlocks\", \"Castle Age Unlocks\", \"Imperial Age Unlocks\".\r\n 5. _Civilization:_ \"Huns\", \"Franks\", \"Mongols\".\r\n\r\n### Changed: Item and Location Names\r\n\r\n- Scenario items, mercenaries and scenario locations no longer carry their campaign and scenario:\r\n  \"Attila, The Scourge of God: Bleda's Camp\" is now \"Bleda's Camp\". A name shared by two scenarios\r\n  keeps its scenario title, e.g. \"An Unlikely Messiah: Transport Ships\", \"The Maid of Orleans: Dock\",\r\n  and every \"\\<Scenario\\>: Victory\".\r\n- Unit upgrade items are now tagged. \"Horse\" is now \"Horse (Unit Upgrade)\".\r\n- `/mercenaries` still lists each mercenary with its scenario, e.g. \"The Scourge of God: Scythian Mangudai\".\r\n- **On a 0.3.0 seed**, the server and its hints keep the old names, while `/explain` and `/mercenaries`\r\n  in the 0.3.1 client show the new ones.\r\n\r\n### Bugfixes\r\n\r\n- Attila 1: A starting TC, such as in Bleda's Camp, no longer brings Own Hunnic Horse into logic.\r\n- Attila 5: the Deathmatch Resources can no longer be paid out twice.\r\n\r\n**Full Changelog**: <https://github.com/dmwever/Ageipelago/compare/v0.3.0...0.3.1>\r\n",
+      "download_url": "https://github.com/dmwever/Ageipelago/releases/download/v0.3.1/age2de.apworld",
+      "has_manifest": true,
+      "hash_sha256": "cc6ff3ff255492b118e3ee4bc3649340b845f78a5a22870dbcc2929a98331e60",
+      "html_url": "https://github.com/dmwever/Ageipelago/releases/tag/v0.3.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 1113028,
+      "source_url": "https://api.github.com/repos/dmwever/Ageipelago",
+      "tag": "v0.3.1",
+      "title": "Release 0.3.1 - The Tech Tree Update",
+      "version_simple": "0.3.1",
+      "world_version": "0.3.1"
     }
   },
   "webworld_theme": "grass"
