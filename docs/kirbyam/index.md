@@ -7,7 +7,7 @@ and restore peace by reuniting the shattered Dimension Mirror.
 
 
 ## Downloads
-- <a href="https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc2/kirbyam.apworld">Latest Version (1.0.0rc2)</a>
+- <a href="https://github.com/hasherwi/Archipelago-kirbyam/releases/download/kirbyam-v1.0.0-rc3/kirbyam.apworld">Latest Version (1.0.0rc3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
@@ -21,5 +21,4 @@ A guide to playing Kirby &amp; The Amazing Mirror with Archipelago.
 - <a href="setup_en">English by Harrison Sherwin, BlameMateo</a>
 
 ## Other Documentation files
-- <a href="color-palettes">color-palettes</a>
 - <a href="universal-tracker">universal-tracker</a>

@@ -8,6 +8,9 @@
 #### v0.4.0
 - <a href="https://github.com/NyanMC/build-a-jetpack/releases/download/0.4.0/build_a_jetpack.apworld">https://github.com/NyanMC/build-a-jetpack/releases/download/0.4.0/build_a_jetpack.apworld</a>
 
+#### v0.4.0b0
+- <a href="https://github.com/NyanMC/build-a-jetpack/releases/download/0.4.0b/build_a_jetpack.apworld">https://github.com/NyanMC/build-a-jetpack/releases/download/0.4.0b/build_a_jetpack.apworld</a>
+
 #### v0.3.1
 - <a href="https://github.com/NyanMC/build-a-jetpack/releases/download/0.3.1/build_a_jetpack.apworld">https://github.com/NyanMC/build-a-jetpack/releases/download/0.3.1/build_a_jetpack.apworld</a>
 

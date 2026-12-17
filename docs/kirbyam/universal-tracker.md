@@ -24,7 +24,7 @@ and separates historical evidence from current-head validation.
 1. Install Archipelago with its generator, Universal Tracker, and a KirbyAM
    APWorld containing this integration. Use matching Kirby world logic on the
    generator and tracker machines.
-2. Generate a new seed. Its slot data must contain `tracker.version: 2`.
+2. Generate a new seed. Its slot data must contain `tracker.version: 3`.
 3. Launch **Universal Tracker** separately from the Archipelago Launcher and
    connect to the room with your slot name and password if required. A player
    YAML is not required for these new slots. Keep the game client connected as
@@ -48,13 +48,14 @@ room telemetry, to calculate reachability.
 
 ## Older slots
 
-Trap catalog version 2 covers Narcolepsy and Random Teleport, with user-selected exclusions. Unsupported trap catalog versions are rejected rather than rerolled.
+Trap catalog version 3 covers `Narcolepsy Trap` and `Random Teleport Trap` alongside the other trap items, with user-selected exclusions. Unsupported trap catalog versions are rejected rather than rerolled.
 
 Use the latest KirbyAM APWorld on the generator and tracker machines. Slots
 with earlier tracker schemas are unsupported and rejected explicitly; generate
-a new seed for exact YAML-less tracking. Schema 2 marks the current rules, in
-which Copy Ability Room statues grant their fixed native abilities while world
-statues can be randomized. Schema 1 predates those rules. Unknown future
+a new seed for exact YAML-less tracking. Schema 3 standardizes all AP item,
+location, region, subroom, and entrance names (matching Universal Tracker's
+live graph labels). Schema 2 marked Copy Ability Room fixed-statue rules prior
+to name standardization, and Schema 1 predates those rules. Unknown future
 schemas also fail explicitly.
 
 ## Validation and limits
@@ -64,7 +65,7 @@ upstream UT tests. Without an installed `worlds.tracker`, the latter are skipped
 With the pinned upstream source installed they execute actual `TrackerCore`
 initialization, `Generate`/`Main` generation, slot JSON serialization, YAML-less
 regeneration, progression-sphere comparisons, received-item history, checked
-location filtering and reconnect/replay. Source cases cover all four goals,
+location filtering and reconnect/replay. Source cases cover all six goals (five in `test_universal_tracker.py` plus `clear_goal_rooms` in `test_v1_goals.py`),
 Area Keys on/off, RoomSanity on/off, ability policies off/shuffled/live-random,
 resolved random options, graph topology and incremental progression inventories.
 
@@ -75,7 +76,7 @@ state and events; the tests verify Kirby's completion condition against that
 state. There is no Kirby-specific goal widget or embedded UT client here.
 
 A RoomSanity + shuffled-source seed can be rejected by Kirby's existing all-check
-validation because Room 4-16 has no qualifying source. That is a world-generation
+validation because `Mustard Mountain - Room 16` has no qualifying source. That is a world-generation
 restriction, not a UT reconstruction failure; these tests do not bypass it.
 
 The integration includes main's merged Phone progression. Reconstruction tests
@@ -118,7 +119,7 @@ tasks created across reconnect.
 
 The validated seed is **1054**, with shuffled enemy sources, random configured
 boss and shards, configured-boss goal, two explicit Sword abilities, two Cell
-Phone Batteries and Copy Ability Room Access. Observed results:
+Phone Batteries and Copy Ability Room. Observed results:
 
 - Real YAML-less login and original starting inventory from `ReceivedItems`.
 - **11 progression spheres**, exact equality of server-generation spheres and
