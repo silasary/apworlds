@@ -1,9 +1,12 @@
 # Xenoblade X
 
 ## Latest
-- <a href="https://github.com/MaragonMH/Archipelago/releases/download/XenoX0.3.3/xenobladex.apworld">Latest Version (0.3.3)</a>
+- <a href="https://github.com/MaragonMH/Archipelago/releases/download/XenoX0.3.4/xenobladex.apworld">Latest Version (0.3.4)</a>
 
 ## All Versions
+
+#### v0.3.4
+- <a href="https://github.com/MaragonMH/Archipelago/releases/download/XenoX0.3.4/xenobladex.apworld">https://github.com/MaragonMH/Archipelago/releases/download/XenoX0.3.4/xenobladex.apworld</a>
 
 #### v0.3.3
 - <a href="https://github.com/MaragonMH/Archipelago/releases/download/XenoX0.3.3/xenobladex.apworld">https://github.com/MaragonMH/Archipelago/releases/download/XenoX0.3.3/xenobladex.apworld</a>

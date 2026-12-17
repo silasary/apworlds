@@ -238,9 +238,24 @@
       "size": 6841983,
       "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
       "tag": "v0.5.1-beta",
-      "title": "v0.5.1-beta (Hopefully the last before release)",
+      "title": "v0.5.1-beta",
       "version_simple": "0.5.1",
       "world_version": "0.5.1b0"
+    },
+    "v0.5.2-beta": {
+      "created_at": "2026-12-16T19:01:51Z",
+      "description": "**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.1-beta...v0.5.2-beta\r\n\r\nA small update: pick which oni your goal asks for, and tell a Yo-kai to stop asking to evolve. The Monkey Circlet Shop goes away.\r\n\r\n---\r\n\r\n### **Goal: Oni**\r\n- **Goal: Black Oni** becomes **Goal: Oni** (`goal_oni`): choose **`gargaros`** (red), **`ogralus`** (blue), **`orcanos`** (black), or **`none`** (default).\r\n- The chosen oni must be beaten (its boss page in the Medallium filled) before the goal boss opens, like the other goal conditions.\r\n- **An older YAML with `goal_black_oni: true` no longer asks for Orcanos**: write `goal_oni: orcanos` instead.\r\n\r\n---\r\n\r\n### **\"Stop asking?\": keep a Yo-kai's form**\r\n- When a Yo-kai asks to evolve and you answer **No**, the game now asks **\"Stop asking for this Yo-kai? It will keep its form.\"** instead of \"Are you sure?\".\r\n- **Yes**: that Yo-kai never asks again, after a battle or anywhere else. The lock is for **that one Yo-kai**: another of the same kind still evolves.\r\n- **No**: it does not evolve this time and asks again at its next level, as in the base game.\r\n- To let it evolve again, use an **EXP item** on it (an Exporb, for example): the game asks **\"It is keeping its form. Let it evolve again?\"**, then \"Evolve it?\".\r\n- Releasing a locked Yo-kai, or losing it in a fusion, can pass its lock on to the next Yo-kai you befriend.\r\n\r\n---\r\n\r\n### **Monkey Circlet Shop removed**\r\n- The **Monkey Circlet Shop** option is gone: \"Stop asking?\" does its job without taking the Yo-kai's equipment slot.\r\n- The **Monkey Circlet** is an ordinary item of the pool again. A YAML that still has `monkey_circlet_shop` is accepted, and the line is ignored.\r\n- A seed generated with v0.5.1 or earlier keeps its Black Syrup Shop line when you install it.",
+      "download_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.2-beta/yokai_watch_1.apworld",
+      "has_manifest": false,
+      "hash_sha256": "89f6c00a2f69b55501359e4ace4279832c51be9cbf0c0aef5fd3008447153bf6",
+      "html_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.2-beta",
+      "prerelease": true,
+      "size": 6844769,
+      "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
+      "tag": "v0.5.2-beta",
+      "title": "v0.5.2-beta (Small Additions)",
+      "version_simple": "0.5.2",
+      "world_version": "0.5.2b0"
     }
   },
   "webworld_theme": "grass"

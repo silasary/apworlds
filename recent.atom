@@ -2,94 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-16T18:22:12.164207+00:00</updated>
+  <updated>2026-12-17T00:20:45.679474+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta</id>
-    <title>Civilization IV v0.5.2b0</title>
-    <updated>2026-12-13T00:00:09+00:00</updated>
-    <author>
-      <name>VincentSIFTD</name>
-    </author>
-    <content>This is mostly a boring security-related release (now that I'm coming closer to making this more public), but I also fixed a minor error in the victory handling.&#13;
-&#13;
-### Changelog:&#13;
-- Hardened the communications between the game and the client, you shouldn't notice any differences on the user side.&#13;
-- Fixed some of the victory conditions from the YAML not being recognized by the game&#13;
-&#13;
-### Installation Instructions:&#13;
-1. Unzip Civ4-Archipelago-Mod into your Beyond the Sword mod folder (I've been testing it in the My Games one, but theoretically it should also work in the installation folder one; let me know if one or both work or don't work!), make sure the structure is Beyond the Sword/Mods/Civ4-Archipelago-Mod and that there isn't an extra folder in that structure.&#13;
-2. Install the APWorld as normal.&#13;
-&#13;
-### Play Instructions:&#13;
-1. Run the Civilization IV client from Archipelago, but **do not connect from the client**; you'll do so in-game (and eventually I want to remove the ability to connect from the client)&#13;
-2. Start a new Civ4 Beyond the Sword game as normal--**I highly recommend playing in windowed mode**, since this is an alpha and if the game freezes it can be difficult/impossible to close out of it if it's in full screen mode.&#13;
-3. When you load in you'll get a popup saying to connect to the Archipelago Server: you do this by opening up the BUG options (the little dragon in the upper-right corner), entering in your information, then clicking "Save and Connect." If the connection is successful you'll get a popup that says "Successfully Connected," and you can play as normal. If you get an error, try connecting again, it most often means you don't have the client open or you're already connected in the client. Occasionally however the connection will be slow and you connect in the client but get an error in-game; in that case disconnect in the client and try again. **If this happens a lot to you let me know!**&#13;
-&#13;
-### Gameplay Issues:&#13;
-1. The settings are lacking balance (though they are technically logical), and it may make you do things like get 9 Great Scientists when all you have is the library or research Satellites before you have any economic techs. The Techsanity Era Gates setting should help the latter, and I'd highly recommend against large GPsanity numbers unless you have a lot of time to kill (though the added Great People in the pool will help).&#13;
-2. When you're trying to select an "obsolete" wonder to build in the city screen, the building options will jump to the top of the building list due to the hacky way I've implemented that ability. I want to fix it eventually, but for now the easiest way to mitigate it is to use the wonder filter on the right side of the city list (the star), which will have it jump back to the start of the wonders, which hopefully won't make it jump. You can also use the "choose what to build next" dialog, or just select it without moving your mouse (use the scroll wheel).&#13;
-3. The "AP" Unique Units can't be upgraded into, though they can be upgraded themselves. This is planned to be fixed in an upcoming update.&#13;
-4. AP Unique Buildings are programmed assuming you don't have a "natural" Unique Building for your Civilization for purposes like avoiding duplicates of the same class of building, so if you use a Civilization other than AP World things could break.&#13;
-5. If a building has a requirement to be built (such as the University), and you build an AP Unique Building version of it (such as the Seowon), you aren't able to build the original version anymore. There's no reason why you'd need to do this (the only vanilla building that's not strictly worse than the UB alternatives is the Theatre/Hippodrome, and that doesn't suffer the bug), but it's weird behavior.&#13;
-6. I've had some unexpected behavior with Wonders at times: a wonder getting the "cannot be continued" message (even though it can be, and it even retains its production), and a wonder sending both its check and another wonder's check. They seem to be minor and/or in the player's favor, but watch for them.&#13;
-&#13;
-### Technical Issues:&#13;
-1. Whenever you close and reopen the game/a save file, you need to disconnect the client, and you should close and reopen the client to avoid missing checks. I plan to try and automate this in future updates.&#13;
-2. If you add Unique Buildings to the itempool, it causes a noticeable amount of lag when entering the city screen in some cases (due to the coding I need to make them work how I want them to). I think it is more likely to happen if you get a lot of new buildings at once (most often if you start a new game), but I haven't pinpointed the exact cause yet. If you experience this lag (or don't and think you would), let me know!&#13;
-&#13;
-If you have any questions, bug reports, or things I forgot to mention, let me know in [the Civilization IV thread in the Archipelago Discord server](https://discord.com/channels/731205301247803413/1326231506682904576).&#13;
-&#13;
-Github for the APWorld: https://github.com/VincentBorchardt/Archipelago/blob/main/worlds/civ_4/</content>
-    <link href="https://github.com/VincentBorchardt/Civ4-Archipelago-Mod/releases/tag/0.5.2-Beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.6</id>
-    <title>Monster Hunter Rise v0.5.6</title>
-    <updated>2026-12-13T02:04:58+00:00</updated>
-    <author>
-      <name>SolomonW</name>
-    </author>
-    <author>
-      <name>LittleLudroth</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/LittleLudroth/MHRise-APWorld/compare/v0.5.5...v0.5.6</content>
-    <link href="https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.0</id>
-    <title>Crash2 v0.5.0</title>
-    <updated>2026-12-13T02:35:49+00:00</updated>
-    <author>
-      <name>Sim10XXX</name>
-    </author>
-    <author>
-      <name>alexdass</name>
-    </author>
-    <content>## Ability Lock&#13;
-- Add 10 of Crash's abilities to the item pool to unlock&#13;
-  - Slide, Slide Jump, Crouch Jump, Crawl, Ground Spin, Jump Spin, Slide Spin, High Jump Spin, Slam, Dig&#13;
-## Deathlink Improvements&#13;
-- Deathlink Amnesty Option: Set an x amount of deaths required to send a deathlink to the server&#13;
-- Deathlink now sends a custom message&#13;
-## Other Stuff&#13;
-- Trap duration randomization&#13;
-  - Every trap has an adjustable min and max&#13;
-  - New option to stack duration when receiving copies of a trap that is already active&#13;
-- Client / Connection settings now save when connecting&#13;
-- Unstuck button&#13;
-- /warps command&#13;
-- A lot of client improvements and bug fixes with traps, deathlink, and more (details can be found in the notes for the v0.5.0 pre releases)&#13;
-### Bug fixes since the latest pre-release&#13;
-- A lot of various Ability Lock logic fixes&#13;
-- Fixed a generation error with ability lock and exit locations&#13;
-- Fixed the client printing a million errors when loading save states from other sessions or resetting the console (it still prints a lot but doesn't completely lag out the client anymore)&#13;
-- Known issues and ideas can be found on the [Issues page](https://github.com/Sim10XXX/C2AP/issues)</content>
-    <link href="https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.0"/>
-  </entry>
   <entry>
     <id>https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.3</id>
     <title>Pokemon Ranger Shadows of Almia v0.1.3</title>
@@ -1588,5 +1505,137 @@ A small update: the final boss now waits for the rest of your goal, and the shop
 ### **Shops: no more vanilla items**&#13;
 - Some lines of the shops only appear later in the story (from chapter 4, chapter 7, after the credits...): the **Leaf Rice Ball** and the **Roe Rice Ball** of the Everymart, among 32 lines in 11 shops. They were never checks and showed up as plain vanilla items between the checks. They are **never offered** now; the checks are unchanged.</content>
     <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.1-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.2-beta</id>
+    <title>Yo-kai Watch 1 v0.5.2b0</title>
+    <updated>2026-12-16T19:01:51+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.1-beta...v0.5.2-beta&#13;
+&#13;
+A small update: pick which oni your goal asks for, and tell a Yo-kai to stop asking to evolve. The Monkey Circlet Shop goes away.&#13;
+&#13;
+---&#13;
+&#13;
+### **Goal: Oni**&#13;
+- **Goal: Black Oni** becomes **Goal: Oni** (`goal_oni`): choose **`gargaros`** (red), **`ogralus`** (blue), **`orcanos`** (black), or **`none`** (default).&#13;
+- The chosen oni must be beaten (its boss page in the Medallium filled) before the goal boss opens, like the other goal conditions.&#13;
+- **An older YAML with `goal_black_oni: true` no longer asks for Orcanos**: write `goal_oni: orcanos` instead.&#13;
+&#13;
+---&#13;
+&#13;
+### **"Stop asking?": keep a Yo-kai's form**&#13;
+- When a Yo-kai asks to evolve and you answer **No**, the game now asks **"Stop asking for this Yo-kai? It will keep its form."** instead of "Are you sure?".&#13;
+- **Yes**: that Yo-kai never asks again, after a battle or anywhere else. The lock is for **that one Yo-kai**: another of the same kind still evolves.&#13;
+- **No**: it does not evolve this time and asks again at its next level, as in the base game.&#13;
+- To let it evolve again, use an **EXP item** on it (an Exporb, for example): the game asks **"It is keeping its form. Let it evolve again?"**, then "Evolve it?".&#13;
+- Releasing a locked Yo-kai, or losing it in a fusion, can pass its lock on to the next Yo-kai you befriend.&#13;
+&#13;
+---&#13;
+&#13;
+### **Monkey Circlet Shop removed**&#13;
+- The **Monkey Circlet Shop** option is gone: "Stop asking?" does its job without taking the Yo-kai's equipment slot.&#13;
+- The **Monkey Circlet** is an ordinary item of the pool again. A YAML that still has `monkey_circlet_shop` is accepted, and the line is ignored.&#13;
+- A seed generated with v0.5.1 or earlier keeps its Black Syrup Shop line when you install it.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.2-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.3</id>
+    <title>Final Fantasy Resonance v1.1.3</title>
+    <updated>2026-12-16T19:52:12+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is the fourth tester build on the 1.1 line - it finishes the skill shuffle that started with party skills in v1.1.1. Vision awakenings and Mastery Ranks can now be checks and items too, and there's a switch that throws the characters' skills and the Visions' skills into one big pool. It's all off by default.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.3, build `7886577e`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.3, build `73906f07`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from the same release. The mod logs `version 1.1.3 (build 7886577e)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.3 (build 73906f07)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- I tested on the game as updated on 2026-12-10. I played the awakening shuffle on UE4SS v4.0.0, and most of the Mastery Rank and mixed chaos work on v3.0.1 Beta.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### Vision awakenings&#13;
+&#13;
+Set `shuffle_vision_awakening` to `vanilla` or `chaos`.&#13;
+&#13;
+- Each Vision's awakenings 1 to 3 become checks, sent when the moogle awakens it. That's up to 78 checks, and the pool has enough Magicite for every Vision in the seed.&#13;
+- An awakening's skills come with its item. They work as soon as it arrives, even if you haven't been to the moogle yet. Until then, that level only shows a copy of one of the Vision's own starting skills.&#13;
+- In the menus, a gold star is an awakening you did at the moogle. A small blue star in the middle means its item has arrived. The Awakening Level tab also shows what each check holds.&#13;
+- `chaos` deals every Vision's skills out among the Visions first, including the ones they start with.&#13;
+- `vision_awakening_items` picks one progressive item per Vision (the default) or one item per awakening.&#13;
+&#13;
+### Mastery Ranks&#13;
+&#13;
+Set `shuffle_mastery_ranks` to `vanilla` or `chaos`.&#13;
+&#13;
+- The ranks that teach a skill (1, 3, 5, 7 and 9) become checks, sent when a character earns the MRP. The skill comes with the rank's item and works at any rank.&#13;
+- `mastery_rank_checks: any_character` (the default) gives up to 104 checks. The first character to reach a rank sends it, and the item works for everyone who equips that Vision.&#13;
+- `mastery_rank_checks: each_character` gives everyone their own checks and items, which is up to 832 checks at the default cutoff. Save it for long seeds.&#13;
+- `mastery_rank_cutoff` (7 by default) leaves the ranks past it alone.&#13;
+- `chaos` deals the rank skills out among the Visions first.&#13;
+- A Vision's Mastery Bonuses list shows what each check holds, and which rank skills you're still missing.&#13;
+&#13;
+### Mixed skill chaos&#13;
+&#13;
+Set `mixed_skill_chaos: true`. The characters and the Visions share one pool, so Rain can learn a Vision's Blade Dance and Cloud can come with Fina's Arcane Guard. It sets party skills and Vision awakenings to chaos for you. The Mastery Rank skills join in only if you also turn on `shuffle_mastery_ranks`.&#13;
+&#13;
+Characters can learn passives this way, and those are always on and cost no AP. Limit Bursts stay with their characters. Signature moves like Cloud's Braver always land on a Vision, because the game won't list them in a character's battle menu.&#13;
+&#13;
+### Also changed&#13;
+&#13;
+- Logic only counts a continent's unlock once you can get to that continent, so a start on Gronoa, Pharm or Mysidia without the Airship no longer expects tougher bosses or higher levels too early.&#13;
+- Odin's Shadow and Bahamut are only in logic once Lux is.&#13;
+- The rows for your checks in the Level Up window have the Archipelago logo.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- In a mixed chaos seed, when a character receives a passive (something like "Rain: HP +20%"), does it do anything in battle, and does it show up in a menu? I've seen a passive work on a character through a test command, but haven't confirmed one that came as an item.&#13;
+- Play a seed with any of the new options. Do skills show up on the right character or Vision once the item arrives, and do they still work after you save and load?&#13;
+- Watch for a skill you haven't received, and for a check that goes out early or not at all.&#13;
+- Try `mastery_rank_checks: each_character` and swap Visions between characters. The abilities menu should only list what the open character has.&#13;
+- If a Master Skill from rank 9 comes up in a chaos seed, does it give the dealt skills?&#13;
+- Does the Universal Tracker logic match what you can reach?&#13;
+- Send `UE4SS.log` for anything odd. The lines to look for start with `[FFRAP] skills:`, `[FFRAP] awakening:` and `[FFRAP] mastery`.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine. I'll fix it after the 1.1 feature work.&#13;
+- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They come back as soon as you leave the screen.&#13;
+- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/MaragonMH/Archipelago/releases/tag/XenoX0.3.4</id>
+    <title>Xenoblade X v0.3.4</title>
+    <updated>2026-12-16T22:02:03+00:00</updated>
+    <author>
+      <name>Maragon</name>
+    </author>
+    <author>
+      <name>Nina</name>
+    </author>
+    <content>- Removed unobtainable shop augment locations&#13;
+- Decreased the augment and blueprint item requirements to 1&#13;
+- Increased enemy level logic precision&#13;
+- Added logic for augments and blueprints&#13;
+- Added more internal systems for temporary logic instances</content>
+    <link href="https://github.com/MaragonMH/Archipelago/releases/tag/XenoX0.3.4"/>
   </entry>
 </feed>
