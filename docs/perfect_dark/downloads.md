@@ -1,9 +1,12 @@
 # Perfect Dark
 
 ## Latest
-- <a href="https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.2/perfect_dark.apworld">Latest Version (0.8.2)</a>
+- <a href="https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.3/perfect_dark.apworld">Latest Version (0.8.3)</a>
 
 ## All Versions
+
+#### v0.8.3
+- <a href="https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.3/perfect_dark.apworld">https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.3/perfect_dark.apworld</a>
 
 #### v0.8.2
 - <a href="https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.2/perfect_dark.apworld">https://github.com/ajeloom/Perfect-Dark-PC-AP/releases/download/pd-v0.8.2/perfect_dark.apworld</a>
