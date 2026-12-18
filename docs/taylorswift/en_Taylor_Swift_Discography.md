@@ -11,5 +11,4 @@ Listening to Taylor Swift's major albums are locations in this implementation, w
 
 ## What is the goal of Taylor Swift Discography?
 
-The goal is to listen to all songs in all enabled albums. The client used for this implementation keeps track of your progress internally, and the goal is reached upon listening to all albums completely. 
-
+The goal is to listen to all songs in all enabled albums. The client used for this implementation keeps track of your progress internally, and the goal is reached upon listening to all albums completely.

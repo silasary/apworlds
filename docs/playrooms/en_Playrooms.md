@@ -29,7 +29,22 @@ count toward room % and pit checks like balls you deposited yourself.
 
 ## What is the goal?
 
-Configurable: fill the final pit, fill all pits, fill X pits, or collect X% of all balls.
+Configurable: fill the final pit, fill all pits, fill X pits, collect X% of all balls, or **Ball Hunt**.
+
+## Ball Hunt
+
+With the *ball_hunt* goal, one ball in each of the seven rooms is a **Rainbow Ball** that slowly cycles through
+colours. Its spot is random but fixed per seed. Picking it up sends a check (*[Room] Rainbow Ball*), and you win
+once you've collected *Rainbow Balls Required* of them (1-7, default 5). Every room stays in the seed, and a toast
+reminds you when you enter a room whose Rainbow Ball you haven't found yet. If *Ballie Required for Goal* is on,
+the goal still needs Ballie too.
+
+Ball Hunt adds one item, the **Rainbow Scanner Mod**. Once you have it, the scanner outlines a Rainbow Ball in gold
+and plays the shop's purchase sound when its wave reaches one; before that the scanner works as normal. The Rainbow
+Balls in the Backroom, Poolroom, School, Office and Hotel need the Scanner and the Rainbow Scanner Mod in logic
+(the Backroom's also needs Crouch). The Playroom and Waiting Area ones need nothing extra.
+
+Ball Hunt needs Playrooms 1.0.5 or newer.
 
 ## Only the rooms the goal needs
 
@@ -90,6 +105,12 @@ unlocks still count in the background. With *Ballie Required for Goal* on (the d
 *Equipment Colors* recolours the robot vacuums, charging stations, ball vacuums and the hand vacuum (cosmetic
 only). Every copy gets its own colour, and a seed always uses the same colours. *random_colors* picks random colours;
 *match_ball_palette* uses the seed's ball palette; *vanilla* keeps the game's own colours.
+
+## archipelago.exe
+
+The in-game computer gets an **archipelago.exe** program (desktop icon and Start menu) while you're connected on an
+AP save. Its tabs show your progress toward the goal, which rooms you have access to (and how much of each is
+cleaned), the equipment and upgrades you've received, and every randomized skill's levels.
 
 ## Logic notes
 
