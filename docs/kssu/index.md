@@ -5,14 +5,18 @@ The remake retains all game modes found in the original and adds four major new 
 
 
 ## Downloads
-- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.2.21/kssu.apworld">Latest Version (0.2.21)</a>
+- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.3.0/kssu.apworld">Latest Version (0.3.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Kirby Super Star Ultra">English</a>
+- <a href="en_Kirby_Super_Star_Ultra">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up Kirby Super Star Ultra for MultiWorld.
+
+- <a href="setup_en">English by NewSoupVi</a>
 
 ## Other Documentation files
 - <a href="FAQ">FAQ</a>

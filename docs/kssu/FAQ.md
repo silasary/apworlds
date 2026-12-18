@@ -53,6 +53,7 @@ ___
 - Swallowing two enemies will still give you at least one of the abilities or mix, even if the ability isn't unlocked.
 - When a progressive key is recieved for TGCO or MKU, the barrier will still be there visually (read more below)
 - Reloading Dyna Blade will sometimes spawn Iron Mam, even when defeated.
+- Unlocking "The True Arena" on the game select menu won't bring you to the game unless you go in and out of the menu.
   
 ___
 ### I found another bug, where do I report it?
@@ -80,7 +81,7 @@ Otherwise, please report this bug to me directly.
 This bug will always happen in Meta Knightmare Ultra when re-loading your save. Please make sure to try this first.
 (You can also just walk through the block, it'll only be there visually but not physically.)
 
-In a future update, this problem will hopefully be resolved for more clarity.
+In future updates, this problem will hopefully be resolved for more clarity.
 
 ___
 ### I beat a boss/level in Meta Knightmare Ultra, but the check didn't send!
@@ -97,7 +98,6 @@ Most updates will focus on bug fixes and quality of life. Outside of those, some
 - Locking helpers in Helper to Hero based on abilities unlocked
 - "Helpersanity" (Locations for each helper in Helper to Hero)
 - "Foodsanity" (Locations for each food item)
-- "Essencesanity" (Locations for each essence in other modes)
 
 There is no estimate time for when these will be implemented. Other possible ideas can be found in the Trello.
 
@@ -105,8 +105,7 @@ ___
 ### I lost my save game! How do I make sure this doesn't happen again?
 
 In some versions of Bizhawk, there is an option that tries to save the game, but fails. You can turn this options off by
-going to Config→Customize, switching to the advanced tab and turning off AutoSaveRAM. If it is turned off, you can
-try instead turning it on.
+going to Config→Customize, switching to the advanced tab and turning off AutoSaveRAM.
 
 Another way to ensure that Bizhawk saves properly is by saving the game and then going to File->Save Ram->Flush Save Ram,
 or pressing Control+S

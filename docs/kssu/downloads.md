@@ -1,9 +1,12 @@
 # Kirby Super Star Ultra
 
 ## Latest
-- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.2.21/kssu.apworld">Latest Version (0.2.21)</a>
+- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.3.0/kssu.apworld">Latest Version (0.3.0)</a>
 
 ## All Versions
+
+#### v0.3.0
+- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.3.0/kssu.apworld">https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.3.0/kssu.apworld</a>
 
 #### v0.2.21
 - <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.2.21/kssu.apworld">https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.2.21/kssu.apworld</a>

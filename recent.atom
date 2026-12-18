@@ -2,116 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-18T12:21:25.732154+00:00</updated>
+  <updated>2026-12-18T18:17:51.106070+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.1</id>
-    <title>Pizza Tower v4.0.1</title>
-    <updated>2026-12-14T20:19:02+00:00</updated>
-    <author>
-      <name>Skizzers</name>
-    </author>
-    <author>
-      <name>Mitchell</name>
-    </author>
-    <author>
-      <name>Whimsidayo</name>
-    </author>
-    <content># Pizza Tower Archipelago v4.0.1&#13;
-[Release Page](&lt;https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.1&gt;) | [Setup](&lt;https://github.com/unsafetyskizzers/Archipelago/blob/pizza_ap/worlds/pizza_tower/docs/setup_en.md&gt;) | [Mod Page](&lt;https://gamebanana.com/mods/598236&gt;)&#13;
-&#13;
-This is a minor update for the game mod and apworld addressing some issues that have been found since the 4.0.0 release.&#13;
-&#13;
-Changes:&#13;
-- Custom Granny Trap text is now retrieved from a [public repository!](&lt;https://github.com/unsafetyskizzers/GrannyTrapCustomText&gt;)&#13;
-&#13;
-Bugfixes:&#13;
-- Fixed typed level &amp; boss shuffle not working as intended.&#13;
-- Fixed bonus ladders being ignored while setting up logic rules.&#13;
-- Music rando now gets fully reset when toggling the setting on and off.&#13;
-- Fixed some oddities with the escape music rando while in swap mode.&#13;
-- Fixed some jank with Fake Peppino's grab while the player has a cross buff.&#13;
-- Fixed secret complete checks not showing up on the granny sign while secret checks is disabled.&#13;
-- Fixed a softlock that could occur while trying to pick up the Knight transformation.&#13;
-- Added a failsafe for invalid gate plando entries.&#13;
-- The "Full Shuffle" randomize hub gates option will no longer be set to "Levels and Bosses" if "Open World" is enabled and "Shuffle Boss Keys" is disabled.&#13;
-- Some further logic adjustments.</content>
-    <link href="https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.4</id>
-    <title>Nine Sols v0.7.4</title>
-    <updated>2026-12-14T21:13:08+00:00</updated>
-    <author>
-      <name>IxrecsRandomizers</name>
-    </author>
-    <content>For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).&#13;
-&#13;
-- When using UT with coupled ER and deferred entrances, whenever you walk through an entrance in-game, nine_sols.apworld will not only "un-defer"/reconnect the entrance you actually walked through, but now it will also reconnect the reverse entrance. That means you no longer need to walk back-and-forth through the same pair of entrances just to get UT to mark both sides as gray/"passed".&#13;
-- Rewrote Prison logic so it can now handle arriving via the top elevator due to ER, instead of assuming the usual Factory (GH) Jiequan fight.&#13;
-- Previously, GD_LEFT_PORTAL would have a red marker in UT even after arriving at it, despite the fact that you can simply turn around and walk back through it. This has been fixed.&#13;
-- UT glitch logic will now treat "conditionally progression" items like Dark Steel, Swift Runner, and arrows as progression when your slot is on `logic_difficulty: vanilla`. This means squares on UT map pages that always should have been yellow due to barrier break tricks or Swift Runner jumps will actually be yellow now.&#13;
-- `medium` and `ledge_storage` logic for ED (Living Area) now allows bow or parry hovering from the Opera Theater Roofs to the "Tao Fruit" region in the upper right corner.&#13;
-- Some technical changes to the mod in preparation for trap items. These should have no noticeable effect yet, I just wanted to ship them before the feature is ready to make sure this implementation strategy doesn't cause unexpected problems on other people's machines.</content>
-    <link href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.1</id>
-    <title>GLYPHS v2.0.1</title>
-    <updated>2026-12-14T23:58:24+00:00</updated>
-    <author>
-      <name>BuffYoda21</name>
-    </author>
-    <content># Hotfix&#13;
-## Mod Changes&#13;
-- Fixed folder structure&#13;
-- Fixed a bug that caused the wizard boss trigger to disappear prematurely</content>
-    <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.2</id>
-    <title>GLYPHS v2.0.2</title>
-    <updated>2026-12-15T00:21:10+00:00</updated>
-    <author>
-      <name>BuffYoda21</name>
-    </author>
-    <content># Hotfix&#13;
-## Mod Changes&#13;
-- Fixed map pins disappearing prematurely</content>
-    <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.2</id>
-    <title>Age Of Mythology Retold v1.3.7.post4</title>
-    <updated>2026-12-15T01:02:41+00:00</updated>
-    <author>
-      <name>1.800.thewolf</name>
-    </author>
-    <content>## Small improvements for sending items mid-game and tiny scenarios&#13;
-&#13;
-- Better handling tiny scenarios with more usable items&#13;
-- Local mod mirrored from subscribed and prompt to reboot aom if items won't send/receive mid-mission&#13;
-- Traps fire immediately when received mid-game, but many traps received at once go into queue.</content>
-    <link href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.2</id>
-    <title>Crash2 v0.5.2</title>
-    <updated>2026-12-15T01:04:28+00:00</updated>
-    <author>
-      <name>Sim10XXX</name>
-    </author>
-    <author>
-      <name>alexdass</name>
-    </author>
-    <content>## Fixes&#13;
-- Fixed various ways the client could crash when trying to connect&#13;
-- Some minor lunatic ability lock logic updates</content>
-    <link href="https://github.com/Sim10XXX/C2AP/releases/tag/v0.5.2"/>
-  </entry>
   <entry>
     <id>https://github.com/jjjj12212/Archipelago-BanjoTooie/releases/tag/V4.13.3</id>
     <title>Banjo Tooie v4.13.3.post2</title>
@@ -619,6 +514,71 @@ Yohane BID mod loader download: https://github.com/SilicDev/YohaneBIDModLoader/r
     <link href="https://github.com/SilicDev/Archipelago/releases/tag/yohane_bitdb-v0.2.7"/>
   </entry>
   <entry>
+    <id>https://github.com/zorasknight/YakLaDGaiRando/releases/tag/Beta4</id>
+    <title>Yakuza Gaiden v0.9.0</title>
+    <updated>2026-12-16T07:10:09+00:00</updated>
+    <author>
+      <name>Zorasknight</name>
+    </author>
+    <content>## Installing over existing installs from 0.8.0&#13;
+&#13;
+You should be able to replace your existing AP world, then when going to make a new randomizer file, you should be able to press the "Create Randomizer Folder" button to update the existing folder with the new files. &#13;
+&#13;
+If you haven't installed this before, then you can follow the instructions per the readme to set everything up.&#13;
+&#13;
+## Mythological name and reasoning&#13;
+&#13;
+Another fun set of patch notes, first a recap of the naming convention: &#13;
+&#13;
+I name the builds based all around the myth of the carp climbing the waterfall to become a dragon, because c'mon this is a yakuza randomizer! We started with varieties of fish pre AP integration, then moved to monstrous fish, or dragon fish, since. And on release will likely move to dragon names! &#13;
+&#13;
+For this one I went with Bake-kujira, giant skeletal whales that come to the surface of the sea on stormy nights, some stories say that they seek revenge on the people who killed them almost like a whale Onryō. Usually associated with plagues or disease after a sighting, or just as a mystical sight with strange birds or fish following them.&#13;
+&#13;
+For me it was one story of a group of fisherman going out to hunt his creature but finding all of their weapons not hitting their mark before realizing there was no flesh to hit with a spear. For me there have been a few white whales in this game, randomizing gadgets, for example, was one of those! but as development has gone on, most of those white whales have been captured, leading to me moving on to the next impossible task. Naming it after this is a bit of a tongue in cheek mention to that struggle.&#13;
+&#13;
+## Goals for the next build&#13;
+&#13;
+This build, despite how much is actually included, is a bit disappointing for me, as there was much much more originally planned that got bottle necked by how difficult breaking free of the intro has been. But if I didn't finish this, so many cool features would be unfinished or not playable by others, so like always the next build will be even cooler I promise. &#13;
+&#13;
+This build allowed me to do timeline changes in real time, allowing gamestate changes to be done on command, which is rad! but also a much much larger picture to understand everything that can be done with that. Locker keys? Colosseum? More restrictions to block story? You can see some of the ideas coming with some of these new features already like locking yokohama grapple checks, maybe locking the others too? Plus fun features like a music rando? lots of ideas.&#13;
+&#13;
+these are goals not promises for the next build, but we will see where it takes us as we inch closer to a 1.0 release. &#13;
+&#13;
+As before the Archipelago branch has a lot of the actual changed code, but the releases will stay here for keeping things consistent for archival. Here is a link to that Github in case you want to see the new code: &#13;
+&#13;
+https://github.com/zorasknight/Archipelago&#13;
+&#13;
+## Yakuza Gaiden Randomizer Version 0.9.0 (Bake-kujira)&#13;
+&#13;
+- Enemy and Boss Randomization &#13;
+   - This one has been tested heavily, but as is the nature with boss and enemy rando, could cause issues during a run. I can't stress that even after testing it dozens of times with multiple people doing runs, I can't promise that things will never break. However if an error does happen you can temporarily move or delete the `character_npc_soldier_personal_data.bin` file from the `Gaiden_Rando` folder within your mods folder at your Gaiden install. Though I do stand by the stability of enemy rando as we have set many limits to make sure enemies (although they may work weirdly) should let the game progress.&#13;
+- Customizable boss and "special" risk &#13;
+   - Boss risk allows you to have boss tier enemies replace basic enemies during gameplay; a higher value makes the game considerably harder! Special risk is a bit harder to understand, but the gist is there are a handful of enemies that break the rules, either by healing other enemies, having insane movesets, or being a tiger. Special risk allows those special enemies and bosses to show up as a percent replacement respectively. (**Amon is included in special!**)&#13;
+- Auto activated shop keys that stay in your important items &#13;
+   - No more consumable Shop Keys! Keys now exist in the "Key Item" section for a quick reference as to what you have/don't have.&#13;
+- A built in failsafe to fix your shop/item unlock status &#13;
+   - With the implementation of a timeline editor in real time, I can now make sure all timeline values are synced as soon as possible. this can prevent situations where a store would become closed again due to strange issues in the timeline.&#13;
+- Agent gadgets randomized into the pool (Serpent, Hornet, and Firefly) &#13;
+   - Three of your four gadgets are now hidden somewhere in the world. You will not be able to use or see your gadgets in gameplay until they are found as items, regardless of the story progression.&#13;
+- Style swap randomized into the pool &#13;
+   - You are locked into agent style now until the style swap item is found, this means no Dragon of Dojima strong attacks and juggles, which will force some interesting playstyle changes!&#13;
+- Yokohama grapple items locked &#13;
+   - The grapple items in Yokohama stay hidden until the license is sent, this is a prototype until I can expand it to the other regions. It makes the sphere zero a good chunk smaller, and gives you a reason to go back to Yokohama later on outside of just shops.&#13;
+- Unique key art for every shop and minigame, as well as art for the style swap item &#13;
+   - Thanks to [Austin "Pantch" Wynn](https://x.com/PantchToGo), we have unique keys for each minigame and shop, plus a unique new item to represent the style change ability.&#13;
+- Akame points and Completion List available from the start of the game &#13;
+   - This means you can start gaining points during the tutorial, allowing you to potentially buy abilities before the first dungeon!&#13;
+- New AP item art&#13;
+   - Thanks to Kevin Parsons, we have a few different Bunchan icons to let you know the quality of each AP item!&#13;
+- New skill descriptions written by friends and fans &#13;
+   - This has been an ongoing project for a few months, but all added skills (basically any progressive skill past the first level) now have custom text referencing other games. This adds some fun flavor and I hope you enjoy reading them and guessing which game they reference!&#13;
+- New title screen text: The Man who Randomized his Game&#13;
+   - Now it's super easy to know if the mod is working before starting a new save.&#13;
+- New Logo &#13;
+   - Bunchans have taken over the logo as it looks much better scaled down than the old logo. that logo is still used in the mod manager however, a space that I think fits it better.</content>
+    <link href="https://github.com/zorasknight/YakLaDGaiRando/releases/tag/Beta4"/>
+  </entry>
+  <entry>
     <id>https://github.com/vicr123/Archipelago/releases/tag/20261216-1</id>
     <title>Candy Box 2 v1.20261216.1</title>
     <updated>2026-12-16T09:51:27+00:00</updated>
@@ -961,6 +921,34 @@ Most of this project's code and docs were written with Claude and tested by hand
 - Added logic for augments and blueprints&#13;
 - Added more internal systems for temporary logic instances</content>
     <link href="https://github.com/MaragonMH/Archipelago/releases/tag/XenoX0.3.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chikakoo/Turok-2-AP-World/releases/tag/v0.6.2</id>
+    <title>Turok 2 v0.6.2</title>
+    <updated>2026-12-16T23:22:02+00:00</updated>
+    <author>
+      <name>Chikakoo</name>
+    </author>
+    <content>Alpha of the Turok 2 Randomizer with [Archipelago](https://archipelago.gg/) support. Expect general instability. &#13;
+&#13;
+_(optional)_ [Poptracker pack.](https://github.com/chikakoo/Turok-2-Poptracker/releases)&#13;
+_(optional)_ [Hue shifter script (version agnostic)](https://github.com/chikakoo/Turok-2-Randomizer/blob/main/hue_shifter.py). [_Read about it here!_](https://github.com/chikakoo/Turok-2-AP-World/blob/main/worlds/turok2/docs/hue_shifter.md)&#13;
+See the [documentation](https://github.com/chikakoo/Turok-2-AP-World/tree/main/worlds/turok2/docs) for more details _(including the setup guide and changelog)_!&#13;
+Linux needs [additional setup](https://github.com/chikakoo/Turok-2-AP-World/blob/main/worlds/turok2/docs/setup_en.md#linux-setup)&#13;
+Link to the [randomizer repo](https://github.com/chikakoo/Turok-2-Randomizer) for reference.&#13;
+&#13;
+This is a mod-only fix for a rare crash. It is otherwise identical to 0.6.1 _(which also has the 0.6.2 mod as a download)_. If you are updating an existing seed from a previous version, **save your game at the hub before updating**. If you load into a previous save that contained the throwable rocks, it will likely crash.&#13;
+&#13;
+**Expected mod version is 0.6.2.**&#13;
+- Fixed a rare crash when killing certain enemies when they are about to throw a rock&#13;
+&#13;
+**tl;dr setup (see the guide for details):**&#13;
+1. Install the AP world.&#13;
+2. Download the mod, unzip into the "mods" folder **(case-sensitive)** of your Turok 2 install (create it if it doesn't exist; overwrite all existing files).&#13;
+3. Generate the seed.&#13;
+4. Get your patch file, **unzip it**, and place **rando.kpf** into the mods folder as well.&#13;
+5. You're good to go! If solo, no need to run AP. Otherwise, you can connect the client and open the game in any order.</content>
+    <link href="https://github.com/chikakoo/Turok-2-AP-World/releases/tag/v0.6.2"/>
   </entry>
   <entry>
     <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.6</id>
@@ -1598,6 +1586,28 @@ This should download automatically the next time you launch your 26.3 AP file </
     <link href="https://github.com/xMcacutt-Archipelago/Archipelago-TyTheTasmanianTiger/releases/tag/1.5.1"/>
   </entry>
   <entry>
+    <id>https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.1</id>
+    <title>Kirby &amp; The Amazing Mirror v1.0.1</title>
+    <updated>2026-12-18T06:52:47+00:00</updated>
+    <author>
+      <name>Harrison Sherwin</name>
+    </author>
+    <content>Hotfix `v1.0.1` release of Kirby &amp; The Amazing Mirror for Archipelago, built from reviewed hotfix commit `bead5b205aa476953477c2ba6278e1c2ae557857` (branched off `kirbyam-v1.0.0` at `88e0b230ddef464553b370c97b229324ddfeeb39`).&#13;
+&#13;
+### Downloads and compatibility&#13;
+- **kirbyam.apworld** is the installable world package and includes the committed regional base patches, not a full game ROM.&#13;
+- Requires Archipelago **0.6.8** or later. Supports `us` (`AGB-B8KE`), `us-vc`, `eu` (`AGB-B8KP`), `eu-vc`, and `jp-rev1` (`AGB-B8KJ`, rev 1) ROMs.&#13;
+- **kirbyam.provenance.json** records the source commit, official workflow run, and package checksum. **kirbyam.attestation.jsonl** supplies signed verification for the package and receipt; neither is needed for ordinary play.&#13;
+- GitHub's source-code archives are repository snapshots, not replacements for the APWorld.&#13;
+&#13;
+## v1.0.1&#13;
+&#13;
+### Bug Fixes&#13;
+- Handles an edge case where receiving an Invincibility Candy can block further item delivery in Central Circle blocking any forward progression (Issue #1239) (Sorry, Mega Bomba).&#13;
+</content>
+    <link href="https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.1"/>
+  </entry>
+  <entry>
     <id>https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.0</id>
     <title>Rift of the Necrodancer v2.2.0</title>
     <updated>2026-12-18T07:13:30+00:00</updated>
@@ -1613,5 +1623,96 @@ This should download automatically the next time you launch your 26.3 AP file </
 - [Mod] Hopefully fixed backwards compat issues?&#13;
    - This is not a big priority fix and hasn't been tested so try at your own risk.  Worst case you just need to downpatch to 0.18.0 again.</content>
     <link href="https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.0.1</id>
+    <title>Pokemon BW Extra Logic Plugin v2.0.1</title>
+    <updated>2026-12-18T13:08:04+00:00</updated>
+    <author>
+      <name>RadisNoir</name>
+    </author>
+    <content>## Changelog&#13;
+&#13;
+### Bug Fixes&#13;
+- Fixed a black screen when taking the boat to Liberty Garden with `add_ss_ticket: false`&#13;
+- Fixed recurring hidden items disappearing when interacting with them without the Dowsing Machine for `force_dowsing_mchn: true`&#13;
+&#13;
+### Backwards Compatibility&#13;
+- This version is only compatible with v0.4.10 of the main apworld&#13;
+- This version is compatible with v2.0.1 of the QoL plugin&#13;
+&#13;
+**Full Changelog**: https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/compare/2.0.0...2.0.1</content>
+    <link href="https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.3-beta</id>
+    <title>Yo-kai Watch 1 v0.5.3b0</title>
+    <updated>2026-12-18T15:39:54+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.2-beta...v0.5.3-beta&#13;
+&#13;
+quests that would not start on Randomize Warp seeds, the dolls' real sale price, quests that need a Yo-kai in the logic, clearer hints and doors, and a few game fixes.&#13;
+&#13;
+---&#13;
+&#13;
+### **Randomize Warp: quests that would not start**&#13;
+- On a Randomize Warp seed, **"Talisman Man, Man"** (Mount Wildwood) could not be accepted: after **"Lend a hand"** the dialogue played, but no **"Quest accepted"** window came, and talking again started the same offer over.&#13;
+- The cause: the installer adds lines to the maps' trigger tables (the refusals that follow their place) and wrote the end of the file wrong, so the game could no longer find a trigger by its name. Mount Wildwood was the map where it broke; the same flaw was in 14 maps.&#13;
+- The trigger tables are now written exactly like the game's own, at install and in the mod. Every line keeps its condition.&#13;
+&#13;
+---&#13;
+&#13;
+### **Dolls sell for their real price**&#13;
+- With a high **Money Rate**, the Silver and Golden Dolls sold for far less than shown in their description: the game keeps a price on 16 bits, so a **Silver Doll at x3.5** (**$700**) sold for **$44.64**.&#13;
+- A doll worth more than **$327.67** is now written in dollars with a marker, and the game reads it back: in the shop's list, in the selection window and in the money you get. With **money_rate: 350**: **Bronze $70**, **Silver $700**, **Golden $2,100**.&#13;
+- A doll's price is capped at **$9,999**.&#13;
+&#13;
+---&#13;
+&#13;
+### **Logic: quests that need a Yo-kai**&#13;
+- Some quests have a **"Yo-kai power"** step that uses a Yo-kai you have befriended. The logic did not know which one, so a seed could get stuck: one put **Old Man Undies** on "The Too-Visible Girl" while Dimmy was out of reach, in chapter 4.&#13;
+- **"The Too-Visible Girl"** needs **Dimmy**, **"Nat's Pop-Star Mania"** needs **D'wanna** (and so does **"Hide-and-Seek"**, which comes after it), **"Trying to Laugh"** needs **Heheheel**.&#13;
+- **Already stuck?** The host can send the item from the server console, for example `/send &lt;player&gt; Old Man Undies`.&#13;
+&#13;
+---&#13;
+&#13;
+### **Hints and doors**&#13;
+- **Yo-kai hints start with the Yo-kai's rank in your seed** ("Rank C; ..."), after the rank shuffle. The PopTracker spot names and the client's `/spots` show that rank too, instead of the base game's.&#13;
+- **Randomize Warp:** every door also names the map it leads to in the base game, in the spoiler and in route hints: **"Springdale Underground Waterway, door 3 (to Shady Back Alley)"**.&#13;
+&#13;
+---&#13;
+&#13;
+### **Game**&#13;
+- **Skip Cutscenes:** walking up to **Dismarelda** without Jibanyan plays its scene again (**"Wait a minute! Where's Jibanyan?"**), so you know why the fight does not start.&#13;
+- The **Black Syrup Shop** (Uptown Springdale) sells the **Getaway Plush** in the Monkey Circlet's old slot, always, outside Archipelago.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.3-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/GhostCappy/Archipelago/releases/tag/kssu-v0.3.0</id>
+    <title>Kirby Super Star Ultra v0.3.0</title>
+    <updated>2026-12-18T17:28:34+00:00</updated>
+    <author>
+      <name>GhostCappy</name>
+    </author>
+    <content>## New Additions&#13;
+- "Essence-Sanity" has now been implemented, which adds each Essence Pedestals across all the main-games as locations. (100 NEW locations!)&#13;
+- Locked games are now visually transparent.&#13;
+- Added "Hard Logic", making some games require no abilities for extended periods of time or bringing an ability across multiple rooms.&#13;
+- YAML-Less Support.&#13;
+&#13;
+## Bug Fixes&#13;
+- Activating the first switch with the Extra Stage 2 unlocked in Dyna Blade will no longer send the location for the second switch.&#13;
+- Selecting an ability in Milky Way Wishes will no longer randomly make the ability's icon flash, preventing the pause screen from being used.&#13;
+- The treasure counter in TGCO will be updated if the number is out of sync from the client.&#13;
+&#13;
+## Known Bugs&#13;
+- Unlocking "The True Arena" on the game select menu won't bring you to the game unless you go in and out of the menu.&#13;
+Please refer to the [FAQ](https://github.com/GhostCappy/Archipelago/blob/main/worlds/kssu/docs/FAQ.md) for all currently known bugs. &#13;
+&#13;
+This version is backwards compatible with seeds generated during v0.2.0 and beyond.&#13;
+However, please note that Universal Tracker may be inaccurate for seeds generated before 0.3.0.</content>
+    <link href="https://github.com/GhostCappy/Archipelago/releases/tag/kssu-v0.3.0"/>
   </entry>
 </feed>

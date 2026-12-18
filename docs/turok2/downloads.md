@@ -8,6 +8,9 @@
 #### v0.7.0rc0.post0
 - <a href="https://github.com/chikakoo/Turok-2-AP-World/releases/download/v0.7.0-prerelease.1/turok2.apworld">https://github.com/chikakoo/Turok-2-AP-World/releases/download/v0.7.0-prerelease.1/turok2.apworld</a>
 
+#### v0.6.2
+- <a href="https://github.com/chikakoo/Turok-2-AP-World/releases/download/v0.6.2/turok2.apworld">https://github.com/chikakoo/Turok-2-AP-World/releases/download/v0.6.2/turok2.apworld</a>
+
 #### v0.6.1
 - <a href="https://github.com/chikakoo/Turok-2-AP-World/releases/download/v0.6.1/turok2.apworld">https://github.com/chikakoo/Turok-2-AP-World/releases/download/v0.6.1/turok2.apworld</a>
 

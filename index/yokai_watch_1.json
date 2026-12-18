@@ -256,6 +256,21 @@
       "title": "v0.5.2-beta (Small Additions)",
       "version_simple": "0.5.2",
       "world_version": "0.5.2b0"
+    },
+    "v0.5.3-beta": {
+      "created_at": "2026-12-18T15:39:54Z",
+      "description": "**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.2-beta...v0.5.3-beta\r\n\r\nquests that would not start on Randomize Warp seeds, the dolls' real sale price, quests that need a Yo-kai in the logic, clearer hints and doors, and a few game fixes.\r\n\r\n---\r\n\r\n### **Randomize Warp: quests that would not start**\r\n- On a Randomize Warp seed, **\"Talisman Man, Man\"** (Mount Wildwood) could not be accepted: after **\"Lend a hand\"** the dialogue played, but no **\"Quest accepted\"** window came, and talking again started the same offer over.\r\n- The cause: the installer adds lines to the maps' trigger tables (the refusals that follow their place) and wrote the end of the file wrong, so the game could no longer find a trigger by its name. Mount Wildwood was the map where it broke; the same flaw was in 14 maps.\r\n- The trigger tables are now written exactly like the game's own, at install and in the mod. Every line keeps its condition.\r\n\r\n---\r\n\r\n### **Dolls sell for their real price**\r\n- With a high **Money Rate**, the Silver and Golden Dolls sold for far less than shown in their description: the game keeps a price on 16 bits, so a **Silver Doll at x3.5** (**$700**) sold for **$44.64**.\r\n- A doll worth more than **$327.67** is now written in dollars with a marker, and the game reads it back: in the shop's list, in the selection window and in the money you get. With **money_rate: 350**: **Bronze $70**, **Silver $700**, **Golden $2,100**.\r\n- A doll's price is capped at **$9,999**.\r\n\r\n---\r\n\r\n### **Logic: quests that need a Yo-kai**\r\n- Some quests have a **\"Yo-kai power\"** step that uses a Yo-kai you have befriended. The logic did not know which one, so a seed could get stuck: one put **Old Man Undies** on \"The Too-Visible Girl\" while Dimmy was out of reach, in chapter 4.\r\n- **\"The Too-Visible Girl\"** needs **Dimmy**, **\"Nat's Pop-Star Mania\"** needs **D'wanna** (and so does **\"Hide-and-Seek\"**, which comes after it), **\"Trying to Laugh\"** needs **Heheheel**.\r\n- **Already stuck?** The host can send the item from the server console, for example `/send <player> Old Man Undies`.\r\n\r\n---\r\n\r\n### **Hints and doors**\r\n- **Yo-kai hints start with the Yo-kai's rank in your seed** (\"Rank C; ...\"), after the rank shuffle. The PopTracker spot names and the client's `/spots` show that rank too, instead of the base game's.\r\n- **Randomize Warp:** every door also names the map it leads to in the base game, in the spoiler and in route hints: **\"Springdale Underground Waterway, door 3 (to Shady Back Alley)\"**.\r\n\r\n---\r\n\r\n### **Game**\r\n- **Skip Cutscenes:** walking up to **Dismarelda** without Jibanyan plays its scene again (**\"Wait a minute! Where's Jibanyan?\"**), so you know why the fight does not start.\r\n- The **Black Syrup Shop** (Uptown Springdale) sells the **Getaway Plush** in the Monkey Circlet's old slot, always, outside Archipelago.",
+      "download_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.3-beta/yokai_watch_1.apworld",
+      "has_manifest": false,
+      "hash_sha256": "9d32ddbc5f87d777d485131c5ce5964eb224477c15366fbc23dc52f4206ee5a7",
+      "html_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.3-beta",
+      "prerelease": true,
+      "size": 6871822,
+      "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
+      "tag": "v0.5.3-beta",
+      "title": "v0.5.3-beta (Multiple fixes & additions)",
+      "version_simple": "0.5.3",
+      "world_version": "0.5.3b0"
     }
   },
   "webworld_theme": "grass"

@@ -1,6 +1,6 @@
 # Yakuza Gaiden
 
-Yakuza Like a Dragon: Gaiden is a modern day beat em up, mini game fest, rpg.
+Yakuza Like a Dragon: Gaiden is a modern day beat em up, mini game fest, role playing game where you play the role of Joryu, totally distinct from Kiryu.
 Baka mi tai.
 
 
@@ -10,9 +10,13 @@ Baka mi tai.
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_de">German</a>
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up APQuest for MultiWorld.
+
+- <a href="setup_en">English by NewSoupVi</a>
+- <a href="setup_de">German by NewSoupVi</a>
 
 ## Other Documentation files
 - <a href="de_APQuest">de_APQuest</a>
