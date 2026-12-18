@@ -1,9 +1,12 @@
 # Rift of the Necrodancer
 
 ## Latest
-- <a href="https://github.com/studkid/RiftArchipelago/releases/download/1.1.0/rotn.apworld">Latest Version (1.1.0)</a>
+- <a href="https://github.com/studkid/RiftArchipelago/releases/download/v2.2.0/rotn.apworld">Latest Version (2.2.0)</a>
 
 ## All Versions
+
+#### v2.2.0
+- <a href="https://github.com/studkid/RiftArchipelago/releases/download/v2.2.0/rotn.apworld">https://github.com/studkid/RiftArchipelago/releases/download/v2.2.0/rotn.apworld</a>
 
 #### v1.1.0
 - <a href="https://github.com/studkid/RiftArchipelago/releases/download/1.1.0/rotn.apworld">https://github.com/studkid/RiftArchipelago/releases/download/1.1.0/rotn.apworld</a>

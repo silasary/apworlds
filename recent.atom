@@ -2,68 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-18T06:18:06.336053+00:00</updated>
+  <updated>2026-12-18T12:21:25.732154+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.2</id>
-    <title>Final Fantasy Resonance v1.1.2</title>
-    <updated>2026-12-14T19:34:57+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the third tester build on the 1.1 line, - it adds a music shuffle, contributed by SoriiOnABudget (PR #2). It's off by default and only changes music, so seeds without it play the same as v1.1.1.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.2, build `f19e2e31`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.2, build `3f837b4a`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from the same release. The mod logs `version 1.1.2 (build f19e2e31)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.2 (build 3f837b4a)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Your v1.1.1 yamls still work. Generate a new seed if you want the music shuffle.&#13;
-- I tested this build on the game as updated on 2026-12-10, on UE4SS v3.0.1 Beta and v4.0.0.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### What's new since v1.1.1: music shuffle&#13;
-&#13;
-Set `music_shuffle` in your yaml. It's in a new Cosmetics group.&#13;
-&#13;
-- `off` is the default and keeps the game's own music.&#13;
-- `per_track` swaps each track for another one for the whole game. A track gets the same replacement wherever it plays, so every town that used the same theme still shares one.&#13;
-- `every_area` rolls new music each time you enter an area, so going back and forth between two places plays something different each time. Battles in an area share one battle theme, and the next area rolls again.&#13;
-&#13;
-Map music only swaps with other map music, and battle music only with other battle music, so a town never gets a boss theme. Only your Archipelago save is changed. Load one of your own saves and the game's music comes back.&#13;
-&#13;
-The game picks up a map's music when the map loads, so the first map after loading a save still plays its usual track. The shuffle shows from the next map on.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- Play a seed with `music_shuffle: per_track` and one with `every_area`. Does the music change from the second map on, and do battles stay on battle themes?&#13;
-- In `every_area`, walk back and forth between two areas a few times. Watch for stutter when you arrive.&#13;
-- Load one of your own saves after the Archipelago one and check you get the game's music back.&#13;
-- Send `UE4SS.log` for anything odd. The shuffle's lines start with `[FFRAP] music:`, and the `music: map 2003: ...` lines list what each area got.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- Some story event themes are in the map pool, so a town can end up playing one of the tense event tracks. I left them in for now. Tell me if it bugs you.&#13;
-- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine. I'll fix it after the 1.1 feature work.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.&#13;
-</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.2"/>
-  </entry>
   <entry>
     <id>https://github.com/unsafetyskizzers/Archipelago/releases/tag/4.0.1</id>
     <title>Pizza Tower v4.0.1</title>
@@ -1653,5 +1596,22 @@ This should download automatically the next time you launch your 26.3 AP file </
     </author>
     <content>For the client plugin and changelog, see [Ty1 AP Client](https://github.com/xMcacutt-Archipelago/Ty1AP-Client)</content>
     <link href="https://github.com/xMcacutt-Archipelago/Archipelago-TyTheTasmanianTiger/releases/tag/1.5.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.0</id>
+    <title>Rift of the Necrodancer v2.2.0</title>
+    <updated>2026-12-18T07:13:30+00:00</updated>
+    <author>
+      <name>studkid</name>
+    </author>
+    <content># Additions&#13;
+- [APworld] Added Six Feet Thunder to the song pool&#13;
+&#13;
+# Bug Fixes&#13;
+- [Mod] Fixed 'Unplayed' filter not showing accessible remixes when remix mode is on&#13;
+- [Mod] Fixed diamond goal still requiring song complete goal&#13;
+- [Mod] Hopefully fixed backwards compat issues?&#13;
+   - This is not a big priority fix and hasn't been tested so try at your own risk.  Worst case you just need to downpatch to 0.18.0 again.</content>
+    <link href="https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.0"/>
   </entry>
 </feed>
