@@ -42,6 +42,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.2.0",
       "version_simple": "0.2.0",
       "world_version": "0.2.0"
+    },
+    "v0.3.0": {
+      "created_at": "2026-12-17T18:07:42-07:00",
+      "description": "## [0.3.0] - 2026-12-18\r\n\r\n### Added\r\n\r\n- **Shop Checks** (`shop_checks`): buying washer equipment (washers, nozzles, extensions) in the in-game\r\n  shop is a check. The APWorld adds `Shop Credit` items ($1,000 of shop wallet each); the mod tracks the\r\n  balance (F8 panel) and completes the purchase with it \u2014 including for equipment the save already owns\r\n  (the game otherwise refuses to sell owned items) \u2014 without touching game credits. Equipment must be\r\n  bought cheapest first, and nozzles/extensions need their washer. Free/default equipment, cosmetics and\r\n  furniture are excluded.\r\n- **Dedicated AP save slot** (`ap_save_slot`, default `9`): while connected, the mod plays on a separate\r\n  save slot, so your normal save (slot 0) is never written and AP runs \u2014 including Shop Checks \u2014 do not\r\n  require a completed save. A fresh AP slot is created on first connect; disconnect switches back to\r\n  your main save. Not for multiplayer sessions.\r\n- **Shop Equipment Shuffle** (`shop_equipment_shuffle`) \u2014 experimental: washer equipment (washers,\r\n  nozzles, extensions, minus the free defaults) is shuffled into the multiworld as `\"{item} Unlock\"`\r\n  items. You start with the default washer set and can only use other equipment once its unlock item\r\n  arrives. Buying equipment in the shop still sends its Shop Check, but never unlocks usage.\r\n- **Equipment Shuffle / Abseiling Shuffle** (`equipment_shuffle`, `abseiling_shuffle`) \u2014 experimental:\r\n  in-level equipment (Ladder, Scaffolding, Scissor Lift, Step Stool) and abseiling access are shuffled\r\n  into the multiworld as unlock items and locked in jobs until received.\r\n- `apworld/gen_shop_data.py`: regenerates the APWorld shop data from the mod's `shop_raw.json` dump\r\n  (`--names names.json` uses localized names).\r\n- Save-safety documentation: README \"Save file warning\" section and per-option warnings.\r\n\r\n### Changed\r\n\r\n- The mod now plays Archipelago sessions on a dedicated save slot by default (`ap_save_slot = 9`).\r\n  Set it to `0` to keep using your normal save \u2014 in that case Shop Checks requires a save that has\r\n  finished the game and already owns every shop item.\r\n- New items and locations use appended IDs, so multiworlds and stored progress from 0.2.0 keep working.\r\n\r\n### Known limitations\r\n\r\n- Both equipment shuffles have **no logic yet**: the generator does not know which jobs need which\r\n  equipment. With Shop Equipment Shuffle you may have to wash an entire level on the basic powerwasher;\r\n  with Equipment/Abseiling Shuffle a job that cannot be finished without its equipment may keep the\r\n  unlock item locked away. Both are opt-in and off by default.\r\n- The dedicated save slot is not for multiplayer sessions; if you disconnect mid-job, restart the game\r\n  to return to your main save slot.\r\n\r\nThe .whl file is not for end users.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.3.0/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "de7966ad8a687805bc110cad96b1b2c113168ace13d4b0dc479e8d62e72df30c",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.3.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 38544,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.3.0",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.3.0",
+      "version_simple": "0.3.0",
+      "world_version": "0.3.0"
     }
   }
 }

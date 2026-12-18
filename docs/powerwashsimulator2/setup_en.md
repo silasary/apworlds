@@ -58,6 +58,35 @@ You can also enable `auto_connect` to have the mod connect automatically on laun
 4. Edit the YAML to your liking.
 5. Generate the game.
 
+### Shop Checks
+
+Enable `shop_checks` in the YAML to make washer equipment bought in the in-game shop into checks.
+The multiworld then also contains `Shop Credit` items (each worth $1,000); the mod shows your balance in the
+F8 panel and lets you buy equipment with it instead of your own credits, including equipment your save
+already owns. Notes:
+
+- **Save safety:** by default the mod plays on a dedicated save slot (`ap_save_slot`, default `9`), so
+  your normal save (slot 0) is never written and you do not need a completed save — shop purchases
+  unlock in the AP slot. Only if you set `ap_save_slot = 0`: use a save that has finished the game and
+  owns every shop item, because buying an unowned item unlocks it in that save permanently.
+- Not for multiplayer sessions.
+- Equipment must be bought cheapest first; nozzles and extensions also need their washer.
+- Free equipment, equipment unlocked by default, cosmetics and furniture are not shop checks.
+- DLC equipment you do not own cannot be bought; exclude such checks with `exclude_locations`.
+
+### Shop Equipment Shuffle
+
+Enable `shop_equipment_shuffle` to shuffle washer equipment (washers, nozzles, extensions — minus the
+free defaults) into the multiworld as `"{item} Unlock"` items. You start with the default washer set
+and can only select other equipment once its unlock item arrives from Archipelago.
+
+- Works with or without `shop_checks`; buying equipment in the shop still sends its Shop Check when
+  Shop Checks is enabled, but buying never makes equipment usable — only the unlock item does.
+- The F8 panel shows how much of the shuffled equipment is usable.
+- **No logic yet**: the generator does not know which jobs need which equipment, so you may be expected
+  to wash an entire level with the basic powerwasher and its default nozzle and extension.
+- Combine with the dedicated `ap_save_slot` so locking never touches your normal save.
+
 ## Notes
 
 - This is an early proof-of-concept release.

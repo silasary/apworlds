@@ -7,7 +7,7 @@ victory!
 
 
 ## Downloads
-- <a href="https://github.com/qixils/NeoForgeAP/releases/download/v2.3.0/minecraft.apworld">Latest Version (2.3.0)</a>
+- <a href="https://github.com/qixils/NeoForgeAP/releases/download/v2.3.1/minecraft.apworld">Latest Version (2.3.0.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -1,9 +1,12 @@
 # Minecraft
 
 ## Latest
-- <a href="https://github.com/qixils/NeoForgeAP/releases/download/v2.3.0/minecraft.apworld">Latest Version (2.3.0)</a>
+- <a href="https://github.com/qixils/NeoForgeAP/releases/download/v2.3.1/minecraft.apworld">Latest Version (2.3.0.post2)</a>
 
 ## All Versions
+
+#### v2.3.0.post2
+- <a href="https://github.com/qixils/NeoForgeAP/releases/download/v2.3.1/minecraft.apworld">https://github.com/qixils/NeoForgeAP/releases/download/v2.3.1/minecraft.apworld</a>
 
 #### v2.3.0
 - <a href="https://github.com/qixils/NeoForgeAP/releases/download/v2.3.0/minecraft.apworld">https://github.com/qixils/NeoForgeAP/releases/download/v2.3.0/minecraft.apworld</a>
