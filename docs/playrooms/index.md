@@ -5,7 +5,7 @@ filling ball pits and spending your pay on tools and upgrades - until the lights
 
 
 ## Downloads
-- <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.4-RC/playrooms.apworld">Latest Version (0.4.4rc0)</a>
+- <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.4-RC2/playrooms.apworld">Latest Version (0.4.4rc2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

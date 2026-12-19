@@ -121,6 +121,12 @@ locked door rattles and tells you which key it needs. The hallways and lobby onl
 of the Hotel's balls are reachable without any room key; Hotel % checks above that need the keys of rooms holding
 enough balls. Room 16 holds the Television, so cleaning it (and the Television itself) also needs Crouch.
 
+## Death Link
+
+With Death Link on, a death from another player turns the lights out, like the Lights Out Trap (nothing happens
+if it's already night). You send a death when you get caught in normal mode, or, in cozy mode, when you're locked
+out of the office at night and sent back (at most once per night).
+
 ## Logic notes
 
 - The Television collectable (Hotel) needs Crouch.

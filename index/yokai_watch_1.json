@@ -271,6 +271,21 @@
       "title": "v0.5.3-beta (Multiple fixes & additions)",
       "version_simple": "0.5.3",
       "world_version": "0.5.3b0"
+    },
+    "v0.5.4-beta": {
+      "created_at": "2026-12-19T15:33:40Z",
+      "description": "**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.3-beta...v0.5.4-beta\r\n\r\nYo-kai World joins Randomize Warp, PopTracker follows your seed's doors, and fixes for Death Link, installs and the logic.\r\n\r\n---\r\n\r\n### **Randomize Warp: Yo-kai World**\r\n- **Yo-kai World** and **Mount Wildwood's lift** are now shuffled doors: another door may lead to Yo-kai World, before chapter 11. The lift itself still only runs from chapter 11, and goes somewhere else.\r\n- At World's Edge, **\"Return to the human realm?\"** takes you back through the door you came from, in every chapter.\r\n- **The three Oni guard their gates in every chapter.** Talk to each one to go on; until then its gate stays shut. Chapter 11 shuts the gates again, so its story plays as usual.\r\n- With **Skip Cutscenes: Story**, the Oni skip their lines and questions: they let you through, or drop you in the area behind the gate. Either way the gate is open from then on, and the story goes on to McKraken.\r\n\r\n---\r\n\r\n### **PopTracker follows the doors**\r\n- With **Randomize Warp**, the board walks the doors of your seed. A check is **green** when you can reach it through places that are in logic, **yellow** when the only way goes through a later place, **red** when there is no way yet.\r\n- It needs **PopTracker 0.25.6** or newer.\r\n\r\n---\r\n\r\n### **Logic**\r\n- **Randomize Warp:** Yo-kai World was counted as a chapter 8 place, while it could only be entered in chapter 11. A seed could get stuck at chapter 8 with a key item inside.\r\n- **Randomize Warp:** **Abandoned Tunnel West's chest 6** now asks for **Payn Oil**, the **Leadoni Wheel** and the **Signiton Engine**.\r\n- **Already stuck?** The host can send the item from the server console, for example `/send <player> School Keys`.\r\n\r\n---\r\n\r\n### **Death Link**\r\n- A death that arrives **during a cutscene** now waits until you can walk again. It could leave the game on a black screen.\r\n- **Quitting the game no longer sends a Death Link.**\r\n\r\n---\r\n\r\n### **Installing a patch**\r\n- Some **Randomize Warp** seeds could not be installed (**\"unexpected trigger table shape\"**), and the game then started on the previous seed's mod, with its doors.\r\n- A failed install now opens a window and does not start the game. If the game runs the mod of another seed, the client tells you when it connects.\r\n\r\n---\r\n\r\n### **Yo-kai**\r\n- **Buhu** and **Dulluma** show up less often in Uptown Springdale, so two players' seeds look less alike there.\r\n- With the legendaries shuffled, a Yo-kai could be given a hiding place it does not fit, which then stayed empty. This is now much rarer.",
+      "download_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.4-beta/yokai_watch_1.apworld",
+      "has_manifest": false,
+      "hash_sha256": "b16abaf3c948692bc32b958c62b11681c1ee7998e04ddf561fdd7bb0c4e7ca5c",
+      "html_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.4-beta",
+      "prerelease": true,
+      "size": 6886935,
+      "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
+      "tag": "v0.5.4-beta",
+      "title": "v0.5.4-beta (Multiple fixes & additions)",
+      "version_simple": "0.5.4",
+      "world_version": "0.5.4b0"
     }
   },
   "webworld_theme": "grass"
