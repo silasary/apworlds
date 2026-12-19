@@ -5,7 +5,7 @@ Guided by moonlight, you’ll uncover hidden truths and wander through a tiny an
 
 
 ## Downloads
-- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.1.5/monomoon.apworld">Latest Version (0.1.4)</a>
+- <a href="https://github.com/chickentuna/MonomoonApworld/releases/download/v0.2.0/monomoon.apworld">Latest Version (0.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

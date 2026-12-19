@@ -4,7 +4,7 @@ Smash your way through endless waves of enemies and grow absurdly powerful! Grab
 
 
 ## Downloads
-- <a href="https://github.com/Tuchan/Bonkipelago/releases/download/0.7.2-rc.4/megabonk.apworld">Latest Version (1.0.1)</a>
+- <a href="https://github.com/Tuchan/Bonkipelago/releases/download/0.7.2-rc.5/megabonk.apworld">Latest Version (1.0.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -6,12 +6,16 @@ and items to create unique builds and survive until help arrives.
 
 
 ## Downloads
-- <a href="https://github.com/SpenserHaddad/Brotato-ArchipelagoClient/releases/download/v0.18.1/brotato.apworld">Latest Version (0.18.1)</a>
+- <a href="https://github.com/SpenserHaddad/Brotato-ArchipelagoClient/releases/download/v0.18.2/brotato.apworld">Latest Version (0.18.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 - <a href="en_Brotato">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Brotato randomizer connected to an Archipelago Multiworld
+
+- <a href="setup_en">English by RampagingHippy</a>
 

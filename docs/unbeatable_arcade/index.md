@@ -5,12 +5,15 @@ UNBEATABLE Arcade Mode is a game mode separate from the story mode, where you ca
 
 
 ## Downloads
-- <a href="https://github.com/AllPoland/unbeatAP/releases/download/v0.9.0-alpha/unbeatable_arcade.apworld">Latest Version (0.9.0a0)</a>
+- <a href="https://github.com/AllPoland/unbeatAP/releases/download/v0.10.0-alpha/unbeatable_arcade.apworld">Latest Version (0.10.0a0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
 
-## Other Documentation files
-- <a href="guide_en">guide_en</a>
+### Setup Guide
+
+A guide to setting up unbeatAP for Arcade Mode.
+
+- <a href="guide_en">English by AllPoland</a>
+

@@ -2,180 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-19T00:42:29.699041+00:00</updated>
+  <updated>2026-12-19T06:16:55.876882+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6</id>
-    <title>Super Mario Sunshine v0.6.6</title>
-    <updated>2026-12-15T08:09:31+00:00</updated>
-    <author>
-      <name>MrsMarinaRose</name>
-    </author>
-    <author>
-      <name>Joshark</name>
-    </author>
-    <content># SMS V0.6.6 - The Fix Fludd Update&#13;
- &#13;
-## Fixes&#13;
-* Fludd was having a bad day and wouldnt appear when he was supposed to, either on the airport or while in some stages, that should be fixed again.&#13;
-* No more double deathlink (you receiving deathlink should no longer send a deathlink...). Note: this was fixed previously but was reverted in one of the last client updates apologies.&#13;
-* Being killed would sometimes cause the delfino plaza state to do some weird and funky stuff, such as play the jail cutscene. that should be solved now as well.&#13;
-&#13;
-## Changes&#13;
-* If you start in ticket mode regardless of fludd, you will now start in Delfino plaza rather than the airstrip.&#13;
-* You didnt ask but that didnt stop me, Deathlinks now queue up so if you receive one while you are paused or in a shine get, it will wait until mario is in a playable state, then you will get your subscribed deathlink death :chrisGrin:&#13;
-&#13;
-(including 0.6.3's because its still relevant and hasnt been that long)&#13;
-* Fixes Memory Leaks that were in the client, updated several of the existing functionality of the client to feel smoother / handle a few bugs that were otherwise being ignored quietly behind the scenes.&#13;
-* Fixes some DeathLinks issues that were raised in certain scenarios.&#13;
-* Several Logic issues that were raised in the chat over the last 4 months.&#13;
-&#13;
-[Setup Guide](&lt;https://github.com/Joshark/archipelago-sms/blob/main/worlds/sms/docs/setup_en.md&gt;)&#13;
-[Dolphin GC/Wii Emulator](&lt;https://dolphin-emu.org/download/&gt;)&#13;
-[AP World Download](&lt;https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6&gt;)</content>
-    <link href="https://github.com/Joshark/archipelago-sms/releases/tag/0.6.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.0.0</id>
-    <title>Pokemon BW Extra Logic Plugin v2.0.0</title>
-    <updated>2026-12-15T12:09:01+00:00</updated>
-    <author>
-      <name>RadisNoir</name>
-    </author>
-    <content>## Changelog&#13;
-&#13;
-### Updates&#13;
-- Added support for v0.4.10 of the main apworld&#13;
-- Added a version checker&#13;
-- Added a template YAML with descriptions to help with the settings&#13;
-- Added a ROM Changes file&#13;
-- All roadblocks options from previous versions are now toggleable separately&#13;
-- Added new options: `hm_without_teaching`, `force_dowsing_mchn`, `cynthia_requirement` and `requirement_counts`&#13;
-&#13;
-### Bug Fixes&#13;
-- The Tornadus/Thundurus cutscene on Route 7 is now fixed, but the roaming mechanic is still removed&#13;
-- Restored the original Landorus cutscene&#13;
-&#13;
-### Backwards Compatibility&#13;
-- This version is only compatible with v0.4.10 of the main apworld&#13;
-- This version is compatible with v2.0.0 of the QoL plugin&#13;
-&#13;
-### Special Thanks&#13;
-- Slimey for helping me with the code and taking the time to answer my numerous questions&#13;
-- Pain_Seer, Seafo and palex00 for helping me with testing&#13;
-&#13;
-**Full Changelog**: https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/compare/v11...2.0.0</content>
-    <link href="https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.1</id>
-    <title>Sonic 3 &amp; Knuckles v0.2.1</title>
-    <updated>2026-12-15T13:48:11+00:00</updated>
-    <author>
-      <name>murshies</name>
-    </author>
-    <content># PopTracker Improvements&#13;
-&#13;
-## Performance&#13;
-A few things have been done to help improve the performance of the PopTracker:&#13;
-- Defer some processing until after the client connects to the AP server&#13;
-- Do most initialization in a bulk update&#13;
-- Fix an issue where items were being loaded twice, creating (and processing) duplicate items&#13;
-&#13;
-## Zone Tracking Simplification&#13;
-The PopTracker zone tracking was more of a direct item-to-tracker element translation, where there were a set of icons for character unlocks, zone-only unlocks, and zones &amp; character unlocks. Now, there is a single set of zone unlock icons per character on the item tab, which gets updated regardless of which zone unlock mode is being used. Each individual act tab now also has a section which shows which characters are unlocked for that act, to avoid having to flip back and forth between the acts and the item tab. Each unlock uses the character life HUD icon.&#13;
-&#13;
-# Logic Fixes&#13;
-- Fix Hydrocity Zone Act 1, Item Box 22 type: It was marked as a super ring when it should be marked as invincibility.&#13;
-- Fix Hydrocity Zone Act 2, Item Box 15 type: &amp; logic: This was incorrectly marked as a water shield, when it is really an&#13;
-invincibility item box. It is also reachable by Knuckles by gliding from the top of the slide that would&#13;
-normally launch the player towards this item box.&#13;
-- Remove Sonic from Ice Cap Zone Act 2, Item Box 4 logic&#13;
-- Fix Marble Garden Zone Act 1, Item Box 6 type &amp; logic: It was listed as a super ring by accident, when it should be a 1 up. It is also reachable by Knuckles via the spinning top below it.&#13;
-- Fix Marble Garden Zone Act 1 Big Ring 3 logic: Knuckles can reach big ring 3 using the spinning top below it.&#13;
-&#13;
-# Misc&#13;
-- Zone items now have "Zone" appended to the end of their name&#13;
-- Fix a bug in world gen where hard mode was not be translated correctly into AP rules</content>
-    <link href="https://github.com/murshies/S3K_Archipelago/releases/tag/v0.2.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.1</id>
-    <title>Death's Door v0.5.1</title>
-    <updated>2026-12-15T13:54:23+00:00</updated>
-    <author>
-      <name>rose.as.romeo</name>
-    </author>
-    <author>
-      <name>ChrisIsAwesome</name>
-    </author>
-    <content># Death's Door Archipelago 0.5.1&#13;
-&#13;
-Use apworld 0.5.1 together with mod 0.5.1. Seeds from apworld 0.5.0 keep working with both (Universal Tracker included).&#13;
-&#13;
-## Logic (apworld deaths_door 0.5.1)&#13;
-- **Garden of Love pot puzzle** (the way to the secret garden, the Rusty Garden Trowel, the hidden pots and the Green Tablet door): the five pots can now be broken with the Rogue Daggers or the Hookshot as well as the bow. With Start With Bow off you no longer need the Reaper's Bow for it.&#13;
-- **New option: Randomize Pot Puzzle** (off by default): the Garden of Love chessboard wants five other pots in another order, and the Old Photograph's diagram is redrawn to show them. The Old Photograph is then a progression item that the secret garden (Rusty Garden Trowel, hidden pots, Green Tablet door) needs in logic. Needs mod 0.5.1.&#13;
-- **Furnace Observation Rooms - Cart Puzzle Vitality Shard Shrine** needs Fire, Bomb or the bow to hit the cart over.&#13;
-- **Flooded Fortress bridge area** (Breakable Bridges Pot, Bridge Lever, Bridge Pot, Bridge Life Seed, North West Lever, Exit Pot) needs the bow. The glitched route into the Flooded Fortress entrance needs it too.&#13;
-- **Grove of Spirits:** the way back from inside the Grove to its door (to the Hall of Doors) is in logic. Before, arriving from the Lost Cemetery side left the door marked as unreachable.&#13;
-- **Universal Tracker and Jefferson:** a Lost Cemetery Pink Key door you have opened (Central to Steadhone, Summit to Belltower) also counts as open when Jefferson comes from the other side.&#13;
-&#13;
-## Mod (ArchipelagoRandomizer 0.5.1)&#13;
-- **Goal and progress tracker:** the pause tracker (Tab / Y while paused) now opens on a page with your goal (how many goals are done and needed) and what you've collected: Life Seeds planted (with the Green Tablet door's number and the next planting check), shrines visited, Shiny Things found and Ancient Tablet locations checked, each marked when it counts for your goal, the Pink, Yellow and Green Keys you've received, plus the Ancient Tablets of Knowledge you've received, colour-coded so you can see which are missing. It's there on every seed now, not only with randomized entrances or Shop Upgrades. The panel now fully covers the pause menu behind it. With randomized entrances it opens on the door page of the area you're in; Page Up / Page Down or the triggers go to the next or previous page.&#13;
-- **Show Goal Progress** (Options Menu, on by default): a short goal list in the bottom right corner while you play.&#13;
-- **Randomize Pot Puzzle:** sets the Garden of Love chessboard to the seed's order and redraws the diagram on the back of the Old Photograph to match.&#13;
-- **Skip Cutscenes now also covers boss fights:** after the Demonic Forest Spirit, the Urn Witch, the Frog King and Betty, the cutscene that follows is cut short. You still get the souls, the Giant Soul and the way out. The Grave Digger's intro before his own fight is skipped. Intros before the other fights still play.&#13;
-- **Lord of Doors and True Ending that don't complete your goal:** their cutscenes are fast-forwarded. After the Lord of Doors you arrive at the Lost Cemetery door; after the True Ending you're back in the Camp of the Free Crows instead of on the title screen. When the ending completes your goal it plays in full.&#13;
-- **Frog King Title Trap** now stays on screen for 45 seconds (about 9 before).&#13;
-- **Lost controls:** if the game ever leaves you unable to move or open the menu, press F8 or hold both sticks (L3 + R3) for two seconds to get control back, instead of closing the game. The log notes what was holding the controls.&#13;
-- **Faster loading:** the preload behind the white screen when loading a save (Enemy Randomizer, Frog King Title Trap) now happens once per game session; loading again after returning to the title screen skips it.&#13;
-- **Fixed:** with Enemy Randomizer on, the first load of a save could drop you from the sky into the map instead of at your spawn point.&#13;
-- **Fixed:** after beating the Lord of Doors with the True Ending already done, you no longer fall into the void above the Lost Cemetery.&#13;
-- **Fixed:** a save made in front of Death's Door no longer loads without the player: it now loads at the Lost Cemetery door.&#13;
-</content>
-    <link href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.6</id>
-    <title>Death's Door v0.5.1.post2</title>
-    <updated>2026-12-15T13:54:23+00:00</updated>
-    <author>
-      <name>rose.as.romeo</name>
-    </author>
-    <author>
-      <name>ChrisIsAwesome</name>
-    </author>
-    <content># Death's Door Archipelago 0.5.6&#13;
-&#13;
-Use apworld 0.5.6 together with mod 0.5.6. Seeds from apworld 0.5.5 keep working with both (Universal Tracker included).&#13;
-&#13;
-## Logic (apworld deaths_door 0.5.6)&#13;
-- **Garden of Love pot puzzle** (the way to the secret garden, the Rusty Garden Trowel, the hidden pots and the Green Tablet door): the five pots can now be broken with the Rogue Daggers or the Hookshot as well as the bow. With Start With Bow off you no longer need the Reaper's Bow for it.&#13;
-- **New option: Randomize Pot Puzzle** (off by default): the Garden of Love chessboard wants five other pots in another order, and the Old Photograph's diagram is redrawn to show them. The Old Photograph is then a progression item that the secret garden (Rusty Garden Trowel, hidden pots, Green Tablet door) needs in logic. Needs mod 0.5.1.&#13;
-- **Furnace Observation Rooms - Cart Puzzle Vitality Shard Shrine** needs Fire, Bomb or the bow to hit the cart over.&#13;
-- **Flooded Fortress bridge area** (Breakable Bridges Pot, Bridge Lever, Bridge Pot, Bridge Life Seed, North West Lever, Exit Pot) needs the bow. The glitched route into the Flooded Fortress entrance needs it too.&#13;
-- **Grove of Spirits:** the way back from inside the Grove to its door (to the Hall of Doors) is in logic. Before, arriving from the Lost Cemetery side left the door marked as unreachable.&#13;
-- **Universal Tracker and Jefferson:** a Lost Cemetery Pink Key door you have opened (Central to Steadhone, Summit to Belltower) also counts as open when Jefferson comes from the other side.&#13;
-&#13;
-## Mod (ArchipelagoRandomizer 0.5.6)&#13;
-- **Goal and progress tracker:** the pause tracker (Tab / Y while paused) now opens on a page with your goal (how many goals are done and needed) and what you've collected: Life Seeds planted (with the Green Tablet door's number and the next planting check), shrines visited, Shiny Things found and Ancient Tablet locations checked, each marked when it counts for your goal, the Pink, Yellow and Green Keys you've received, plus the Ancient Tablets of Knowledge you've received, colour-coded so you can see which are missing. It's there on every seed now, not only with randomized entrances or Shop Upgrades. The panel now fully covers the pause menu behind it. With randomized entrances it opens on the door page of the area you're in; Page Up / Page Down or the triggers go to the next or previous page.&#13;
-- **Show Goal Progress** (Options Menu, on by default): a short goal list in the bottom right corner while you play.&#13;
-- **Randomize Pot Puzzle:** sets the Garden of Love chessboard to the seed's order and redraws the diagram on the back of the Old Photograph to match.&#13;
-- **Skip Cutscenes now also covers boss fights:** after the Demonic Forest Spirit, the Urn Witch, the Frog King and Betty, the cutscene that follows is cut short. You still get the souls, the Giant Soul and the way out. The Grave Digger's intro before his own fight is skipped. Intros before the other fights still play.&#13;
-- **Lord of Doors and True Ending that don't complete your goal:** their cutscenes are fast-forwarded. After the Lord of Doors you arrive at the Lost Cemetery door; after the True Ending you're back in the Camp of the Free Crows instead of on the title screen. When the ending completes your goal it plays in full.&#13;
-- **Frog King Title Trap** now stays on screen for 45 seconds (about 9 before).&#13;
-- **Lost controls:** if the game ever leaves you unable to move or open the menu, press F8 or hold both sticks (L3 + R3) for two seconds to get control back, instead of closing the game. The log notes what was holding the controls.&#13;
-- **Faster loading:** the preload behind the white screen when loading a save (Enemy Randomizer, Frog King Title Trap) now happens once per game session; loading again after returning to the title screen skips it.&#13;
-- **Fixed:** with Enemy Randomizer on, the first load of a save could drop you from the sky into the map instead of at your spawn point.&#13;
-- **Fixed:** after beating the Lord of Doors with the True Ending already done, you no longer fall into the void above the Lost Cemetery.&#13;
-- **Fixed:** a save made in front of Death's Door no longer loads without the player: it now loads at the Lost Cemetery door.&#13;
-</content>
-    <link href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.6"/>
-  </entry>
   <entry>
     <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.0-beta</id>
     <title>Yo-kai Watch 1 v0.5.0b0</title>
@@ -1557,6 +1388,62 @@ Development on the Steam Demo version of Casualties: Unknown has stopped. To pla
     <link href="https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.0.1"/>
   </entry>
   <entry>
+    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.3</id>
+    <title>DOOM Eternal v0.8.3</title>
+    <updated>2026-12-18T13:38:51+00:00</updated>
+    <author>
+      <name>snowzzrra</name>
+    </author>
+    <content># DOOM Eternal Archipelago v0.8.3&#13;
+&#13;
+Fixes for the Dark Lord and Icon of Sin goals completing without the boss fight, too many challenge enemies in their respective maps, room installs failing on Windows path length, mission challenge rewards missing from the menu, enemies stuck under the floor in ARC Complex, fodder running out mid-fight, Linux checks that were never sent, and much less log writing while you play.&#13;
+&#13;
+Use **Mod 0.8.3** with **Sentinel Core 2.0.2** and **APWorld 0.8.3**.&#13;
+&#13;
+## Compatibility&#13;
+&#13;
+- **APWorld 0.8.3** ships with this release. Rooms generated with APWorld 0.8.0 and 0.8.1 still work with Mod 0.8.3, but the enemy randomizer fixes only apply to rooms generated with APWorld 0.8.3.&#13;
+- Your YAMLs still work without changes.&#13;
+- No new room needed for the other fixes.&#13;
+&#13;
+## Goal&#13;
+&#13;
+- Fixed the Dark Lord and Icon of Sin goals completing without the boss fight. With auto collect, another player finishing could mark the boss as checked, and the launcher then sent your goal even if you never fought the boss. The goal now also needs the launcher to see the boss die in your game, from the fight itself or from your save showing the mission complete. The boss location still sends its item as before. If you beat the boss before updating, your save counts, so you don't need to fight it again.&#13;
+&#13;
+## Enemy randomizer (APWorld 0.8.3)&#13;
+&#13;
+- Fixed too many Pain Elementals in Taras Nabad, and the same kind of bias in other missions with enemy challenges. The enemies kept so a mission challenge stays possible (like the 3 Pain Elementals for Painkiller) were added on top of each arena's enemies and made the randomizer pick that enemy more often. They now count toward the arena's enemies and toward variety.&#13;
+- ARC Complex (Solitary Confinement) and Mars Core (Disarmament) now always keep a Revenant and three Mancubi, so those challenges can't become impossible.&#13;
+&#13;
+## Installation&#13;
+&#13;
+- Fixed room installs failing every time on some Windows PCs with "Core runtime file could not be read or installed ... No such file or directory". Files the launcher writes while updating Sentinel Core had paths longer than Windows allows unless long paths are turned on. Those paths are shorter now, and if Windows still refuses a path because of its length, the launcher says so and tells you how to turn on long paths. Fix Setup no longer repeats the same failure.&#13;
+&#13;
+## Mission menu&#13;
+&#13;
+- Fixed mission challenge rewards not showing in the mission menu for Cultist Base, Doom Hunter Base, Super Gore Nest, ARC Complex and Mars Core. The challenges always counted, but the reward text was missing.&#13;
+&#13;
+## Encounters&#13;
+&#13;
+- ARC Complex, Mario's Restaurant (the Berserk arena): fixed enemies spawning under the arena floor and never reaching you, which kept the fight from ending. Enemies that replace ones that jump up into the arena now spawn on the arena floor.&#13;
+- Fixed fodder that stopped respawning in the middle of some fights, including Slayer Gates, leaving you without ammo. Fodder now keeps coming until the fight is meant to stop it.&#13;
+- UAC Atlantica Facility, flooded lab: fixed fodder spawning forever when the Cyber Mancubus was replaced by another enemy. The replacement could spawn somewhere you couldn't reach. It now spawns on the nearby floor.&#13;
+- If a fight still doesn't end, open the console (`~`) during the fight and run `ap_finish_encounter`.&#13;
+&#13;
+## Performance and disk use&#13;
+&#13;
+- The launcher, the AP client and Sentinel Core write far less to disk during a session. Repeated log lines are written once with a count, logs rotate during long sessions instead of growing without limit, unchanged state files are no longer rewritten, and Sentinel Core only publishes its diagnostics when something actually changes.&#13;
+- The Items and Help tabs no longer refresh every second while you play, which made the launcher lag with the game running. They update when something changes.&#13;
+&#13;
+## Linux and Steam Deck&#13;
+&#13;
+- Fixed checks picked up in game that were never sent to the server. The launcher waited on a slow game-process check through Proton and stopped reading new checks until it finished. Checks are now read on their own, and a check that is waiting stays on disk until the server confirms it.&#13;
+- Support reports now show how many checks are waiting and why, and the launcher log says why the game process couldn't be confirmed.&#13;
+- Fixed two AP clients running at the same time. The Steam launch option started one and the launcher started another, which could make the client connect and disconnect in a loop. The launcher now starts the only one. Your launch option doesn't need to change.&#13;
+</content>
+    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.3"/>
+  </entry>
+  <entry>
     <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.3-beta</id>
     <title>Yo-kai Watch 1 v0.5.3b0</title>
     <updated>2026-12-18T15:39:54+00:00</updated>
@@ -1934,5 +1821,79 @@ Free code signing for open source projects, provided by
 - [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/MDAxMThiMjViMWM4ZTE2ZmEwZGZjZTJmYWEyOGMyNGY6MTc5NzYzMDkwOA==/detection)
 </content>
     <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.15"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.0</id>
+    <title>MONOMOON v0.2.0</title>
+    <updated>2026-12-19T02:13:59+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content>Mod link: https://github.com/XuaTheGrate/MONOMOONAP/releases/tag/0.2.0</content>
+    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AllPoland/unbeatAP/releases/tag/v0.10.0-alpha</id>
+    <title>UNBEATABLE Arcade v0.10.0a0</title>
+    <updated>2026-12-19T03:00:55+00:00</updated>
+    <author>
+      <name>AllPoland</name>
+    </author>
+    <author>
+      <name>estradiol-valerate</name>
+    </author>
+    <content>New songs:&#13;
+- citation needed&#13;
+- reflecting back. (seven years different remix)&#13;
+- no signal (postergirlxoxo vip)&#13;
+- proper break-beat&#13;
+- feel anything&#13;
+- STAR difficulty for memorized&#13;
+&#13;
+with Breakout Edition:&#13;
+- square up (locked in)&#13;
+&#13;
+Bug fixes:&#13;
+- (hopefully) fixed a bug that would cause the game to stop functioning if the DLC was enabled in archipelago but not installed in the game.&#13;
+&#13;
+The **client** is **compatible** with v0.4.0 through v0.10.0 apworlds! You can update the mod even if you're currently in an async!&#13;
+The **apworld** is **not compatible** with v0.9.0 clients!&#13;
+&#13;
+**Please read the YAML options carefully and test your options before joining a lobby**, since the pacing and difficulty of the apworld is very volatile. It's currently very easy to make a randomizer that is way too short or way too long.&#13;
+&#13;
+Any feedback or ideas are welcome in the "UNBEATABLE (PC)" thread in `#custom-games` in the [Archipelago Discord](https://discord.gg/8Z65BR2)!</content>
+    <link href="https://github.com/AllPoland/unbeatAP/releases/tag/v0.10.0-alpha"/>
+  </entry>
+  <entry>
+    <id>https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.1</id>
+    <title>Rift of the Necrodancer v2.2.1</title>
+    <updated>2026-12-19T03:33:15+00:00</updated>
+    <author>
+      <name>studkid</name>
+    </author>
+    <content># Bug Fixes&#13;
+- [APWorld] Fixed having health items and trap items enabled causing too many items to exist&#13;
+- [APWorld] Fixed "Song Item" group not being populated&#13;
+- [APWorld] Fixed custom song item/location groups existing when empty&#13;
+- [Mod] Fixed custom songs using color tags in their name not being properly unlocked&#13;
+- [Mod] Fixed custom songs sending vanilla song locations if the song name matches a vanilla song name</content>
+    <link href="https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/SpenserHaddad/Brotato-ArchipelagoClient/releases/tag/v0.18.2</id>
+    <title>Brotato v0.18.2</title>
+    <updated>2026-12-19T06:05:56+00:00</updated>
+    <author>
+      <name>Rampaging Hippy</name>
+    </author>
+    <content>## Changed&#13;
+&#13;
+- Undo the fix in 0.18.1. This was caused by a change in Brotato that devs reverted after I mentioned it (neat!)&#13;
+&#13;
+## Fixed&#13;
+&#13;
+- Fix an issue where saving and quitting a run, then starting a new run without going to the main menu, caused the mod to think  that any subsequent runs were being played as the character from the first run, and not sending checks for the correct locations as a result.&#13;
+</content>
+    <link href="https://github.com/SpenserHaddad/Brotato-ArchipelagoClient/releases/tag/v0.18.2"/>
   </entry>
 </feed>
