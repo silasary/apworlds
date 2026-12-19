@@ -1,9 +1,12 @@
 # Team Fortress 2 Mann vs Machine
 
 ## Latest
-- <a href="https://github.com/m-this/tf2-archipelago/releases/download/v1.18.14/tf2_mvm.apworld">Latest Version (1.18.14)</a>
+- <a href="https://github.com/m-this/tf2-archipelago/releases/download/v1.18.15/tf2_mvm.apworld">Latest Version (1.18.15)</a>
 
 ## All Versions
+
+#### v1.18.15
+- <a href="https://github.com/m-this/tf2-archipelago/releases/download/v1.18.15/tf2_mvm.apworld">https://github.com/m-this/tf2-archipelago/releases/download/v1.18.15/tf2_mvm.apworld</a>
 
 #### v1.18.14
 - <a href="https://github.com/m-this/tf2-archipelago/releases/download/v1.18.14/tf2_mvm.apworld">https://github.com/m-this/tf2-archipelago/releases/download/v1.18.14/tf2_mvm.apworld</a>

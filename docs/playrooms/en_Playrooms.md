@@ -8,7 +8,7 @@ Every purchase and milestone sends a check instead of giving its vanilla reward:
 - **Ball pits:** filling each of the 8 ball pits. The vanilla pit rewards (Sprint, Coffee Machine, Crouch, Fruit Basket) are items.
   Each room after the Playroom also needs one more copy of both Progressive Longer Days and Progressive Slow Blackout,
   in door order (Waiting Area 1, Backroom 2, Poolroom 3, School 4, Office and Hotel 5; only rooms in the seed count).
-  Crouch is needed for the Backroom's checks above 80%, since its last balls are in spots you have to crouch into.
+  Crouch is needed for the Backroom's checks above 80% and the Hotel's above 95%, since their last balls are in spots you have to crouch into.
 - **shop.exe:** every tool purchase (Flashlight, Push Broom, 3 Ball Vacuums, Hand Vacuum, Scanner, 3 Charging Stations, 8 Robot Vacuums).
 - **skills.exe:** every level of every skill (214 levels). Skills come back as *Progressive* items.
 - **Rooms are items:** each door opens with its room's *Access* item (e.g. *Waiting Area Access*). The key board in
@@ -42,7 +42,7 @@ the goal still needs Ballie too.
 Ball Hunt adds one item, the **Rainbow Scanner Mod**. Once you have it, the scanner outlines a Rainbow Ball in gold
 and plays the shop's purchase sound when its wave reaches one; before that the scanner works as normal. The Rainbow
 Balls in the Backroom, Poolroom, School, Office and Hotel need the Scanner and the Rainbow Scanner Mod in logic
-(the Backroom's also needs Crouch). The Playroom and Waiting Area ones need nothing extra.
+(the Backroom's and Hotel's also need Crouch). The Playroom and Waiting Area ones need nothing extra.
 
 Ball Hunt needs Playrooms 1.0.5 or newer.
 
@@ -112,8 +112,19 @@ The in-game computer gets an **archipelago.exe** program (desktop icon and Start
 AP save. Its tabs show your progress toward the goal, which rooms you have access to (and how much of each is
 cleaned), the equipment and upgrades you've received, and every randomized skill's levels.
 
+## Hotel Room Locks
+
+With *Hotel Room Locks* on (default), each of the Hotel's 56 rooms has a locked door. Its key is an item named after
+the room's door number (*Hotel Room 684 Key*), and picking up every ball in the room sends *Hotel: Clean Room 684*.
+The Hotel swaps its rooms around every morning; the door number, the lock and the balls all move with the room. A
+locked door rattles and tells you which key it needs. The hallways and lobby only need Hotel Access, so about a third
+of the Hotel's balls are reachable without any room key; Hotel % checks above that need the keys of rooms holding
+enough balls. Room 16 holds the Television, so cleaning it (and the Television itself) also needs Crouch.
+
 ## Logic notes
 
+- The Television collectable (Hotel) needs Crouch.
+- A room's 100% check needs every Ball Vent in that room (Waiting Area 1, Backroom 1, Poolroom 1, School 1, Office 1, Hotel 4). The Playroom has none.
 - Money is one per ball. Purchases are in logic once the rooms you can open hold enough balls to pay for that purchase and every cheaper one.
 - Skill slots need money, their tool and earlier levels (no room requirements). Shop slots keep their vanilla unlock rules (room access, tools, full pits), except room requirements for removed rooms.
 - No ball pit is in logic until you have level 1 of any three hand upgrades (Quick Hands, Big Pockets, Quick Grab,

@@ -6,7 +6,7 @@ You are just one of the thousands of test subjects sent to die. You are expendab
 
 
 ## Downloads
-- <a href="https://github.com/Nichologeam/CUAP/releases/download/v0.14.0/casualtiesunknown.apworld">Latest Version (0.14.0)</a>
+- <a href="https://github.com/Nichologeam/CUAP/releases/download/v0.14.1/casualtiesunknown.apworld">Latest Version (0.14.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
