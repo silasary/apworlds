@@ -2,130 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-19T06:16:55.876882+00:00</updated>
+  <updated>2026-12-19T12:18:32.575618+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.0-beta</id>
-    <title>Yo-kai Watch 1 v0.5.0b0</title>
-    <updated>2026-12-15T14:15:50+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.4.1-beta...v0.5.0-beta&#13;
-&#13;
-The biggest update so far: the doors of Springdale can be shuffled, Katie is playable, the music can be shuffled, and a new goal condition joins the others.&#13;
-&#13;
----&#13;
-&#13;
-### **Randomize Warp (new, `randomize_warp`, off by default)**&#13;
-&#13;
-The doors between maps are shuffled. Walk into the Banter Bakery from Uptown and you may come out in the Museum, a back alley of Downtown, or the Abandoned Tunnel.&#13;
-&#13;
-### **What is shuffled**&#13;
-- Doors are shuffled **in pairs**: a door leads to another place, and the door there leads back to where you came from.&#13;
-- Shops, houses, apartments, back alleys, the Underground Waterway's entrances, the dungeons' main entrances, the road between Uptown and Mount Wildwood and the streets' ways out all mix.&#13;
-- **Your own house's door to Uptown stays** as it is. When you play Nate, Katie's house is shuffled like any other door, and the other way round.&#13;
-- Not shuffled:&#13;
-  - the floors of one building;&#13;
-  - the inside of a dungeon (Old Mansion, Construction Site, Nocturne Hospital, Museum, Infinite Inferno...);&#13;
-  - the Telemir mirror between Breezy Hills and the Museum;&#13;
-  - the train;&#13;
-  - Yo-kai World.&#13;
-&#13;
-### **The rules the shuffle follows**&#13;
-- **No trap.** Every place a door can take you to in logic has a way back home on foot, with what you can have at that point: chapter, Watch rank, day or night, items. A shuffle that breaks this is repaired before the seed is written.&#13;
-- **Every chapter can be finished**, and every check is in logic at some point.&#13;
-- A dead end (a one-door shop) never hangs on another dead end.&#13;
-- A door never leads back to its own partner, so you never get the base game's door by chance.&#13;
-&#13;
-### **A place keeps its own rules, wherever its door now is**&#13;
-- A place shut at night stays shut at night through its new door: the Banter Bakery, Jungle Hunter, Candy Stop, Arcadia, the Settle In Bookstore, Superior Style, the Museum, and more.&#13;
-- A place only open at night, such as the Construction Site or Whatta Find, opens only at night.&#13;
-- A place behind a **Watch Lock** asks for the same rank at its new door. The game's own message tells you so: "This won't open with your current Watch Rank...".&#13;
-- The Museum Ticket is still asked for at the Museum's main entrance.&#13;
-&#13;
-### **The story's own blocks**&#13;
-- Chapter 1 plays as in the base game until the School Janitor hands over the Black Syrup. After that, its "I don't need to go there right now" roads open.&#13;
-- From chapter 2 on, the story's road refusals on shuffled doors are lifted (56 of them). The scenes themselves still play.&#13;
-- Mirapo on First Visit and the Mirapo Warp Button are turned on: **Help → Map Warp** takes you back to any Mirapo you woke, from anywhere.&#13;
-&#13;
-### **Logic**&#13;
-- `area_in_logic_from_chapter` (0 to 11, default 1): a place the base game opens in chapter C is expected from chapter C minus this number, never before chapter 2. 0 keeps each place in its own chapter. 11 expects everything as soon as a door leads there.&#13;
-- The logic only walks through places already expected ("rings around Uptown"), and keeps day and night apart along a route.&#13;
-- **Hints show the route**: "Banter Bakery, Slot 2 - route: Uptown Springdale door 9 -&gt; The Catwalk door 2 -&gt; Banter Bakery". The doors are counted from your house, and numbered as the game lists them.&#13;
-&#13;
-### **Spoiler and client**&#13;
-- The spoiler log lists every shuffled door, where it now leads, and where it led in the base game.&#13;
-- `/warps` in the client writes two text files: every door, and the doors you have walked.&#13;
-&#13;
----&#13;
-&#13;
-### **Katie (new, `character`)**&#13;
-- `character: katie` plays Katie; `nate` (the default) plays Nate. Pick the same child when the game asks at the start of a new save.&#13;
-- Katie gets **her own Bicycle**: with `start_with_bicycle`, or when the Bicycle comes from the multiworld.&#13;
-- The Mirapo of **her room** is the one woken first with Mirapo on First Visit.&#13;
-- With Randomize Warp, her run starts from her house (Forester House) and the logic follows **her** story. Her chapter phases differ from Nate's.&#13;
-- Where the game has a Nate version and a Katie version of the same moment (at school, on the beach, in Noko Hunt!...), both send the same check.&#13;
-&#13;
----&#13;
-&#13;
-### **Goal: Black Oni (new, `goal_black_oni`, off by default)**&#13;
-- To win, also beat **Orcanos**, the black oni of Terror Time. It counts once its boss page in the Medallium fills, like McKraken and Wobblewok.&#13;
-- It adds to the Goal Boss and to the other goal conditions. `/goal` shows it with them.&#13;
-&#13;
----&#13;
-&#13;
-### **Randomize Music (new, `randomize_music`, off by default)**&#13;
-- The music is shuffled in three groups, so a piece only ever takes the place of one of its kind:&#13;
-  - the **40 looping tracks**: streets, houses, shops, battles, bosses, Terror Time...;&#13;
-  - the **8 one-shot pieces**: title theme, ending, scenes, dance results;&#13;
-  - the **14 jingles**: item, level up, quest, evolution...&#13;
-- Voices, sound effects and ambiences stay. So does the silence the game plays on purpose.&#13;
-- The client copies the music from your RomFS dump (`snd/product/stream`, beside `yw1_a.fa`) into Azahar's mods folder, and removes it again for a seed without the option.&#13;
-&#13;
----&#13;
-&#13;
-### **Medallium hints**&#13;
-- A Medallium hint now **starts with the earliest way to get that Yo-kai in logic**:&#13;
-  - a place: "Blossom Heights (Sunshine Station [trash cans, cars] 24.38%)";&#13;
-  - an evolution, with the earliest place of its base form: "evolve Negasus at level 20 [Negasus: Breezy Hills]";&#13;
-  - a fusion, with the earliest place of each ingredient;&#13;
-  - a gift from the story or a quest, with its chapter;&#13;
-  - a legendary, with the eight Yo-kai of its seal.&#13;
-- With Randomize Warp, the route to that place follows.&#13;
-&#13;
----&#13;
-&#13;
-### **Logic and quests**&#13;
-- **No quest waits on a consumable any more.** Using up the last copy of an item a quest asked for could block its check for good, for example in "Y-Cola to the Rescue!". Key items, bugs and fish are still asked for. Favors (the "show me a Yo-kai" requests) are not checks and stay as in the base game.&#13;
-- **"Marry Me Someday?"** no longer needs a ring in your bag to go on.&#13;
-- **Baku and the Old Mansion**, after a beta tester's report:&#13;
-  - Baku needs the Old Mansion Key, in logic and in the game. Watch rank D alone no longer lets you in.&#13;
-  - The attic's chests 2 and 3 are in logic from chapter 4, with neither key nor rank.&#13;
-  - Chests 1 and 5 need rank D.&#13;
-  - Chest 4 needs rank D **or** the key, in the apworld and in PopTracker.&#13;
-- **Underground Waterway**: chests 8 and 10 need Watch rank C, the only way to them.&#13;
-- **Nom Burger**: its shop lines are in Downtown and in logic from chapter 6, not chapter 7.&#13;
-&#13;
----&#13;
-&#13;
-### **Fixes**&#13;
-- **Chapter 9 festival**: the stalls and their people are back. The time unlock of chapter 9 no longer hides them, and you can still switch between day and night.&#13;
-- **Chapter 4 objective pins** stay on the three people who hand over the Watch's parts until you have talked to them, even when the multiworld already gave you the part. Those talks are checks.&#13;
-- **"Get the Ball Back!"**: the boy still hands over his check if you already hold the Soccer Ball.&#13;
-- Pretty Rib, Sheet Music and Love Poetry: their search spots were already opened this way.&#13;
-&#13;
----&#13;
-&#13;
-### **PopTracker**&#13;
-- In each district's page, that district's own tab comes first (the Uptown tab in the Uptown page...).&#13;
-- The item grid has six columns, so the icons are smaller.&#13;
-- The maps leave room under their lowest groups, so a big group near the bottom of a map (Uptown's Main Street) shows all its checks, even on a small screen.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.0-beta"/>
-  </entry>
   <entry>
     <id>https://github.com/Mekurushi/Archipelago_Pokepark/releases/tag/1.2.11</id>
     <title>PokePark v1.2.11</title>
@@ -1895,5 +1776,18 @@ Any feedback or ideas are welcome in the "UNBEATABLE (PC)" thread in `#custom-ga
 - Fix an issue where saving and quitting a run, then starting a new run without going to the main menu, caused the mod to think  that any subsequent runs were being played as the character from the first run, and not sending checks for the correct locations as a result.&#13;
 </content>
     <link href="https://github.com/SpenserHaddad/Brotato-ArchipelagoClient/releases/tag/v0.18.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/threeandthreee/Archipelago/releases/tag/14.1.2</id>
+    <title>Links Awakening DX Beta v14.1.2</title>
+    <updated>2026-12-19T06:46:48+00:00</updated>
+    <author>
+      <name>zig</name>
+    </author>
+    <author>
+      <name>threeandthree</name>
+    </author>
+    <content>Fix logic for `overworld: open_beach`</content>
+    <link href="https://github.com/threeandthreee/Archipelago/releases/tag/14.1.2"/>
   </entry>
 </feed>
