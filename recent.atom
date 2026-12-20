@@ -2,108 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-20T00:23:10.523762+00:00</updated>
+  <updated>2026-12-20T06:18:15.486653+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.3</id>
-    <title>Final Fantasy Resonance v1.1.3</title>
-    <updated>2026-12-16T19:52:12+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the fourth tester build on the 1.1 line - it finishes the skill shuffle that started with party skills in v1.1.1. Vision awakenings and Mastery Ranks can now be checks and items too, and there's a switch that throws the characters' skills and the Visions' skills into one big pool. It's all off by default.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.3, build `7886577e`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.3, build `73906f07`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from the same release. The mod logs `version 1.1.3 (build 7886577e)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.3 (build 73906f07)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- I tested on the game as updated on 2026-12-10. I played the awakening shuffle on UE4SS v4.0.0, and most of the Mastery Rank and mixed chaos work on v3.0.1 Beta.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### Vision awakenings&#13;
-&#13;
-Set `shuffle_vision_awakening` to `vanilla` or `chaos`.&#13;
-&#13;
-- Each Vision's awakenings 1 to 3 become checks, sent when the moogle awakens it. That's up to 78 checks, and the pool has enough Magicite for every Vision in the seed.&#13;
-- An awakening's skills come with its item. They work as soon as it arrives, even if you haven't been to the moogle yet. Until then, that level only shows a copy of one of the Vision's own starting skills.&#13;
-- In the menus, a gold star is an awakening you did at the moogle. A small blue star in the middle means its item has arrived. The Awakening Level tab also shows what each check holds.&#13;
-- `chaos` deals every Vision's skills out among the Visions first, including the ones they start with.&#13;
-- `vision_awakening_items` picks one progressive item per Vision (the default) or one item per awakening.&#13;
-&#13;
-### Mastery Ranks&#13;
-&#13;
-Set `shuffle_mastery_ranks` to `vanilla` or `chaos`.&#13;
-&#13;
-- The ranks that teach a skill (1, 3, 5, 7 and 9) become checks, sent when a character earns the MRP. The skill comes with the rank's item and works at any rank.&#13;
-- `mastery_rank_checks: any_character` (the default) gives up to 104 checks. The first character to reach a rank sends it, and the item works for everyone who equips that Vision.&#13;
-- `mastery_rank_checks: each_character` gives everyone their own checks and items, which is up to 832 checks at the default cutoff. Save it for long seeds.&#13;
-- `mastery_rank_cutoff` (7 by default) leaves the ranks past it alone.&#13;
-- `chaos` deals the rank skills out among the Visions first.&#13;
-- A Vision's Mastery Bonuses list shows what each check holds, and which rank skills you're still missing.&#13;
-&#13;
-### Mixed skill chaos&#13;
-&#13;
-Set `mixed_skill_chaos: true`. The characters and the Visions share one pool, so Rain can learn a Vision's Blade Dance and Cloud can come with Fina's Arcane Guard. It sets party skills and Vision awakenings to chaos for you. The Mastery Rank skills join in only if you also turn on `shuffle_mastery_ranks`.&#13;
-&#13;
-Characters can learn passives this way, and those are always on and cost no AP. Limit Bursts stay with their characters. Signature moves like Cloud's Braver always land on a Vision, because the game won't list them in a character's battle menu.&#13;
-&#13;
-### Also changed&#13;
-&#13;
-- Logic only counts a continent's unlock once you can get to that continent, so a start on Gronoa, Pharm or Mysidia without the Airship no longer expects tougher bosses or higher levels too early.&#13;
-- Odin's Shadow and Bahamut are only in logic once Lux is.&#13;
-- The rows for your checks in the Level Up window have the Archipelago logo.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- In a mixed chaos seed, when a character receives a passive (something like "Rain: HP +20%"), does it do anything in battle, and does it show up in a menu? I've seen a passive work on a character through a test command, but haven't confirmed one that came as an item.&#13;
-- Play a seed with any of the new options. Do skills show up on the right character or Vision once the item arrives, and do they still work after you save and load?&#13;
-- Watch for a skill you haven't received, and for a check that goes out early or not at all.&#13;
-- Try `mastery_rank_checks: each_character` and swap Visions between characters. The abilities menu should only list what the open character has.&#13;
-- If a Master Skill from rank 9 comes up in a chaos seed, does it give the dealt skills?&#13;
-- Does the Universal Tracker logic match what you can reach?&#13;
-- Send `UE4SS.log` for anything odd. The lines to look for start with `[FFRAP] skills:`, `[FFRAP] awakening:` and `[FFRAP] mastery`.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine. I'll fix it after the 1.1 feature work.&#13;
-- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They come back as soon as you leave the screen.&#13;
-- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/MaragonMH/Archipelago/releases/tag/XenoX0.3.4</id>
-    <title>Xenoblade X v0.3.4</title>
-    <updated>2026-12-16T22:02:03+00:00</updated>
-    <author>
-      <name>Maragon</name>
-    </author>
-    <author>
-      <name>Nina</name>
-    </author>
-    <content>- Removed unobtainable shop augment locations&#13;
-- Decreased the augment and blueprint item requirements to 1&#13;
-- Increased enemy level logic precision&#13;
-- Added logic for augments and blueprints&#13;
-- Added more internal systems for temporary logic instances</content>
-    <link href="https://github.com/MaragonMH/Archipelago/releases/tag/XenoX0.3.4"/>
-  </entry>
   <entry>
     <id>https://github.com/chikakoo/Turok-2-AP-World/releases/tag/v0.6.2</id>
     <title>Turok 2 v0.6.2</title>
@@ -1737,5 +1640,43 @@ None for now...&#13;
 # Changelog&#13;
 - The current Stable release of Manual doesn't handle `|Item Name:ALL|` correctly. As a result, the logic for the Star of the Endless Void Achievement has been slightly tweaked so it should no longer be in logic much earlier than it should be.</content>
     <link href="https://github.com/WolfBoi008/One-More-Night/releases/tag/3.2.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.5</id>
+    <title>Nine Sols v0.7.5</title>
+    <updated>2026-12-20T02:26:26+00:00</updated>
+    <author>
+      <name>IxrecsRandomizers</name>
+    </author>
+    <content>For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).&#13;
+&#13;
+- Fixed a potential softlock with the FGH&lt;-&gt;FU elevators by auto-unlocking them when arriving via ER. This was fixed in 0.7.1 for several other elevators with a hack point, but at the time we thought only "one-way shortcut elevators" were affected, so we missed these two.&#13;
+- Adding missing logical connections from upper left FPA to lower left FPA. (thanks @FlanniScarlet)&#13;
+- Added a missing logical connection for riding the CTH elevator up to the Upper Left Exit. (thanks @a1s4aaron1)&#13;
+- Deleted an incorrect logical connection that assumed you could simply fall down to "CTH: Large Elevator Shaft" from CTH's upper left entrance. This assumption was probably safe before ER, but now there's no way for logic to know if you can get back to that entrance while leaving the elevator at the bottom.&#13;
+- `medium` and `ledge_storage` logic now allow reaching "AM: Tianhuo Flower" by breaking the one-way barrier and jumping down the shaft you normally climb up, potentially including hover tricks to skip the zipline. (thanks @FlanniScarlet)&#13;
+- The "AM - Under Left Exit Rope" to "Left Exit" connection has been corrected to no longer require Nymph, and allow bow hover on `medium`.</content>
+    <link href="https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.14</id>
+    <title>HydraUTBridge v0.7.0b14</title>
+    <updated>2026-12-20T05:12:49+00:00</updated>
+    <author>
+      <name>SWCreeperKing</name>
+    </author>
+    <content>## Reminder: Autoupdater only updates to beta when the `Use Beta Branches` setting in `Main Settings` is enabled&#13;
+&#13;
+Changed:&#13;
+- Text Client: Max message send speed 1/frame -&gt; 10/frame&#13;
+- Text Client: Default msg text set to "[Loading...]"&#13;
+- Removed more CallDeferreds&#13;
+&#13;
+Fixed:&#13;
+- Slot View: Freezing Hydra when a big release/!status was ran&#13;
+&#13;
+Follow the [readme](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite/blob/master/README.md&gt;) for instructions and feature list&#13;
+[v0.7.0 Release blockers](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite/milestone/2&gt;)</content>
+    <link href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/tag/v0.7.0-beta.14"/>
   </entry>
 </feed>

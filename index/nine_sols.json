@@ -664,6 +664,21 @@
       "title": "0.7.4",
       "version_simple": "0.7.4",
       "world_version": "0.7.4"
+    },
+    "0.7.5": {
+      "created_at": "2026-12-20T02:26:26Z",
+      "description": "For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).\r\n\r\n- Fixed a potential softlock with the FGH<->FU elevators by auto-unlocking them when arriving via ER. This was fixed in 0.7.1 for several other elevators with a hack point, but at the time we thought only \"one-way shortcut elevators\" were affected, so we missed these two.\r\n- Adding missing logical connections from upper left FPA to lower left FPA. (thanks @FlanniScarlet)\r\n- Added a missing logical connection for riding the CTH elevator up to the Upper Left Exit. (thanks @a1s4aaron1)\r\n- Deleted an incorrect logical connection that assumed you could simply fall down to \"CTH: Large Elevator Shaft\" from CTH's upper left entrance. This assumption was probably safe before ER, but now there's no way for logic to know if you can get back to that entrance while leaving the elevator at the bottom.\r\n- `medium` and `ledge_storage` logic now allow reaching \"AM: Tianhuo Flower\" by breaking the one-way barrier and jumping down the shaft you normally climb up, potentially including hover tricks to skip the zipline. (thanks @FlanniScarlet)\r\n- The \"AM - Under Left Exit Rope\" to \"Left Exit\" connection has been corrected to no longer require Nymph, and allow bow hover on `medium`.",
+      "download_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/0.7.5/nine_sols.apworld",
+      "has_manifest": true,
+      "hash_sha256": "2181db72f4a4a5d0bf06cd72062c38b38ad30a62a62dcb3ee1e33b72f5320ee9",
+      "html_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/0.7.5",
+      "minimum_ap_version": "0.6.7",
+      "size": 3671503,
+      "source_url": "https://api.github.com/repos/IxrecsRandomizers/NineSolsArchipelagoRandomizer",
+      "tag": "0.7.5",
+      "title": "0.7.5",
+      "version_simple": "0.7.5",
+      "world_version": "0.7.5"
     }
   },
   "webworld_theme": "ocean"

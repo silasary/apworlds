@@ -1,9 +1,12 @@
 # None
 
 ## Latest
-- <a href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.13/HydraUTBridge.apworld">Latest Version (0.7.0b13)</a>
+- <a href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.14/HydraUTBridge.apworld">Latest Version (0.7.0b14)</a>
 
 ## All Versions
+
+#### v0.7.0b14
+- <a href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.14/HydraUTBridge.apworld">https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.14/HydraUTBridge.apworld</a>
 
 #### v0.7.0b13
 - <a href="https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.13/HydraUTBridge.apworld">https://github.com/SWCreeperKing/HydraTextClient_Rewrite/releases/download/v0.7.0-beta.13/HydraUTBridge.apworld</a>
