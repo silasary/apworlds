@@ -316,6 +316,51 @@
       "title": "v0.5.6-beta (Minor Fixes)",
       "version_simple": "0.5.6",
       "world_version": "0.5.6b0"
+    },
+    "v0.5.7-beta": {
+      "created_at": "2026-12-20T14:04:18Z",
+      "description": "**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.6-beta...v0.5.7-beta\r\n\r\n> **Emergency fix for Randomize Warp.** If you play with `randomize_warp`, **update the apworld before you generate a new seed**. Seeds without Randomize Warp never had this problem.\r\n\r\n---\r\n\r\n### **Randomize Warp: the festival's stands**\r\n- The **festival's stands** on Mount Wildwood only open in **chapter 9**, but the logic counted them as soon as you could reach the mountain. A seed could put an item you needed there, **even a story key**, and block you.\r\n- They now wait for chapter 9, whatever `area_in_logic_from_chapter` says.\r\n- The **Talisman Man's shop** had the same problem. It now waits for chapter 4 and his quest.\r\n- The generator, the hints and PopTracker all follow the new rule.",
+      "download_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.7-beta/yokai_watch_1.apworld",
+      "has_manifest": false,
+      "hash_sha256": "1f7859f1ec5d7d28a5e7421b7fa51fd55e69b2428b839d406c9b57711ebccddd",
+      "html_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.7-beta",
+      "prerelease": true,
+      "size": 6891182,
+      "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
+      "tag": "v0.5.7-beta",
+      "title": "v0.5.7-beta (Emergency Fix)",
+      "version_simple": "0.5.7",
+      "world_version": "0.5.7b0"
+    },
+    "v0.5.8-beta": {
+      "created_at": "2026-12-20T15:31:04Z",
+      "description": "**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.7-beta...v0.5.8-beta\r\n\r\nThe Yo-kai you could only get from the **Crank-a-kai** now walk around Springdale.\r\n\r\n---\r\n\r\n### **Yo-kai Spawn Randomizer (YSpR): 23 new wild Yo-kai**\r\n- **23 Yo-kai** that the base game only gives through the Crank-a-kai or a code can now be **met, fought and befriended in the wild**:\r\n  - **Pandanoko**\r\n  - the gem cats: **Sapphinyan, Emenyan, Rubinyan, Topanyan, Dianyan**\r\n  - the eight Yo-kai of **Gilgaros' seal**: **Cruncha, Frostail, Goldenyan, Damona, Auntie Heart, Count Cavity, Eterna, Shad. Venoct**\r\n  - **Corptain, Skranny, Bruff, Robonyan, Hungramps, Grainpa, Chippa, Awevil, Skreek**\r\n- Each one placed in the wild **leads a group** somewhere, so you can see it walking on the map.\r\n- They only take the room that is left: **no wild Yo-kai loses its place**.\r\n- The **Crank-a-kai** itself does not change.\r\n\r\n---\r\n\r\n### **How many will you meet?**\r\n- With YSpR and the `Rank` of the Yo-kai Status Randomizer: **all 23**.\r\n- With YSpR alone: **about 16**, because the base game has few places for rank S Yo-kai. With `evolution_randomization` on `pairs`, the others evolve from a Yo-kai you can meet.\r\n- With the **Legendary Randomizer**, some of them can become legendary. Those come from their seal instead.\r\n\r\n---\r\n\r\n### **Medallium Sanity**\r\n- The Medallium entries of these Yo-kai are now in logic once you can reach them, so they can hold important items. The hints and PopTracker know where they are.\r\n\r\n---\r\n\r\n### **README**\r\n- A new section, **Crank-a-kai Yo-kai in the wild**, lists them and explains the rules.",
+      "download_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.8-beta/yokai_watch_1.apworld",
+      "has_manifest": false,
+      "hash_sha256": "c45153dc4e337ca9d4cd0596a4df18f37b79422ed61c73df4474de9b748b7fbf",
+      "html_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.8-beta",
+      "prerelease": true,
+      "size": 6892977,
+      "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
+      "tag": "v0.5.8-beta",
+      "title": "v0.5.8-beta (Minor Additions)",
+      "version_simple": "0.5.8",
+      "world_version": "0.5.8b0"
+    },
+    "v0.5.9-beta": {
+      "created_at": "2026-12-20T16:57:40Z",
+      "description": "**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.8-beta...v0.5.9-beta\r\n\r\nLogic fixes for **Randomize Warp**: the school, Downtown, the Infinite Inferno and the Old Mansion attic.\r\n\r\n---\r\n\r\n### **The school**\r\n- **By day it is open**: no School Keys needed. The checks of **School Pranks** and **Chickens Take Flight!** were wrongly out of logic without them.\r\n- **By night it waits for chapter 9**, with the **School Keys**. The game shuts the school at night until then, but the logic counted its chests too early, so a seed could put an item you need in there.\r\n- The **ends** of those two quests no longer ask for the School Keys without Randomize Warp either.\r\n\r\n---\r\n\r\n### **Downtown Springdale**\r\n- With Randomize Warp, **Dad's Papers** only open the **train**. The logic asked for them everywhere Downtown, even when a door took you there: Behind Frostia's Place was yellow in PopTracker, for example. It no longer does.\r\n- This also held back **every place whose way goes through Downtown** on your seed: the Old Mansion, Shopper's Row, Breezy Hills, Yo-kai World... They are in logic again as soon as a door leads there.\r\n\r\n---\r\n\r\n### **The Infinite Inferno**\r\n- With Randomize Warp, the **Shack Key** only opens the shack of **Prayer's Peak Tunnel**. A door that leads straight to the Inferno no longer asks for it: its chests, Yo-kai and bosses are in logic without the key.\r\n- If a door takes you **inside the shack**, you need the key to get out to the river and the other warp.\r\n- With the **Wobblewok** goal, the logic now makes sure you can reach him.\r\n\r\n---\r\n\r\n### **Old Mansion attic**\r\n- With Randomize Warp, its chests follow the same rule as without it: chests 2 and 3 ask for nothing, 1 and 5 for Watch rank D, 4 for rank D or the **Old Mansion Key**. Its Yo-kai still ask for the key.\r\n\r\n---\r\n\r\n### **Chapter 4: the Hot Springs**\r\n- *\"I guess it's not open at night\"*: the Hot Springs only open at night once the **Terror Time** of chapter 4 is over. With Randomize Warp you could get there before it had started. It now starts much sooner after you leave home.\r\n- **Stuck there in a seed you are already playing?** Walk around **outside at night** (Uptown Springdale, for example) until Terror Time starts, escape, then go back to the Hot Springs **at night**.\r\n\r\n---\r\n\r\n### **Client**\r\n- `/warps` still writes the door spoiler in Archipelago's `output` folder. You can now choose where: `/warps C:\\My folder`, or `/warps name` for a folder inside `output`.\r\n- `/patch` now accepts a Windows path typed with `\\`.\r\n- **New debug command, `/tp`**: `/tp Downtown Springdale` teleports you to a place's main door, `/tp Downtown Springdale 12` to its door 12 (the numbers of `/warps` and the hints). Walk a few steps and you leave. `/tp list` names every place. It ignores the logic and the story, so save first.\r\n\r\n---\r\n\r\n### **PopTracker**\r\n- The tracker follows the same rules, with the pack made for your new seed.",
+      "download_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.9-beta/yokai_watch_1.apworld",
+      "has_manifest": false,
+      "hash_sha256": "d0fe6e7c4baff57d23ddb3f2a76c8c7ccad308408711a4abcaf0337b94baf36f",
+      "html_url": "https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.9-beta",
+      "prerelease": true,
+      "size": 6905496,
+      "source_url": "https://api.github.com/repos/AntOne147C/YokaiWatch1-Archipelago",
+      "tag": "v0.5.9-beta",
+      "title": "v0.5.9-beta (Multiple Fixes & Additions)",
+      "version_simple": "0.5.9",
+      "world_version": "0.5.9b0"
     }
   },
   "webworld_theme": "grass"

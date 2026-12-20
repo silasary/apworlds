@@ -2,330 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-20T12:18:39.850849+00:00</updated>
+  <updated>2026-12-20T18:16:21.286731+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.0</id>
-    <title>Kirby &amp; The Amazing Mirror v1.0.0</title>
-    <updated>2026-12-17T15:38:16+00:00</updated>
-    <author>
-      <name>Harrison Sherwin</name>
-    </author>
-    <content>Official `v1.0.0` release of Kirby &amp; The Amazing Mirror for Archipelago, promoted from verified `v1.0.0-rc3` at reviewed `main` commit `88e0b230ddef464553b370c97b229324ddfeeb39`.
-
-### Downloads and compatibility
-- **kirbyam.apworld** is the installable world package and includes the committed regional base patches, not a full game ROM.
-- Requires Archipelago **0.6.8** or later. Supports `us` (`AGB-B8KE`), `us-vc`, `eu` (`AGB-B8KP`), `eu-vc`, and `jp-rev1` (`AGB-B8KJ`, rev 1) ROMs.
-- **kirbyam.provenance.json** records the source commit, official workflow run, and package checksum. **kirbyam.attestation.jsonl** supplies signed verification for the package and receipt; neither is needed for ordinary play.
-- GitHub's source-code archives are repository snapshots, not replacements for the APWorld.
-
-## v1.0.0
-
-### New Features
-- **Random Starting Mirror:** On by default. The tutorial World Map chest gives you a random usable Central Circle connection. The original Room 1-01 mirror needs its own connection (PR #1156).
-- **Multi-Region &amp; Virtual Console ROM Support (`us`, `us-vc`, `eu`, `eu-vc`, and `jp-rev1`):** North American Virtual Console, European retail and Virtual Console (`AGB-B8KP`), and Japanese Rev 1 (`AGB-B8KJ`, rev 1) releases of *Kirby &amp; The Amazing Mirror* are now supported alongside the North American retail (`AGB-B8KE`) release, with automatic ROM detection when patching and connecting (Issues #93, #96, #97, #98, #99, #100, #101, #102).
-- **Random Starting Abilities:** With Ability Gating on, you can choose to start with a chosen number of distinct random ability unlocks instead of finding them in the item pool. Zero by default. (Issue #915).
-- **Retain Ability on Hit:** New default-off option under *Make the game easier*. Human players keep their current Copy Ability when taking non-lethal damage, slipping, or being grabbed instead of dropping an ability star. Voluntary Select drops, Sleep (including Narcolepsy), Droppy's ability steal, single-use abilities, death, and CPU Kirbys keep their normal behavior. Embedded in the ROM so it works offline (Issue #1132).
-- **Goal Rework (`Require Dark Mind` &amp; `Clear a Number of Goal Rooms`):** Added `clear_goal_rooms` (`required_goal_rooms` 1–16, default 8) to win by clearing a target number of distinct Goal Game rooms, added `require_dark_mind` (default on) for Area Boss goals so area bosses award vanilla Mirror Shards and grant all remaining Mirror Shards to finish Dark Mind once defeated (removing boss checks and shards from the AP pool only when active), and added a client notification when Dark Mind is ready (Issue #1205).
-  - **See your goal progress:** `/goal` counts boss defeats for the boss-count goal and shows progress toward 100% completion, with an alphabetical hint or the full list at ten or fewer remaining. Random boss names stay hidden in the player-facing display unless you use `/goal reveal` (PRs #1133 and #1175; Issue #1174).
-- **More Kirby colors:** 38 new palettes bring the total to 65. Browse the [full color gallery](https://github.com/hasherwi/Archipelago-kirbyam/blob/main/worlds/kirbyam/docs/color-palettes.md) (PR #1135).
-- **More traps and trap control:** Exclude individual trap types. Narcolepsy replaces your current ability with Sleep; Random Teleport sends you to a safe room you can already reach in the seed's logic (Issues #696, #1040 and #1113).
-- **Location Requirements Reference Doc:** Added player-facing tables in `docs/location-requirements.md` listing every non-Room Sanity and Room Sanity check with links to WiKirby and exact minimal item requirements from Central Circle under Standard Logic and Advanced Logic (`tools/build_location_requirements_doc.py`).
-- **Ionium Lobby Readiness:** Verified Kirby &amp; The Amazing Mirror against [Ionium](https://ap-lobby.ionium.us/) compliance checks with permanent regression tests and staged index configuration (Issue #902; PR #1219).
-- **Option Preset Templates (`Beginner`, `Standard`, and `Challenge`):** Added built-in Archipelago option presets—emitted under `Presets/` when generating template settings and available on the WebHost options page—featuring `Beginner` (all maps, retain ability on hit, 5 random starting abilities), `Standard` (shuffled enemy/statue abilities, Room Sanity), and `Challenge` (Advanced Logic, traps, 200% enemy HP, 3 starting HP, shuffled abilities/statues, Room Sanity) (Issue #909; PR #1223).
-
-### Improvements
-- **Standardized item, location, room, and Universal Tracker region names (Issue #1150):**
-  - **Items:** Renamed `1 Up` to `1-Up`, `Narcolepsy` to `Narcolepsy Trap`, `Vitality Counter #1`–`#9` uniformly across all nine counters, `Spray Paint: &lt;Color&gt;` across all 14 native colors, `&lt;Area&gt; Room &lt;DD&gt; - Lever Wall` (removing redundant area numbers), `Rainbow Route Room 01 - Hub Connection`, and `Copy Ability Room Access` to `Copy Ability Room`.
-  - **Locations:** Renamed all 15 Big Chests (`&lt;Area&gt; &lt;RoomLabel&gt; - Big Chest`, `Rainbow Route Hub Room (East) - Big Chest`, and `Tutorial - Big Chest`) and all 65 Small Chests (`&lt;Area&gt; &lt;RoomLabel&gt;[ (&lt;Compartment&gt;)] - Small Chest[ #N]`, including former Spray Paint and Music Sheet chests) purely by size and location instead of vanilla contents, renamed the 8 area boss defeat checks to `Defeat &lt;Boss&gt;` (including `Defeat Master Hand and Crazy Hand`), removed redundant area digits from Room Sanity (`&lt;Area&gt; - &lt;RoomLabel&gt;`) and lever checks (`&lt;Area&gt; - Lever`), named multi-hub rooms directionally (`&lt;Area&gt; - Hub Room - &lt;Direction&gt;`), used Title Case parenthesized compartments such as `(Lower)`, and enforced contiguous Small Chest numbering without `#1` on solo chests.
-  - **Regions &amp; Entrances:** Exposed human-readable area, room, subroom, and entrance labels in Universal Tracker and spoiler logs (replacing raw `REGION_*` / `ROOM_*` / `__LOGIC__` identifiers) and bumped `tracker` schema version and trap catalog version to `3`.
-- **Boards-only locked mirror overlay:** Locked inter-area mirrors now draw only the wooden boards overlay on top of the existing mirror frame instead of drawing a second overlapping frame (Issue #1196).
-- **Reduced in-game frame lag:** Cached AP overlay item, statue, mirror, key-object, palette, and save-state checks in EWRAM, added fast-path guards on per-frame native hooks, and upgraded eligible GBA `CpuSet` and palette transforms in the regional base patches to lower missed-VBlank frame drops across rooms and connected play (Issue #1195).
-- **Faster starting and backlog item delivery:** Precollected items whose state is already reconciled in RAM (such as maps from `start_with_all_maps`, starting abilities, the Rainbow Route Area Key, and starting Vitality) advance without redundant per-item mailbox round-trips, and remaining delivery backlogs drain in bounded bursts instead of waiting a full watcher cycle per item (Issue #1194).
-- **Clearer YAML options:** Reword YAML option groups and goal sub-options for more clarity (Issue #1192).
-- **Logic:**
-  - **Better route logic:** Candy Constellation 9-12’s Small Chest has more verified ability routes. If the seed can’t guarantee one, the western Bomb Block also opens the seal for Normal Kirby. Phone-dependent checks require a repeatable Goal Game before the gate; batteries remain Useful consumables (PRs #1141 and #1160; Issue #1161).
-  - **Expanded Central Circle Master Sword Coverage:** Expanded post-clear Central Circle Master Sword logic across all 41 Master-solvable obstacles (16 metal barriers, 11 pegs, 6 ropes, 4 cannon fuses, and the Candy Constellation Room 12 bomb block), enforcing the 3-transition Standard Logic carry limit (excluding hub-to-hub transitions) across peg and barrier routes.
-  - **Expanded Ability &amp; Playtest Traversal Logic:** Added verified playtest ability routes across Mustard Mountain (including Chest Room Ice and Phone helper routes requiring a repeatable Goal Game), Cabbage Cavern Room 06 (Master), Carrot Castle Room 13 (UFO, Ice, Smash), Olive Ocean Goal Room 2 (Crash, 1-HP Fighter), and all 12 metal block obstacles (Hammer, Missile, Smash, UFO, Burning, Throw object routes, and post-clear Master Sword carry tiers) (Issue #1058; PR #1188).
-  - **Standard Carry Limit Rollout:** Applied the 3-transition Standard Logic copy-ability carry limit across Rainbow Route Room 41, Carrot Castle, and 20 additional verified obstacles, moving longer multi-room carry routes into Advanced Logic. Transitions strictly between safe hub rooms (Central Circle, Copy Ability Room, and the 15 area hubs) do not count toward the 3-transition carry limit (Closes #1090; PR #1188).
-  - **Advanced Solo Hammer Route for Moonlight Mansion Room 18:** With Advanced Logic enabled, solo Kirby can nudge the Moonlight Mansion Room 18 Heave-Ho block with Hammer’s grounded quake strike (from Copy Ability Room statues or Peppermint Palace Room 05 Bonkers via Rainbow Route Room 41) to open Goal Room 2 without Phone a Friend (Closes #1131).
-  - **Advanced Fuse Cannon &amp; 1-HP Fighter Routes:** Added Advanced-only Crash fuse cannon routes (Issue #1043) and 1-HP Fighter Giga Force Blast routes for the Mustard Mountain Map switch and the Olive Ocean Sound Effects frozen switch (Issue #1112; PR #1188).
-- **Art and sound:** Incoming items play a distinct sound. Local rewards and incoming items use their own sprites when available, including the new Area Key and Copy Ability Room art; outgoing non-trap rewards and items without art use the AP gem. The title screen now displays Aarcayne Art’s Archipelago badge (PRs #1136, #1137 and #1164; Issues #1139 and #1140).
-  - **See what statues grant:** Shuffled world statues show their ability; Completely Random statues show a question mark. Aarcayne Art added sprites for Sleep, Cook, UFO, Magic, Mini, and Crash. The Copy Ability Room always keeps its original abilities (PR #1141).
-- **Simpler starts and saves:** Use Adventure File 1. With Area Keys on, Kirby starts with the Rainbow Route key, which isn't placed in the item pool (Issue #1144; PR #1164).
-
-### Known Limitations
-- Archipelago **0.6.8** or later is required.
-- Documentation and notifications are in English: we looked and core AP doesn't have a lot of support for more languages.
-- The Phone can hold more than three charges, but its display only shows three (PR #1086).
-- mGBA notifications appear as text in the **Archipelago Connector** scripting panel. BizHawk supports in-game overlays.
-
-### Bug Fixes
-- **Central Master Carry Transition Counting &amp; Traversal Documentation:** Fixed `CentralMasterProfile.carry_transitions` to stop at `capability_step` so post-capability room exits (such as Peppermint Palace Room 07 → Chest Room after breaking Room 07's metal blocks) are not counted as carried transitions, matching BFS evaluation (`TraversalGraph`), and updated `docs/traversal-logic.md` and `dev-docs/candy-room12-beam-witness.md` with current Crash fuse-cannon witnesses, catalog totals, and Master playtest boundaries.
-- **Rainbow Route Room 17→18 (Upper) Exit &amp; Location Requirements Area Keys:** Added the missing Rainbow Route Room 17 → Room 18 (Upper) exit so `Rainbow Route - Room 20` and `Rainbow Route - Room 21` are reachable within Rainbow Route without `Carrot Castle - Area Key`, and updated `docs/location-requirements.md` so the `Area Key(s)` column only lists strictly required Area Keys alongside shortest bypass routes.
-- **Legacy Ability Surfaces, Normal Baseline &amp; Source Coverage (#1122):** Updated the 20 proven Normal checks and exits, removed pending fallback ability checks from overlaid traversal surfaces, resolved all 58 remaining region-mapping gaps in the ability source inventory, and isolated Dark Mind finale boss-rush encounters from world carry-out logic (Closes #1122).
-- **Mustard Mountain Room 16 Native Timing &amp; Live Statue Witnesses (#1130):** Added 4 proven native-timing live statue routes for Completely Random seeds with randomized statues and restored native switch timing on newly generated seeds while keeping historical slots compatible (Closes #1130).
-- Carrot Castle Room 16’s Small Chest now requires verified source-backed UFO, Cupid, or Copy Ability Room statue routes across all ability randomization settings and no longer falls back to permissive room access, closing the last target-wide policy fallback (Closes #1206; Refs #1122).
-- Moonlight Mansion Room 07’s Small Chest (`Moonlight Mansion Room 07 - Small Chest`) is now placed in the lower compartment (reachable via Room 05) rather than the upper-left compartment.
-- The eight hub landmarks still report with Room Sanity off. The Moonlight Mansion and Rainbow Route East Big Switches report their own checks and show the right rewards.
-- Area Keys and Hub Connections persist after a same-seed offline restart. Vitality also recovers when a reconnect confirms there were no received items.
-- DeathLink survives same-slot reconnects without echoing your own death or sending one from a menu or credits. The client stops using a replaced connection and retries temporary connector errors instead of shutting down.
-- Held traps and consumables no longer block item delivery after an emulator pause (PR #1142).
-- Completely Random abilities keep their roll sequence through reconnects and unlocks. Enemy HP no longer changes traversal requirements. Shuffled generation can recover more valid seeds without changing the grant totals, including Mustard Mountain 4-16.
-- The tutorial keeps a usable local Hub Connection even with non-local settings, shared Item Link pools, or planned placements. Item Link filler respects each linked player’s health and life rules.
-- Planned placements count only requests that can actually place items. Zero-count plans don’t reserve abilities or tutorial rewards; overlapping plans can still make valid placements without creating a copy that wasn't in the pool.
-- The client and Universal Tracker reject conflicting seed settings.
-- Both clients recover from a stale or wrong base ROM choice and patch the exact bytes they validated. Malformed or incomplete builds no longer replace a working APWorld.
-- The mGBA launcher preserves existing connector edits, can export an updated bundle, and keeps an explicitly configured server address if the patch has none. Headless mode never opens a file picker and reports startup failures.
-
-### Internal Changes
-- Shrink auto-built `kirbyam.apworld` (~2.3 MB / 176 files to ~0.9 MB / 100 files) by excluding `docs/color-palettes.md` and its 69 palette PNGs plus build/audit-only data files (`goal_game_doors.json`, `hub_switch_contract.json`, `item_id_reservations.json`, `minor_chest_manifest.json`), and remove unused `util.py` and `data/native_address_policy.json` from the repository (Issue #1204).
-- Unified Advanced Logic tier classification (`ADVANCED_ONLY_ABILITIES`, decoupled `enforce_carry_limit` evaluation, and `CentralMasterProfile.exceeds_carry_limit`), eliminating redundant per-target Crash/Magic and long-carry `central_master` `advanced_graphs` exceptions and `"advanced_logic"` permission route wrappers (PR #1188).
-- Shared Cabbage Chocolate route lookup between bounded close-repair rescue and post-selection checks in Standard Shuffle (Issue #1179; PR #1188).
-- Generalized post-clear Central Master stand (`CENTRAL_MASTER_STAND:088B4C88`) source validation across registered target profiles in `master_source.py`, `traversal.py`, `traversal_data.py`, and `traversal_source_scopes.json` (PR #1188).
-- Added `#1090` transition-classification verification tests (3-vs-4 boundary, one-way/reverse detour rejection, cross-area/intra-room/non-door counting, Olive Goal 2 UFO audit) and reduced `policy_fallback_targets` in `dev-docs/ranged-completion-scope.json` to `["bomb_733_yellow"]`, removing `bomb_517_chocolate` and `switch_310_mustard_map` as partial progress toward `#1122` (Refs #1090, #1122; PR #1188).
-- Parameterized the native ROM payload, linker layout, hooks, and Python patchers behind regional profiles (`us.json`, `us-vc.json`, `eu.json`, `eu-vc.json`, and `jp-rev1.json`) with profile inheritance (`inherits`/`base_region`), cartridge revision (`0xBC`) validation, automated per-region `data/base_patch_&lt;region&gt;.bsdiff4` building in `build.py`, and multi-region CI coverage (Issues #93, #96; PRs #1185, #1186, #1187, #1202).
-- Keep one current seed, ROM, and Tracker format. Use explicit minimum and maximum HP instead of One-Hit Mode; remove retired Minny settings, numeric goal checks, client and switch aliases, and ignored ROM-builder arguments.
-- Use shared catalog data for items, room visits, stakes, and Full Completion requirements. Reject invalid location or exit data instead of silently guessing. Keep Kirby-specific patching inside the APWorld (Issue #1171).
-- Reuse one ROM identity read and one package validation path. Keep runtime files in the APWorld; leave development material and color gallery images in the repository.
-- Run the full Kirby suite once per PR plus targeted cross-platform smoke tests. Reuse identical seed and Tracker setup, keep the exhaustive health matrix runnable on demand, and test real three-player Item Links.
-- Save routine client diagnostics without adding live messages, and report invalid settings with the seed and generation stage (Issue #1176).
-
----
-**Full Changelog**: https://github.com/hasherwi/Archipelago-kirbyam/compare/kirbyam-v0.6.0...kirbyam-v1.0.0
-</content>
-    <link href="https://github.com/hasherwi/Archipelago-kirbyam/releases/tag/kirbyam-v1.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.0-alpha</id>
-    <title>Sonic Unleashed v0.2.0a0</title>
-    <updated>2026-12-17T16:13:55+00:00</updated>
-    <author>
-      <name>TwinklePillar</name>
-    </author>
-    <content># Changelog&#13;
-- Overhauled location ids&#13;
-- Added the final 3 video tape locations&#13;
-- Renamed the first option for ShopSanity and MissionSanity to `media_and_medals_only`&#13;
-- Added "all locations" option for ShopSanity&#13;
-- Added "shuffle_souvenirs" option&#13;
-- Talking to NPCs is now locked behind Hub Dictionary items&#13;
-- Added NPCSanity, talk to an NPC for a check&#13;
-- Added Mission Sanity&#13;
-- Added location groups for items required to reach a location&#13;
-- Medal level requirements are now configurable&#13;
-- Eggmanland requirements are now configurable&#13;
-- Added Tutorial Trap&#13;
-- Added Ice Trap&#13;
-- Added Electrocution Trap&#13;
-&#13;
-# Bug Fixes&#13;
-- `Arid Sands Day Act 1 - Moon Medal #4` now requires Wall Jump Shoes&#13;
-- Fixed shop and mission locations not generating&#13;
-- Fix assertion error on Steam Deck&#13;
-- You now need Air Boost to get the Shamaran Peace Moon Medal</content>
-    <link href="https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.0-alpha"/>
-  </entry>
-  <entry>
-    <id>https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0b</id>
-    <title>Build a Jetpack v0.4.0b0</title>
-    <updated>2026-12-17T17:09:48+00:00</updated>
-    <author>
-      <name>ChromaNyan</name>
-    </author>
-    <content>The game now (attempts to) remember the actual total time you have taken across sessions and display it correctly when goaling. Note that it will be inaccurate by at least a few seconds, if you really care about accuracy you should time yourself. Also note that refreshing the page will not synchronize the time properly, but leaving the page in other ways should.&#13;
-Also, goaling now shows how many locations have been checked.&#13;
-&#13;
-The apworld has not changed since 0.4.0.</content>
-    <link href="https://github.com/NyanMC/build-a-jetpack/releases/tag/0.4.0b"/>
-  </entry>
-  <entry>
-    <id>https://github.com/jacobmix/APRac2/releases/tag/rac2-v0.6.5</id>
-    <title>Ratchet &amp; Clank 2 v0.6.5</title>
-    <updated>2026-12-17T17:21:43+00:00</updated>
-    <author>
-      <name>AmondoVagyok</name>
-    </author>
-    <author>
-      <name>Evilwb</name>
-    </author>
-    <author>
-      <name>JacobMIX</name>
-    </author>
-    <author>
-      <name>Pecomare</name>
-    </author>
-    <content>## Supported Game Version&#13;
-This only works with the following version of the game for now:&#13;
-- Platform: ``Playstation 2`` (This project will not be tackling the Playstation 3 versions)&#13;
-- Version: ``1.01``&#13;
-- Serial: ``SCUS-97268``&#13;
-- CRC32: ``6D1FC798`` (PCSX2 CRC: ``38996035``)&#13;
-- MD5: ``3CBBB5127EE8A0BE93EF0876F7781EE8``&#13;
-&#13;
-# AP World Installation&#13;
-0. Requires [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest). Make sure you are up-to-date.&#13;
-1. Download the [rac2.apworld](https://github.com/jacobmix/APRac2/releases/download/rac2-v0.6.5/rac2.apworld), and double-click it to install. Restart Archipelago after installation.&#13;
-2. Use **Options Creator** or **Generate Template Options** in the Archipelago Launcher to create player option YAML files.&#13;
-3. Place your edited player option YAML files in the `Players` folder. Use **Browse Files...** in the Launcher to open the Archipelago directory.&#13;
-4. Make sure you have all required `.apworld` files, your player YAMLs, and any desired `host.yaml` settings ready before generating. (`server_password` is recommended for admin login.)&#13;
-5. Click **Generate** to create a multiworld `.zip` in the `output` folder.&#13;
-6. Upload the generated `.zip` to https://archipelago.gg/uploads or self-host it. Self-hosting requires port forwarding.&#13;
-7. Open ``.aprac2`` with Archipelago or select it after opening the "Ratchet and Clank 2 Client".&#13;
-   - Will be asked for iso, and other ``host.yaml`` options now if not setup.&#13;
-     - MAKE SURE THE RAC2 ISO COPIED TO YOUR ARCHIPELGO FOLDER IS FULLY COPIED OR MANUALLY COPY ONE OVER!&#13;
-8. Should auto connect. Else redownload patch or manually connect with client. (Using slot name, password if set, and IP/URL &amp; port)&#13;
-   - Tip. You can connect instantly with: ``&lt;SLOT_NAME&gt;:None@&lt;IP/URL&gt;:&lt;PORT&gt;``&#13;
-Example: ``CoolPlayer:CoolerPassword@archipelago.gg:38281`` (``None`` works if no password is set)&#13;
-### PCSX2 Settings&#13;
-- Enable PINE in PCSX2&#13;
-  - In PCSX2, Under Tools, Check Show Advanced Settings&#13;
-  - In PCSX2, System -&gt; Settings -&gt; Advanced tab -&gt; PINE Settings,&#13;
-**Check** Enable and ensure Slot is set to ``28011``&#13;
-&#13;
-## Dynamic PINE Setup (Running multiple instances at once)&#13;
-You need every RaC2 option in your `host.yaml` setup. That means:  &#13;
-`iso_file` to a valid vanilla iso in your Archipelago directory (should be already from normal setup)  &#13;
-`iso_start` to your PCSX2 exe (Make sure to use `/`)  &#13;
-`game_ini` to a game settings file in your PCSX2's gamesettings folder.  &#13;
-(Usually `%USERPROFILE%/Documents/PCSX2/gamesettings/SCUS-97268_38996035.ini`)&#13;
-&#13;
-Example:&#13;
-```yaml&#13;
-rac2_options:&#13;
-  # File name of the Ratchet &amp; Clank 2 ISO&#13;
-  iso_file: "Ratchet &amp; Clank - Going Commando (USA) (v1.01).iso"&#13;
-  # Set this false to never autostart an iso (such as after patching),&#13;
-  # Set it to true to have the operating system default program open the iso&#13;
-  # Alternatively, set it to a path to a program to open the .iso file with (like PCSX2)&#13;
-  iso_start: "C:/Emulators/(PS2) PCSX2/pcsx2-qt.exe"&#13;
-  # Set to file path to an existing PCSX2 game setting INI file to have the patcher&#13;
-  # create an appropriately named INI with the rest of the patch output. This can be used to&#13;
-  # allow you to use you own custom PCSX2 setting with patched ISO.&#13;
-  game_ini: "%USERPROFILE%/Documents/PCSX2/gamesettings/SCUS-97268_38996035.ini"&#13;
-```&#13;
-&#13;
-Game settings ini example:&#13;
-```ini&#13;
-[EmuCore]&#13;
-EnablePINE = true&#13;
-McdFolderAutoManage = true&#13;
-PINESlot = 28011&#13;
-&#13;
-[Achievements]&#13;
-Enabled = false&#13;
-&#13;
-[MemoryCards]&#13;
-Slot1_Enable = true&#13;
-Slot2_Enable = false&#13;
-Slot1_Filename = APgames.ps2&#13;
-```&#13;
-Recommended you use your settings for vanilla RaC2. But you can make a copy with specific edits.&#13;
-So you can set an AP specific memory card like in the example above. (You don't need to add PINE settings)&#13;
-You do have to create an AP specific memory card manually. (Folder type is recommended to easily manage saves)&#13;
-If you don't have a game specific profile you just have to change any setting for said game. For example:&#13;
-Right click game in PCSX2 &gt; Properties &gt; go to like "Achievements", and click "Enable Achievements" 3 times.&#13;
-&#13;
-If you run into issues, check [GitHub](&lt;https://github.com/jacobmix/APRac2/blob/rac2/docs/setup_en.md&gt;), and [Discord](&lt;https://discord.com/channels/731205301247803413/1325015730218860554/1371288772548755466&gt;). Also [World info &amp; FaQ](https://github.com/jacobmix/APRac2/blob/rac2/README.md).&#13;
-&#13;
-## To start&#13;
-Simply run a `.aprac2` file with Archipelago. (Recommended to set to open `.aprac2` files with Archipelago by default)&#13;
-Or run the client, and use the `/start` command, and then select your desired `.aprac2` file. (Or drag `.aprac2` into the client)&#13;
-Note: You can rename `aprac2` and patched `iso` but they have to have the same name or it'll make another `iso`.&#13;
-(Same way you have to keep `.apsave`, and their `.zip` name the same if hosting locally)&#13;
-&#13;
-&#13;
-## Changelog&#13;
-&#13;
-&lt;details&gt;&#13;
-&lt;summary&gt;&lt;strong&gt;📜 Summary (50 changes)&lt;/strong&gt;&lt;/summary&gt;&#13;
-&#13;
-- Import glitch logic constants instead of duplicating them (97b36ce)&#13;
-- Add option groups (e5162eb)&#13;
-- UT changes (c098eb5)&#13;
-- Code cleanup (d6835d1)&#13;
-- Swap to rule builder (976457c)&#13;
-- Fix item filling when "Get All Weapons" is a goal and megacorp vendor is not shuffled (be3e53e)&#13;
-- Make Hoverbomb Gun a progression item on Expert glitch logic difficulty (c38732c)&#13;
-- Add arena and hoverbike locations to their respective group (7557af6)&#13;
-- Update and rename Release notes.md to release_notes.md (7f1eec8)&#13;
-- Update Release notes.md (ac4dd7a)&#13;
-- Fix item count when no goal set in options (deb3313)&#13;
-- Make plat bolts progression_deprioritized_skip_balancing if in goal list (ba91aea)&#13;
-- Add hoverbike races accessibility as requirement for race challenges (d72daa3)&#13;
-- Add Joba arena accessibility as requirement for arena challenges (cc49d42)&#13;
-- Add weapon requirements to arena challenges asking for one (c5eb1c4)&#13;
-- Make Hoverbikes locations use extra_hoverbike_race_locations instead of extra_arena_challenge_locations (7e78768)&#13;
-- Change extra challenges IDs to prevent conflicts (f01f391)&#13;
-- Add extra_arena_challenge_locations and extra_hoverbike_race_locations to UT (61ddf22)&#13;
-- Explains what the goal "All Gadgets" encompasses (d8300fe)&#13;
-- Add slope interception in Boldan (5f1e7fb)&#13;
-- Add hoverbike races locations (35b98c7)&#13;
-- Remove useless arena text handling (24d4415)&#13;
-- Add Joba arena challenges (eb6f96d)&#13;
-- Remove useless continue (e1e7762)&#13;
-- Fix typo in boldan_floating_platform_rule (5c05fb7)&#13;
-- Fix ItemPool classification after changing Charge Boots (fb9ecd6)&#13;
-- Add Maktar Arena challenges as locations (1fcf644)&#13;
-- Add extra_arena_challenge_locations and extra_hoverbike_race_locations options in Simplified Ratchet &amp; Clank 2.yaml (6ed67fb)&#13;
-- Add arena and hoverbike race location options (2f459cb)&#13;
-- Add Grelbin skips with heli-pack (af7abb9)&#13;
-- Add Damosel grind boots skip for frozen mountain pb (c786b73)&#13;
-- Add Boldan levitator and spiderbot skips (2562883)&#13;
-- Make Charge Boots progression item on medium logic difficulty (0837ba7)&#13;
-- Create Release notes.md (d085a4d)&#13;
-- Fixed Yeedil event-only locations (31c6f97)&#13;
-- Create empty __init__.py (f444174)&#13;
-- Fixed doc file name (53a9369)&#13;
-- Update archipelago.json (548c8ba)&#13;
-- Fix UT generation from slot_data["start_inventory_from_pool"] (d29d20a)&#13;
-- UT future proof standard change (75a69ee)&#13;
-- Fix CRC not keeping leading zeros (806fba1)&#13;
-- "start_inventory_from_pool" is not needed in slot data (fab0ddd)&#13;
-- Fix startable coords option for UT (dfc8bdc)&#13;
-- Fix Tabora warning message not appearing (4d09d3e)&#13;
-- Remove medium logic for aranos_under_ship_pb_rule Remove hard logic for snivelak_swingshot_tower_nt_rule Add medium logic for tabora_underground_mines_end_rule and tabora_canyon_glide_pb_rule Rework tabora_canyon_glide_pillar_nt_rule Add expert logic for todano_spiderbot_conveyor_pb_rule (48c7c42)&#13;
-- Fix protopet marking run as completed, bypassing goals option (79d95cc)&#13;
-- Update __init__.py (1edeb5a)&#13;
-- Add startable coordinates option (82793c7)&#13;
-- Convert return can_* to if can_* return True for checks with multiple difficulties (02353ca)&#13;
-- Add pack-switch for Dobbo (9d9298f)&#13;
-&#13;
-&lt;/details&gt;</content>
-    <link href="https://github.com/jacobmix/APRac2/releases/tag/rac2-v0.6.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.1.2</id>
-    <title>Lethal Crisis v0.1.0.post3</title>
-    <updated>2026-12-17T19:07:14+00:00</updated>
-    <author>
-      <name>HyperGeek</name>
-    </author>
-    <content>- Add in-game indicator for connection status and item receipts&#13;
-- Fix a rule that required a screen-clearing application for rank 8-A instead of rank 8-S</content>
-    <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.1.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/benny-dreamly/Archipelago/releases/tag/ts-1.4.0</id>
-    <title>Taylor Swift Discography v1.4.0</title>
-    <updated>2026-12-17T19:39:53+00:00</updated>
-    <author>
-      <name>benny-dreamly</name>
-    </author>
-    <content>This release adds a new trap: Audio Reversal. The trap reverses the audio playback for a certain duration. &#13;
-&#13;
-This release also adds her Long Pond Studio sessions album as a new album which is not a deluxe version of folklore. &#13;
-&#13;
-The .whl is not for end users. &#13;
-&#13;
-Download both the zip and apworld to update.&#13;
-&#13;
-**Full Changelog**: https://github.com/benny-dreamly/Archipelago/compare/ts-1.3.0...ts-1.4.0</content>
-    <link href="https://github.com/benny-dreamly/Archipelago/releases/tag/ts-1.4.0"/>
-  </entry>
   <entry>
     <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.3</id>
     <title>Playrooms v0.4.3</title>
@@ -1655,5 +1336,165 @@ your Watch rank arrives at once, the Status Randomizer covers every Yo-kai, the 
 - **Befriending difficulty**: a new section explains how the befriending chance works, and lists **how hard every Yo-kai is to befriend** in the base game, by difficulty and in Medallium order.&#13;
 - **What YStR changes**: a new section says exactly what the Yo-kai Status Randomizer does to the rank, befriending rate, tribe and rarity, and what never changes (battle stats, moves, favorite food, EXP and money).</content>
     <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.6-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.0</id>
+    <title>Lethal Crisis v0.1.0.post4</title>
+    <updated>2026-12-20T12:27:48+00:00</updated>
+    <author>
+      <name>HyperGeek</name>
+    </author>
+    <content>### The Intermission Update&#13;
+- The intermission screen no longer gives immediate access to 10B - 17B upon reaching the endgame. You have to actually play the final stages.&#13;
+- 7B appears below 16 in the stage list, because that just makes it easier to work with.&#13;
+- There are definitely still pieces that don't work quite right, especially with the cursor's position on the stage list not being remembered between visits, but I've gotten a clean test most of the way through the game.&#13;
+</content>
+    <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.7-beta</id>
+    <title>Yo-kai Watch 1 v0.5.7b0</title>
+    <updated>2026-12-20T14:04:18+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.6-beta...v0.5.7-beta&#13;
+&#13;
+&gt; **Emergency fix for Randomize Warp.** If you play with `randomize_warp`, **update the apworld before you generate a new seed**. Seeds without Randomize Warp never had this problem.&#13;
+&#13;
+---&#13;
+&#13;
+### **Randomize Warp: the festival's stands**&#13;
+- The **festival's stands** on Mount Wildwood only open in **chapter 9**, but the logic counted them as soon as you could reach the mountain. A seed could put an item you needed there, **even a story key**, and block you.&#13;
+- They now wait for chapter 9, whatever `area_in_logic_from_chapter` says.&#13;
+- The **Talisman Man's shop** had the same problem. It now waits for chapter 4 and his quest.&#13;
+- The generator, the hints and PopTracker all follow the new rule.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.7-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.1</id>
+    <title>Lethal Crisis v0.1.0.post5</title>
+    <updated>2026-12-20T14:15:03+00:00</updated>
+    <author>
+      <name>HyperGeek</name>
+    </author>
+    <content>- Reworked handling of life and energy increases to reduce the chance they get out of sync between the multiworld and the local game.</content>
+    <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.8-beta</id>
+    <title>Yo-kai Watch 1 v0.5.8b0</title>
+    <updated>2026-12-20T15:31:04+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.7-beta...v0.5.8-beta&#13;
+&#13;
+The Yo-kai you could only get from the **Crank-a-kai** now walk around Springdale.&#13;
+&#13;
+---&#13;
+&#13;
+### **Yo-kai Spawn Randomizer (YSpR): 23 new wild Yo-kai**&#13;
+- **23 Yo-kai** that the base game only gives through the Crank-a-kai or a code can now be **met, fought and befriended in the wild**:&#13;
+  - **Pandanoko**&#13;
+  - the gem cats: **Sapphinyan, Emenyan, Rubinyan, Topanyan, Dianyan**&#13;
+  - the eight Yo-kai of **Gilgaros' seal**: **Cruncha, Frostail, Goldenyan, Damona, Auntie Heart, Count Cavity, Eterna, Shad. Venoct**&#13;
+  - **Corptain, Skranny, Bruff, Robonyan, Hungramps, Grainpa, Chippa, Awevil, Skreek**&#13;
+- Each one placed in the wild **leads a group** somewhere, so you can see it walking on the map.&#13;
+- They only take the room that is left: **no wild Yo-kai loses its place**.&#13;
+- The **Crank-a-kai** itself does not change.&#13;
+&#13;
+---&#13;
+&#13;
+### **How many will you meet?**&#13;
+- With YSpR and the `Rank` of the Yo-kai Status Randomizer: **all 23**.&#13;
+- With YSpR alone: **about 16**, because the base game has few places for rank S Yo-kai. With `evolution_randomization` on `pairs`, the others evolve from a Yo-kai you can meet.&#13;
+- With the **Legendary Randomizer**, some of them can become legendary. Those come from their seal instead.&#13;
+&#13;
+---&#13;
+&#13;
+### **Medallium Sanity**&#13;
+- The Medallium entries of these Yo-kai are now in logic once you can reach them, so they can hold important items. The hints and PopTracker know where they are.&#13;
+&#13;
+---&#13;
+&#13;
+### **README**&#13;
+- A new section, **Crank-a-kai Yo-kai in the wild**, lists them and explains the rules.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.8-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.9</id>
+    <title>Pokemon Crystal v6.0.9</title>
+    <updated>2026-12-20T15:46:30+00:00</updated>
+    <author>
+      <name>gerbiljames</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+## Bug Fixes&#13;
+- Fix hatching a Nidoran M egg always logically requiring Ditto&#13;
+- Fix the Battle Tower being in logic without access to three distinct species if you had the Uber Pass&#13;
+- Fix one fewer than the requested trainersanity locations being created if skip Elite Four was enabled&#13;
+- Add some missing modernise moves values&#13;
+- Dynamically determine if a move change is a buff or a nerf, this fixes Tackle having 40 power with nerfs only when set to gen 7 or later instead of 35&#13;
+- Fix typo in breeding methods option name&#13;
+&#13;
+_This release is backwards compatible down to 6.0.0._</content>
+    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.9"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.9-beta</id>
+    <title>Yo-kai Watch 1 v0.5.9b0</title>
+    <updated>2026-12-20T16:57:40+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.8-beta...v0.5.9-beta&#13;
+&#13;
+Logic fixes for **Randomize Warp**: the school, Downtown, the Infinite Inferno and the Old Mansion attic.&#13;
+&#13;
+---&#13;
+&#13;
+### **The school**&#13;
+- **By day it is open**: no School Keys needed. The checks of **School Pranks** and **Chickens Take Flight!** were wrongly out of logic without them.&#13;
+- **By night it waits for chapter 9**, with the **School Keys**. The game shuts the school at night until then, but the logic counted its chests too early, so a seed could put an item you need in there.&#13;
+- The **ends** of those two quests no longer ask for the School Keys without Randomize Warp either.&#13;
+&#13;
+---&#13;
+&#13;
+### **Downtown Springdale**&#13;
+- With Randomize Warp, **Dad's Papers** only open the **train**. The logic asked for them everywhere Downtown, even when a door took you there: Behind Frostia's Place was yellow in PopTracker, for example. It no longer does.&#13;
+- This also held back **every place whose way goes through Downtown** on your seed: the Old Mansion, Shopper's Row, Breezy Hills, Yo-kai World... They are in logic again as soon as a door leads there.&#13;
+&#13;
+---&#13;
+&#13;
+### **The Infinite Inferno**&#13;
+- With Randomize Warp, the **Shack Key** only opens the shack of **Prayer's Peak Tunnel**. A door that leads straight to the Inferno no longer asks for it: its chests, Yo-kai and bosses are in logic without the key.&#13;
+- If a door takes you **inside the shack**, you need the key to get out to the river and the other warp.&#13;
+- With the **Wobblewok** goal, the logic now makes sure you can reach him.&#13;
+&#13;
+---&#13;
+&#13;
+### **Old Mansion attic**&#13;
+- With Randomize Warp, its chests follow the same rule as without it: chests 2 and 3 ask for nothing, 1 and 5 for Watch rank D, 4 for rank D or the **Old Mansion Key**. Its Yo-kai still ask for the key.&#13;
+&#13;
+---&#13;
+&#13;
+### **Chapter 4: the Hot Springs**&#13;
+- *"I guess it's not open at night"*: the Hot Springs only open at night once the **Terror Time** of chapter 4 is over. With Randomize Warp you could get there before it had started. It now starts much sooner after you leave home.&#13;
+- **Stuck there in a seed you are already playing?** Walk around **outside at night** (Uptown Springdale, for example) until Terror Time starts, escape, then go back to the Hot Springs **at night**.&#13;
+&#13;
+---&#13;
+&#13;
+### **Client**&#13;
+- `/warps` still writes the door spoiler in Archipelago's `output` folder. You can now choose where: `/warps C:\My folder`, or `/warps name` for a folder inside `output`.&#13;
+- `/patch` now accepts a Windows path typed with `\`.&#13;
+- **New debug command, `/tp`**: `/tp Downtown Springdale` teleports you to a place's main door, `/tp Downtown Springdale 12` to its door 12 (the numbers of `/warps` and the hints). Walk a few steps and you leave. `/tp list` names every place. It ignores the logic and the story, so save first.&#13;
+&#13;
+---&#13;
+&#13;
+### **PopTracker**&#13;
+- The tracker follows the same rules, with the pack made for your new seed.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.9-beta"/>
   </entry>
 </feed>
