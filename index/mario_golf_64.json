@@ -1,4 +1,7 @@
 {
+  "authors": [
+    "PangaeaPanga"
+  ],
   "description": "Mario Golf 64 is a golf simulation game for the Nintendo 64. Play as one of\nfourteen characters across six tournaments, ring shot challenges, and mini\ngolf courses. Unlock characters, clubs, and courses to conquer the Mario Open.",
   "flags": [
     "unready"
@@ -6,7 +9,11 @@
   "game": "Mario Golf 64",
   "github": "https://github.com/PangaeaPanga/mario_golf_64",
   "license": null,
-  "manifest_fields": [],
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
   "tutorials": [
     [
       "Multiworld Setup Guide",
@@ -47,6 +54,21 @@
       "title": "Mario Golf 64 AP v0.1.0a",
       "version_simple": "0.1.0",
       "world_version": "0.1.0a0"
+    },
+    "v0.2.0": {
+      "created_at": "2026-12-18T03:14:23Z",
+      "description": "# Additions\r\n- 8 new YAML options:\r\n  - `birdiesanity` adds a location for each Birdie Badge (achieving a birdie on every tournament hole)\r\n  - `birdiesanity_percentage` determines the percentage of Birdie Badges required before automatically sending the rest\r\n  - `liesanity` adds a location for every ball lie\r\n  - `early_short_putter` forces a Short Putter item to appear early in the seed\r\n  - `extra_items` determines how many extra of each individual item are added to the item pool\r\n  - `receive_death_link` receives a death link when someone else in the multiworld dies (your next shot will be a forced whiff)\r\n  - `death_link_on_bad_shot` sends a death link when a shot is hit into the water or out-of-bounds\r\n  - `death_link_on_bogey` sends a death link when scoring a bogey or worse on a hole\r\n- Added a warning in the connector script to delete your save file before connecting\r\n- Added custom commands in the Mario Golf 64 Client to toggle certain settings (see [this document](docs/custom_commands.md))\r\n- Added a Universal Tracker tab in the Mario Golf 64 Client\r\n  - Toggleable in either `host.yaml` or the client itself\r\n- YAML-less Universal Tracker support\r\n\r\n# Changes\r\n- Birdie Badges are no longer mandatory\r\n- Death Link is now decoupled: sending and receiving death links can be toggled independently\r\n- Nerfed tournament trophy thresholds: `+9` for bronze, `even par` for silver, and `-1 to -30` for gold\r\n- Classified gold trophies as `progression_deprioritized_skip_balancing` (only if `gold_trophy_shuffle` is `enabled`)\r\n- Reaching the gold trophy threshold will automatically send the rest of the hole-related checks for that specific tournament (`birdiesanity`, `parsanity`, and `holesanity` if enabled)\r\n\r\n# Fixes\r\n- Universal Tracker is now compatible with all `limit_tournament_logic` options\r\n- Fixed having a duplicate starting putter in the item pool\r\n- Fixed having multiple Mario Golf 64 YAMLs causing generation to fail\r\n- Fixed having `number_of_tournaments` set to `0` causing generation to fail\r\n- Fixed `minigolfsanity` not being properly disabled\r\n- Fixed the connector script not displaying the correct goal if `gold_trophies` is selected\r\n- Fixed hurricane traps not activating correctly if sent while not playing a hole\r\n\r\n# Other\r\n- Restructured the YAML settings and grouped them together so they can also be better used in Options Creator\r\n- Created an in-depth explanation for some of the settings in the YAML, which you can read [here](docs/examples.md)\r\n\r\n**Full Changelog**: https://github.com/PangaeaPanga/mario_golf_64/compare/v0.1.0...v0.2.0",
+      "download_url": "https://github.com/PangaeaPanga/mario_golf_64/releases/download/v0.2.0/mario_golf_64.apworld",
+      "has_manifest": true,
+      "hash_sha256": "32928556d1292c48e9baee0efa1b4690645d6abfa9997db7326f6cf4a2c75e80",
+      "html_url": "https://github.com/PangaeaPanga/mario_golf_64/releases/tag/v0.2.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 71999,
+      "source_url": "https://api.github.com/repos/PangaeaPanga/mario_golf_64",
+      "tag": "v0.2.0",
+      "title": "Mario Golf 64 AP v0.2.0",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
     }
   }
 }

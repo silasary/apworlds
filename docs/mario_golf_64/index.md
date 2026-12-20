@@ -6,12 +6,15 @@ golf courses. Unlock characters, clubs, and courses to conquer the Mario Open.
 
 
 ## Downloads
-- <a href="https://github.com/PangaeaPanga/mario_golf_64/releases/download/v0.1.0/mario_golf_64.apworld">Latest Version (0.1.0)</a>
+- <a href="https://github.com/PangaeaPanga/mario_golf_64/releases/download/v0.2.0/mario_golf_64.apworld">Latest Version (0.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Mario Golf 64">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Mario Golf 64 Archipelago client
+
+- <a href="setup_en">English by PangaeaPanga</a>
 
