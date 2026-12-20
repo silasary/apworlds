@@ -5,10 +5,15 @@ The game features real-time combat, exploration, and a variety of characters to 
 
 
 ## Downloads
-- <a href="https://github.com/junglechief87/Ys-8-AP-World/releases/download/v1.2.3b/ys_8.apworld">Latest Version (1.2.0.post3)</a>
+- <a href="https://github.com/junglechief87/Ys-8-AP-World/releases/download/v1.2.5b/ys_8.apworld">Latest Version (1.2.0.post4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
+### Multiworld Setup Guide
+
+A guide to playing Ys VIII: Lacrimosa of Dana with Archipelago.
+
+- <a href="setup_en">English by JungleChief87, DeamonHunter</a>
 

@@ -1,9 +1,12 @@
 # Age Of Mythology Retold
 
 ## Latest
-- <a href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.2/aom.apworld">Latest Version (1.3.7.post4)</a>
+- <a href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.3/aom.apworld">Latest Version (1.4.3)</a>
 
 ## All Versions
+
+#### v1.4.3
+- <a href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.3/aom.apworld">https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.3/aom.apworld</a>
 
 #### v1.3.7.post4
 - <a href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.2/aom.apworld">https://github.com/1-800-thewolf/AoM-Archipelago/releases/download/v1.4.2/aom.apworld</a>

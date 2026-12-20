@@ -1,9 +1,12 @@
 # Hammerwatch
 
 ## Latest
-- <a href="https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/download/v4.1.4/hammerwatch.apworld">Latest Version (4.1.4)</a>
+- <a href="https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/download/v4.1.5/hammerwatch.apworld">Latest Version (4.1.5)</a>
 
 ## All Versions
+
+#### v4.1.5
+- <a href="https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/download/v4.1.5/hammerwatch.apworld">https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/download/v4.1.5/hammerwatch.apworld</a>
 
 #### v4.1.4
 - <a href="https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/download/v4.1.4/hammerwatch.apworld">https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/download/v4.1.4/hammerwatch.apworld</a>

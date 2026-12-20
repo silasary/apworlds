@@ -1,9 +1,18 @@
 {
+  "authors": [
+    "Automagic",
+    "Lewis N",
+    "Jeffdev"
+  ],
   "description": "Another Crab's Treasure is an underwater souls-like with a charming art style and a quirky sense of humor.",
   "game": "Another Crab's Treasure",
   "github": "https://github.com/Automagic00/ACT-AP-Client-Plugin",
   "license": null,
-  "manifest_fields": [],
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
   "setup_guide_url": "https://github.com/Automagic00/ACT-AP-Client-Plugin?tab=readme-ov-file",
   "sheet_disclosure": "Minimal",
   "sheet_stability": "Unstable",
@@ -262,6 +271,21 @@
       "title": "Another Crabs Treasure v0.5.3 Update",
       "version_simple": "0.5.3",
       "world_version": "0.5.3"
+    },
+    "0.6.0": {
+      "created_at": "2026-12-19T20:06:51Z",
+      "description": "**NOTE:  NG+ features are not functioning properly, and not recommended to be enabled at this time. Everything else with this update should now be functioning properly however.**\r\n\r\n- **Added 2 new custom items, in an effort to make the Old Ocean area more notable in the randomizer. These can be turned off.**\r\n  - Conch's Shell (blocks access to the Old Ocean area)\r\n  - Crown of a Bleached King (blocks access to the Bleached King bossfight)\r\n- Added a manifest file to the apworld for Archipelago v0.7.0 support\r\n- Changed the key for the ap menu from Insert to F8, to make it easier to use.\r\n- Changed the apworld game name from \"Another Crabs Treasure\" to \"Another Crab's Treasure\"\r\n- Changed some internal mod code to fix some deprecated key issues.\r\n- Updated the check for the mod to check for the version number from the apworld.\r\n- Corrected a handful of invalid UUIDs, fixing some unpickable items.\r\n- Fixes associated with the Archipelago and Ionium fuzzers.\r\n- Improved shell randomisation logic.\r\n- Fixed typos in some item names.\r\n- Better Universal Tracker support.\r\n- Prevented required items from being locked behind crystal count.\r\n\r\nThis update officially brings this Archipelago back to Stable \ud83c\udf89",
+      "download_url": "https://github.com/Automagic00/ACT-AP-Client-Plugin/releases/download/0.6.0/another_crab.apworld",
+      "has_manifest": true,
+      "hash_sha256": "83f37c58a6ac577505aef18a522a9765c100d278d74ad1ee108c4459fc5ff106",
+      "html_url": "https://github.com/Automagic00/ACT-AP-Client-Plugin/releases/tag/0.6.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 50767,
+      "source_url": "https://api.github.com/repos/Automagic00/ACT-AP-Client-Plugin",
+      "tag": "0.6.0",
+      "title": "Another Crabs Treasure v0.6.0 Update",
+      "version_simple": "0.6.0",
+      "world_version": "0.6.0"
     }
   },
   "webworld_theme": "ocean"

@@ -1,9 +1,12 @@
 # Manual_BlockTales_WolfBoi008
 
 ## Latest
-- <a href="https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.0/manual_blocktales_wolfboi008.apworld">Latest Version (6.1.0.post2)</a>
+- <a href="https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.1/manual_blocktales_wolfboi008.apworld">Latest Version (6.1.1)</a>
 
 ## All Versions
+
+#### v6.1.1
+- <a href="https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.1/manual_blocktales_wolfboi008.apworld">https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.1/manual_blocktales_wolfboi008.apworld</a>
 
 #### v6.1.0.post2
 - <a href="https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.0/manual_blocktales_wolfboi008.apworld">https://github.com/WolfBoi008/Block-Tales/releases/download/6.1.0/manual_blocktales_wolfboi008.apworld</a>

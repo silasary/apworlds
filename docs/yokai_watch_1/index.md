@@ -4,7 +4,7 @@ Yo-kai Watch 1 for the Nintendo 3DS, played through the Azahar emulator.
 
 
 ## Downloads
-- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.4-beta/yokai_watch_1.apworld">Latest Version (0.5.4b0)</a>
+- <a href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/download/v0.5.5-beta/yokai_watch_1.apworld">Latest Version (0.5.5b0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

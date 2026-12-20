@@ -1,9 +1,12 @@
 # ClusterTruck
 
 ## Latest
-- <a href="https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.3/cluster_truck.apworld">Latest Version (1.3.2.post2)</a>
+- <a href="https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.4/cluster_truck.apworld">Latest Version (1.3.2.post3)</a>
 
 ## All Versions
+
+#### v1.3.2.post3
+- <a href="https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.4/cluster_truck.apworld">https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.4/cluster_truck.apworld</a>
 
 #### v1.3.2.post2
 - <a href="https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.3/cluster_truck.apworld">https://github.com/Nullctipus/ArchipelagoClusterTruck/releases/download/1.3.3/cluster_truck.apworld</a>

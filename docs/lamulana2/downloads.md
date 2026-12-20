@@ -1,9 +1,12 @@
 # La-Mulana 2
 
 ## Latest
-- <a href="https://github.com/Crownmuri/Archipelago/releases/download/v1.1.3/lamulana2.apworld">Latest Version (1.1.3)</a>
+- <a href="https://github.com/Crownmuri/Archipelago/releases/download/v1.2.0/lamulana2.apworld">Latest Version (1.2.0)</a>
 
 ## All Versions
+
+#### v1.2.0
+- <a href="https://github.com/Crownmuri/Archipelago/releases/download/v1.2.0/lamulana2.apworld">https://github.com/Crownmuri/Archipelago/releases/download/v1.2.0/lamulana2.apworld</a>
 
 #### v1.1.3
 - <a href="https://github.com/Crownmuri/Archipelago/releases/download/v1.1.3/lamulana2.apworld">https://github.com/Crownmuri/Archipelago/releases/download/v1.1.3/lamulana2.apworld</a>

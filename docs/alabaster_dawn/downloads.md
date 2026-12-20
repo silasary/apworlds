@@ -1,9 +1,12 @@
 # Alabaster Dawn
 
 ## Latest
-- <a href="https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.1/alabaster_dawn.apworld">Latest Version (0.3.1)</a>
+- <a href="https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.2/alabaster_dawn.apworld">Latest Version (0.3.2)</a>
 
 ## All Versions
+
+#### v0.3.2
+- <a href="https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.2/alabaster_dawn.apworld">https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.2/alabaster_dawn.apworld</a>
 
 #### v0.3.1
 - <a href="https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.1/alabaster_dawn.apworld">https://github.com/Satisha10/AlabasterDawnAPClient/releases/download/v0.3.1/alabaster_dawn.apworld</a>
