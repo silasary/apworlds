@@ -31,7 +31,7 @@ Every item the game hands out becomes a location, and its item is shuffled into 
 - the five Soul Cores the hub hands out as worlds are cleared (see below)
 
 The optional content (the ambush fights and their chests, the trials, the Kushinada head chases and the fights of the
-Ikai dungeon rooms and optional ambushes: 78 locations) can be left out with `optional_locations`, and
+optional ambushes, trials and demonic realms: 56 locations) can be left out with `optional_locations`, and
 `optional_location_importance` limits how many of them may hold important items.
 
 The pool holds the game's items (skills, combos, omamori, Blessed Shots, HP/SP shards and crystals, key items, dash

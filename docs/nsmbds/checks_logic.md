@@ -37,9 +37,9 @@ A **check** is a task that gives one randomized Archipelago item. The reward may
 | Red Coin Challenge | Collect all eight red coins before the ring's timer runs out. | 30 | Yes |
 | Secret Exit | Finish the level through its secret route. | 18 | No |
 | 1-Up Block | Open the listed hidden or flying 1-Up Block. | 43, plus 8 in the World 6-2 bonus room | No |
-| Blocksanity | Open a listed Coin or Power-Up Block. | 1,036, plus 120 in the World 6-2 bonus room | No |
+| Blocksanity | Open a listed Coin or Power-Up Block. | 1,025, plus 120 in the World 6-2 bonus room | No |
 
-There are **393 checks with the default settings**, or **1,618 with every check category and the bonus room enabled**. Star Coin signs and Warp Cannons open routes; they do not award separate checks.
+There are **393 Story checks with the default settings**, or **1,607 with every check category and the bonus room enabled**. Star Coin signs and Warp Cannons open routes; they do not award separate checks.
 
 Check names match the client and tracker. For example, `World 1-1 Goal` means finishing that level, and `World 1-1 Star Coin 3` means collecting its third Star Coin. A Toad House check also ends in `Goal`.
 
@@ -296,7 +296,7 @@ The Archipelago reward is randomized for every color. Houses numbered “1”, �
 
 | House | How to reach it | Own Star Coin sign? |
 |---|---|---|
-| `World 5 Red Toad House` | Use `World 5-Castle Secret Exit` | Yes |
+| `World 5 Red Toad House` | Clear `World 5-2` **OR** Clear `World 5-A`; requires `Glacier Tower Key` if keys are enabled | Yes |
 | `World 5 Orange Toad House` | Clear `World 5-B` | Yes |
 | `World 5 Green Toad House` | Clear `World 5-Ghost House` | Yes |
 
@@ -308,7 +308,7 @@ The Archipelago reward is randomized for every color. Houses numbered “1”, �
 | `World 6 Green Toad House 1` | Clear `World 6-1` | Yes |
 | `World 6 Orange Toad House` | Clear `World 6-Tower 1` | Yes |
 | `World 6 Red Toad House 2` | Clear `World 6-3` | Yes |
-| `World 6 Green Toad House 2` | Clear `World 6-Tower 2` **AND** Unlock the sign to `World 6 Red Toad House 2` | - |
+| `World 6 Green Toad House 2` | Open the sign to `World 6-B` and clear the course at that entrance | - |
 
 ### World 7 houses
 
@@ -404,7 +404,7 @@ The table shows the paths each exit opens. A destination may still need its own 
 | `World 5-2 Secret Exit` | World 5-3 | No extra form | Secret Exit Shortcut Logic |
 | `World 5-Ghost House Secret Exit` | Warp Cannon → World 8 | No extra form | Cannon Route Logic |
 | `World 5-B Secret Exit` | World 5-Castle | Shell Mario (Blue Shell) | Secret Exit Shortcut Logic |
-| `World 5-Castle Secret Exit` | Mini castle route → World 7; World 5 Red Toad House | Mini Mario | Secret Exit World Unlock Logic |
+| `World 5-Castle Secret Exit` | Mini castle route → World 7 | Mini Mario | Secret Exit World Unlock Logic |
 | `World 7-Ghost House Secret Exit` | World 7-Tower; World 7 Green Toad House 2 | No extra form | Secret Exit Shortcut Logic |
 | `World 7-4 Secret Exit` | World 7-Castle; World 7 Green Toad House 3 | Mini Mario | Secret Exit Shortcut Logic |
 | `World 7-5 Secret Exit` | World 7-A | No extra form | Secret Exit Shortcut Logic |
@@ -508,6 +508,8 @@ Some checks need a particular form. The complete list below shows those extra re
 | `World 1-4 1-Up Block` | Large Mario |
 | `World 1-2 Blocksanity Block 7` | Large Mario |
 | `World 1-2 Blocksanity Block 8` | Large Mario |
+| `World 1-4 Blocksanity Block 29` | Large Mario to enter the underground room. Ground-pound the rightmost brick on the highest step before pressing the P-Switch. |
+| `World 1-4 Blocksanity Block 30` | Large Mario to enter the underground room. |
 | `World 1-Tower Blocksanity Block 11` | Shell Mario (Blue Shell) |
 | `World 1-Tower Blocksanity Block 12` | Shell Mario (Blue Shell) |
 | `World 1-Tower Blocksanity Block 13` | Shell Mario (Blue Shell) |
@@ -625,8 +627,10 @@ Some checks need a particular form. The complete list below shows those extra re
 | `World 7-A Star Coin 3` | Mini Mario |
 | `World 7-6 Star Coin 1` | Large Mario |
 | `World 7-6 Secret Exit` | Large Mario |
+| `World 7-4 Blocksanity Block 5` | Mini Mario |
 | `World 7-4 Blocksanity Block 6` | Mini Mario |
 | `World 7-4 Blocksanity Block 7` | Mini Mario |
+| `World 7-4 Blocksanity Block 8` | Mini Mario |
 | `World 7-4 Blocksanity Block 9` | Mini Mario |
 | `World 7-5 Blocksanity Block 28` | Mini Mario |
 | `World 7-4 Blocksanity Flying Block 1` | Mini Mario |
@@ -852,6 +856,8 @@ The lists below contain every Advanced Location. “No extra form” means no sp
 
 A block gives one check when opened. A block containing several coins still gives only one AP reward. Some special block types, including hanging blocks, are not included yet.
 
+In new seeds, each block in a World 8-Bowser's Castle rotating room gives one check across both orientations. In the large room, both versions use the names Block 13 and Block 15. If an older seed lists a separate check for the rotated copy, hit the block after rotating the room to collect that check.
+
 ### Can blocks hold required items?
 
 The two block categories have separate Item Placement settings:
@@ -893,7 +899,7 @@ Use these commands in the client to find the level you need:
 | `/level world 3` | What each entrance on the World 3 map contains. |
 | `/level all` | Every level assignment. |
 
-The Mini-Mario exits called `World 2-Castle Secret Exit` and `World 5-Castle Secret Exit` stay tied to those castle entrances. The World 6-2 bonus room travels with the original World 6-2 content.
+The Mini-Mario exits called `World 2-Castle Secret Exit` and `World 5-Castle Secret Exit` stay tied to those castle entrances. For example, if the 2-Castle entrance loads 7-Castle, defeat Lakithunder as Mini Mario there to get `World 2-Castle Secret Exit`. The regular clear is listed as `World 7-Castle Goal` at that same entrance. The World 6-2 bonus room travels with the original World 6-2 content.
 
 ## Choosing how much secret hunting is required
 
@@ -912,6 +918,6 @@ When optional secret-route logic is off, required items are also kept out of the
 - `World 7 Green Toad House 3`
 - `World 7-A`
 
-With **Secret Exit World Unlock Logic** off, the two Mini-Castle Secret Exit checks and World 5 Red Toad House cannot contain required items. With **Cannon Route Logic** off, the five cannon Secret Exit checks cannot contain required items.
+With **Secret Exit World Unlock Logic** off, the two Mini-Castle Secret Exit checks cannot contain required items. With **Cannon Route Logic** off, the five cannon Secret Exit checks cannot contain required items.
 
 These settings work together. Allowing required items in Advanced Locations does not override a block or secret-route restriction.

@@ -2,7 +2,7 @@
 
 ## Requirements
 - Tetris Effect: Connected with previously completed story mode on any of the 3 difficulties. The mod will not unlock stages that you haven't reached yet.
-- The UE4SS mod framework for Unreal Engine games. The mod requires the experimental version to work correctly [that can be found here](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest). Follow it's installation guide [here](https://docs.ue4ss.com/dev/installation-guide.html) or go to the [Detailed UE4SS installation guide section down below](#detailed-ue4ss-installation-guide).
+- The UE4SS mod framework for Unreal Engine games (v4.0.0 recomended). [Click here to go to the release](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0). Follow it's installation guide [here](https://docs.ue4ss.com/dev/installation-guide.html) or go to the [Detailed UE4SS installation guide section down below](#detailed-ue4ss-installation-guide).
 - The client mod. Find it in the [releases page](https://github.com/ZatchyBeeps/Archipelago-TEC/releases)
 - If you're gonna generate a world or would like to use the archipelago options creator GUI, install the [archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases) and download and install the apworld (find it in the [releases](https://github.com/ZatchyBeeps/Archipelago-TEC/releases) page as well).
 
@@ -37,7 +37,7 @@ Go to `<Game Location>\Tetris Effect Connected\TetrisEffect\Binaries\Win64\` and
 # Detailed UE4SS installation guide
 Having issues installing the mod loader, you don't quite understand the UE4SS installation guide or it seems like it doesn't load it? Follow along this guide to see if you installed it correctly:
 ## - The files
-As previously mentioned, the **experimental version** is required for the mod to work properly. If you downloaded the V3.0.1 release please go back and download the latest experimental version instead. [Click here to go to the release.](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest) If you're questioning what file to download, download the file that goes by `UE4SS_v3.0.1-XXXX-XXXXXXXXX.zip`
+An experimental version is no longer required, the latest stable version does the job now! [Click here to go to the release.](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0) If you're questioning what file to download, download the file that goes by `UE4SS_v4.0.0.zip`
 ## - The game location
 Let's now locate the game executable. You can open your game launcher and look for an option to browse the game files, or you can find them manually. For example, in Steam you might end up in `C:\Program Files (x86)\Steam\steamapps\common\Tetris Effect Connected\`
 The executable here **is not** the game executable, this is where you'll place the mod folder but in order to install UE4SS we need to go a bit deeper.

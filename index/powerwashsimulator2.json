@@ -102,6 +102,36 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.4.2",
       "version_simple": "0.4.2",
       "world_version": "0.4.2"
+    },
+    "v0.4.3": {
+      "created_at": "2026-12-20T17:18:30-07:00",
+      "description": "# [0.4.3] - 2026-12-20\r\n\r\n## Changed\r\n\r\n- More levels now have all the objects present for objectsanity. This is still a work in progress, and will continue through the forseeable future.\r\n- Quitting the game now saves to the AP slot instead of flushing to the default slot. This was my fault. In order to keep the game from saving to your main slot, quit the game while still connected to the Archipelago server. ",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.4.3/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "24d728a2247a2a19baed28b1b13a91de3b2aaa1314816c989ff735011ee8d7f5",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.4.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 48011,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.4.3",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.4.3",
+      "version_simple": "0.4.3",
+      "world_version": "0.4.3"
+    },
+    "v0.4.4": {
+      "created_at": "2026-12-20T21:08:38-07:00",
+      "description": "## [0.4.4] - 2026-12-20\r\n\r\n### Added\r\n\r\n- **Community logic data**: entering a job now records an equipment-requirements dump to\r\n  `Mods/PowerwashSim2AP/dump/requirements.json` \u2014 the reach equipment the level ships, its abseiling\r\n  points (and their heights), the designed loadout, and every washable in the level with its real\r\n  height (measured from geometry bounds, since object pivots often sit at the world origin). The file\r\n  accumulates across sessions, so just play your jobs as normal and share the file when it has\r\n  coverage \u2014 more dumps make the logic better for everyone.\r\n- **Per-check equipment logic** for the experimental Equipment Shuffle / Abseiling Shuffle options:\r\n  jobs covered by the dumps now gate individual checks instead of one blanket job-wide requirement.\r\n  - Object checks gate on the object's height band. Ground-spraying reaches everything under ~5m;\r\n    after that each shipped tier covers its own band (Ladder from ~5m, Scaffolding from ~9m, Scissor\r\n    Lift from ~12m), so a level that ships ladder + scaffolding has checks that need each.\r\n  - Percent checkpoints gate on equipment once the unwashed remainder could still hold high objects.\r\n  - Levels with abseiling points are rope-access jobs (the Billboard, for example): their high\r\n    objects gate on `Abseiling Unlock` instead of the reach-tier item, whatever pickups the level\r\n    happens to ship.\r\n  - Jobs whose washables are all ground-reachable (Removals Van, Public Toilet, Campsite, ...) need\r\n    no equipment at all \u2014 no gates, vanilla behaviour.\r\n  - Level-hunt goal events (`Urge to clean {job}`) inherit their job's rules.\r\n- `apworld/gen_logic_data.py` regenerates the APWorld's logic data from shared `requirements.json`\r\n  dumps, so any player's file can grow the dataset.\r\n\r\n### Changed\r\n\r\n- Jobs without dump data behave as before (conservative job-wide gating when a shuffle is enabled,\r\n  vanilla otherwise), so coverage can grow one job at a time. Coverage so far: 10 jobs from my\r\n  playthroughs, including the Billboard's abseiling.\r\n- The reach thresholds (~5m ladder, ~9m scaffolding, ~12m scissor lift) are calibrated from the dumps\r\n  collected so far and will be refined as more data comes in. If a check gates on equipment you know\r\n  you didn't need, let me know which job and which object.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.4.4/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "a69decde4f3fd188cfa4e9cc41a51da62c6b5ff702aa98afdd81178b4cbebc67",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.4.4",
+      "minimum_ap_version": "0.6.7",
+      "size": 52550,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.4.4",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.4.4",
+      "version_simple": "0.4.4",
+      "world_version": "0.4.4"
     }
   }
 }

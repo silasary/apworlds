@@ -24,4 +24,3 @@
 - Add special blocks to Blocksanity
 - Add option that Mega Mario triggers blocks at blocksanity
 - Newer Super Mario Bros. DS support
-

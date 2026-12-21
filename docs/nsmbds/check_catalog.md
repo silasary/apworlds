@@ -2,7 +2,7 @@
 
 Every check is listed here with the exact name used by the client and tracker. Use the [Checks & Logic Guide](checks_logic.md) to find its level entrance, map route, signs, and Keys.
 
-There are **1,618 possible checks** with every category and the World 6-2 bonus room enabled. Your game may use fewer: Toad Houses and Red Coin Challenges are on by default; Secret Exits, 1-Up Blocks, Blocksanity, and the bonus room are optional.
+There are **1,607 possible Story checks** with every category and the World 6-2 bonus room enabled. Your game may use fewer: Toad Houses and Red Coin Challenges are on by default; Secret Exits, 1-Up Blocks, Blocksanity, and the bonus room are optional.
 
 ## How to use this list
 
@@ -25,7 +25,7 @@ For how each check is completed, see [Check types](checks_logic.md#check-types).
 | Boss | 9 |
 | Toad House | 34 |
 | 1-Up Block | 51 |
-| Blocksanity | 1156 |
+| Blocksanity | 1145 |
 
 ## World 1
 
@@ -173,8 +173,8 @@ For how each check is completed, see [Check types](checks_logic.md#check-types).
 | `World 1-4 Blocksanity Block 26` | Blocksanity | No extra form | - |
 | `World 1-4 Blocksanity Block 27` | Blocksanity | No extra form | - |
 | `World 1-4 Blocksanity Block 28` | Blocksanity | No extra form | - |
-| `World 1-4 Blocksanity Block 29` | Blocksanity | No extra form | - |
-| `World 1-4 Blocksanity Block 30` | Blocksanity | No extra form | - |
+| `World 1-4 Blocksanity Block 29` | Blocksanity | Large Mario | - |
+| `World 1-4 Blocksanity Block 30` | Blocksanity | Large Mario | - |
 | `World 1-5 Blocksanity Block 1` | Blocksanity | No extra form | - |
 | `World 1-5 Blocksanity Block 2` | Blocksanity | No extra form | - |
 | `World 1-5 Blocksanity Block 3` | Blocksanity | No extra form | - |
@@ -1401,10 +1401,10 @@ For how each check is completed, see [Check types](checks_logic.md#check-types).
 | `World 7-4 Blocksanity Block 2` | Blocksanity | No extra form | - |
 | `World 7-4 Blocksanity Block 3` | Blocksanity | No extra form | - |
 | `World 7-4 Blocksanity Block 4` | Blocksanity | No extra form | - |
-| `World 7-4 Blocksanity Block 5` | Blocksanity | No extra form | - |
+| `World 7-4 Blocksanity Block 5` | Blocksanity | Mini Mario | - |
 | `World 7-4 Blocksanity Block 6` | Blocksanity | Mini Mario | Yes |
 | `World 7-4 Blocksanity Block 7` | Blocksanity | Mini Mario | Yes |
-| `World 7-4 Blocksanity Block 8` | Blocksanity | No extra form | - |
+| `World 7-4 Blocksanity Block 8` | Blocksanity | Mini Mario | - |
 | `World 7-4 Blocksanity Block 9` | Blocksanity | Mini Mario | Yes |
 | `World 7-5 Blocksanity Block 1` | Blocksanity | No extra form | - |
 | `World 7-5 Blocksanity Block 2` | Blocksanity | No extra form | - |
@@ -1511,7 +1511,7 @@ For how each check is completed, see [Check types](checks_logic.md#check-types).
 ## World 8
 
 <details>
-<summary>Show all 209 possible checks in World 8</summary>
+<summary>Show all 198 possible checks in World 8</summary>
 
 | Check name | Type | Extra form | Advanced? |
 |---|---|---|---|
@@ -1656,6 +1656,7 @@ For how each check is completed, see [Check types](checks_logic.md#check-types).
 | `World 8-7 Blocksanity Block 6` | Blocksanity | No extra form | - |
 | `World 8-7 Blocksanity Block 7` | Blocksanity | No extra form | - |
 | `World 8-7 Blocksanity Block 8` | Blocksanity | No extra form | - |
+| `World 8-7 Blocksanity Block 9` | Blocksanity | No extra form | - |
 | `World 8-8 Blocksanity Block 1` | Blocksanity | No extra form | - |
 | `World 8-8 Blocksanity Block 2` | Blocksanity | No extra form | - |
 | `World 8-8 Blocksanity Block 3` | Blocksanity | No extra form | - |
@@ -1704,24 +1705,12 @@ For how each check is completed, see [Check types](checks_logic.md#check-types).
 | `World 8-Bowser's Castle Blocksanity Block 4` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 5` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 6` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 7` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 8` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 9` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 10` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 11` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 12` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 13` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 14` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 15` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 16` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 17` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 18` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 19` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 20` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 21` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 22` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 23` | Blocksanity | No extra form | - |
-| `World 8-Bowser's Castle Blocksanity Block 24` | Blocksanity | No extra form | - |
 | `World 8-Bowser's Castle Blocksanity Block 25` | Blocksanity | No extra form | - |
 | `World 8-Tower 1 Blocksanity Flying Block 1` | Blocksanity | No extra form | - |
 
@@ -3318,13 +3307,14 @@ These details are optional and are intended for tracker maintenance, mapping, an
 | `World 8-6 Blocksanity Block 3` | `0xE543B3` | Area 162; X 13, Y 145 |
 | `World 8-6 Blocksanity Block 4` | `0xE543B5` | Area 162; X 14, Y 111 |
 | `World 8-7 Blocksanity Block 1` | `0xE543B7` | Area 164; X 22, Y 37 |
-| `World 8-7 Blocksanity Block 2` | `0xE543B9` | Area 164; X 115, Y 41 |
-| `World 8-7 Blocksanity Block 3` | `0xE543B8` | Area 164; X 118, Y 37 |
-| `World 8-7 Blocksanity Block 4` | `0xE543BD` | Area 164; X 140, Y 39 |
-| `World 8-7 Blocksanity Block 5` | `0xE543BC` | Area 164; X 141, Y 39 |
-| `World 8-7 Blocksanity Block 6` | `0xE543BB` | Area 164; X 143, Y 39 |
-| `World 8-7 Blocksanity Block 7` | `0xE543BA` | Area 164; X 144, Y 39 |
-| `World 8-7 Blocksanity Block 8` | `0xE543BE` | Area 164; X 182, Y 42 |
+| `World 8-7 Blocksanity Block 2` | `0xE5407B` | Area 164; X 46, Y 41 |
+| `World 8-7 Blocksanity Block 3` | `0xE543B9` | Area 164; X 115, Y 41 |
+| `World 8-7 Blocksanity Block 4` | `0xE543B8` | Area 164; X 118, Y 37 |
+| `World 8-7 Blocksanity Block 5` | `0xE543BD` | Area 164; X 140, Y 39 |
+| `World 8-7 Blocksanity Block 6` | `0xE543BC` | Area 164; X 141, Y 39 |
+| `World 8-7 Blocksanity Block 7` | `0xE543BB` | Area 164; X 143, Y 39 |
+| `World 8-7 Blocksanity Block 8` | `0xE543BA` | Area 164; X 144, Y 39 |
+| `World 8-7 Blocksanity Block 9` | `0xE543BE` | Area 164; X 182, Y 42 |
 | `World 8-8 Blocksanity Block 1` | `0xE543C0` | Area 165; X 36, Y 25 |
 | `World 8-8 Blocksanity Block 2` | `0xE543C1` | Area 165; X 37, Y 25 |
 | `World 8-8 Blocksanity Block 3` | `0xE543C2` | Area 165; X 44, Y 25 |
@@ -3373,24 +3363,12 @@ These details are optional and are intended for tracker maintenance, mapping, an
 | `World 8-Bowser's Castle Blocksanity Block 4` | `0xE543ED` | Area 173; X 19, Y 43 |
 | `World 8-Bowser's Castle Blocksanity Block 5` | `0xE543F9` | Area 173; X 19, Y 109 |
 | `World 8-Bowser's Castle Blocksanity Block 6` | `0xE543F7` | Area 173; X 29, Y 107 |
-| `World 8-Bowser's Castle Blocksanity Block 7` | `0xE543FA` | Area 173; X 34, Y 116 |
-| `World 8-Bowser's Castle Blocksanity Block 8` | `0xE543FB` | Area 173; X 43, Y 114 |
-| `World 8-Bowser's Castle Blocksanity Block 9` | `0xE543EE` | Area 173; X 44, Y 40 |
-| `World 8-Bowser's Castle Blocksanity Block 10` | `0xE543FC` | Area 173; X 44, Y 114 |
-| `World 8-Bowser's Castle Blocksanity Block 11` | `0xE543FE` | Area 173; X 48, Y 112 |
-| `World 8-Bowser's Castle Blocksanity Block 12` | `0xE543FF` | Area 173; X 49, Y 109 |
 | `World 8-Bowser's Castle Blocksanity Block 13` | `0xE543EC` | Area 173; X 92, Y 10 |
 | `World 8-Bowser's Castle Blocksanity Block 14` | `0xE543F6` | Area 173; X 119, Y 110 |
 | `World 8-Bowser's Castle Blocksanity Block 15` | `0xE543EB` | Area 173; X 120, Y 8 |
 | `World 8-Bowser's Castle Blocksanity Block 16` | `0xE543E9` | Area 173; X 123, Y 114 |
 | `World 8-Bowser's Castle Blocksanity Block 17` | `0xE543F3` | Area 173; X 127, Y 111 |
 | `World 8-Bowser's Castle Blocksanity Block 18` | `0xE543F4` | Area 173; X 129, Y 111 |
-| `World 8-Bowser's Castle Blocksanity Block 19` | `0xE543F0` | Area 173; X 135, Y 39 |
-| `World 8-Bowser's Castle Blocksanity Block 20` | `0xE543F1` | Area 173; X 158, Y 112 |
-| `World 8-Bowser's Castle Blocksanity Block 21` | `0xE543F2` | Area 173; X 160, Y 112 |
-| `World 8-Bowser's Castle Blocksanity Block 22` | `0xE543EF` | Area 173; X 163, Y 37 |
-| `World 8-Bowser's Castle Blocksanity Block 23` | `0xE543EA` | Area 173; X 164, Y 109 |
-| `World 8-Bowser's Castle Blocksanity Block 24` | `0xE543F5` | Area 173; X 168, Y 113 |
 | `World 8-Bowser's Castle Blocksanity Block 25` | `0xE54401` | Area 174; X 17, Y 25 |
 | `World 8-Tower 1 Blocksanity Flying Block 1` | `0xE5448B` | Area 167; X 56, Y 84 |
 
