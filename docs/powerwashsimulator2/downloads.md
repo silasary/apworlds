@@ -1,9 +1,12 @@
 # PowerWash Simulator 2
 
 ## Latest
-- <a href="https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.4.4/powerwashsimulator2.apworld">Latest Version (0.4.4)</a>
+- <a href="https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.0/powerwashsimulator2.apworld">Latest Version (0.5.0)</a>
 
 ## All Versions
+
+#### v0.5.0
+- <a href="https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.0/powerwashsimulator2.apworld">https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.0/powerwashsimulator2.apworld</a>
 
 #### v0.4.4
 - <a href="https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.4.4/powerwashsimulator2.apworld">https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.4.4/powerwashsimulator2.apworld</a>

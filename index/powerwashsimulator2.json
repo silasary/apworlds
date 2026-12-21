@@ -132,6 +132,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.4.4",
       "version_simple": "0.4.4",
       "world_version": "0.4.4"
+    },
+    "v0.5.0": {
+      "created_at": "2026-12-21T10:21:26-07:00",
+      "description": "## [0.5.0] - 2026-12-21\r\n\r\n### Added\r\n\r\n- **Hide Completed Jobs From Free-Play List** (`hide_completed_freeplay_jobs`, default off): while\r\n  connected to an Archipelago session, jobs you have already washed to 100% are hidden from the\r\n  free-play / bonus job list, so the menu only shows levels you can still get checks from. Off by\r\n  default, and it only applies while connected \u2014 your normal game is untouched.\r\n- **Washables dump improvements** (community logic data): `washables.json` now accumulates across\r\n  sessions just like `requirements.json`, and it refreshes on a 10-second cycle with or without\r\n  `dump_data` mode \u2014 simply playing jobs is enough to keep the file complete. Sharing\r\n  `dump/requirements.json` (and `washables.json`) after a play session is still the best way to\r\n  help the logic.\r\n\r\n### Changed\r\n\r\n- **Equipment logic now covers 52 of the game's 57 jobs**, collected from community requirements\r\n  dumps \u2014 everything except the Barbie pack. That is roughly 2,100 object checks gated by height\r\n  band, percent checkpoints, and abseiling coverage in 7 jobs (AT-AT, Billboard, Dump Truck, Motel,\r\n  Rock Climbing Park, Ski Resort, Treehouse).\r\n- **Abseiling jobs accept the rope or the shipped reach equipment**: in jobs that have both abseiling\r\n  points and ladders/lifts, the high checks can be done with whichever you have received first. The\r\n  Billboard is the one exception and stays rope-only \u2014 its shipped scaffolding does not reach what\r\n  the abseiling points mark.\r\n- The jobs that ship no reach equipment at all (Bouncy Castle, Bridge, Model Village, Solar System,\r\n  and friends) all turned out to be fully ground-reachable, so they get no equipment gates \u2014 exactly\r\n  as they play in vanilla.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.0/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "3bfef0469601082b364721390c4455d5c23af18a9ea7134ca808ea091ef494fb",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 75303,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.0",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.0",
+      "version_simple": "0.5.0",
+      "world_version": "0.5.0"
     }
   }
 }

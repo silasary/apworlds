@@ -1,9 +1,12 @@
 # Dungeon Defenders
 
 ## Latest
-- <a href="https://github.com/Haywire32/DD1-AP/releases/download/v0.8.4/dungeon_defenders.apworld">Latest Version (0.8.4)</a>
+- <a href="https://github.com/Haywire32/DD1-AP/releases/download/v0.8.5/dungeon_defenders.apworld">Latest Version (0.8.5)</a>
 
 ## All Versions
+
+#### v0.8.5
+- <a href="https://github.com/Haywire32/DD1-AP/releases/download/v0.8.5/dungeon_defenders.apworld">https://github.com/Haywire32/DD1-AP/releases/download/v0.8.5/dungeon_defenders.apworld</a>
 
 #### v0.8.4
 - <a href="https://github.com/Haywire32/DD1-AP/releases/download/v0.8.4/dungeon_defenders.apworld">https://github.com/Haywire32/DD1-AP/releases/download/v0.8.4/dungeon_defenders.apworld</a>
