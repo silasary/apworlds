@@ -7,7 +7,7 @@ Defeat Otto Destruct on Quodrona, or complete your chosen goals, to finish.
 
 
 ## Downloads
-- <a href="https://github.com/Panguu/Archipelago-RaCSM/releases/download/rac_size_matters-v0.7.1/rac_size_matters.apworld">Latest Version (0.7.1)</a>
+- <a href="https://github.com/Panguu/Archipelago-RaCSM/releases/download/rac_size_matters-v0.7.2/rac_size_matters.apworld">Latest Version (0.7.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

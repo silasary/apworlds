@@ -2,50 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-20T18:16:21.286731+00:00</updated>
+  <updated>2026-12-21T00:19:28.155541+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.3</id>
-    <title>Playrooms v0.4.3</title>
-    <updated>2026-12-17T21:53:23+00:00</updated>
-    <author>
-      <name>IncidiousJacob</name>
-    </author>
-    <content>Version 0.4.3&#13;
-&#13;
-Backwards compatible with seeds generated on previous versions&#13;
-&#13;
-Added&#13;
-- Ball Hunt Mode, Spawns a Rainbow ball in a Random Location In each of the seven rooms, Find X amount to goal (X is decided by a yaml option)&#13;
- - To Help Find the Rainbow Balls The "Rainbow Scanner Mod" Has been added to the item pool, it will highlight the rainbow ball will a golden square, instead of the standard white one, and also the skill purchase sound effect will play when it's scanned&#13;
-- Added an in game Tracker on the cpu in the saferoom, under archipelago.exe, there are tabs to track goal, rooms unlocked/ % cleaned, Equipment received, and skills received&#13;
-&#13;
-Fixed&#13;
-- Compatibility with Base game version 1.0.7&#13;
-&#13;
-Known bugs&#13;
-- Coffee machine and fruit still return to box when opened (i swear its on my list to do)&#13;
-&#13;
-</content>
-    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.4-RC</id>
-    <title>Playrooms v0.4.4rc0</title>
-    <updated>2026-12-17T21:53:23+00:00</updated>
-    <author>
-      <name>IncidiousJacob</name>
-    </author>
-    <content>0.4.4-Release candidate&#13;
-&#13;
-Added&#13;
-- Hotel Room Locks, Every numbered room in hotel is now locked with a Key to unlock each one (Logic is experimental, and needs testing)&#13;
-- Logic now requires each room to have its respective ball vents for 100% Cleaned checks, lower % values don't require them (for balls located deep in the vents out of reach of the player)</content>
-    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.4-RC"/>
-  </entry>
   <entry>
     <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.4-RC2</id>
     <title>Playrooms v0.4.4rc2</title>
@@ -1263,8 +1224,8 @@ Follow the [readme](&lt;https://github.com/SWCreeperKing/HydraTextClient_Rewrite
 - Fixed a vanilla bug where you could access cars you don't have unlocked via the car select menu.&#13;
 - Fixed a bug where the Siopa Riz shops would show Funi Raccoon Game item names instead of the game the item is for.&#13;
 &#13;
-[Mod Link](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonAP/releases/latest)&#13;
-[Setup Guide](https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Funi/blob/main/worlds/funi_raccoon/docs/setup_en.md)</content>
+[Mod Link](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonAP/releases/2.0.0-prerelease-1)&#13;
+</content>
     <link href="https://github.com/Jeffdev-Archipelago-Implementations/Archipelago-Funi/releases/tag/2.0.0-prerelease-1"/>
   </entry>
   <entry>
@@ -1496,5 +1457,100 @@ Logic fixes for **Randomize Warp**: the school, Downtown, the Infinite Inferno a
 ### **PopTracker**&#13;
 - The tracker follows the same rules, with the pack made for your new seed.</content>
     <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.9-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.1</id>
+    <title>Pokemon Black 2 and White 2 v0.2.0rc1</title>
+    <updated>2026-12-20T19:48:00+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>### New Features
+- World Leaders and Living Legend goal (`world_leaders`, `living_legend`, `living_legend_champions_required`): adds 32 Gen 1-4 Gym Leaders and 5 Champions across Unova with custom dialogue with post-battle gifts
+- 4-tier Extra Logic (`extra_logic`: `off`, `main_path`, `post_game_included`, `all`):
+  - `off`: standard badge and Hall of Fame roadblocks (13 main-story starting towns)
+  - `main_path`: main-path extra roadblocks and main-story links (`Member Card` PWT, `Vs. Recorder` or Surf Village Bridge, `TM94 Rock Smash` boulders in Desert Resort and Route 13, `S.S. Ticket` + `Summer` Castelia/Undella ferry, `Liberty Pass` Liberty Pier, Cut-gated Pledge Grove &lt;-&gt; Anville Town, and bidirectional Relic Passage and Route 13 Strength boulders)
+  - `post_game_included`: opens postgame Unova pre-HoF via Key Items and field gates (`Machine Part`, `Journal`, `Explorer Kit`, `Storage Key`, `Enigma Stone`, `Rule Book`, `GB Sounds`, `Parcel`, Pinwheel Forest Cut/Spring gates) and unlocks all 18 starting towns without main-path roadblocks or custom map links
+  - `all`: combines `main_path` and `post_game_included` plus subterranean cave links (Wellspring Cave &lt;-&gt; Clay Tunnel and Mistralton Cave &lt;-&gt; Clay Tunnel with Rock Smash)
+- Starting town randomisation (`randomise_starting_town`, `starting_town_blacklist`) across 13 towns (18 with `post_game_included` or `all`)
+- Blended sphere/gate level scaling (`adjust_levels`, `modify_levels`) with level-appropriate evolutions, party size/AI scaling, and level-matched leader healing items
+- Level caps (`level_cap_type`: `none`, `badges`, `items`, `items_badge_gated`, `sphere`; `level_cap_item_value`, `progressive_level_cap`, `Level Cap Upgrade` items, `auto_scale_acquired_pokemon`)
+- More randomisation, sanity, and pool options: `weighted_bst`, `randomise_static_pokemon`, `randomise_legendary_pokemon`, `randomise_gift_pokemon`, `randomise_trade_pokemon`, `wild_randomisation_blacklist`, `trainer_randomisation_blacklist`, `all_pokemon_seen`, `shuffle_overworld_items`, `shuffle_npc_gifts`, `trainersanity_prioritise_bosses`, `local_filler_percentage`; removed `shuffle_badges` (badges are always shuffled) and `exclude_postgame_checks`; `exp_multiplier` and `catch_rate_multiplier` now accept decimals; Trainersanity displays the AP item-sent textbox immediately after winning trainer battles
+- Unova Link options (`memory_link`, `memory_link_starter`, `bw1_trainer_name`, `difficulty`), `Iron Key` and `Iceberg Key`, and an APtransceiver Underground Ruins chamber switcher
+- Story skips (`faster_story`, `skip_pokestar_studios`): `faster_story` absorbs `skip_catching_tutorial` and `skip_cinematic_movies`, adds cutscene skips across Unova and speeds up other stuff everywhere
+- Reorganised APtransceiver (`PC`, `Field Moves`, `Services` with free Move Reminder/Deleter/Name Rater, `World State`, `AP Info` with per-goal progress breakdowns, `Modifiers`) with saved cursor/scroll positions across submenus; converted `instant_text`, `remove_surf_bike_music`, `tmhm_fully_compatible`, `max_friendship`, `fast_eggs` (formerly `fast_hatch`, now also 1-cycle egg generation), and `perma_repel` (formerly `infinite_repels`) into live Modifiers toggles
+- New QoL options: `auto_dowsing` (Dowsing Machine stays active on bottom screen once unlocked), `skip_evolution` (in-place chained evolution on the Party Screen), `fast_level_up` (hold L for +5 or R for level cap), `skip_move_confirmations` (skips the second Yes/No prompt in Party Menu and Battle), `low_hp_music`, `gym_final_mon_music`, `skip_nicknames`, `skip_dex_registration`, `fast_hp_bars`, `more_uncaught_encounters`, `catch_exp`, `short_fanfares`, `exp_all` (0-100%, live-adjustable), `better_marts`, `starting_money`, and `shiny_rate` (1-8192, live-adjustable, with shiny starter previews). Lots.
+- General QoL and gameplay: faster saving, always-forgettable HMs, reusable evolution stones/held evo items, removed Abyssal Ruins step/wave limits, and respawning stationary legendaries on flee/defeat with dedicated catch/defeat clear flags for `legendary_hunt`
+- Cosmetics and audio: `randomise_music` (`off`, `by_category`, `all`, volume-normalised and live-switchable), `coloured_item_balls` (`off`, `by_classification`, `randomised` using custom sprites to represent all Gen 5 Poké Ball sprites), and per-costume on/off toggles for `randomise_back_sprite` in APtransceiver
+- World and roadblocks: bidirectional main-story roadblocks (Floccesy Alder, Route 5 Charles, Nimbasa Gear Station, Humilau Marine Tube, Reversal Mountain, Seaside Cave Colress MCHN-only, Route 4 Colress), both `Dark Stone` and `Light Stone` usable at Dragonspiral Tower Top in both versions, updated Key Item descriptions, and pruned redundant/unused entries (`top_trainers` pruned `hugh` and `gamefreak_nishino`; split `zekrom`/`reshiram` and `regirock`/`registeel` in `legendary_hunt_allowed` and added `regigigas`)
+
+### Fixes &amp; Performance
+- Added a lot of PopTracker progression event flags  to data storage for the future
+- Fixed a number of location rules and regions and re-enabled post-HoF Aspertia Cedric/Mom gift checks
+- Fixed Pokédex crash, randomise_back_sprite mappings and heights, and blind-trainer line-of-sight jitter; cleaned up several gift/item location names for consistency
+- Split ROM-only data out of slot_data for cleaner PopTracker/UT compatibility and sped up generation (~40% faster)
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.2</id>
+    <title>Ratchet &amp; Clank: Size Matters v0.7.2</title>
+    <updated>2026-12-20T21:29:48+00:00</updated>
+    <author>
+      <name>Pangu</name>
+    </author>
+    <author>
+      <name>Amondo</name>
+    </author>
+    <author>
+      <name>ImJustATester</name>
+    </author>
+    <content>## Installation &amp; Setup
+
+- Requires [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest). Make sure you are up-to-date.
+- Download the `.apworld` file below and double-click it to install. Restart Archipelago after installation.
+- Use **Options Creator** or **Generate Template Options** in the Archipelago Launcher to create player option YAML files.
+- Place your edited player option YAML files in the `Players` folder. Use **Browse Files...** in the Launcher to open the Archipelago directory.
+- Make sure you have all required `.apworld` files, your player YAMLs, and any desired `host.yaml` settings ready before generating. (`server_password` is recommended for admin login.)
+- Click **Generate** to create a multiworld `.zip` in the `output` folder.
+- Upload the generated `.zip` to https://archipelago.gg/uploads or self-host it. Self-hosting requires port forwarding.
+- For detailed setup instructions and game-specific documentation, see [game-specific documentation](https://github.com/Panguu/Archipelago-RaCSM/tree/SM-Main/worlds/rac_size_matters/docs).
+- If you encounter errors, run `ArchipelagoLauncherDebug.exe` or launch Archipelago from a terminal and check the `logs` folder.
+- Need help? Join the Archipelago Discord: https://discord.gg/8Z65BR2
+
+
+
+## standalone_skins
+
+Download the files you need from the assets below:
+
+- `README.md`
+- `SCES-55019_FCB981D5.pnach`
+- `SCPS-15120_9ADCF7AF.pnach`
+- `SCUS-97615_8661F7BA.pnach`
+
+
+## Changelog
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📜 Summary (4 changes since v0.7.1)&lt;/strong&gt;&lt;/summary&gt;
+
+- fix(SM): tidy up notifications (4f14750ef)
+- fix(SM): items now display appropriate colours for filler, progressive, trap etc (3263654a6)
+- fix(SM): increase base ringlink and added ringlink command for changing base multiplier until exact value can be figured out (ede0da35d)
+- fix(SM): unable to progress planet text missing new line (98c5f8ba9)
+
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;🧩 standalone_skins (0 changes since v0.7.1)&lt;/strong&gt;&lt;/summary&gt;
+
+- No changes since previous release.
+
+&lt;/details&gt;
+
+Full comparison:
+https://github.com/Panguu/Archipelago-RaCSM/compare/rac_size_matters-v0.7.1...rac_size_matters-v0.7.2</content>
+    <link href="https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.2"/>
   </entry>
 </feed>

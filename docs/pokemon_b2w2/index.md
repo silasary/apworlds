@@ -5,7 +5,7 @@ New areas, new story, new characters!
 
 
 ## Downloads
-- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.1.7/pokemon_b2w2.apworld">Latest Version (0.1.7.post4)</a>
+- <a href="https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.2.0-pre.1/pokemon_b2w2.apworld">Latest Version (0.2.0rc1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

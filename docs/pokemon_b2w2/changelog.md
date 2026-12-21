@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.2.0
+### New Features
+- World Leaders and Living Legend goal (`world_leaders`, `living_legend`, `living_legend_champions_required`): adds 32 Gen 1-4 Gym Leaders and 5 Champions across Unova with custom dialogue with post-battle gifts
+- 4-tier Extra Logic (`extra_logic`: `off`, `main_path`, `post_game_included`, `all`):
+  - `off`: standard badge and Hall of Fame roadblocks (13 main-story starting towns)
+  - `main_path`: main-path extra roadblocks and main-story links (`Member Card` PWT, `Vs. Recorder` or Surf Village Bridge, `TM94 Rock Smash` boulders in Desert Resort and Route 13, `S.S. Ticket` + `Summer` Castelia/Undella ferry, `Liberty Pass` Liberty Pier, Cut-gated Pledge Grove <-> Anville Town, and bidirectional Relic Passage and Route 13 Strength boulders)
+  - `post_game_included`: opens postgame Unova pre-HoF via Key Items and field gates (`Machine Part`, `Journal`, `Explorer Kit`, `Storage Key`, `Enigma Stone`, `Rule Book`, `GB Sounds`, `Parcel`, Pinwheel Forest Cut/Spring gates) and unlocks all 18 starting towns without main-path roadblocks or custom map links
+  - `all`: combines `main_path` and `post_game_included` plus subterranean cave links (Wellspring Cave <-> Clay Tunnel and Mistralton Cave <-> Clay Tunnel with Rock Smash)
+- Starting town randomisation (`randomise_starting_town`, `starting_town_blacklist`) across 13 towns (18 with `post_game_included` or `all`)
+- Blended sphere/gate level scaling (`adjust_levels`, `modify_levels`) with level-appropriate evolutions, party size/AI scaling, and level-matched leader healing items
+- Level caps (`level_cap_type`: `none`, `badges`, `items`, `items_badge_gated`, `sphere`; `level_cap_item_value`, `progressive_level_cap`, `Level Cap Upgrade` items, `auto_scale_acquired_pokemon`)
+- More randomisation, sanity, and pool options: `weighted_bst`, `randomise_static_pokemon`, `randomise_legendary_pokemon`, `randomise_gift_pokemon`, `randomise_trade_pokemon`, `wild_randomisation_blacklist`, `trainer_randomisation_blacklist`, `all_pokemon_seen`, `shuffle_overworld_items`, `shuffle_npc_gifts`, `trainersanity_prioritise_bosses`, `local_filler_percentage`; removed `shuffle_badges` (badges are always shuffled) and `exclude_postgame_checks`; `exp_multiplier` and `catch_rate_multiplier` now accept decimals; Trainersanity displays the AP item-sent textbox immediately after winning trainer battles
+- Unova Link options (`memory_link`, `memory_link_starter`, `bw1_trainer_name`, `difficulty`), `Iron Key` and `Iceberg Key`, and an APtransceiver Underground Ruins chamber switcher
+- Story skips (`faster_story`, `skip_pokestar_studios`): `faster_story` absorbs `skip_catching_tutorial` and `skip_cinematic_movies`, adds cutscene skips across Unova and speeds up other stuff everywhere
+- Reorganised APtransceiver (`PC`, `Field Moves`, `Services` with free Move Reminder/Deleter/Name Rater, `World State`, `AP Info` with per-goal progress breakdowns, `Modifiers`) with saved cursor/scroll positions across submenus; converted `instant_text`, `remove_surf_bike_music`, `tmhm_fully_compatible`, `max_friendship`, `fast_eggs` (formerly `fast_hatch`, now also 1-cycle egg generation), and `perma_repel` (formerly `infinite_repels`) into live Modifiers toggles
+- New QoL options: `auto_dowsing` (Dowsing Machine stays active on bottom screen once unlocked), `skip_evolution` (in-place chained evolution on the Party Screen), `fast_level_up` (hold L for +5 or R for level cap), `skip_move_confirmations` (skips the second Yes/No prompt in Party Menu and Battle), `low_hp_music`, `gym_final_mon_music`, `skip_nicknames`, `skip_dex_registration`, `fast_hp_bars`, `more_uncaught_encounters`, `catch_exp`, `short_fanfares`, `exp_all` (0-100%, live-adjustable), `better_marts`, `starting_money`, and `shiny_rate` (1-8192, live-adjustable, with shiny starter previews). Lots.
+- General QoL and gameplay: faster saving, always-forgettable HMs, reusable evolution stones/held evo items, removed Abyssal Ruins step/wave limits, and respawning stationary legendaries on flee/defeat with dedicated catch/defeat clear flags for `legendary_hunt`
+- Cosmetics and audio: `randomise_music` (`off`, `by_category`, `all`, volume-normalised and live-switchable), `coloured_item_balls` (`off`, `by_classification`, `randomised` using custom sprites to represent all Gen 5 Poké Ball sprites), and per-costume on/off toggles for `randomise_back_sprite` in APtransceiver
+- World and roadblocks: bidirectional main-story roadblocks (Floccesy Alder, Route 5 Charles, Nimbasa Gear Station, Humilau Marine Tube, Reversal Mountain, Seaside Cave Colress MCHN-only, Route 4 Colress), both `Dark Stone` and `Light Stone` usable at Dragonspiral Tower Top in both versions, updated Key Item descriptions, and pruned redundant/unused entries (`top_trainers` pruned `hugh` and `gamefreak_nishino`; split `zekrom`/`reshiram` and `regirock`/`registeel` in `legendary_hunt_allowed` and added `regigigas`)
+
+### Fixes & Performance
+- Added a lot of PopTracker progression event flags  to data storage for the future
+- Fixed a number of location rules and regions and re-enabled post-HoF Aspertia Cedric/Mom gift checks
+- Fixed Pokédex crash, randomise_back_sprite mappings and heights, and blind-trainer line-of-sight jitter; cleaned up several gift/item location names for consistency
+- Split ROM-only data out of slot_data for cleaner PopTracker/UT compatibility and sped up generation (~40% faster)
+
 ## 0.1.7
 - Fixed a bunch of stuff to allow compatability with the PopTracker pack
 - Added live map transition bounces and active season data storage
@@ -14,8 +40,8 @@
 
 ## 0.1.5
 - Added some customisation options:
-  - Play as Hilbert or Hilda via skip_intro_gender (overworld, battle back sprite, and VS cutins)
-  - randomise_back_sprite to randomise Nate/Rosa's battle back sprite per battle using Pokéstar Studios costumes
+  - Play as Hilbert or Hilda via `skip_intro_gender` (overworld, battle back sprite, and VS cut-ins)
+  - `randomise_back_sprite` to randomise Nate/Rosa's battle back sprite per battle using Pokéstar Studios costumes
 - Overhauled location names again
 - Fixed a freeze at the TM/HM collector
 
