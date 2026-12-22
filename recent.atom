@@ -2,199 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-22T12:16:58.355383+00:00</updated>
+  <updated>2026-12-22T18:18:46.796326+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.4-alpha</id>
-    <title>Viva Pinata: Trouble in Paradise v0.0.4a0</title>
-    <updated>2026-12-19T17:42:06+00:00</updated>
-    <author>
-      <name>Kirbyfanner</name>
-    </author>
-    <content># New Features&#13;
-&#13;
-## Logic / Archipelago&#13;
-&#13;
-### Tutorial Changes&#13;
-Added a new `tutorial` YAML option to enable or disable Langston's introductory challenges.&#13;
-- Disabling the tutorial removes the introductory challenges and their associated starting benefits.&#13;
-  - This means that you no longer receive the free Bispotti, Sweetle, and Bispotti Home. It also gets rid of the starting Poppy flowers.&#13;
-- Enabling the tutorial provides the appropriate starting unlocks, but now *requires* completing the introductory challenges.&#13;
-  - Archipelago Logic now accounts for what you receive through the tutorial&#13;
-  - Fixed an issue where you were softlocked during the tutorial if you had yet to receive "Bispotti Home Blueprints", as you now start with the following items when you have the tutorial on:&#13;
-    - Daisy Seeds&#13;
-    - Poppy Seeds&#13;
-    - Bispotti Home Blueprints&#13;
-- The tutorial is disabled by default.&#13;
-&#13;
-&gt; [!WARNING]&#13;
-&gt; I made this change because essentially, the different options (accepting or skipping the tutorial) are different "starts" for your Archipelago run, and they affect logic directly.&#13;
-&gt;&#13;
-&gt; Because of this, it's **no longer an in-game choice**. Whatever you select in the YAML becomes the **required path** for you to take.&#13;
-&#13;
-## Quality-of-Life&#13;
-&#13;
-### Professor Pester&#13;
-Added a new `professor_pester` YAML option to control Professor Pester's behavior:&#13;
-- **Vanilla:** Professor Pester appears and behaves normally.&#13;
-- **Shuffle:** An item is shuffled into the multiworld that permanently scares Professor Pester away when received.&#13;
-- **Disable:** Professor Pester never appears (new default option).&#13;
-&#13;
-### Starting Piñata Settings&#13;
-Added a new `starting_pinata` YAML option to customize your starting resident.&#13;
-- Instead of letting the game decide, you now can choose any of the six vanilla starting Piñatas.&#13;
-  - You can of course also randomize it from the vanilla pool of options.&#13;
-- Additionally, there's a `none` option to start with an empty pen.&#13;
-- Archipelago logic and Universal Tracker now account for your selected starting Piñata.&#13;
-  - Until you unlock Gretchen Fetchem, many of the unlocks you can receive from the Starting Piñata (like variants, attracting others, etc.) are considered "glitched logic" since you may lose the Piñata and can't get more. This means it'll show up in Universal Tracker in a special category, but actual Archipelago logic *won't* require it.&#13;
-&#13;
-# Universal Tracker&#13;
-This update includes the first of many Universal Tracker features. Eventually, this will be a full-fledged feature, but for now I just built some basic scaffolding for it.&#13;
-- Added YAML-less tracking support.&#13;
-- Updated tracking logic to account for the new starting conditions.&#13;
-  - This includes glitched logic for the starter&#13;
-&#13;
-# Bug Fixes&#13;
-&#13;
-- Fixed Pigxie residency logic to require Pigxie Home Blueprints, preventing the randomizer from incorrectly expecting players to crossbreed a Rashberry and Swanana without access to the required home.&#13;
-&#13;
-# Miscellaneous Improvements&#13;
-&#13;
-- Added an icon to the in-game mod.&#13;
-- Improved documentation and option descriptions.</content>
-    <link href="https://github.com/dlueben1/Viva-Pinata-TiP-Archipelago/releases/tag/v0.0.4-alpha"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/tag/v4.1.5</id>
-    <title>Hammerwatch v4.1.5</title>
-    <updated>2026-12-19T18:18:20+00:00</updated>
-    <author>
-      <name>Parcosmic</name>
-    </author>
-    <content>Fixed switching slots to different campaigns not showing the correct maps in UT&#13;
-&#13;
-Get the client releases here: https://github.com/Parcosmic/HammerwatchAPMod/releases&#13;
-&#13;
-If you're new or looking for some more information check out the links below:&#13;
-Setup guide: https://github.com/Parcosmic/Hammerwatch-Archipelago/blob/dev/worlds/hammerwatch/docs/setup_en.md&#13;
-Info page: https://github.com/Parcosmic/Hammerwatch-Archipelago/blob/dev/worlds/hammerwatch/docs/en_Hammerwatch.md</content>
-    <link href="https://github.com/Parcosmic/Hammerwatch-Archipelago/releases/tag/v4.1.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.3</id>
-    <title>Age Of Mythology Retold v1.4.3</title>
-    <updated>2026-12-19T19:46:49+00:00</updated>
-    <author>
-      <name>1.800.thewolf</name>
-    </author>
-    <content># Smarter small seeds and better traps&#13;
-&#13;
-## 🪤 Better Trap Targeting&#13;
-- Traps aim at units they can actually affect and are far more likely to take effect.&#13;
-- If the game refuses a trap, it gets cast again at a new target.&#13;
-&#13;
-## ☠️ Death Link&#13;
-- `lose_x_units` replaced by `lose_x_villagers_sends_death_link`. Now, only losing enough villagers, or finishing ships sends a Death Link.&#13;
-  - Losses during the Death Link cooldown don't count.&#13;
-  - An in-game counter shows how close to sending death link you are.&#13;
-&#13;
-## 💎 Better Shop Handling&#13;
-- Better shop handling, especially on smaller seeds. Every early shop has at least 2 item buttons, and later shops give more items per gem.&#13;
-- Better Mission Hints in the shop. Buying two in a row no longer hints the same location.&#13;
-&#13;
-## Logic, Progression, and Generation&#13;
-- Small seeds may start with a single item to allow for more variety in which mission you start on.&#13;
-- FotT 11 now starts in the Classical Age.&#13;
-- Undermine won't be the random god power for missions where it's useless.&#13;
-- Better generation error reporting.&#13;
-- Universal Tracker support. UT can now track your seed without your YAML.&#13;
-&#13;
-## Client&#13;
-- New `/auto_launch` command. Use `/auto_launch off` if you don't want AoM to open when you connect.&#13;
-- Better wrong AoM folder auto fix. If AoM runs from a different user folder than the client, the client finds it and switches over.&#13;
-- Scenarios tab now says "no available checks" instead of "locked" when a campaign is open but has nothing in logic.&#13;
-&#13;
-### ⬆️ Other improvements and bugfixes&#13;
-- Better NA 7 Roc granting. Rocs are granted after the objective finishes.&#13;
-&#13;
-## 👍 Fully compatible with current games v1.1+&#13;
-&#13;
-Please update apworld mid-game for the best experience.&#13;
-&#13;
-**Full Changelog**: https://github.com/1-800-thewolf/AoM-Archipelago/compare/v1.4.2...v1.4.3&#13;
-</content>
-    <link href="https://github.com/1-800-thewolf/AoM-Archipelago/releases/tag/v1.4.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Automagic00/ACT-AP-Client-Plugin/releases/tag/0.6.0</id>
-    <title>Another Crab's Treasure v0.6.0</title>
-    <updated>2026-12-19T20:06:51+00:00</updated>
-    <author>
-      <name>Automagic</name>
-    </author>
-    <author>
-      <name>Lewis N</name>
-    </author>
-    <author>
-      <name>Jeffdev</name>
-    </author>
-    <content>**NOTE:  NG+ features are not functioning properly, and not recommended to be enabled at this time. Everything else with this update should now be functioning properly however.**&#13;
-&#13;
-- **Added 2 new custom items, in an effort to make the Old Ocean area more notable in the randomizer. These can be turned off.**&#13;
-  - Conch's Shell (blocks access to the Old Ocean area)&#13;
-  - Crown of a Bleached King (blocks access to the Bleached King bossfight)&#13;
-- Added a manifest file to the apworld for Archipelago v0.7.0 support&#13;
-- Changed the key for the ap menu from Insert to F8, to make it easier to use.&#13;
-- Changed the apworld game name from "Another Crabs Treasure" to "Another Crab's Treasure"&#13;
-- Changed some internal mod code to fix some deprecated key issues.&#13;
-- Updated the check for the mod to check for the version number from the apworld.&#13;
-- Corrected a handful of invalid UUIDs, fixing some unpickable items.&#13;
-- Fixes associated with the Archipelago and Ionium fuzzers.&#13;
-- Improved shell randomisation logic.&#13;
-- Fixed typos in some item names.&#13;
-- Better Universal Tracker support.&#13;
-- Prevented required items from being locked behind crystal count.&#13;
-&#13;
-This update officially brings this Archipelago back to Stable 🎉</content>
-    <link href="https://github.com/Automagic00/ACT-AP-Client-Plugin/releases/tag/0.6.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.5-beta</id>
-    <title>Yo-kai Watch 1 v0.5.5b0</title>
-    <updated>2026-12-19T20:14:55+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.4-beta...v0.5.5-beta&#13;
-&#13;
-every wild Yo-kai can be found again, and quest hints tell you which Yo-kai to bring.&#13;
-&#13;
----&#13;
-&#13;
-### **Every Yo-kai has a place**&#13;
-- With the **Yo-kai Spawn Randomizer**, about 17 Yo-kai per seed could not be found anywhere. Every wild Yo-kai now gets at least one place that is in logic.&#13;
-- The only exceptions are the **13 the story always gives you** (Jibanyan, Cadin, Buhu, Walkappa, Komasan...). You may still meet them in the wild.&#13;
-- **Legendary Randomizer:** a Medallium seal no longer asks for a Yo-kai you cannot find.&#13;
-- Yo-kai that are never wild in the base game (Hungramps, Robonyan, Pandanoko...) still depend on evolutions and fusions. When your seed gives no way to get one in logic, its Medallium check only holds filler.&#13;
-&#13;
----&#13;
-&#13;
-### **Quest hints**&#13;
-- A hint on a quest that asks for a Yo-kai now **names that Yo-kai** and says where to meet it, with its rank. For example: `needs Dimmy (Rank D; Academy Shortcut (Wandering 100%))`.&#13;
-- With **Randomize Warp**, the hint also gives the doors to take to reach that Yo-kai.&#13;
-- If a Yo-kai cannot be found in logic on your seed, the hint says so.&#13;
-&#13;
----&#13;
-&#13;
-### **Logic**&#13;
-- A quest that asked for a Yo-kai found nowhere could hold an item you needed. Such a quest now only holds filler.&#13;
-- Fusions no longer count in logic when **Dulluma** or **Mochismo**, needed for "Fusion Time!", cannot be found.&#13;
-- **Stuck on such a quest in a seed you are already playing?** The host can send the item from the server console, for example `/send &lt;player&gt; Pretty Rib`.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.5-beta"/>
-  </entry>
   <entry>
     <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.1</id>
     <title>MONOMOON v0.2.1</title>
@@ -1078,6 +890,15 @@ This is strictly a patch to the APWorld, so you _will_ need to replace that, but
     <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.2"/>
   </entry>
   <entry>
+    <id>https://github.com/galdiuz/archipeladoku/releases/tag/v2026.12.22</id>
+    <title>Archipeladoku v2026.12.22</title>
+    <updated>2026-12-21T20:13:43+00:00</updated>
+    <author>
+      <name>Galdiuz</name>
+    </author>
+    <link href="https://github.com/galdiuz/archipeladoku/releases/tag/v2026.12.22"/>
+  </entry>
+  <entry>
     <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0</id>
     <title>Refunct v2.2.0</title>
     <updated>2026-12-21T20:34:25+00:00</updated>
@@ -1454,5 +1275,142 @@ This is an early alpha, played on Windows only. It is an unofficial build of [JS
 &#13;
 The source is in this repository's [`jsrf-unleashed`](jsrf-unleashed) folder, with how to build it.</content>
     <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.7a"/>
+  </entry>
+  <entry>
+    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0-rc1</id>
+    <title>DOOM Eternal v0.9.0rc1</title>
+    <updated>2026-12-22T12:47:43+00:00</updated>
+    <author>
+      <name>snowzzrra</name>
+    </author>
+    <content>### &gt;DO NOT DOWNLOAD THIS VERSION YET&lt;&#13;
+&#13;
+# DOOM Eternal Archipelago v0.9.0&#13;
+&#13;
+Linux now works the same way Windows does. The launcher no longer talks to the game through helper programs started inside Proton; Sentinel Core connects straight to the launcher on your own computer, on Windows and on Linux alike.&#13;
+&#13;
+Use **Mod 0.9.0** with **Sentinel Core 2.1.0** and **APWorld 0.9.0**.&#13;
+&#13;
+## Compatibility&#13;
+&#13;
+- Rooms generated with APWorld 0.8.0 through 0.8.4 still work, no new room needed. Your current campaigns and saves carry over.&#13;
+- Mod 0.9.0 needs Sentinel Core 2.1.0, and the launcher installs it on its own. Mod 0.8.x keeps using Sentinel Core 2.0.3.&#13;
+- **Linux:** replace your whole Steam launch option with `WINEDLLOVERRIDES="msimg32=n,b" %command%`. The launcher shows the line and warns you if you still have the old one with `run_bridge.sh`.&#13;
+- **Windows:** nothing to change.&#13;
+&#13;
+## Linux&#13;
+&#13;
+- Fixed the mission select staying empty and the first items taking minutes or never arriving. Every step used to start a Windows program through Proton, about 2 seconds each, and the queue never caught up.&#13;
+- Fixed DOOM Eternal not starting, or Steam showing it running with nothing on screen, while the launcher was open. A program the launcher started inside Proton kept the game's Proton session busy outside Steam.&#13;
+- Fixed location checks not being sent on some Linux setups.&#13;
+- Fixed saves that could not recover after the game crashed or was force closed: DOOM got stuck on "Checking with Bethesda.net" on every start. Restarting a mission and starting a Master Level had the same problem on Linux.&#13;
+- Quitting the game no longer leaves a process behind that Steam keeps counting as running.&#13;
+&#13;
+## Game connection (all platforms)&#13;
+&#13;
+- Sentinel Core connects to the launcher over a local connection on 127.0.0.1, protected by a key that changes every session. Nothing leaves your computer and the key never goes into support reports.&#13;
+- The mission select is built first after you load in, before checkpoint, fast travel and goal checks.&#13;
+- The Ammo Refill hotkey works from inside the game, with the same key as before.&#13;
+- Weapon masteries, mission challenges and deaths are read from the running game instead of from your save files.&#13;
+- The support report shows the game connection state: whether the launcher is listening, whether Sentinel Core connected, and why a connection was refused.&#13;
+&#13;
+## Goal&#13;
+&#13;
+- Fixed beating the Icon of Sin not always completing Final Sin or the goal. The check now comes from the real end of the mission, with or without the ending cutscenes. Reinstall the room mod when the launcher asks.&#13;
+&#13;
+## Enemies&#13;
+&#13;
+- Fixed Cultist Base getting stuck in the room with the eight hanging cages. Some of the enemies that replaced the caged ones spawned far below the arena, so the door never opened. The same spots are fixed in the Master Level. Reinstall the room mod when the launcher asks.&#13;
+- Fixed an enemy in Nekravol Part II that could spawn behind the door that only opens when it dies.&#13;
+&#13;
+## Launcher&#13;
+&#13;
+- Fixed the launcher freezing for a while after you close the game or save a support report. Checking a room used to take about 4 seconds and ran several times in a row; each check now takes under a second.&#13;
+- If DOOM Eternal is opened before the room is ready, the message says to close it and wait, and the room gets ready by itself as soon as the game closes.&#13;
+- The room mod installs on Windows PCs that don't have the OpenSSL files some versions of Windows include. The launcher now uses its own.&#13;
+- If the game can't open the room's save, the launcher says so instead of showing "Recovering checkpoint" forever.&#13;
+- Fixed the launcher asking for the room details while already connected.&#13;
+- Saving a support report shows that it's working and where the file went, right next to the button.&#13;
+- The launcher and Sentinel Core logs only record what changed, so they write far less to your disk.&#13;
+&#13;
+## Sentinel Core 2.1.0&#13;
+&#13;
+- Reads Steam Cloud saves more reliably while Steam is still syncing, and the support report says exactly why a save couldn't be read.&#13;
+- If the room's folder is missing from your Steam saves, it is restored from the last checkpoint kept on your computer. It never replaces files that are already there.&#13;
+- Only works with Mod 0.9.0 or newer.&#13;
+</content>
+    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0-rc1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.10</id>
+    <title>Pokemon Crystal v6.0.10</title>
+    <updated>2026-12-22T13:35:35+00:00</updated>
+    <author>
+      <name>gerbiljames</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+## Bug Fixes&#13;
+- Fix generation failures in Battle Tower seeds when fewer than three species were logically accessible&#13;
+- Fix NPCs that block entrances not staying in their final position after being reloaded&#13;
+&#13;
+_This release is backwards compatible down to 6.0.0._</content>
+    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.10"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.4</id>
+    <title>NSMBW v0.4.4</title>
+    <updated>2026-12-22T13:37:34+00:00</updated>
+    <author>
+      <name>Miiroun</name>
+    </author>
+    <content># New Super Mario Bros Wii v0.4.4&#13;
+&#13;
+## Features&#13;
+None&#13;
+&#13;
+&#13;
+## Fixes&#13;
+- Airship levels and 3-5 didn't send their locations&#13;
+- minor logic&#13;
+- goal_world_unlock set to 8 crashed gen (we temporary set max to 7 instead)&#13;
+- Backwards compatible&#13;
+&#13;
+&#13;
+## Backwards compatibility&#13;
+This update is backwards compatible with all 0.4.x updates. &#13;
+&#13;
+&#13;
+## Links&#13;
+[Download](&lt;https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.4&gt;)&#13;
+[Setup Guide](&lt;https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/blob/NSMBW/worlds/nsmbw/docs/setup_en.md&gt;)</content>
+    <link href="https://github.com/Miiroun/Archipelago-NewSuperMarioBrosWii/releases/tag/v0.4.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.1</id>
+    <title>Blue Prince v0.2.1</title>
+    <updated>2026-12-22T18:04:55+00:00</updated>
+    <author>
+      <name>deefdragon</name>
+    </author>
+    <author>
+      <name>BatmenzDW</name>
+    </author>
+    <content># Important: this APWorld uses AP 0.6.8, make sure you are on that version or later&#13;
+&#13;
+## Patch Notes:&#13;
+New Features:&#13;
+- Added Mora Jai Randomizer Option: Shuffles which puzzle is on which box, or randomizes them entirely.&#13;
+- Added Throne Room Prominence: Controls whether throne room will be randomized or placed in its vanilla location.&#13;
+&#13;
+Changes:&#13;
+- Updated locations to include ones now working mod-side&#13;
+&#13;
+Fixes:&#13;
+- Fixed Courtyard incorrectly being listed as a spawn location for Battery Pack&#13;
+- Fixed all Blue Prince worlds in the same sync getting the same starting rooms&#13;
+&#13;
+As this is an Alpha, expect issues and please report them when you encounter them on GitHub Issues or in the appropriate Discord Channel/Thread.</content>
+    <link href="https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.1"/>
   </entry>
 </feed>

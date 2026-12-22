@@ -6,13 +6,13 @@ defeat the elusive Red at the peak of Mt. Silver!
 
 
 ## Downloads
-- <a href="https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.9/pokemon_crystal.apworld">Latest Version (6.0.9)</a>
+- <a href="https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.10/pokemon_crystal.apworld">Latest Version (6.0.10)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Pokemon_Crystal">English</a>
-- <a href="pl_Pokemon_Crystal">Polish</a>
 - <a href="fr_Pokemon_Crystal">French</a>
+- <a href="pl_Pokemon_Crystal">Polish</a>
+- <a href="en_Pokemon_Crystal">English</a>
 
 
 ### Multiworld Setup Guide

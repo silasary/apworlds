@@ -65,24 +65,23 @@ copy any DLL by hand.
 
 ### On Linux (Steam + Proton)
 
-Run the Linux launcher normally, outside Proton. The game runs inside Proton as usual.
+Run the Linux launcher outside Proton. If it can't find the game's Proton version,
+check **DOOM Eternal → Properties → Compatibility** in Steam. In the launcher,
+use **PROTON PROGRAM → BROWSE** to select that version's `proton` file.
+Look under `~/.local/share/Steam/steamapps/common/Proton - Experimental/`
+for Proton Experimental or `~/.local/share/Steam/compatibilitytools.d/` for GE-Proton.
 
-1. In Steam, check which Proton DOOM Eternal uses: **DOOM Eternal → Properties →
-   Compatibility**. If the launcher can't find it, go to **PROTON PROGRAM →
-   BROWSE** and select the file named `proton` inside that Proton version.
-   Proton Experimental usually lives in
-   `~/.local/share/Steam/steamapps/common/Proton - Experimental/`;
-   GE-Proton in `~/.local/share/Steam/compatibilitytools.d/`.
-2. Approve the **EternalModInjectorShell** download. It runs in the background and
-   the launcher shows the result.
-3. Choose **COPY OPTION** next to **STEAM LAUNCH OPTION** and paste it into
-   **DOOM Eternal → Properties → Launch Options**. It looks like:
+1. Choose **INSTALL ROOM MOD** or **UPDATE ROOM MOD** in the launcher. Approve
+   the **EternalModInjectorShell** download and wait for the installation to finish.
+2. In Steam, open **DOOM Eternal → Properties → Launch Options**. Replace the
+   entire field with the line below.
 
    ```text
-   WINEDLLOVERRIDES="msimg32=n,b" "/path/to/client/run_bridge.sh" %command%
+   WINEDLLOVERRIDES="msimg32=n,b" %command%
    ```
 
-4. Wait for **SETUP READY**.
+3. Wait for **SETUP READY**. Keep the launcher open and start DOOM Eternal
+   from Steam with the normal **Play** button.
 
 ## Step 4 — Play
 
