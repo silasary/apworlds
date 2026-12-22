@@ -10,11 +10,14 @@ Every purchase and milestone sends a check instead of giving its vanilla reward:
   in door order (Waiting Area 1, Backroom 2, Poolroom 3, School 4, Office and Hotel 5; only rooms in the seed count).
   Crouch is needed for the Backroom's checks above 80% and the Hotel's above 95%, since their last balls are in spots you have to crouch into.
 - **shop.exe:** every tool purchase (Flashlight, Push Broom, 3 Ball Vacuums, Hand Vacuum, Scanner, 3 Charging Stations, 8 Robot Vacuums).
-- **skills.exe:** every level of every skill (214 levels). Skills come back as *Progressive* items.
+- **skills.exe:** every level of every skill, except the four coffee and fruit skills (Coffee Strong Brew, Coffee
+  Special Blend, Fruit Fresh Picked, Fruit Mixed Basket), which have no checks. Skills come back as *Progressive* items;
+  the coffee and fruit ones are still in the item pool.
 - **Rooms are items:** each door opens with its room's *Access* item (e.g. *Waiting Area Access*). The key board in
   the Playroom sells nothing; access only comes from the multiworld.
 - **Ball vents and day clocks:** unlocking each of the 9 vents and 9 clocks. Each is its own item.
-- **Finds:** picking up each of the 14 furniture collectables (furniture becomes filler). Optional: the 20 sparrows.
+- **Finds:** picking up each of the 14 furniture collectables (furniture becomes filler). Optional: the 20 sparrows
+  (with *Hotel Room Locks* on, the 4 Hotel sparrows have no checks, since which rooms hold them changes).
 - **Scares (optional, *Scaresanity*):** the first time each horror event happens to you. *jumpscares* covers being
   caught by the night monster (Grip, Fall, Behind), the Weeping Puppet and Susanne (hall monitor, office): 6 locations.
   *horror_cues* covers 81 smaller horror events plus the 8 ball pit watchers: 89 locations. Off by default, and
@@ -29,22 +32,23 @@ count toward room % and pit checks like balls you deposited yourself.
 
 ## What is the goal?
 
-Configurable: fill the final pit, fill all pits, fill X pits, collect X% of all balls, or **Ball Hunt**.
+Configurable: fill the final pit, fill all pits, fill X pits, collect X% of all balls, or **Rainbow Hunt**.
 
-## Ball Hunt
+## Rainbow Hunt
 
-With the *ball_hunt* goal, one ball in each of the seven rooms is a **Rainbow Ball** that slowly cycles through
+With the *rainbow_hunt* goal, one ball in each of the seven rooms is a **Rainbow Ball** that slowly cycles through
 colours. Its spot is random but fixed per seed. Picking it up sends a check (*[Room] Rainbow Ball*), and you win
 once you've collected *Rainbow Balls Required* of them (1-7, default 5). Every room stays in the seed, and a toast
 reminds you when you enter a room whose Rainbow Ball you haven't found yet. If *Ballie Required for Goal* is on,
 the goal still needs Ballie too.
 
-Ball Hunt adds one item, the **Rainbow Scanner Mod**. Once you have it, the scanner outlines a Rainbow Ball in gold
+Rainbow Hunt adds one item, the **Rainbow Scanner Mod**. Once you have it, the scanner outlines a Rainbow Ball in gold
 and plays the shop's purchase sound when its wave reaches one; before that the scanner works as normal. The Rainbow
 Balls in the Backroom, Poolroom, School, Office and Hotel need the Scanner and the Rainbow Scanner Mod in logic
-(the Backroom's and Hotel's also need Crouch). The Playroom and Waiting Area ones need nothing extra.
+(the Backroom's and Hotel's also need Crouch). With Hotel Room Locks or School Classroom Locks on, the Hotel's or
+School's Rainbow Ball also needs every hotel key or every classroom key. The Playroom and Waiting Area ones need nothing extra.
 
-Ball Hunt needs Playrooms 1.0.5 or newer.
+Rainbow Hunt needs Playrooms 1.0.5 or newer.
 
 ## Only the rooms the goal needs
 
@@ -121,6 +125,25 @@ locked door rattles and tells you which key it needs. The hallways and lobby onl
 of the Hotel's balls are reachable without any room key; Hotel % checks above that need the keys of rooms holding
 enough balls. Room 16 holds the Television, so cleaning it (and the Television itself) also needs Crouch.
 
+## School Classroom Locks
+
+With *School Classroom Locks* on (default), the doors of the School's three classrooms stay shut until their key
+arrives: *Classroom Near Entrance Key*, *Classroom Near Ball Vent Key* and *Projector Classroom Key*. Picking up every
+ball in a classroom sends *School: Clean [Classroom]*. The hallways only need School Access; School % checks above
+what they hold need the keys of classrooms holding enough balls. Sparrow 15 sits in the Projector Classroom.
+
+## Poolroom pools
+
+Invisible walls close off three parts of the Poolroom until their item arrives:
+
+- **Poolroom: Left Pool Unlock** opens the left pool (5,066 balls and the Telescope).
+- **Poolroom: Centre Pool Unlock** opens the centre pool (2,843 balls).
+- **Poolroom: Upper Hallway Unlock** opens the upper hallway (8,956 balls and the Armchair).
+
+The rest of the Poolroom (13,135 balls) only needs Poolroom Access. Each Poolroom % check needs that many balls
+from the open part plus the unlocked areas. The walls stop balls too, Ball Pick Up never takes balls from a closed
+area, and the Poolroom Rainbow Ball never lands in one.
+
 ## Death Link
 
 With Death Link on, a death from another player turns the lights out, like the Lights Out Trap (nothing happens
@@ -129,7 +152,11 @@ out of the office at night and sent back (at most once per night).
 
 ## Logic notes
 
-- The Television collectable (Hotel) needs Crouch.
+- The Television collectable (Hotel) needs Crouch. The Three-Seat Couch (Backroom) needs Crouch too.
+- Every collectable needs its room: the Gramophone (hidden room in the Waiting Area), the Coffee Table and Three-Seat
+  Couch (Backroom), and the Wall Clock, Copper Icosahedron, Sparrow 15 and Sparrow 21 (School).
+- With Hotel Room Locks, the Abstract Sculpture needs every hotel key, since the room it's in changes.
+- Sparrow 4 sits over Ball Pit 6 and needs that pit filled (it leaves the seed when Ball Pit 6 does).
 - A room's 100% check needs every Ball Vent in that room (Waiting Area 1, Backroom 1, Poolroom 1, School 1, Office 1, Hotel 4). The Playroom has none.
 - Money is one per ball. Purchases are in logic once the rooms you can open hold enough balls to pay for that purchase and every cheaper one.
 - Skill slots need money, their tool and earlier levels (no room requirements). Shop slots keep their vanilla unlock rules (room access, tools, full pits), except room requirements for removed rooms.

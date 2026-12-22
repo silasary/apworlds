@@ -24,7 +24,8 @@ In the Archipelago Launcher choose **Generate Template Options** and edit the "S
 **Generate**. The seed is the `.zip` in the `output` folder; host it with the Archipelago server, or upload it to
 the Archipelago website to host it there.
 
-There is no patch file for this game: the mod gets everything it needs from the server when it connects.
+There is no patch file for this game, and no client in the launcher: the mod connects to the server from inside the
+game.
 
 ## Playing
 

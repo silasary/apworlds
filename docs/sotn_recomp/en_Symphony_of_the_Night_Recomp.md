@@ -50,9 +50,11 @@ It goes straight into your inventory (or relics), with a notification, as soon a
 
 ## What happens when I die?
 
-The same as in the vanilla game, with one exception: a DeathLink death reloads your last save right after the death
-animation, without the Game Over screen. "On death" in the mod's Connection window sets this for every death, or
-turns it off.
+You go back to your last save, as in the vanilla game. Items you had received or found since then are given back to
+you. Only what a boss, wall or shop had is still there to get again.
+
+A DeathLink death reloads your last save right after the death animation, without the Game Over screen. "On death" in
+the mod's Connection window sets this for every death, or turns it off.
 
 ## Items falling out of walls vanish in the vanilla game. Do I lose them?
 

@@ -5,7 +5,7 @@ that will take you back to the turn of the millennium.
 
 
 ## Downloads
-- <a href="https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.7/y2roll.apworld">Latest Version (0.0.7)</a>
+- <a href="https://github.com/josephwhite/Y2ROLL-mods/releases/download/0.0.8/y2roll.apworld">Latest Version (0.0.8)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -6,7 +6,7 @@ helpful and ominous as you discover unconventional upgrades and unravel the well
 
 
 ## Downloads
-- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.6/animal_well.apworld">Latest Version (0.5.6)</a>
+- <a href="https://github.com/ScipioWright/Archipelago-SW/releases/download/v0.5.7/animal_well.apworld">Latest Version (0.5.7)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

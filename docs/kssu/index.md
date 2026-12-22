@@ -5,7 +5,7 @@ The remake retains all game modes found in the original and adds four major new 
 
 
 ## Downloads
-- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.3.0/kssu.apworld">Latest Version (0.3.0)</a>
+- <a href="https://github.com/GhostCappy/Archipelago/releases/download/kssu-v0.3.01/kssu.apworld">Latest Version (0.3.0.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

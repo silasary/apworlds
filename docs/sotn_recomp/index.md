@@ -6,7 +6,7 @@ items are shuffled across the multiworld.
 
 
 ## Downloads
-- <a href="https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.1/sotn_recomp.apworld">Latest Version (0.6.1)</a>
+- <a href="https://github.com/Arcadia64/sotn-recomp-archipelago/releases/download/0.6.2/sotn_recomp.apworld">Latest Version (0.6.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
