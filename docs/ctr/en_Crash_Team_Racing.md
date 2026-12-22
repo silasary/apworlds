@@ -222,6 +222,58 @@ generation with an error that names the pad, the item and the count. The
 option needs randomized or random_without_4_keys unlock requirements, and
 random_without_4_keys refuses a rule of 4 Keys.
 
+### Relic Race time boxes
+
+Vanilla boxes keep their original values. To randomize them, choose a preset.
+Leave cycling off to keep each rolled value for the whole race. Switch it on
+to reroll unbroken boxes. The same race and seed repeat the schedule on retry.
+These settings also apply to custom tracks and filled Relic Race layouts.
+
+```yaml
+Crash Team Racing:
+  relic_box_preset: risky
+  relic_box_cycling: true
+  relic_box_cycle_behavior: staggered
+  relic_box_cycle_interval: 2
+  relic_box_weights: {-2: 0, 5: 5, 10: 1}
+```
+
+In this example, the weight of the two-second penalty becomes zero, the
+five-second freeze gets weight five and the ten-second freeze gets weight one.
+All other values keep their preset weight. Higher weights make outcomes more
+likely. Weights can be integers from 0 to 100000 and need not add up to 100.
+
+| Preset | Values and relative weights |
+|---|---|
+| `vanilla` | Original boxes. Cycling or weight overrides start from track balance. |
+| `track_balanced` | Each track's original proportions of 1, 2 and 3, in percentage points before overrides |
+| `classic_mix` | 1=50, 2=32, 3=18 |
+| `extended` | 1=55, 2=27, 3=14, 4=3, 5=1 |
+| `risky` | -2=2, -1=3, 0=5, 1=36, 2=32, 3=15, 4=5, 5=2 |
+| `hard` | 1=65, 2=25, 3=10 |
+| `generous` | 1=15, 2=25, 3=30, 4=20, 5=10 |
+| `chaos` | Every value from -10 to 10 has weight one |
+| `custom` | Only values given positive weight in `relic_box_weights` participate |
+
+Negative YAML keys add seconds to the race time, even while the clock is
+frozen. A red +3 adds three seconds. Positive keys freeze the clock for
+that many seconds. Zero leaves the clock alone. All of these boxes count
+toward Perfect and the all-box bonus. Very harsh weights can make medal
+times unreachable. Check the short balance note in the spoiler file.
+
+Use `relic_box_cycle_behavior` to choose when rolls happen.
+
+- `staggered` gives each box a fixed timer with its own offset.
+- `simultaneous_individual` rolls every box separately at the same moment.
+- `simultaneous_shared` gives all boxes one shared value from the start.
+- `random_intervals` rolls each box's next delay separately. Use
+  `relic_box_cycle_min_interval` and `relic_box_cycle_max_interval`
+  (defaults 1 and 3 seconds) instead of the fixed interval.
+
+The fixed interval defaults to two seconds. All intervals accept 0.5 to
+10 seconds with up to three decimals. The frame brightens before a change.
+A roll can repeat the current value without a warning.
+
 ### Custom Tracks
 
 New rooms automatically use verified content for the selected custom track edition. This includes missing crate sets and CTR letters where placements are available, and Relic Races where the exact edition has reviewed targets for its lap count.
@@ -234,7 +286,8 @@ Custom Tracks page for your selections. Entries use `track_key`; older YAMLs
 can still use `content_id`. The game checks the track's files against the
 entry when you connect. A custom track joins the pool with the original tracks,
 so a seed with more tracks than pads may leave it out; list its track key in
-`required_entries` to keep it. Cups take custom tracks up to Custom Races Per Cup.
+`required_entries` to keep it. Max Custom Races Per Cup limits how many custom
+races each cup can draw, including Cortex Vortex. A cup can draw fewer.
 A pad needs the track installed, and the Custom Tracks page shows what a seed
 asks for.
 

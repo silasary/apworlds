@@ -1,9 +1,12 @@
 # C&amp;C Reloaded
 
 ## Latest
-- <a href="https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.7/cnc_reloaded.apworld">Latest Version (2.7.0)</a>
+- <a href="https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.8/cnc_reloaded.apworld">Latest Version (2.8.0)</a>
 
 ## All Versions
+
+#### v2.8.0
+- <a href="https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.8/cnc_reloaded.apworld">https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.8/cnc_reloaded.apworld</a>
 
 #### v2.7.0
 - <a href="https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.7/cnc_reloaded.apworld">https://github.com/Heinki/Reloaded-Randomizer/releases/download/V2.7/cnc_reloaded.apworld</a>

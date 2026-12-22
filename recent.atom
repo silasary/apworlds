@@ -2,446 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-21T18:26:04.421351+00:00</updated>
+  <updated>2026-12-22T00:18:58.851787+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.3</id>
-    <title>DOOM Eternal v0.8.3</title>
-    <updated>2026-12-18T13:38:51+00:00</updated>
-    <author>
-      <name>snowzzrra</name>
-    </author>
-    <content># DOOM Eternal Archipelago v0.8.3&#13;
-&#13;
-Fixes for the Dark Lord and Icon of Sin goals completing without the boss fight, too many challenge enemies in their respective maps, room installs failing on Windows path length, mission challenge rewards missing from the menu, enemies stuck under the floor in ARC Complex, fodder running out mid-fight, Linux checks that were never sent, and much less log writing while you play.&#13;
-&#13;
-Use **Mod 0.8.3** with **Sentinel Core 2.0.2** and **APWorld 0.8.3**.&#13;
-&#13;
-## Compatibility&#13;
-&#13;
-- **APWorld 0.8.3** ships with this release. Rooms generated with APWorld 0.8.0 and 0.8.1 still work with Mod 0.8.3, but the enemy randomizer fixes only apply to rooms generated with APWorld 0.8.3.&#13;
-- Your YAMLs still work without changes.&#13;
-- No new room needed for the other fixes.&#13;
-&#13;
-## Goal&#13;
-&#13;
-- Fixed the Dark Lord and Icon of Sin goals completing without the boss fight. With auto collect, another player finishing could mark the boss as checked, and the launcher then sent your goal even if you never fought the boss. The goal now also needs the launcher to see the boss die in your game, from the fight itself or from your save showing the mission complete. The boss location still sends its item as before. If you beat the boss before updating, your save counts, so you don't need to fight it again.&#13;
-&#13;
-## Enemy randomizer (APWorld 0.8.3)&#13;
-&#13;
-- Fixed too many Pain Elementals in Taras Nabad, and the same kind of bias in other missions with enemy challenges. The enemies kept so a mission challenge stays possible (like the 3 Pain Elementals for Painkiller) were added on top of each arena's enemies and made the randomizer pick that enemy more often. They now count toward the arena's enemies and toward variety.&#13;
-- ARC Complex (Solitary Confinement) and Mars Core (Disarmament) now always keep a Revenant and three Mancubi, so those challenges can't become impossible.&#13;
-&#13;
-## Installation&#13;
-&#13;
-- Fixed room installs failing every time on some Windows PCs with "Core runtime file could not be read or installed ... No such file or directory". Files the launcher writes while updating Sentinel Core had paths longer than Windows allows unless long paths are turned on. Those paths are shorter now, and if Windows still refuses a path because of its length, the launcher says so and tells you how to turn on long paths. Fix Setup no longer repeats the same failure.&#13;
-&#13;
-## Mission menu&#13;
-&#13;
-- Fixed mission challenge rewards not showing in the mission menu for Cultist Base, Doom Hunter Base, Super Gore Nest, ARC Complex and Mars Core. The challenges always counted, but the reward text was missing.&#13;
-&#13;
-## Encounters&#13;
-&#13;
-- ARC Complex, Mario's Restaurant (the Berserk arena): fixed enemies spawning under the arena floor and never reaching you, which kept the fight from ending. Enemies that replace ones that jump up into the arena now spawn on the arena floor.&#13;
-- Fixed fodder that stopped respawning in the middle of some fights, including Slayer Gates, leaving you without ammo. Fodder now keeps coming until the fight is meant to stop it.&#13;
-- UAC Atlantica Facility, flooded lab: fixed fodder spawning forever when the Cyber Mancubus was replaced by another enemy. The replacement could spawn somewhere you couldn't reach. It now spawns on the nearby floor.&#13;
-- If a fight still doesn't end, open the console (`~`) during the fight and run `ap_finish_encounter`.&#13;
-&#13;
-## Performance and disk use&#13;
-&#13;
-- The launcher, the AP client and Sentinel Core write far less to disk during a session. Repeated log lines are written once with a count, logs rotate during long sessions instead of growing without limit, unchanged state files are no longer rewritten, and Sentinel Core only publishes its diagnostics when something actually changes.&#13;
-- The Items and Help tabs no longer refresh every second while you play, which made the launcher lag with the game running. They update when something changes.&#13;
-&#13;
-## Linux and Steam Deck&#13;
-&#13;
-- Fixed checks picked up in game that were never sent to the server. The launcher waited on a slow game-process check through Proton and stopped reading new checks until it finished. Checks are now read on their own, and a check that is waiting stays on disk until the server confirms it.&#13;
-- Support reports now show how many checks are waiting and why, and the launcher log says why the game process couldn't be confirmed.&#13;
-- Fixed two AP clients running at the same time. The Steam launch option started one and the launcher started another, which could make the client connect and disconnect in a loop. The launcher now starts the only one. Your launch option doesn't need to change.&#13;
-</content>
-    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.3-beta</id>
-    <title>Yo-kai Watch 1 v0.5.3b0</title>
-    <updated>2026-12-18T15:39:54+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.2-beta...v0.5.3-beta&#13;
-&#13;
-quests that would not start on Randomize Warp seeds, the dolls' real sale price, quests that need a Yo-kai in the logic, clearer hints and doors, and a few game fixes.&#13;
-&#13;
----&#13;
-&#13;
-### **Randomize Warp: quests that would not start**&#13;
-- On a Randomize Warp seed, **"Talisman Man, Man"** (Mount Wildwood) could not be accepted: after **"Lend a hand"** the dialogue played, but no **"Quest accepted"** window came, and talking again started the same offer over.&#13;
-- The cause: the installer adds lines to the maps' trigger tables (the refusals that follow their place) and wrote the end of the file wrong, so the game could no longer find a trigger by its name. Mount Wildwood was the map where it broke; the same flaw was in 14 maps.&#13;
-- The trigger tables are now written exactly like the game's own, at install and in the mod. Every line keeps its condition.&#13;
-&#13;
----&#13;
-&#13;
-### **Dolls sell for their real price**&#13;
-- With a high **Money Rate**, the Silver and Golden Dolls sold for far less than shown in their description: the game keeps a price on 16 bits, so a **Silver Doll at x3.5** (**$700**) sold for **$44.64**.&#13;
-- A doll worth more than **$327.67** is now written in dollars with a marker, and the game reads it back: in the shop's list, in the selection window and in the money you get. With **money_rate: 350**: **Bronze $70**, **Silver $700**, **Golden $2,100**.&#13;
-- A doll's price is capped at **$9,999**.&#13;
-&#13;
----&#13;
-&#13;
-### **Logic: quests that need a Yo-kai**&#13;
-- Some quests have a **"Yo-kai power"** step that uses a Yo-kai you have befriended. The logic did not know which one, so a seed could get stuck: one put **Old Man Undies** on "The Too-Visible Girl" while Dimmy was out of reach, in chapter 4.&#13;
-- **"The Too-Visible Girl"** needs **Dimmy**, **"Nat's Pop-Star Mania"** needs **D'wanna** (and so does **"Hide-and-Seek"**, which comes after it), **"Trying to Laugh"** needs **Heheheel**.&#13;
-- **Already stuck?** The host can send the item from the server console, for example `/send &lt;player&gt; Old Man Undies`.&#13;
-&#13;
----&#13;
-&#13;
-### **Hints and doors**&#13;
-- **Yo-kai hints start with the Yo-kai's rank in your seed** ("Rank C; ..."), after the rank shuffle. The PopTracker spot names and the client's `/spots` show that rank too, instead of the base game's.&#13;
-- **Randomize Warp:** every door also names the map it leads to in the base game, in the spoiler and in route hints: **"Springdale Underground Waterway, door 3 (to Shady Back Alley)"**.&#13;
-&#13;
----&#13;
-&#13;
-### **Game**&#13;
-- **Skip Cutscenes:** walking up to **Dismarelda** without Jibanyan plays its scene again (**"Wait a minute! Where's Jibanyan?"**), so you know why the fight does not start.&#13;
-- The **Black Syrup Shop** (Uptown Springdale) sells the **Getaway Plush** in the Monkey Circlet's old slot, always, outside Archipelago.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.3-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/GhostCappy/Archipelago/releases/tag/kssu-v0.3.0</id>
-    <title>Kirby Super Star Ultra v0.3.0</title>
-    <updated>2026-12-18T17:28:34+00:00</updated>
-    <author>
-      <name>GhostCappy</name>
-    </author>
-    <content>## New Additions&#13;
-- "Essence-Sanity" has now been implemented, which adds each Essence Pedestals across all the main-games as locations. (100 NEW locations!)&#13;
-- Locked games are now visually transparent.&#13;
-- Added "Hard Logic", making some games require no abilities for extended periods of time or bringing an ability across multiple rooms.&#13;
-- YAML-Less Support.&#13;
-&#13;
-## Bug Fixes&#13;
-- Activating the first switch with the Extra Stage 2 unlocked in Dyna Blade will no longer send the location for the second switch.&#13;
-- Selecting an ability in Milky Way Wishes will no longer randomly make the ability's icon flash, preventing the pause screen from being used.&#13;
-- The treasure counter in TGCO will be updated if the number is out of sync from the client.&#13;
-&#13;
-## Known Bugs&#13;
-- Unlocking "The True Arena" on the game select menu won't bring you to the game unless you go in and out of the menu.&#13;
-Please refer to the [FAQ](https://github.com/GhostCappy/Archipelago/blob/main/worlds/kssu/docs/FAQ.md) for all currently known bugs. &#13;
-&#13;
-This version is backwards compatible with seeds generated during v0.2.0 and beyond.&#13;
-However, please note that Universal Tracker may be inaccurate for seeds generated before 0.3.0.</content>
-    <link href="https://github.com/GhostCappy/Archipelago/releases/tag/kssu-v0.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.1</id>
-    <title>Final Fantasy Resonance v1.0.1</title>
-    <updated>2026-12-18T18:01:31+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is a small patch for v1.0.0. It fixes the level 1 wall when you start off Grandshelt, takes some of the sponge out of mid-game fights on Normal, and moves three late Cave Masters up a tier in logic. Thanks to everyone who sent logs, especially for the Mysidia start.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | What it is |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | The UE4SS Lua mod (1.0.1, build `de5a23bc`) |&#13;
-| `ff_resonance.apworld` | The Archipelago world and client (1.0.1, build `2d81908b`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player yaml (asks for world `1.0.1`) |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new `ff_resonance.apworld` in `custom_worlds` (close the Launcher and any client windows first). The mod logs `version 1.0.1 (build de5a23bc)` in `UE4SS.log`, and the client prints `world version 1.0.1 (build 2d81908b)`.&#13;
-- If you're mid-run on a v1.0.0 seed, swapping in the new `FFRArchipelago` folder is enough for the scaling changes. You don't need to regenerate.&#13;
-- The Cave Master tier change only applies to seeds generated with the 1.0.1 apworld. If you use the template yaml, grab the new one, since it asks for world `1.0.1`.&#13;
-&#13;
-### What's changed since v1.0.0&#13;
-&#13;
-- On Normal, enemies are now pulled into a band from 1 level under your party's level to 1 over it, down from 3 over. Every region ahead of you used to sit at the top of that band, so at party level 25 those enemies had about 1.7 times the HP of an enemy at your level. That's where most of the mid-game sponge came from. Enemy HP and power percentages are the same as v1.0.0, so fights in areas at your level should feel the same. Casual (+1) and Expert (+3) keep their bands, and **AP: Custom scaling** follows the enemy strength's band, so it's +1 on Normal now too.&#13;
-- At low levels the top of every band is capped: your own level at party level 1 and 2, +1 at 3 to 5, +2 at 6 to 8, and the full band from 9. Before this, a level 1 party starting in Mysidia, Pharm or Gronoa met every enemy at level 4, and they hit hard enough to wipe you before you could earn anything. The cap applies to Expert's band and to bosses too.&#13;
-- I moved three late Cave Masters up a tier in logic, because their HP is about double a story boss's at the same level. Salome goes from tier B to C (she acts twice, so she now wants five party members) and needs four continents. Jotunn and Malboro Varietas go from tier C to D, which adds six continents and the Airship.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- A level 1 start off Grandshelt (Mysidia, Pharm or Gronoa) on Normal. The `scale:` line in `UE4SS.log` should show enemies at `1 to 1`. Tell me how hard they hit.&#13;
-- A Grandshelt start on Normal at party level 3 to 5. Field enemies should still take more than one or two hits, and the first boss should still be a real fight. This patch shouldn't change that, so let me know if it feels easier.&#13;
-- Mid-game on Normal (party level 20 to 30) in an area ahead of your party. Is it still spongy? Send your `scale:` and `battle: won` lines.&#13;
-- When Salome, Jotunn and Malboro Varietas come into logic on a new 1.0.1 seed, and whether you can beat them when they do.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-Same as v1.0.0, see its [release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.0).&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand. See [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.0.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.4</id>
-    <title>Final Fantasy Resonance v1.1.4</title>
-    <updated>2026-12-18T19:36:22+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the fifth tester build on the 1.1 line. The big new thing is a PopTracker map tracker, built by SoriiOnABudget. I also fiddled with scaling again...&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.4, build `d2b7c333`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.4, build `67e92685`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-| `ffr_poptracker_maps_1.1.4.zip` | PopTracker pack, beta (pack build `e9ca12d0`) |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from the same release. The mod logs `version 1.1.4 (build d2b7c333)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.4 (build 67e92685)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- Your v1.1.3 yamls still work, but generate a new seed: the scaling changes only apply to new seeds.&#13;
-- For the tracker, drop the pack zip into PopTracker's `packs` folder without unzipping it. The full guide is in [docs/poptracker.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/poptracker.md).&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### PopTracker map tracker (beta)&#13;
-&#13;
-You need PopTracker 0.31 or newer (it was tested on 0.36.0). When you load the pack, pick one of two layouts: **Map Tracker (1440p and up)** or **Map Tracker, compact (1080p)**.&#13;
-&#13;
-### Scaling on Normal&#13;
-&#13;
-- Normal's enemy band is back to one level over your party, down from three. In v1.1.3 a level 1 start in Mysidia met every enemy at level 4, and regions ahead of you stayed at the top of the band all game. Enemy HP and power on Normal didn't change.&#13;
-- At low levels the band is capped: below level 9, enemies can be at most a third of your level higher. That holds for Expert's band and for the bosses too.&#13;
-- Normal enemies lose 6% of their HP and power for each empty party slot, so hallway fights with three members don't drag. Bosses keep their 12% per slot.&#13;
-&#13;
-### Also changed&#13;
-&#13;
-- Some Cave Masters come into logic later. Salome needs five party members and four continents. Jotunn and Malboro Varietas need six continents and the Airship.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- Load the PopTracker pack and connect it. Does the map tab follow you into a town, a dungeon and back out to the world map?&#13;
-- Are the pins where the chests, shinies and shards really are? Let me know which ones are off.&#13;
-- Do green and red checks match what you can actually reach? If one's wrong, tell me which check and how you got there.&#13;
-- Do Vision stars match each Vision's awakening level, and do bosses light up once beaten?&#13;
-- Does the whole Items tab fit on your screen in the layout you picked?&#13;
-- Start at level 1 off Grandshelt (Mysidia, Pharm or Gronoa) on Normal. Enemies should be level 1, and the first fights should be winnable. How hard do they hit?&#13;
-- Start in Grandshelt on Normal and get to party level 3 to 5. Field enemies should take more than a hit or two, and the first boss should still be a real fight.&#13;
-- At party level 20 to 30 with four members, in a region ahead of you, how long do hallway fights take? Do enemies still feel spongy?&#13;
-- Send `UE4SS.log` for anything odd. The scaling lines start with `[FFRAP] scale:`.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- Six checks have no pin: three on the Crystal Tower's invisible path and three radar treasures at sea.&#13;
-- Bosses, sanctum crystals and Crystal Fragments are shown in lists in the tracker, not as pins on the maps yet.&#13;
-- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine.&#13;
-- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They're back as soon as you leave the screen.&#13;
-- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.6</id>
-    <title>Kingdom Hearts III v2.1.6</title>
-    <updated>2026-12-18T20:28:35+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>## KH3 Client
-
-- Fixed an issue where opening an Archipelago room link with just your slot name could fail to connect.
-- The client now uses the slot you picked in the link, even if it remembers a different one. You also won't have to enter it again when setting up a new seed.
-- Fixed a hang when canceling the slot prompt or when seed setup fails during login.
-
-## Bug fixes
-
-- Fixed a seed generation issue where the client couldn't find files included in the APWorld.&#13;
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.15</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.15</title>
-    <updated>2026-12-18T21:49:32+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Changed
-
-- The Docker server stack runs Tailscale 1.106.6 and Caddy 2.11.9, and its
-  admin and bridge images are built on Debian 13. The launcher's browser
-  interface is built with Angular 22.3.4.
-- Servers run SourceMod 1.13.0-git7515.
-
-### Fixed
-
-- **The campaign tracker says what to paste when it is given a game
-  address.** The address games connect to, such as `archipelago.gg:38281`,
-  answered "That does not look like an Archipelago ID". The tracker now says
-  that address names no room and asks for the room page link, and a room link
-  pasted without `https://` loads.
-- **The campaign tracker shows a mission another world collected as Cleared
-  elsewhere.** A finished world's collect sends every check it still holds, so
-  the room can hold the clear of a mission the team never played. The tracker
-  called that mission Complete and counted it toward the goal. A clear now
-  counts only when the final wave's check is in too, the same distinction the
-  launcher's mission list already makes.
-- **A restored run starts at the wave the team had reached.** After a server
-  start the plugin jumped back to the saved wave while nobody was on the
-  server yet, which the game ignores, so the team came back at wave 1. It now
-  waits for the first player on RED, then five seconds more, and jumps then.
-- **A server with nobody on it stays awake.** `server.cfg` tried to turn
-  hibernation off with a setting TF2 does not have: the console answered
-  `Unknown command "sv_hibernate_when_empty"`, and an empty server went to
-  sleep anyway, with the plugin's timers stopped until somebody joined. It
-  now uses TF2's own setting, `tf_allow_server_hibernation`. A wave that is
-  still running when the last player leaves carries on without them.
-- **A game server stopped from its console no longer reads as a crash.** When
-  Windows ends the server because its console got Ctrl+C or closed (exit
-  status `0xc000013a`), the launcher said CRASHED and blamed an unhandled
-  exception. It now says the server was stopped, and the debug bundle no
-  longer looks for a crash dump that was never written.
-- **Windows servers load the Archipelago plugin again on TF2 build 11345174.**
-  The update moved a table that TF2Attributes and TF2 Econ Data look up, so on
-  Windows both failed to start, and the Archipelago plugin and the defender
-  bots failed with them: every setting the launcher sent was an unknown
-  command.
-- **Community missions with custom robot weapons work on TF2 build 11345174.**
-  The update made SigMod skip text attributes, a custom weapon model among
-  them, so on Windows a robot dropping a weapon like trespasser's Heavy Machine
-  Gun closed the server. SigMod reads them again on Windows and Linux.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* fix(bots): Windows gamedata for TF2 11345174 by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/301
-* fix(launcher): a console stop is not a crash by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/300
-* chore(deps): pin everything keyed to TF2 11345174 by @m-this in https://github.com/m-this/tf2-archipelago/pull/310
-* fix(launcher): keep an empty server awake with tf_allow_server_hibernation by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/302
-* fix(plugin): a restore waits for a player on RED by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/303
-* chore(deps): bump Go modules, web packages and image pins by @m-this in https://github.com/m-this/tf2-archipelago/pull/311
-* test(generate): keep the Windows tests off a real Archipelago install by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/309
-* fix(tracker): show a collected clear as Cleared elsewhere by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/305
-* fix(tracker): say what to paste when given a game address by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/307
-* chore(sourcemod): move to 1.13.0-git7515 by @m-this in https://github.com/m-this/tf2-archipelago/pull/312
-* chore(release): v1.18.15 by @m-this in https://github.com/m-this/tf2-archipelago/pull/313
-
-## New Contributors
-* @Zackman6344 made their first contribution in https://github.com/m-this/tf2-archipelago/pull/301
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.14...v1.18.15
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/MWVjNTRiOTNmY2M5ZTc3NTg0OWYxNzU1NWJlZWY0MTM6MTc5NzYzMDkwNQ==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/MDAxMThiMjViMWM4ZTE2ZmEwZGZjZTJmYWEyOGMyNGY6MTc5NzYzMDkwOA==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.15"/>
-  </entry>
   <entry>
     <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.0</id>
     <title>MONOMOON v0.2.0</title>
@@ -1672,5 +1237,202 @@ For updating, grab both the zip file and the apworld.&#13;
 &#13;
 **Full Changelog**: https://github.com/benny-dreamly/Archipelago/compare/ts-1.4.0...ts-1.5.0</content>
     <link href="https://github.com/benny-dreamly/Archipelago/releases/tag/ts-1.5.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.2</id>
+    <title>Lethal Crisis v0.1.0.post6</title>
+    <updated>2026-12-21T18:31:46+00:00</updated>
+    <author>
+      <name>HyperGeek</name>
+    </author>
+    <content>Quick patch to avoid sending double quotes to LC. These interfere with the game's ability to write its saves (which is easy enough to work around), but they also seem to do something weird to how it tracks how long Clarino has been dead, which is weird and would require some extra work to get around.&#13;
+&#13;
+This is strictly a patch to the APWorld, so you _will_ need to replace that, but you shouldn't need to re-patch Lethal Crisis.</content>
+    <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0</id>
+    <title>Refunct v2.2.0</title>
+    <updated>2026-12-21T20:34:25+00:00</updated>
+    <author>
+      <name>Spineraks</name>
+    </author>
+    <content>## Refunct 2.2.0: new Trollfunct minigame!&#13;
+A new minigame which is just a standard normal minigame in which you have to hit 10 buttons.&#13;
+I've made sure it's possible to be completed. Because I mean why wouldn't it be haha</content>
+    <link href="https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.2</id>
+    <title>Ratchet &amp; Clank 3 v0.8.2</title>
+    <updated>2026-12-21T20:54:58+00:00</updated>
+    <author>
+      <name>Taoshi</name>
+    </author>
+    <author>
+      <name>1theory</name>
+    </author>
+    <author>
+      <name>AmondoVagyok</name>
+    </author>
+    <author>
+      <name>Myth197</name>
+    </author>
+    <author>
+      <name>Yuxia228</name>
+    </author>
+    <content>## RaC3 APWorld v0.8.2
+
+**Branch:** staging  
+**Date:** 2026-12-21 21:04 UTC
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📜 Summary (235 changes since v0.8.1)&lt;/strong&gt;&lt;/summary&gt;
+
+- RAC3: Fix level restoration test (cc70d0b58)
+- RAC3: Flush received item writes before marking items as processed (541387125)
+- RAC3: Fix vendor previews resetting weapon levels in server side saves (f60322226)
+- RAC3: Increase default client update rate to 20 Hz and make Metropolis dropship shortcut independent of update speed (73f2465cf)
+- RAC3: Fix !collect incorrectly completing prerequisite locations on reconnect (85791a93c)
+- RAC3: VR Gadget Training skill point and Bash the Bug skill points to challenge descriptions (09c4b3195)
+- RAC3: Clarify Titanium Bolt rewards in VR challenge descriptions (20ca4865a)
+- RAC3: Add special case for blackwater city completion text to talk about requring all 3 missions to be completed (34eb1f27e)
+- RAC3: Fix Vehicle 1 HP Challenge interfering with Death Link by accounting for pending float writes (778036e39)
+- RAC3: Fix server side saves not restoring health when saved with 10 HP (776347a06)
+- RAC3: Fix traps remaining active after pending writes are discarded (5cfc0be56)
+- RAC3: Fix incorrect JP Progressive OmniWrench offsets on Phoenix Rescue and Holostar (71e65164d)
+- RAC3: Fix invalid weapon level IDs causing server side save corruption and Weapon Level-Up filler errors (6d8130987)
+- RAC3: Delay No Ammo Trap and fix server side ammo saving during Cycling Weapons challenges (eca7bbc70)
+- RAC3: Make Monkeying Around skillpoint obtainable with the lightsaber and standstill throws (90436baa8)
+- RAC3: Fix server side save errors when falling back to health and weapon levels without a previous save (ce886ae5c)
+- RAC3: Fix rulebuilder logic oversight about weapon challenges on NG+ (36f517517)
+- RAC3: Check for updates if non-dev build (503479a41)
+- RAC3: Formatting, Spelling and Clean-up (9ed95b955)
+- RAC3: Use extended character set for accented characters rather than removing them and move message to code cave if longer than 256 bytes (f28141ef6)
+- RAC3: Clear pending writes if the client disconnects in any way (45d907d51)
+- RAC3: Dont force respawn for halo jump if prologue is completed (e33d36e31)
+- RAC3: Remove clank during Klunk fight and fix ship teleport not working after Klunk has been defeated (5c139fefe)
+- RAC3: Switch player pointer to something that doesnt change when using the tyhrraguise (0358d0501)
+- RAC3: Fix inconsistent notification durations on PAL compared to NTSC (a31104a65)
+- RAC3: Fix softlock death link message for PAL (3643228c5)
+- RAC3: Fix wrong option mentioned in handle not enough locations function (1014e22c3)
+- RAC3: Rewrite the en_Ratchet and Clank 3.md file completely (b17f403ae)
+- RAC3: Prevent 0 health and invalid weapon ids to enter server side save (854855b07)
+- RAC3: Fix deathlink for turret on Marcadia and Metropolis Rangers (4a1b3a584)
+- RAC3: Fix 1 hp not properly saying 1/100 on some vehicles on some planets (a4c82dd69)
+- RAC3: Fix Progressive OmniWrench equip bypass and Wrench Only Trap without a wrench (2a071f84b)
+- RAC3: Remove the new obsolete softlock prevention from collect (096d459dc)
+- RAC3: Update setup guides to mention that you should not use a patched iso from other mods (347f7ff20)
+- RAC3: Remove titanium bolts items from the item pool if titanium bolt goal is set to 0 (41932d401)
+- RAC3: Patch out the annoying "You got the Tyhrra-Guise!" message (4e4f6e329)
+- RAC3: raise warning if invalid weapon ids are detected in weapon exp cycler (538a77279)
+- RAC3: Use batching for reading of location addresses (018dd797d)
+- RAC3: Add Phoenix Rescue Refractor Door and Command Center Refractor door and Marcadia T bolt refractor door to Refractor Speedup (9f717f8d6)\n- ...and 35 more commits.
+
+&lt;/details&gt;
+
+**Full changelog and compare**: https://github.com/Taoshix/Archipelago-RaC3/compare/v0.8.1...v0.8.2
+
+### [Setup Guide](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/setup_en.md)
+
+### Notes
+This release was automatically generated from the **staging** branch.  
+Latest (main) releases are recommended, as pre-releases (staging) may contain experimental or in-progress changes.
+
+### If a location is broken and does not get sent out
+Go to the server console (locally or via the Archipelago room page) and run:  
+`/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`
+</content>
+    <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta3</id>
+    <title>Crash Team Racing v0.3.0b3</title>
+    <updated>2026-12-21T21:35:59+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord
+
+[Appie's Games](https://discord.com/invite/HxXy4mKQ5E)
+
+CTR Archipelago 0.3.0-beta3 is up for testing. v0.2.4 stays the current stable release. [CTR release notes on AP-Pie](https://beta.ap-pie.com/ctr/releases)
+
+- Randomize time crates on original and custom tracks. Try Risky or Chaos, set your own odds or choose how often crates change during a race.
+- Find up to five Progressive Time Crates for longer freezes and smaller penalties. The FREEZE countdown now sits beside TIME.
+- Relic requirements now account for difficulty, Boost and individual kart stats. Easy logic never requires a Platinum time.
+- Search the custom track Library, filter by race mode and find the version an older room needs.
+- Open **This Seed** to see which track files you're missing and download the ones available in game.
+- Save and share custom track collections, export them to YAML or use short track names directly in your YAML.
+- Set `cup_track_variety` to `prefer_unique` to reduce repeats across cups.
+- Play Solo now puts new seed and import options above your saves. Choose **New seed with same settings** in room Details to play again.
+- Press Square on the Play Solo review screen to preview warp pads before generating a seed.
+- Reusing an Adventure slot for a different seed now starts you on N. Sanity Beach.
+- View received hints in the tracker and see which race or cup leg to visit for a 10 Wumpa check.
+- Spot a pickup you can't reach? Press Square in **Tracker → Checks** to report it.
+- Under **Options → Authoring**, you can share AI racing lines, Relic attempts and pickup reports. Each option starts off.
+- TV World now shows letters in pickup order (C, R, T). Updated the North Pole jump requirement and pickup rules on 18 custom tracks, including Sunken Sprint.
+- Improved rendering and tracker performance. More custom track files are checked in the background.
+- Fixed a rare Itemsanity seed generation failure. The game now warns you if it can't save settings or controls.
+
+Download beta3 manually and unpack it into a fresh folder. Both the Windows ZIP and Linux x86 tarball include Play Solo and the matching APWorld. Use the beta3 client and APWorld together for new seeds. Finish existing rooms with your previous build. [Setup instructions for this build](https://github.com/dowlle/ctr-native-ap/blob/4b77e20a2d3e121ee1140a23410bc3e277902c63/SETUP.md)
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.55</id>
+    <title>Mental Omega v1.55.0</title>
+    <updated>2026-12-21T21:49:21+00:00</updated>
+    <author>
+      <name>Mental Omega Randomizer contributors</name>
+    </author>
+    <content>- Expanded Archipelago options with catalogue-based exclusions, starting unlocks, unlimited build-limited buildings, final mission reward restrictions, and enemy buff controls.&#13;
+- Fixed Tier 1 starting units and defenses so excluded units are replaced with allowed alternatives where available.&#13;
+- Fixed cloaked Engineers being unable to capture vehicles on affected missions.&#13;
+- Fixed the launcher auto-updater.&#13;
+- Added Yuri Prime’s missing cameo.&#13;
+- Fixed fire rate upgrades for automatic ammunition recharge and updated the displayed recharge stats.&#13;
+- Prevented unintended enemy Yunru production in affected missions.&#13;
+</content>
+    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.55"/>
+  </entry>
+  <entry>
+    <id>https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.3</id>
+    <title>Metroid Fusion v1.23.3</title>
+    <updated>2026-12-21T23:18:08+00:00</updated>
+    <author>
+      <name>StalledStorm</name>
+    </author>
+    <content>## Changed&#13;
+&#13;
+* Changed slightly how Bounce works for the client, to support tracking in poptracker.</content>
+    <link href="https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.7</id>
+    <title>Kingdom Hearts III v2.1.7</title>
+    <updated>2026-12-21T23:21:01+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## Features&#13;
+&#13;
+- New seeds start with your last saved Config settings, including camera controls, gamepad sensitivity and Combo Cam. Each seed remembers its own settings after that.&#13;
+&#13;
+## Bug fixes&#13;
+&#13;
+- Toy Box chest 10 near Customer Service no longer requires Wall Run or Double Flight in logic.&#13;
+- The Yozora portal now takes you straight to the fight without checking your last save point.&#13;
+- Fixed a bug that could send you to Scala after the Keyblade Graveyard.&#13;
+- Disabled Return to Garden while you're dead and on the Game Over screen.&#13;
+- Fixed a potential crash when the randomizer starts up or enables features during gameplay.&#13;
+&#13;
+## 0.2&#13;
+&#13;
+- Fixed flashing on the mirror corridor floor and the lanterns in the mine.&#13;
+- Fixed Demon Tide's exposed core disappearing when switching between Aqua and Sora.&#13;
+- Fixed Aqua being able to cast spells from shortcuts with Links unlocked but Magic still locked.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.7"/>
   </entry>
 </feed>

@@ -7,7 +7,7 @@ power-ups and weapons.
 
 
 ## Downloads
-- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-beta2/ctr.apworld">Latest Version (0.3.0b2)</a>
+- <a href="https://github.com/dowlle/ctr-native-ap/releases/download/v0.3.0-beta3/ctr.apworld">Latest Version (0.3.0b3)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
