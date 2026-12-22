@@ -25,7 +25,7 @@ Sonic Colours is a Wii platformer in which Sonic explores Eggman's interstellar 
 - Seven Chaos Emeralds for optional Super Sonic
 - Red Ring currency for Game Land Stage Unlocks, Random Capsules, Assist Change and Progressive Game Land Speed when applicable
 - Rings, 1-Ups and Boost Refills
-- Ring Loss, Score Reset and Dead Weight traps
+- Ring Loss, Score Reset, Dead Weight and Force Reset traps
 
 ## Campaign Options
 
@@ -49,7 +49,7 @@ Sonic Colours is a Wii platformer in which Sonic explores Eggman's interstellar 
 
 - **Game Land Requirement Reduction:** reduce stage unlock costs from 0–99%
 - **Trap Percentage:** percentage of filler replaced by traps
-- **Trap Weights:** adjust Ring Loss, Score Reset and Dead Weight frequency
+- **Trap Weights:** adjust Ring Loss, Score Reset, Dead Weight and Force Reset frequency
 - **Music Randomization:** shuffle music
 - **DeathLink:** share deaths with other DeathLink players
 - **60 FPS:** Optional frame-rate override baked into the ISO. There are known physics issues that you may experience with this option enabled
@@ -71,6 +71,7 @@ Completing all Game Land stages does not unlock Super Sonic. It requires the Sup
 
 Disabling Game Land Checks also disables its Eggman Heart and Chaos Emerald checks and removes its associated items from the pool.
 With Ability Locks enabled, Drill, Hover and Spikes use progressive unlocks; otherwise each has one complete unlock.
+
 
 ## Credits
 

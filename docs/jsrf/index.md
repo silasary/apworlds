@@ -4,7 +4,7 @@ Jet Set Radio Future: area unlock randomizer.
 
 
 ## Downloads
-- <a href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.6a/jsrf.apworld">Latest Version (1.0.0.post7)</a>
+- <a href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.7a/jsrf.apworld">Latest Version (1.0.0.post8)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

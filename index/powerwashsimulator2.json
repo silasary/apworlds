@@ -147,6 +147,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.5.0",
       "version_simple": "0.5.0",
       "world_version": "0.5.0"
+    },
+    "v0.5.1": {
+      "created_at": "2026-12-21T23:07:58-07:00",
+      "description": "## [0.5.1] - 2026-12-22\r\n\r\n### Added\r\n\r\n- **Connection details are now editable in-game**: the F8 panel has text fields for Host, Port,\r\n  Slot and Password (the password is masked), so you no longer have to edit\r\n  `UserData/MelonPreferences.cfg` to connect. What you type applies immediately \u2014 Connect uses it \u2014\r\n  and Save Prefs still writes it to the config file. Click a field to edit it, click anywhere else\r\n  or press Enter when you're done. This needed a small custom text widget because PowerWash\r\n  Simulator 2's Unity build strips IMGUI's text-field methods entirely; the panel also has an\r\n  \"Input test (diagnostics)\" section we used to figure that out.\r\n\r\n### Fixed\r\n\r\n- **Received washer unlocks can now be equipped.** Receiving a `\"{washer} Unlock\"` item only\r\n  worked if you had also bought that washer in the same save \u2014 the unlock deferred to vanilla\r\n  ownership, which is false on the AP save slot for anything you never purchased there. The unlock\r\n  item now grants ownership directly, so for example a received Prime Vista Pro can be equipped\r\n  without buying it.\r\n- **Reconnecting now resumes level progress.** The mod's save-slot switch wrote the slot number\r\n  and kicked off a player-data load, but never actually *activated* the loaded save \u2014 the game\r\n  kept its boot-time data, so after a restart the game said a free-play level was in progress and\r\n  entering it started from scratch. The switch now goes through the game's own\r\n  `SaveManager.LoadSlot`, so reconnecting properly loads the AP slot's save, including your\r\n  in-progress level.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.1/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "0f87eeaff9b92820f1f6c3565416dafccb8fab138b3f8bb290d01822d0648864",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 75303,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.1",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.1",
+      "version_simple": "0.5.1",
+      "world_version": "0.5.1"
     }
   }
 }
