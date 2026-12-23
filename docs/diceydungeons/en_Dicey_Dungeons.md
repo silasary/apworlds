@@ -17,7 +17,7 @@ The Finale is not yet supported though.
 
 ## What is the goal of Dicey Dungeons when randomized?
 
-The game is Completed once you have beaten all 6 episodes for all of your selected Characters.
+The game is Completed once you have achieved your configured Goal. If your goal is "All Episodes", you must beat all 6 episodes for all of your selected Characters. If your goal is "Episode Count", you must beat a configured number of episodes across all characters.
 
 ## What items and locations get shuffled?
 
@@ -35,6 +35,10 @@ NOTE: Due to technical limitations, items do not get sent to the multiworld imme
 ## When the player receives an item, what happens?
 
 Your Client will report receiving the item, and the item will be added to future episode generation, but your current run will not be affected in any way.
+
+## Why can I only play the first episode?
+
+If you are playing with vanilla episode progression, you will notice when you start the game that you are forced to play any character's first episode only. This is normal. Once you die or complete the episode, the next episodes will be unlocked for that character. This is a holdover from base game logic.
 
 ## Why aren't my items appearing?
 
@@ -56,6 +60,11 @@ If the folder is incorrect, please correct it in the "diceydungeons_options" sec
 1. In "Finders Keepers" episode for the Thief, and "Losers Weepers" for the Jester, stolen equipment is not upgraded. This is a known limitation, fix is not currently planned but may be completed someday.
 1. For Jester, level up rewards which are not booster packs will not be upgraded. This also is a known limitation, fix is not currently planned.
 1. If none of the above, it is probably a bug, feel free to report it to the discord!
+
+## I beat the Backstage finale, but I didn't goal. What gives?
+Due to technical limitations, the Backstage episode appears and can be attempted after any character's Bonus Round (Episode 6) is cleared.
+If your Goal setting includes all 6 bonus rounds, they must all still be beaten (like they would have to be in the base game), even though Backstage appears early.
+The episodes can be beaten in any order though, including after Backstage. Once all 7 checked episodes (6 Bonus Rounds and Backstage) are cleared, the goal should send.
 
 ## If I'm playing with "Use equipment from any character" enabled, what equipment should I exclude?
 There is some equipment that is character-specific, that is best to avoid if not relevant, since they will not do anything in your run.

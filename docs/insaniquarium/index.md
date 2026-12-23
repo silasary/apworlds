@@ -4,7 +4,7 @@ Insaniquarium Deluxe: feed your fish, fight off aliens, collect the pets.
 
 
 ## Downloads
-- <a href="https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.3.1/insaniquarium.apworld">Latest Version (0.3.1)</a>
+- <a href="https://github.com/benyoung32/Archipelago/releases/download/release-insaniquarium-v0.3.2/insaniquarium.apworld">Latest Version (0.3.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

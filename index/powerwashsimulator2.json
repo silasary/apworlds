@@ -162,6 +162,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.5.1",
       "version_simple": "0.5.1",
       "world_version": "0.5.1"
+    },
+    "v0.5.2": {
+      "created_at": "2026-12-22T13:04:48-07:00",
+      "description": "## [0.5.2] - 2026-12-22\r\n\r\n### Fixed\r\n\r\n- **Seeds with Abseiling Shuffle on but Equipment Shuffle off failed to generate** (caught by the\r\n  fuzzer): percent checks past the dirt-mass threshold and stage checks in jobs with high objects\r\n  required `Ladder/Scaffolding Unlock` items that are not in the item pool when Equipment Shuffle\r\n  is off, making them unreachable. Those checks are now ungated in that combination, and the\r\n  fuzzer's exact option set is part of the standing generation test suite.\r\n\r\n### Changed\r\n\r\n- **Universal Tracker integration reworked, following feedback:**\r\n  - Options from slot data are now applied by replacing the option objects instead of writing\r\n    `.value` on them \u2014 direct `.value` assignment does not work for OptionSet options, which this\r\n    world uses for job selection. This is the likely cause of trackers regenerating with the wrong\r\n    job list.\r\n  - Slot data is root-level only now: game keys (starting location, goal levels, shop items, ...)\r\n    plus every option under its own name, instead of duplicating everything in a nested options\r\n    dict. The mod reads the toggles under their option names (`enable_percentsanity`, ...) with\r\n    the old keys as fallbacks.\r\n  - Compatibility: old seeds still work with either mod/apworld version, but seeds generated with\r\n    0.5.2 need this mod version \u2014 update both together as usual.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.2/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "6aadcc7ca90e1854f70428762d46a4bb6fc53fb56d83660c579e49d45734a7e6",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.2",
+      "minimum_ap_version": "0.6.7",
+      "size": 75398,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.2",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.2",
+      "version_simple": "0.5.2",
+      "world_version": "0.5.2"
     }
   }
 }
