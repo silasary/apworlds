@@ -5,7 +5,7 @@ Doom Eternal Randomizer for Archipelago.
 
 
 ## Downloads
-- <a href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.9.0-rc1/doometernal.apworld">Latest Version (0.9.0rc1)</a>
+- <a href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/download/0.9.0/doometernal.apworld">Latest Version (0.9.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
