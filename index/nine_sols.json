@@ -679,6 +679,21 @@
       "title": "0.7.5",
       "version_simple": "0.7.5",
       "world_version": "0.7.5"
+    },
+    "1.0.0": {
+      "created_at": "2026-12-22T20:19:43Z",
+      "description": "For installation instructions [see the README](https://github.com/Ixrec/NineSolsArchipelagoRandomizer?tab=readme-ov-file#installation).\r\n\r\n- **Trap items**: Added `trap_rate` and `trap_type_weights` options, which default to 10 (meaning 10% of filler items become traps, which is roughly 20 total traps) and equal weights for every type of trap item. The actual trap items are:\r\n\t- Yanlao Sniper Trap brings back the sniper that Yanlao uses against you in the Boundless Repository gauntlet for 60 seconds.\r\n    - Perfect Parries Trap requires you to do all parries perfectly by making imperfect parries no longer protect you from direct damage for 60 seconds.\r\n\t- Prison State Trap puts Yi in the weakened state from the Prison capture sequence, where he walks slowly, cannot dash and cannot use talismans for 30 seconds (this one has a shorter duration because it limits your mobility so much).\r\n\t- Trap items will replace database entries before any other kind of filler, since those are the most useless kind of filler.\r\n\t- There's also a \"trap\" item name group now if you need it.\r\n- Rethought the CTH elevator situation. We recently realized this elevator creates a softlock risk in ER, so we have to edit its behavior in the randomizer. Now it will be forced back to the bottom of the shaft whenever you enter CTH (if the initial enemy gauntlet + hacking sequence has been done already).\r\n  - This also lets us undo 0.7.5's CTH logic change. Simply falling down to \"CTH: Large Elevator Shaft\" from CTH's upper left entrance is back in logic, as long as you can logically enter CTH at its upper left entrance.\r\n- Added a missing logical connection to PR (East) for the one-way door from the west transporter to the root node. Its absence made most of PRE incorrectly out-of-logic when arriving from the west transporter without Nymph.\r\n- Added \"Chiyou's Shop: 5th Low Cost Purchase\" to the UT map pages.\r\n\r\nI now consider this randomizer feature complete and in maintenance mode. That means I will still respond to bug reports, and feature contributions from others, but I'm done adding major features myself. To ensure contributions are as easy as possible: I've written a CONTRIBUTING.md file in this repo, added Github issues to document my thoughts on various bugs & features that I did not or could not work on, and reorganized the mod's source code so there are no longer 20+ mostly unrelated files in a single folder.",
+      "download_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/download/1.0.0/nine_sols.apworld",
+      "has_manifest": true,
+      "hash_sha256": "98c6a512117c7a0ce4ca92f15ecbc88aed07b0d1475c9ac3cc0ae561b6e8997b",
+      "html_url": "https://github.com/IxrecsRandomizers/NineSolsArchipelagoRandomizer/releases/tag/1.0.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 3672790,
+      "source_url": "https://api.github.com/repos/IxrecsRandomizers/NineSolsArchipelagoRandomizer",
+      "tag": "1.0.0",
+      "title": "1.0.0",
+      "version_simple": "1.0.0",
+      "world_version": "1.0.0"
     }
   },
   "webworld_theme": "ocean"
