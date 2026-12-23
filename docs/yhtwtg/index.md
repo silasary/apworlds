@@ -5,13 +5,17 @@ Run, jump, and avoid deadly pitfalls as you explore the ruins of a lost world in
 
 
 ## Downloads
-- <a href="https://github.com/blitzashspear/ap-yhtwtg/releases/download/release-1.1.1/yhtwtg.apworld">Latest Version (1.1.1)</a>
+- <a href="https://github.com/blitzashspear/ap-yhtwtg/releases/download/release-1.2.0/yhtwtg.apworld">Latest Version (1.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up You Have to Win the Game for Archipelago.
+
+- <a href="setup_en">English by blitzashspear</a>
 
 ## Other Documentation files
 - <a href="en_YHTWTG">en_YHTWTG</a>

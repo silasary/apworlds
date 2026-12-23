@@ -776,6 +776,21 @@
       "title": "v0.3.2",
       "version_simple": "0.3.2",
       "world_version": "0.3.2"
+    },
+    "v0.3.3": {
+      "created_at": "2026-12-23T04:34:30Z",
+      "description": "# Version 0.3.3 - AP Colors for Pickups, Firelink Safety, plus Fixes\r\n[Setup Guide](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/setup_en.md)\r\n[Game Info](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/en_Dark%20Souls%20Remastered.md)\r\n\r\n### Version update -> 0.3.3. **Client is compatible with all 0.3.x generated apworlds**. \r\n* Apworld changes are only to support applying the new optional `APPickupColorsPatch.apdsr` patch.\r\n**Make sure your host generates with a v0.3.x apworld.**.\r\n\r\n### Features\r\n* Add support for \"Item Pickup Colors\" via optional patch\r\n* Block events for Lautrec killing Anastacia & leaving, so Firelink Shrine bonfire does not get snuffed even when you ring both bells. Only works while client is connected - so if you've already satisfied the trigger conditions on your save, you must connect with the client before loading into your save.\r\n\r\n### Fixes\r\n* Remove \"Pause on Gesture menu\" option and capability - the game would automatically remove the pause hook, so this is removed unless I can find a better place for the hook.\r\n* Avoid re-sending Lordvessel and Lord Souls to player on reconnect after they've been placed\r\n* Fix /unstuck and unstuck button not sending player to Firelink Shrine.\r\n* (Internal) Fix intentional Delay() calls in certain functions not working right\r\n\r\n\r\n## Steps to upgrade to get v0.3.3's functionality if you're already in a 0.3.x generated world:\r\n1. Download new apworld, double-click it to install.\r\n2. Download the Colors patch (`APPickupColorsPatch.apdsr`)\r\n3. Open the Archipelago Launcher. If it was already open, close it first.\r\n4. Drag-n-drop Colors patch onto AP Launcher\r\n5. Relaunch the game.\r\n6. Download, extract, and run the new Client (`dsr-Windows-x64.zip` -> `DSAP.Desktop.exe`). If the old one was open, close it first. Then connect again.",
+      "download_url": "https://github.com/tathxo/DSAP/releases/download/v0.3.3/dsr.apworld",
+      "has_manifest": true,
+      "hash_sha256": "94185cb97bc5ab1638c72fa064fe2321615e5578648aa05d84bcf6764eaf9ca5",
+      "html_url": "https://github.com/tathxo/DSAP/releases/tag/v0.3.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 77278,
+      "source_url": "https://api.github.com/repos/tathxo/DSAP",
+      "tag": "v0.3.3",
+      "title": "v0.3.3",
+      "version_simple": "0.3.3",
+      "world_version": "0.3.3"
     }
   }
 }

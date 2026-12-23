@@ -149,6 +149,21 @@
       "title": "v1.7a",
       "version_simple": "1.0.0",
       "world_version": "1.0.0.post8"
+    },
+    "v1.8a": {
+      "created_at": "2026-12-23T02:42:46Z",
+      "description": "## JSRF Archipelago v1.8a: traps\r\n \r\nA new **`jsrf.apworld` (v1.8a)** and a new **JSRF Unleashed download (0.6.11-ap3)** with six trap items and quieter notices. Update both: seeds from v1.8a need the 0.6.11-ap3 download for their traps to work.\r\n \r\n### New: traps\r\nTraps are off by default. Turn them on in the Options Creator's new **Traps** panel, and they take the place of some Spray Can and Health Refills.\r\n \r\n| Trap | What it does |\r\n| --- | --- |\r\n| Spray Can Spill | you drop half of your spray cans |\r\n| Death's Door | your health goes down to 1 |\r\n| Leaky Cans | for 20 seconds, spray cans you pick up don't count |\r\n| Backwards Day | for 15 seconds, left and right are swapped |\r\n| Butterfingers | for 15 seconds, jump and spray swap buttons |\r\n| Speed Limit | for 15 seconds, your top speed is capped and boosting is off |\r\n \r\n- **Traps By:** Percent of Filler (**Trap Percent**, 0\u2013100) or Set Number (**Trap Count**, 0\u2013500).\r\n- **Trap Mix:**\r\n  - **Equal:** an even split between the six traps.\r\n  - **Random Weights:** a random weight for each trap per seed, with no trap more than a third of the traps. The spoiler log lists the mix.\r\n- With 6 or more traps, every trap shows up at least once.\r\n- **In the game:**\r\n  - A trap waits until you have been skating in an area for a moment, then the traps go off one at a time, with a notice in salmon.\r\n  - The timers only run while you skate in an area.\r\n  - No trap can cause a game over or a Death Link.\r\n  - A trap never goes off twice, even after a restart or reconnect.\r\n \r\n### Quieter notices\r\nYour own checks no longer show \"Graffiti Soul N: check sent\" or \"Check: \u2026\" lines. What a check held still shows (\"You found your own \u2026\", \"You sent \u2026 to \u2026\"), and so does a check held until its area's Unlock.\r\n \r\n### Updating\r\n1. **The apworld:** download **jsrf.apworld** below and put it in Archipelago's `custom_worlds` folder, replacing the old one. Or use **Install APWorld** in the Launcher.\r\n2. **The game:** download **JSRF-Unleashed-Archipelago-0.6.11-ap3-windows-x86_64.zip** below and unzip it to a new folder, or over your old one. Your settings and saves aren't in the download, so they're kept.\r\n3. Run **JSRF Unleashed.exe**, then **Archipelago \u203a Connect\u2026**, and start a New Game in an empty save slot.\r\n \r\nMixing versions shows a warning when you connect:\r\n- An older download ignores the traps in a v1.9a seed.\r\n- A seed made with v1.7a still plays on the new download, without traps.\r\n \r\nThis is an alpha, played on Windows only. The download is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed). Please report problems in this repository's Issues, with your `last-run.log`, and not to JSRF Unleashed.",
+      "download_url": "https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.8a/jsrf.apworld",
+      "has_manifest": true,
+      "hash_sha256": "8d4c533bce8f15eba0a5bd8ccaacbc49877d34a9c0889d690c8672fa72ea0e2f",
+      "html_url": "https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.8a",
+      "minimum_ap_version": "0.6.8",
+      "size": 134331,
+      "source_url": "https://api.github.com/repos/rvanmatre50/JSRF-Archipelago-Randomizer",
+      "tag": "v1.8a",
+      "title": "v1.8a",
+      "version_simple": "1.0.0",
+      "world_version": "1.0.0.post9"
     }
   }
 }
