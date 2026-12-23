@@ -1,13 +1,25 @@
 {
-  "description": "Outer Wilds is a critically-acclaimed and award-winning open world mystery about a solar system trapped in an endless time loop.",
+  "description": "Manual games allow you to set custom check locations and custom item names that will be rolled into a multiworld.\nIn this case a game from 2019: OuterWilds\nthe player must manually refrain from using these gathered items until the tracker shows that they have been acquired or sent.\n[Apworld Version: 7.0.0]",
   "game": "Manual_OuterWilds_Nicopopxd",
   "github": [
     "https://github.com/nicopop/ManualApworlds",
     "https://github.com/nicopop/NicosManualApworlds"
   ],
-  "license": null,
+  "license": "MIT",
   "manifest_fields": [
     "world_version"
+  ],
+  "tutorials": [
+    [
+      "Multiworld Setup Guide",
+      "A guide to setting up manual game integration for Archipelago multiworld games.",
+      "English",
+      "setup_en.md",
+      "setup/en",
+      [
+        "Nicopopxd"
+      ]
+    ]
   ],
   "versions": {
     "6.4.0": {
@@ -257,5 +269,6 @@
       "version_simple": "6.1",
       "world_version": "6.1"
     }
-  }
+  },
+  "webworld_theme": "ocean"
 }
