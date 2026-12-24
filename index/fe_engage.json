@@ -1,0 +1,73 @@
+{
+  "flags": [
+    "tracker_included"
+  ],
+  "game": "Fire Emblem Engage",
+  "github": "https://github.com/khajisertan/ap-fe-engage",
+  "manifest_fields": [
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "versions": {
+    "v0.9.0-beta.3": {
+      "created_at": "2026-12-04T04:34:40Z",
+      "description": "**Campaign fingerprint break.** Beta 3 requires a freshly generated room and a new AP save for every class eligibility mode. Generate with the Beta 3 APWorld and use the matching Cobalt ZIP on each Engage player\u2019s system. To finish an existing Beta 2 room, keep using the Beta 2 build and save.\n\n- Restricted class eligibility now rolls distinct promotion families first. The default is still five extra bases per unit. Higher counts add remaining weapon variants once every eligible family is covered.\n- Added **AP: Skip Cutscenes** in Plugin Settings. It skips supported mission and exploration scenes before loading, including the Chapter 1 and 3 exploration exits. The toggle defaults off each session.\n- Fixed Depart after clearing Chapter 26 and Alear\u2019s Emblem assignment in Chapter 22 preparations.\n- Restored the AP mark on stolen chest items in paralogues. Unit Details now shows outstanding carried checks and their hints.\n- The Fell Xenologue 6 Somniel finale now plays once after an AP clear and preserves AP recruit ownership.",
+      "download_url": "https://github.com/khajisertan/ap-fe-engage/releases/download/v0.9.0-beta.3/fe_engage.apworld",
+      "has_manifest": true,
+      "hash_sha256": "bc22a47fd5c5d9620e6077ddbed6acb8e5aeea241c6162c31ddf4b71c4ec9fc4",
+      "html_url": "https://github.com/khajisertan/ap-fe-engage/releases/tag/v0.9.0-beta.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 132573,
+      "source_url": "https://api.github.com/repos/khajisertan/ap-fe-engage",
+      "tag": "v0.9.0-beta.3",
+      "title": "Release 0.9.0 - Beta 3",
+      "version_simple": "0.6.20",
+      "world_version": "0.6.20"
+    },
+    "v0.9.0-beta.4": {
+      "created_at": "2026-12-05T20:39:01Z",
+      "description": "**Campaign fingerprint break.** Beta 4 requires a freshly generated room and a new AP save. Generate with the Beta 4 APWorld and use the matching Cobalt ZIP on each Engage player\u2019s system. To finish an existing Beta 3 room, keep using the Beta 3 build and save.\r\n\r\n- **Multiworld credits.** Each delivered recruit appears at the point they joined in the Battle Data timeline. Their card shows their sprite, sender, source game, and check. The roll ends with each contributing slot\u2019s check total and highlights a recruit who earned MVP or a notable item they sent.\r\n- **EngageLink.** Short campaigns now reserve room for the EngageLink Ring even when the item pool has no spare filler. The client also loads lender builds ahead of deployment to reduce the pause when entering a map.\r\n- **Sombron victory.** The client records the final victory in the mission completion journal so it can recover the goal after an interruption.\r\n- **Cutscene skipping.** The existing setting now covers more mid-mission movies, puppet scenes, and post-battle exploration scenes. Reinforcements and boss phase changes still run.\r\n- **Campaign menus and saves.** Mission lists reuse access checks, the tracker reuses its item and location data, and loading a bound save reads its journal once. The save menu falls back to the game\u2019s own text when an interrupted update leaves conflicting AP summaries.\r\n- **Personal weapons.** Switching saves preserves equip restrictions set by other mods. A conflicting restriction is reported before starting an AP mission.",
+      "download_url": "https://github.com/khajisertan/ap-fe-engage/releases/download/v0.9.0-beta.4/fe_engage.apworld",
+      "has_manifest": true,
+      "hash_sha256": "c42d74b370a1c6fb3ef5a2eb9b7922bf84fefa82e90e37bb83ced0fa92065a8c",
+      "html_url": "https://github.com/khajisertan/ap-fe-engage/releases/tag/v0.9.0-beta.4",
+      "minimum_ap_version": "0.6.7",
+      "size": 132923,
+      "source_url": "https://api.github.com/repos/khajisertan/ap-fe-engage",
+      "tag": "v0.9.0-beta.4",
+      "title": "Release 0.9.0 - Beta 4",
+      "version_simple": "0.6.20",
+      "world_version": "0.6.20.post2"
+    },
+    "v0.9.0-beta.5": {
+      "created_at": "2026-12-11T17:20:26Z",
+      "description": "**Compatible with Beta 4 rooms.** Install the new `Cobalt.zip` on each Engage player\u2019s SD card and continue with your existing room and save. For a new room, use the included `fe_engage.apworld` and example player YAML.\r\n\r\n- **Unique classes and dragonstones.** Reclassed units now use the appropriate map and combat animations for unique classes, including Dragon Child, Divine Dragon, and Dancer. Using a dragonstone with another character in Nel\u2019s or Rafal\u2019s Fell Child class now uses the class\u2019s dragon form when the character lacks a personal one. This fixes a combat lockup.\r\n- **Somniel armory.** With Fell Xenologue enabled in the campaign and the DLC installed, the armory sells all five playable dragonstones for gold. Stock expands with distinct story clears. The basic Fell Stone becomes unlimited at 10 clears, and each specialty stone gets one extra copy at 16. The [player guide](https://github.com/khajisertan/ap-fe-engage/blob/58e033f8a6620d6cb7e62d3aa2ef1cbf2b2db0dc/docs/PLAYER_GUIDE.md) lists the prices and unlocks.\r\n- **Time Crystal and EngageLink.** Canceling a rewind preview restores borrowed equipment to its original slots and preserves the equipped item, including on maps outside the guest reinforcement set. This also fixes the false party mismatch that could block saving.\r\n- **Guest reinforcements.** Starting a mission again after retreating or returning to the Somniel after defeat allows its guests to arrive again. Retrying after defeat and loading a battle save both preserve the wave for that attempt.\r\n- **Temporary Allies tutorial.** Skipping the tutorial with **+** now records the dismissal, so it stays dismissed in later chapters.\r\n- **Native hooks.** Campaign menus, diagnostics, and EngageLink now share more of the game\u2019s existing callbacks.\r\n\r\n[Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v0.9.0-beta.4...58e033f8a6620d6cb7e62d3aa2ef1cbf2b2db0dc)\r\n",
+      "download_url": "https://github.com/khajisertan/ap-fe-engage/releases/download/v0.9.0-beta.5/fe_engage.apworld",
+      "has_manifest": true,
+      "hash_sha256": "c42d74b370a1c6fb3ef5a2eb9b7922bf84fefa82e90e37bb83ced0fa92065a8c",
+      "html_url": "https://github.com/khajisertan/ap-fe-engage/releases/tag/v0.9.0-beta.5",
+      "minimum_ap_version": "0.6.7",
+      "size": 132923,
+      "source_url": "https://api.github.com/repos/khajisertan/ap-fe-engage",
+      "tag": "v0.9.0-beta.5",
+      "title": "Release 0.9.0 - Beta 5",
+      "version_simple": "0.6.20",
+      "world_version": "0.6.20.post3"
+    },
+    "v1.0.0": {
+      "created_at": "2026-12-24T01:42:16Z",
+      "description": "**Playing a beta campaign?** Keep using your current client, room, and save to finish it. Beta rooms and saves won\u2019t work with 1.0.0.\n\n**Starting a campaign with 1.0.0?** Generate a new room with `fe_engage.apworld` and the included example YAML. Each Engage player should extract `Cobalt.zip` to the SD card root and start a New Game. Use Engage 2.0.0 with Cobalt 1.31.0. [Installation guide](https://github.com/khajisertan/ap-fe-engage/blob/0ef6b619751ca8ba5f7cfee62ff705d326230db4/docs/INSTALL.md)\n\n### What's new\n\n- **Fell Scion.** Any unit in Veyle\u2019s Fell Child class can promote at level 25 with a Master Seal, including randomized recruits using native class eligibility. Fell Scion wears the black outfit, has innate Fell Spirit, and gains 2 HP, 2 Magic, 1 Speed and 1 Resistance. At level 20, a Second Seal resets the class to level 1.\n- **Chapter 8.** The Secret Book is now one check across all difficulties. Look for the Axe Fighter on Normal or Hard and the southwest Mage on Maddening. Wind remains a separate check.\n- **Chapter 19.** An outstanding ambush check starts on the house. When you visit, its marker moves to the Corrupted carrying the reward. Defeat that enemy and clear the map to earn the check.\n- **Time Crystal.** With Archipelago 0.6.9, the generator can move a late randomized Crystal to a reachable filler location after balancing. It considers all affected players together and respects locked placements.\n- **Future updates.** Starting with 1.0.0, our goal is to let you install bug fixes and keep playing on the same room and save. Check each release\u2019s notes before updating an ongoing campaign.\n\n[Player guide](https://github.com/khajisertan/ap-fe-engage/blob/0ef6b619751ca8ba5f7cfee62ff705d326230db4/docs/PLAYER_GUIDE.md) \u00b7 [Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v0.9.0-beta.5...0ef6b619751ca8ba5f7cfee62ff705d326230db4)",
+      "download_url": "https://github.com/khajisertan/ap-fe-engage/releases/download/v1.0.0/fe_engage.apworld",
+      "has_manifest": true,
+      "hash_sha256": "d9d79b1dffeaa187bd3c27b2f586c2e02869e2a767f230d59b5fbd05861d06e9",
+      "html_url": "https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 57488,
+      "source_url": "https://api.github.com/repos/khajisertan/ap-fe-engage",
+      "tag": "v1.0.0",
+      "title": "Release 1.0.0",
+      "version_simple": "1.0.0",
+      "world_version": "1.0.0"
+    }
+  }
+}
