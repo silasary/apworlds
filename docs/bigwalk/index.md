@@ -6,13 +6,16 @@ towers&#x27; monuments, and unlock the big keys that open up the map.
 
 
 ## Downloads
-- <a href="https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.1.0/bigwalk.apworld">Latest Version (1.1.0)</a>
+- <a href="https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.2.0/bigwalk.apworld">Latest Version (1.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 - <a href="en_Big_Walk">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
+### Multiworld Setup Guide
+
+A guide to setting up Big Walk for Archipelago multiworld.
+
+- <a href="setup_en">English by Grizfreak</a>
 

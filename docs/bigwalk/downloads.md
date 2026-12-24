@@ -1,9 +1,12 @@
 # Big Walk
 
 ## Latest
-- <a href="https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.1.0/bigwalk.apworld">Latest Version (1.1.0)</a>
+- <a href="https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.2.0/bigwalk.apworld">Latest Version (1.2.0)</a>
 
 ## All Versions
+
+#### v1.2.0
+- <a href="https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.2.0/bigwalk.apworld">https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.2.0/bigwalk.apworld</a>
 
 #### v1.1.0
 - <a href="https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.1.0/bigwalk.apworld">https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.1.0/bigwalk.apworld</a>

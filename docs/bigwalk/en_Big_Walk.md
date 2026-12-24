@@ -106,9 +106,9 @@ What the logic asks for:
   own world, and `gauntlet_stages_local` (on) does the same for the Gauntlet's stage items. They fill Archipelago's
   `start_hints` and `local_items` for you (`Big Keys`, `Zone Locks`, `Gauntlet Doors`), as some core worlds do.
 
-In the hub, `hint_board` (on) shows your hints and takes new ones, `tracker_board` counts the checks left, and
-`map_tracker` puts them on the Map Room's map. None of them works out the logic: for that, use Universal Tracker or a
-PopTracker pack.
+In the hub, `hint_board` (on) shows your hints and takes new ones, and `tracker_board` counts the checks left and names
+some you can do now. `map_tracker` puts the checks on the Map Room's map: only those you can do now with `in_logic`, or
+all of them with `all`, the others small and dark.
 
 ## Traps and bonuses
 

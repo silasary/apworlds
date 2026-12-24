@@ -2,27 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-24T12:23:17.558884+00:00</updated>
+  <updated>2026-12-24T18:19:09.345594+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/benny-dreamly/Archipelago/releases/tag/ts-1.5.0</id>
-    <title>Taylor Swift Discography v1.5.0</title>
-    <updated>2026-12-21T17:25:40+00:00</updated>
-    <author>
-      <name>benny-dreamly</name>
-    </author>
-    <content>This release adds the acoustic versions of TLOAS to the apworld. With that, I believe only her singles are missing from the APWorld. &#13;
-&#13;
-The .whl file is not for end users. &#13;
-&#13;
-For updating, grab both the zip file and the apworld.&#13;
-&#13;
-**Full Changelog**: https://github.com/benny-dreamly/Archipelago/compare/ts-1.4.0...ts-1.5.0</content>
-    <link href="https://github.com/benny-dreamly/Archipelago/releases/tag/ts-1.5.0"/>
-  </entry>
   <entry>
     <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.2</id>
     <title>Lethal Crisis v0.1.0.post6</title>
@@ -1717,5 +1701,51 @@ Fixed missing file for scenarios</content>
 - Fixed the settings shortcut opening while using the Gummiphone or playing Classic Kingdom.&#13;
 </content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.2.0</id>
+    <title>Big Walk v1.2.0</title>
+    <updated>2026-12-24T15:51:46+00:00</updated>
+    <author>
+      <name>Grizfreak</name>
+    </author>
+    <content># Big Walk Archipelago 1.2.0 TL;DR Changelog&#13;
+&#13;
+- Update both files: the mod for every player, the apworld for whoever generates the seed.&#13;
+- Bigwalk Mod Protocol unchanged (**v27**).&#13;
+- A 1.1 mod warns about a 1.2 apworld.&#13;
+&#13;
+## New&#13;
+&#13;
+- **Archipelago logo on the title screen**, its circles arriving with the splash music (#40).&#13;
+- **The map and the hub's sign know what is in logic again** (#42, #45). 1.1.0 had dropped it; the mod's result is now&#13;
+  compared with Archipelago's own in the tests.&#13;
+  - `map_tracker: in_logic`: only the checks you can do now, and those a hint points to.&#13;
+  - `map_tracker: all`: every check left, those out of logic small and dark.&#13;
+  - `tracker_board`: the sign counts the checks left and those in logic, and names a few.&#13;
+- **Hinted checks stand out on the map**: larger, in full colour, raised on a glowing gold wire (#47).&#13;
+&#13;
+A YAML with `map_tracker: in_logic` was read as `all` in 1.1.0. It now does what it says.&#13;
+&#13;
+## Fixed&#13;
+&#13;
+- The Green Dome key could not be placed when its door was already open (#43). For a game stuck on this in 1.1, on the&#13;
+  Archipelago server: `/send_location &lt;player&gt; Green Dome Tower Key Deposit`&#13;
+&#13;
+## Changed&#13;
+&#13;
+- Tiles, drawings and poses are drawn with Archipelago's `world.random` (#41).&#13;
+&#13;
+## Known&#13;
+&#13;
+- With the map on, the game freezes for a few seconds while the world loads. This is not new.&#13;
+- A solo seed with `lock_running: early` sometimes fails to generate for lack of room: generate again.&#13;
+&#13;
+## Tests&#13;
+&#13;
+**1.2.0 test run: [[issue link]](https://github.com/Grizfreak/BigWalk-archipelago/issues/48)**, with what was played and what was not. Not tested: two real PCs, the game's own&#13;
+online network, Linux and the Steam Deck.&#13;
+</content>
+    <link href="https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.2.0"/>
   </entry>
 </feed>

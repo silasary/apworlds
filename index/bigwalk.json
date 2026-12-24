@@ -441,6 +441,21 @@
       "title": "Release 1.1.0",
       "version_simple": "1.1.0",
       "world_version": "1.1.0"
+    },
+    "1.2.0": {
+      "created_at": "2026-12-24T15:51:46Z",
+      "description": "# Big Walk Archipelago 1.2.0 TL;DR Changelog\r\n\r\n- Update both files: the mod for every player, the apworld for whoever generates the seed.\r\n- Bigwalk Mod Protocol unchanged (**v27**).\r\n- A 1.1 mod warns about a 1.2 apworld.\r\n\r\n## New\r\n\r\n- **Archipelago logo on the title screen**, its circles arriving with the splash music (#40).\r\n- **The map and the hub's sign know what is in logic again** (#42, #45). 1.1.0 had dropped it; the mod's result is now\r\n  compared with Archipelago's own in the tests.\r\n  - `map_tracker: in_logic`: only the checks you can do now, and those a hint points to.\r\n  - `map_tracker: all`: every check left, those out of logic small and dark.\r\n  - `tracker_board`: the sign counts the checks left and those in logic, and names a few.\r\n- **Hinted checks stand out on the map**: larger, in full colour, raised on a glowing gold wire (#47).\r\n\r\nA YAML with `map_tracker: in_logic` was read as `all` in 1.1.0. It now does what it says.\r\n\r\n## Fixed\r\n\r\n- The Green Dome key could not be placed when its door was already open (#43). For a game stuck on this in 1.1, on the\r\n  Archipelago server: `/send_location <player> Green Dome Tower Key Deposit`\r\n\r\n## Changed\r\n\r\n- Tiles, drawings and poses are drawn with Archipelago's `world.random` (#41).\r\n\r\n## Known\r\n\r\n- With the map on, the game freezes for a few seconds while the world loads. This is not new.\r\n- A solo seed with `lock_running: early` sometimes fails to generate for lack of room: generate again.\r\n\r\n## Tests\r\n\r\n**1.2.0 test run: [[issue link]](https://github.com/Grizfreak/BigWalk-archipelago/issues/48)**, with what was played and what was not. Not tested: two real PCs, the game's own\r\nonline network, Linux and the Steam Deck.\r\n",
+      "download_url": "https://github.com/Grizfreak/BigWalk-archipelago/releases/download/1.2.0/bigwalk.apworld",
+      "has_manifest": true,
+      "hash_sha256": "471850c6b5bfc66d10285f7cc34014a9f894d6dd7cbfe40f08f6d898f4177245",
+      "html_url": "https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.2.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 160857,
+      "source_url": "https://api.github.com/repos/Grizfreak/BigWalk-archipelago",
+      "tag": "1.2.0",
+      "title": "Release 1.2.0",
+      "version_simple": "1.2.0",
+      "world_version": "1.2.0"
     }
   },
   "webworld_theme": "grass"
