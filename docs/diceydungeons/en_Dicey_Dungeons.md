@@ -17,7 +17,11 @@ The Finale is not yet supported though.
 
 ## What is the goal of Dicey Dungeons when randomized?
 
-The game is Completed once you have achieved your configured Goal. If your goal is "All Episodes", you must beat all 6 episodes for all of your selected Characters. If your goal is "Episode Count", you must beat a configured number of episodes across all characters.
+The game is Completed once you have achieved your configured Goal. 
+- If your goal is "All Episodes", you must beat all 6 episodes for all of your selected Characters. 
+- If your goal is "Episode Count", you must beat a configured number of episodes across all characters.
+- If your goal is "Backstage One Bonus Round", you must unlock the Backstage finale by completing one character's Bonus Round (Episode 6), then beat Backstage.
+- If your goal is "Backstage All Bonus Rounds", you must unlock the Backstage finale by completing one character's Bonus Round (technical limitation), beat all other characters' Bonus rounds, then beat Backstage.
 
 ## What items and locations get shuffled?
 

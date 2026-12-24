@@ -1,9 +1,12 @@
 # Stardew Valley
 
 ## Latest
-- <a href="https://github.com/agilbert1412/StardewArchipelago/releases/download/8.1.18/stardew_valley.apworld">Latest Version (8.1.16.post3)</a>
+- <a href="https://github.com/agilbert1412/StardewArchipelago/releases/download/8.2.0/stardew_valley.apworld">Latest Version (8.2.0)</a>
 
 ## All Versions
+
+#### v8.2.0
+- <a href="https://github.com/agilbert1412/StardewArchipelago/releases/download/8.2.0/stardew_valley.apworld">https://github.com/agilbert1412/StardewArchipelago/releases/download/8.2.0/stardew_valley.apworld</a>
 
 #### v8.1.16.post3
 - <a href="https://github.com/agilbert1412/StardewArchipelago/releases/download/8.1.18/stardew_valley.apworld">https://github.com/agilbert1412/StardewArchipelago/releases/download/8.1.18/stardew_valley.apworld</a>

@@ -5,7 +5,7 @@ befriend villagers, and uncover dark secrets.
 
 
 ## Downloads
-- <a href="https://github.com/agilbert1412/StardewArchipelago/releases/download/8.1.18/stardew_valley.apworld">Latest Version (8.1.16.post3)</a>
+- <a href="https://github.com/agilbert1412/StardewArchipelago/releases/download/8.2.0/stardew_valley.apworld">Latest Version (8.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

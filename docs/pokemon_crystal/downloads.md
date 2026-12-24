@@ -1,9 +1,12 @@
 # Pokemon Crystal
 
 ## Latest
-- <a href="https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.10/pokemon_crystal.apworld">Latest Version (6.0.10)</a>
+- <a href="https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.11/pokemon_crystal.apworld">Latest Version (6.0.11)</a>
 
 ## All Versions
+
+#### v6.0.11
+- <a href="https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.11/pokemon_crystal.apworld">https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.11/pokemon_crystal.apworld</a>
 
 #### v6.0.10
 - <a href="https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.10/pokemon_crystal.apworld">https://github.com/gerbiljames/Archipelago-Crystal/releases/download/6.0.10/pokemon_crystal.apworld</a>

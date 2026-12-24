@@ -1,9 +1,15 @@
 # Dead Rising Deluxe Remaster
 
 ## Latest
-- <a href="https://github.com/Str8UpWHITE64/DRAP/releases/download/1.1.1/drdr.apworld">Latest Version (1.1.1)</a>
+- <a href="https://github.com/Str8UpWHITE64/DRAP/releases/download/2.0.1/drdr.apworld">Latest Version (2.0.1)</a>
 
 ## All Versions
+
+#### v2.0.1
+- <a href="https://github.com/Str8UpWHITE64/DRAP/releases/download/2.0.1/drdr.apworld">https://github.com/Str8UpWHITE64/DRAP/releases/download/2.0.1/drdr.apworld</a>
+
+#### v2.0.0
+- <a href="https://github.com/Str8UpWHITE64/DRAP/releases/download/2.0.0/drdr.apworld">https://github.com/Str8UpWHITE64/DRAP/releases/download/2.0.0/drdr.apworld</a>
 
 #### v1.1.1
 - <a href="https://github.com/Str8UpWHITE64/DRAP/releases/download/1.1.1/drdr.apworld">https://github.com/Str8UpWHITE64/DRAP/releases/download/1.1.1/drdr.apworld</a>

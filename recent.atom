@@ -2,463 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-23T18:19:18.942589+00:00</updated>
+  <updated>2026-12-24T00:23:46.025949+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.8-beta</id>
-    <title>Yo-kai Watch 1 v0.5.8b0</title>
-    <updated>2026-12-20T15:31:04+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.7-beta...v0.5.8-beta&#13;
-&#13;
-The Yo-kai you could only get from the **Crank-a-kai** now walk around Springdale.&#13;
-&#13;
----&#13;
-&#13;
-### **Yo-kai Spawn Randomizer (YSpR): 23 new wild Yo-kai**&#13;
-- **23 Yo-kai** that the base game only gives through the Crank-a-kai or a code can now be **met, fought and befriended in the wild**:&#13;
-  - **Pandanoko**&#13;
-  - the gem cats: **Sapphinyan, Emenyan, Rubinyan, Topanyan, Dianyan**&#13;
-  - the eight Yo-kai of **Gilgaros' seal**: **Cruncha, Frostail, Goldenyan, Damona, Auntie Heart, Count Cavity, Eterna, Shad. Venoct**&#13;
-  - **Corptain, Skranny, Bruff, Robonyan, Hungramps, Grainpa, Chippa, Awevil, Skreek**&#13;
-- Each one placed in the wild **leads a group** somewhere, so you can see it walking on the map.&#13;
-- They only take the room that is left: **no wild Yo-kai loses its place**.&#13;
-- The **Crank-a-kai** itself does not change.&#13;
-&#13;
----&#13;
-&#13;
-### **How many will you meet?**&#13;
-- With YSpR and the `Rank` of the Yo-kai Status Randomizer: **all 23**.&#13;
-- With YSpR alone: **about 16**, because the base game has few places for rank S Yo-kai. With `evolution_randomization` on `pairs`, the others evolve from a Yo-kai you can meet.&#13;
-- With the **Legendary Randomizer**, some of them can become legendary. Those come from their seal instead.&#13;
-&#13;
----&#13;
-&#13;
-### **Medallium Sanity**&#13;
-- The Medallium entries of these Yo-kai are now in logic once you can reach them, so they can hold important items. The hints and PopTracker know where they are.&#13;
-&#13;
----&#13;
-&#13;
-### **README**&#13;
-- A new section, **Crank-a-kai Yo-kai in the wild**, lists them and explains the rules.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.8-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.9</id>
-    <title>Pokemon Crystal v6.0.9</title>
-    <updated>2026-12-20T15:46:30+00:00</updated>
-    <author>
-      <name>gerbiljames</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## Bug Fixes&#13;
-- Fix hatching a Nidoran M egg always logically requiring Ditto&#13;
-- Fix the Battle Tower being in logic without access to three distinct species if you had the Uber Pass&#13;
-- Fix one fewer than the requested trainersanity locations being created if skip Elite Four was enabled&#13;
-- Add some missing modernise moves values&#13;
-- Dynamically determine if a move change is a buff or a nerf, this fixes Tackle having 40 power with nerfs only when set to gen 7 or later instead of 35&#13;
-- Fix typo in breeding methods option name&#13;
-&#13;
-_This release is backwards compatible down to 6.0.0._</content>
-    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.9"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.9-beta</id>
-    <title>Yo-kai Watch 1 v0.5.9b0</title>
-    <updated>2026-12-20T16:57:40+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.8-beta...v0.5.9-beta&#13;
-&#13;
-Logic fixes for **Randomize Warp**: the school, Downtown, the Infinite Inferno and the Old Mansion attic.&#13;
-&#13;
----&#13;
-&#13;
-### **The school**&#13;
-- **By day it is open**: no School Keys needed. The checks of **School Pranks** and **Chickens Take Flight!** were wrongly out of logic without them.&#13;
-- **By night it waits for chapter 9**, with the **School Keys**. The game shuts the school at night until then, but the logic counted its chests too early, so a seed could put an item you need in there.&#13;
-- The **ends** of those two quests no longer ask for the School Keys without Randomize Warp either.&#13;
-&#13;
----&#13;
-&#13;
-### **Downtown Springdale**&#13;
-- With Randomize Warp, **Dad's Papers** only open the **train**. The logic asked for them everywhere Downtown, even when a door took you there: Behind Frostia's Place was yellow in PopTracker, for example. It no longer does.&#13;
-- This also held back **every place whose way goes through Downtown** on your seed: the Old Mansion, Shopper's Row, Breezy Hills, Yo-kai World... They are in logic again as soon as a door leads there.&#13;
-&#13;
----&#13;
-&#13;
-### **The Infinite Inferno**&#13;
-- With Randomize Warp, the **Shack Key** only opens the shack of **Prayer's Peak Tunnel**. A door that leads straight to the Inferno no longer asks for it: its chests, Yo-kai and bosses are in logic without the key.&#13;
-- If a door takes you **inside the shack**, you need the key to get out to the river and the other warp.&#13;
-- With the **Wobblewok** goal, the logic now makes sure you can reach him.&#13;
-&#13;
----&#13;
-&#13;
-### **Old Mansion attic**&#13;
-- With Randomize Warp, its chests follow the same rule as without it: chests 2 and 3 ask for nothing, 1 and 5 for Watch rank D, 4 for rank D or the **Old Mansion Key**. Its Yo-kai still ask for the key.&#13;
-&#13;
----&#13;
-&#13;
-### **Chapter 4: the Hot Springs**&#13;
-- *"I guess it's not open at night"*: the Hot Springs only open at night once the **Terror Time** of chapter 4 is over. With Randomize Warp you could get there before it had started. It now starts much sooner after you leave home.&#13;
-- **Stuck there in a seed you are already playing?** Walk around **outside at night** (Uptown Springdale, for example) until Terror Time starts, escape, then go back to the Hot Springs **at night**.&#13;
-&#13;
----&#13;
-&#13;
-### **Client**&#13;
-- `/warps` still writes the door spoiler in Archipelago's `output` folder. You can now choose where: `/warps C:\My folder`, or `/warps name` for a folder inside `output`.&#13;
-- `/patch` now accepts a Windows path typed with `\`.&#13;
-- **New debug command, `/tp`**: `/tp Downtown Springdale` teleports you to a place's main door, `/tp Downtown Springdale 12` to its door 12 (the numbers of `/warps` and the hints). Walk a few steps and you leave. `/tp list` names every place. It ignores the logic and the story, so save first.&#13;
-&#13;
----&#13;
-&#13;
-### **PopTracker**&#13;
-- The tracker follows the same rules, with the pack made for your new seed.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.9-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.1</id>
-    <title>Pokemon Black 2 and White 2 v0.2.0rc1</title>
-    <updated>2026-12-20T19:48:00+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>### New Features
-- World Leaders and Living Legend goal (`world_leaders`, `living_legend`, `living_legend_champions_required`): adds 32 Gen 1-4 Gym Leaders and 5 Champions across Unova with custom dialogue with post-battle gifts
-- 4-tier Extra Logic (`extra_logic`: `off`, `main_path`, `post_game_included`, `all`):
-  - `off`: standard badge and Hall of Fame roadblocks (13 main-story starting towns)
-  - `main_path`: main-path extra roadblocks and main-story links (`Member Card` PWT, `Vs. Recorder` or Surf Village Bridge, `TM94 Rock Smash` boulders in Desert Resort and Route 13, `S.S. Ticket` + `Summer` Castelia/Undella ferry, `Liberty Pass` Liberty Pier, Cut-gated Pledge Grove &lt;-&gt; Anville Town, and bidirectional Relic Passage and Route 13 Strength boulders)
-  - `post_game_included`: opens postgame Unova pre-HoF via Key Items and field gates (`Machine Part`, `Journal`, `Explorer Kit`, `Storage Key`, `Enigma Stone`, `Rule Book`, `GB Sounds`, `Parcel`, Pinwheel Forest Cut/Spring gates) and unlocks all 18 starting towns without main-path roadblocks or custom map links
-  - `all`: combines `main_path` and `post_game_included` plus subterranean cave links (Wellspring Cave &lt;-&gt; Clay Tunnel and Mistralton Cave &lt;-&gt; Clay Tunnel with Rock Smash)
-- Starting town randomisation (`randomise_starting_town`, `starting_town_blacklist`) across 13 towns (18 with `post_game_included` or `all`)
-- Blended sphere/gate level scaling (`adjust_levels`, `modify_levels`) with level-appropriate evolutions, party size/AI scaling, and level-matched leader healing items
-- Level caps (`level_cap_type`: `none`, `badges`, `items`, `items_badge_gated`, `sphere`; `level_cap_item_value`, `progressive_level_cap`, `Level Cap Upgrade` items, `auto_scale_acquired_pokemon`)
-- More randomisation, sanity, and pool options: `weighted_bst`, `randomise_static_pokemon`, `randomise_legendary_pokemon`, `randomise_gift_pokemon`, `randomise_trade_pokemon`, `wild_randomisation_blacklist`, `trainer_randomisation_blacklist`, `all_pokemon_seen`, `shuffle_overworld_items`, `shuffle_npc_gifts`, `trainersanity_prioritise_bosses`, `local_filler_percentage`; removed `shuffle_badges` (badges are always shuffled) and `exclude_postgame_checks`; `exp_multiplier` and `catch_rate_multiplier` now accept decimals; Trainersanity displays the AP item-sent textbox immediately after winning trainer battles
-- Unova Link options (`memory_link`, `memory_link_starter`, `bw1_trainer_name`, `difficulty`), `Iron Key` and `Iceberg Key`, and an APtransceiver Underground Ruins chamber switcher
-- Story skips (`faster_story`, `skip_pokestar_studios`): `faster_story` absorbs `skip_catching_tutorial` and `skip_cinematic_movies`, adds cutscene skips across Unova and speeds up other stuff everywhere
-- Reorganised APtransceiver (`PC`, `Field Moves`, `Services` with free Move Reminder/Deleter/Name Rater, `World State`, `AP Info` with per-goal progress breakdowns, `Modifiers`) with saved cursor/scroll positions across submenus; converted `instant_text`, `remove_surf_bike_music`, `tmhm_fully_compatible`, `max_friendship`, `fast_eggs` (formerly `fast_hatch`, now also 1-cycle egg generation), and `perma_repel` (formerly `infinite_repels`) into live Modifiers toggles
-- New QoL options: `auto_dowsing` (Dowsing Machine stays active on bottom screen once unlocked), `skip_evolution` (in-place chained evolution on the Party Screen), `fast_level_up` (hold L for +5 or R for level cap), `skip_move_confirmations` (skips the second Yes/No prompt in Party Menu and Battle), `low_hp_music`, `gym_final_mon_music`, `skip_nicknames`, `skip_dex_registration`, `fast_hp_bars`, `more_uncaught_encounters`, `catch_exp`, `short_fanfares`, `exp_all` (0-100%, live-adjustable), `better_marts`, `starting_money`, and `shiny_rate` (1-8192, live-adjustable, with shiny starter previews). Lots.
-- General QoL and gameplay: faster saving, always-forgettable HMs, reusable evolution stones/held evo items, removed Abyssal Ruins step/wave limits, and respawning stationary legendaries on flee/defeat with dedicated catch/defeat clear flags for `legendary_hunt`
-- Cosmetics and audio: `randomise_music` (`off`, `by_category`, `all`, volume-normalised and live-switchable), `coloured_item_balls` (`off`, `by_classification`, `randomised` using custom sprites to represent all Gen 5 Poké Ball sprites), and per-costume on/off toggles for `randomise_back_sprite` in APtransceiver
-- World and roadblocks: bidirectional main-story roadblocks (Floccesy Alder, Route 5 Charles, Nimbasa Gear Station, Humilau Marine Tube, Reversal Mountain, Seaside Cave Colress MCHN-only, Route 4 Colress), both `Dark Stone` and `Light Stone` usable at Dragonspiral Tower Top in both versions, updated Key Item descriptions, and pruned redundant/unused entries (`top_trainers` pruned `hugh` and `gamefreak_nishino`; split `zekrom`/`reshiram` and `regirock`/`registeel` in `legendary_hunt_allowed` and added `regigigas`)
-
-### Fixes &amp; Performance
-- Added a lot of PopTracker progression event flags  to data storage for the future
-- Fixed a number of location rules and regions and re-enabled post-HoF Aspertia Cedric/Mom gift checks
-- Fixed Pokédex crash, randomise_back_sprite mappings and heights, and blind-trainer line-of-sight jitter; cleaned up several gift/item location names for consistency
-- Split ROM-only data out of slot_data for cleaner PopTracker/UT compatibility and sped up generation (~40% faster)
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.2</id>
-    <title>Ratchet &amp; Clank: Size Matters v0.7.2</title>
-    <updated>2026-12-20T21:29:48+00:00</updated>
-    <author>
-      <name>Pangu</name>
-    </author>
-    <author>
-      <name>Amondo</name>
-    </author>
-    <author>
-      <name>ImJustATester</name>
-    </author>
-    <content>## Installation &amp; Setup
-
-- Requires [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest). Make sure you are up-to-date.
-- Download the `.apworld` file below and double-click it to install. Restart Archipelago after installation.
-- Use **Options Creator** or **Generate Template Options** in the Archipelago Launcher to create player option YAML files.
-- Place your edited player option YAML files in the `Players` folder. Use **Browse Files...** in the Launcher to open the Archipelago directory.
-- Make sure you have all required `.apworld` files, your player YAMLs, and any desired `host.yaml` settings ready before generating. (`server_password` is recommended for admin login.)
-- Click **Generate** to create a multiworld `.zip` in the `output` folder.
-- Upload the generated `.zip` to https://archipelago.gg/uploads or self-host it. Self-hosting requires port forwarding.
-- For detailed setup instructions and game-specific documentation, see [game-specific documentation](https://github.com/Panguu/Archipelago-RaCSM/tree/SM-Main/worlds/rac_size_matters/docs).
-- If you encounter errors, run `ArchipelagoLauncherDebug.exe` or launch Archipelago from a terminal and check the `logs` folder.
-- Need help? Join the Archipelago Discord: https://discord.gg/8Z65BR2
-
-
-
-## standalone_skins
-
-Download the files you need from the assets below:
-
-- `README.md`
-- `SCES-55019_FCB981D5.pnach`
-- `SCPS-15120_9ADCF7AF.pnach`
-- `SCUS-97615_8661F7BA.pnach`
-
-
-## Changelog
-
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;📜 Summary (4 changes since v0.7.1)&lt;/strong&gt;&lt;/summary&gt;
-
-- fix(SM): tidy up notifications (4f14750ef)
-- fix(SM): items now display appropriate colours for filler, progressive, trap etc (3263654a6)
-- fix(SM): increase base ringlink and added ringlink command for changing base multiplier until exact value can be figured out (ede0da35d)
-- fix(SM): unable to progress planet text missing new line (98c5f8ba9)
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;🧩 standalone_skins (0 changes since v0.7.1)&lt;/strong&gt;&lt;/summary&gt;
-
-- No changes since previous release.
-
-&lt;/details&gt;
-
-Full comparison:
-https://github.com/Panguu/Archipelago-RaCSM/compare/rac_size_matters-v0.7.1...rac_size_matters-v0.7.2</content>
-    <link href="https://github.com/Panguu/Archipelago-RaCSM/releases/tag/rac_size_matters-v0.7.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/v0.3.0</id>
-    <title>Tetris Effect: Connected v0.3.0</title>
-    <updated>2026-12-21T03:36:17+00:00</updated>
-    <author>
-      <name>ZatchyBeeps</name>
-    </author>
-    <content>Much needed logic recode! But also fixes a huge amount of things with it:&#13;
-&#13;
-## AP World&#13;
-- General improvements in the code&#13;
-- Grouped unlocks finally works without issues&#13;
-- Logic also now considers areas instead of only individual stages&#13;
-- Added new trap: Flip Trap&#13;
-- Added settings for kirbtris locations and removing Master from the excluded modes list. Both false by default&#13;
-- - On kirbtris, your option will be set to 0 if disallowed&#13;
-- - For Master however, it'll result in an option error if disallowed&#13;
-- Setting your options to max causes no errors now&#13;
-- Mixing max ranks between Story and Effect also causes no errors&#13;
-- Excluding entire Effect mode groups works now, and correctly affects your stages to goal amount if needed too&#13;
-- New option for how trick locations get spread&#13;
-- - You can choose between the old, but slightly reduced and more evenly spread, logic that sets a fixed amount of locations per level; or a new logic that evenly spreads all locations to all levels you unlock until you reach your set amount of stage clears to goal. This last one takes advantage from high locations counts.&#13;
-- Area 6: S Rank now requires one more level unlocked&#13;
-- Zone location options are now on their own option group&#13;
-- Multiple improvements and changes in favor of Universal Tracker&#13;
-- - The explain command can now explain all locations, now that all rules use the rule builder api&#13;
-- - Yamless support&#13;
-&#13;
-## Client&#13;
-- Stages cleared text no longer gets duplicated on the stage select&#13;
-- Garbage lines added by the mod now finally have holes&#13;
-- - Garbage lines added by the Lines Trap have hole placements in a straight line&#13;
-- - Garbage lines added by deathlink have random hole placements&#13;
-- Text log filter option gets saved now&#13;
-- - Also fixed that it only shows messages of items for you&#13;
-- Added version checking. Of course right now it won't do anything but in the future it might&#13;
-- A savefile now gets created if there are none, in favor of the next change.&#13;
-- If VR mode is detected, the mod will automatically connect to your last session based on the details on `ap_savedata.txt`&#13;
-- - Playing this mod in VR is experimental and you will not see the text log or the connection menu on it. You'll only get an in-game popup of the auto connection and that's the only indicator you'll have. If your stages/modes remain locked that means the connection failed, requiring a restart to retry.&#13;
-- The zen cursor in the stage select menu will now select your last played stage instead of the one closer to metamorphosis when exiting a stage&#13;
-- Removed a key bind used for debug purposes&#13;
-&#13;
-This version is backwards compatible with apworlds of version 0.2.1 and higher, but universal tracker and other tools will display an incorrect list of locations in logic with the new apworld installed&#13;
-Please tell me of any errors you find!</content>
-    <link href="https://github.com/ZatchyBeeps/Archipelago-TEC/releases/tag/v0.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.2</id>
-    <title>Insaniquarium Deluxe v0.3.2</title>
-    <updated>2026-12-21T08:00:23+00:00</updated>
-    <author>
-      <name>benyoung32, dmwever</name>
-    </author>
-    <content>﻿&#13;
-## What's New in v0.3.2&#13;
-&#13;
-### Bug Fixes&#13;
-&#13;
-- **Pet Slot Tracker** - The pet slot line item in the in game tracker now correctly reflects the total amount of pet slots as configured by the player's YAML&#13;
-- **Level saves per tank** - You can now have a save per tank, rather than a saved level overriding the tank select screen&#13;
-- **Tutorial Message Fix** - Tutorial messages now show in the first unlocked tank&#13;
-&#13;
-### Changes&#13;
-&#13;
-- **Kill one fish deathlink** - Added a new option to the death link effect settings that will kill one random fish when a death link is received&#13;
-- **Double Spawn Rebalance** - With alien randomziation enabled, the chance for a double alien spawn has been reduced from 0/20/40/60/80 -&gt; 0/20/30/40/60 per respective level&#13;
-- **Cyrax boss fight uses unlocks** - The cyrax boss fight now only starts with the pets you have unlocked. Although this makes it harder, it now also uses your unlocked weapon level (+4) as well, instead of the lvl 8 gun, making it easier than vanilla if you have 5 or more weapon unlocks&#13;
-&#13;
-### Planned Features&#13;
-&#13;
-- **Tracker integration** - Integrate APWorld with pop tracker&#13;
-- **Shell shop** - Optionally place some locations within the virtual tank to make bonus shells important for the archipelago&#13;
-- **Progressive Tanks** - Alternative tank unlock scheme where tanks are unlocked in order&#13;
-&#13;
-## Required Software&#13;
-&#13;
-- **Insaniquarium Deluxe** (Disk or Steam version)&#13;
-- **Archipelago**: Version `0.6.7` or newer&#13;
-- **Insaniquarium Client**: Download provided `winfish-source` folder or from the [Github repository](https://github.com/benyoung32/WinFish). This is a modified version of the WinFish decompilation project. **It only includes the code, assets from your English copy of the game are needed to run it**&#13;
-&#13;
-## Installation&#13;
-&#13;
-1. Download the provided `insaniquarium.apworld` from the file below and install into the Archipelago Launcher&#13;
-2. Download the modified client from the files below or from the [Github repository](https://github.com/benyoung32/WinFish)&#13;
-3. Copy the data asset folders: `data, fishsongs, images, music, properties, sounds` and `bass.dll` from your copy of Insaniquarium Deluxe into the clients's root directory&#13;
-&#13;
-Provided directory: &#13;
-&#13;
-![directory before copying files](https://raw.githubusercontent.com/benyoung32/Archipelago/5a2d8ba55a3bbe65336dcd5e98c7a3b2a77de81e/worlds/insaniquarium/docs/imgs/before.png "Before")&#13;
-&#13;
-Directory after copying in your asset files:&#13;
-&#13;
-![directory after copying, contains several more folders than before](https://raw.githubusercontent.com/benyoung32/Archipelago/5a2d8ba55a3bbe65336dcd5e98c7a3b2a77de81e/worlds/insaniquarium/docs/imgs/after.png "After")&#13;
-## Generating&#13;
-&#13;
-1. Download `Insaniquarium Deluxe.yaml`&#13;
-2. Edit your desired options, save, and move the yaml file in your Players folder&#13;
-3. Generate APWorld using the Archipelago Launcher&#13;
-&#13;
-## Playing&#13;
-&#13;
-1. Launch **AP Insaniquarium Deluxe.exe** from inside the `winfish-source` zip after copying in the necessary asset folders&#13;
-2. From the main menu, go to the profile selection screen&#13;
-3. Click the `NEW CONNECTION` button&#13;
-4. Enter your Archipelago connection information:&#13;
-   - **Server / Host**: Host address and port (e.g., `archipelago.gg:38281` or `localhost:38281`)&#13;
-   - **Slot Name**: The player name specified in your configuration YAML (`name: Player1`).&#13;
-   - **Password**: Password for the room (leave blank if none)&#13;
-&#13;
-## Release Assets&#13;
-- **`insaniquarium.apworld`**: Archipelago game world package.&#13;
-- **`Insaniquarium.yaml`**: Player configuration YAML template.&#13;
-- **`winfish-source-v0.3.2.zip`**: Source code of the WinFish Archipelago client.&#13;
-</content>
-    <link href="https://github.com/benyoung32/Archipelago/releases/tag/release-insaniquarium-v0.3.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Alchav/Archipelago/releases/tag/rby-7b5</id>
-    <title>Pokemon Yellow v7b5</title>
-    <updated>2026-12-21T08:05:36+00:00</updated>
-    <author>
-      <name>Alchav</name>
-    </author>
-    <content>- Fixed a ROM settings conflict that could prevent Pokémon Red and Blue patch files from opening, even when the correct ROM files were present.</content>
-    <link href="https://github.com/Alchav/Archipelago/releases/tag/rby-7b5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.5.0</id>
-    <title>Homura-Hime v0.5.0</title>
-    <updated>2026-12-21T08:21:16+00:00</updated>
-    <author>
-      <name>Kevin Anderson</name>
-    </author>
-    <content>Location names release: every fight and most other locations have new, more descriptive names, and the 22 extra Chapter 3 Demonic Realm room locations are gone from new seeds. See README for installation instructions.
-
-**Update the plugin and the .apworld together.** Seeds from 0.4.x still play with this plugin (ids did not change), and saves and server records are not touched.
-
-### New:
-
-- **Locations are named by chapter and area, like the Chapter Select.** "Chapter 2 Area 2 Ambush II", "Chapter 4 Area 3 Inugami Martial Arts Tournament II", "Chapter 3 Area 1: Chest 2". Area N is the position of the area in the Chapter Select list, and fights use the names of the results screen. This covers fights, trials, ambushes, head chases, the tournament, chests, Senbei, hand-overs and journal entries.
-- **Shop slots that are hidden at the start of the game show when they open:** "Shop: Skill Sharp Claws (post-Chapter 3)". This counts cleared chapters, in whatever order you play them, and the Climax counts as one.
-
-### Changes:
-
-- **Breaks yamls that name locations.** An old name in `exclude_locations`, `priority_locations` or `start_location_hints` is no longer found: use the new names. A yaml without them is not affected.
-- **New seeds have 328 locations instead of 350.** The 22 room locations of the Chapter 3 Demonic Realms could not be reached. Seeds from older versions keep them, and they are checked when you clear the realm's fight. The two real fight locations stay.
-- **A fight skipped by a hand-in shows as passed in the results screen** (a perfect score), as if you had played it.
-
-### Fixes:
-
-- **The Festival Stall Treat was never handed over in some games.** A stall whose hand-over list started empty (the game only fills it when the stall's whole inventory is empty) let the quest go on and gave nothing. The stall now gets its treat back while that location is open.
-- **A stall refuses the Inugami Certificate until the tournament has taken place** (when the multiworld sent the certificate early). Buying says so and takes nothing, instead of losing the hand-over.</content>
-    <link href="https://github.com/Kevanderson97/homura-hime-archipelago/releases/tag/v0.5.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.6a</id>
-    <title>Jet Set Radio Future v1.0.0.post7</title>
-    <updated>2026-12-21T08:52:10+00:00</updated>
-    <author>
-      <name>rvanmatre50</name>
-    </author>
-    <content>## JSRF Unleashed + Archipelago&#13;
-&#13;
-JSRF Unleashed 0.6.11 with the JSRF Archipelago client built in. Connect from the game's own **Archipelago** menu and play, with no separate client running beside the game. It works with seeds made with `jsrf.apworld` **v1.5a**.&#13;
-&#13;
-This is an early alpha for testing, played on Windows only. It is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed), so please report problems in this repository's Issues, with your `last-run.log`, and not to JSRF Unleashed.&#13;
-&#13;
-### Playing&#13;
-1. Download **JSRF-Unleashed-Archipelago-0.6.11-ap1-windows-x86_64.zip** below and unzip it anywhere.&#13;
-2. Run **JSRF Unleashed.exe**. The first time, Windows may warn about an unsigned program: click **More info**, then **Run anyway**. Then point it at your own copy of Jet Set Radio Future (USA): the folder with `default.xbe`, or your disc image, which it unpacks once.&#13;
-3. In the window (not full screen; F11 switches), open **Archipelago › Connect…** and enter the server, your slot name and the password.&#13;
-4. Start a New Game in an empty save slot.&#13;
-&#13;
-You still need Archipelago with `jsrf.apworld` v1.5a to make your YAML and to generate. Playing needs only this download.&#13;
-&#13;
-### What's in it&#13;
-- **Archipelago › Connect…**: server, slot name and password, remembered for next time.&#13;
-- Everything the external client does in the game:&#13;
-  - checks, items and held checks;&#13;
-  - Corn's talks and Tower question;&#13;
-  - Roboy's Test Runs;&#13;
-  - Mystery Tape items;&#13;
-  - Death Link, where retrying a rival battle counts as losing it;&#13;
-  - **Use This Save**;&#13;
-  - progress put back after a game over.&#13;
-- **Notices drawn into the game's picture**, so they show in full screen:&#13;
-  - in the game's own lettering, with item names in the Archipelago Text Client's colours;&#13;
-  - lines such as "You found your own …", "Alice found your …", "You sent … to Bob" and "You start with …".&#13;
-- A warning when a seed was made with a different apworld release.&#13;
-&#13;
-### Not yet&#13;
-- The external client's `/goal`, `/unlocks`, `/tapes` and `/checks`. For hints and chat, run the Archipelago Text Client beside the game.&#13;
-&#13;
-The source is in this repository's [`jsrf-unleashed`](jsrf-unleashed) folder, with how to build it.</content>
-    <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.6a"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.10-beta.async</id>
-    <title>Yo-kai Watch 1 v0.5.10b0</title>
-    <updated>2026-12-21T09:22:34+00:00</updated>
-    <author>
-      <name>AntOne147C</name>
-    </author>
-    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.9-beta...v0.5.10-beta.async&#13;
-&#13;
-&gt; **This is the version our async is played on.** Every player updates the apworld and restarts the Launcher, and the host generates the async's seed with **0.5.10**: `/story` needs the new mod, and every player of the room must be on the same version.&#13;
-&#13;
----&#13;
-&#13;
-### **New debug command: `/story`**&#13;
-For a story that is stuck: a scene that does not start, a trigger you cannot reach.&#13;
-- `/story` shows the chapter, the game's phase and the step the story waits on, with what sets it off (entering a place, talking to someone, a fight...).&#13;
-- `/story skip` plays that step, wherever its trigger is: walk a few steps, you are sent to the **step's own map** (your bedroom for a chapter start) and the step plays as you arrive, as in the game. Its scenes play (none with Skip Cutscenes), its checks are sent, and **the items it asks for are still asked for**: without them it does not play, and the client says so.&#13;
-- `/story 4 21` plays the steps one after the other until chapter 4's step 21 is the next one.&#13;
-- The story never goes back, and `/story` ignores the logic: **save first**.&#13;
-&#13;
----&#13;
-&#13;
-### **Quests and Terror Time that replayed**&#13;
-The base mod takes some scenes out of the map scripts, but the game remembers a scene by a flag it sets when the scene plays. Where a trigger waits for that flag to say "already done", the trigger never knew it was done and **played again on every entry** into the map:&#13;
-- **Mount Wildwood**, **Blossom Heights** and two other places: the end of a late quest replayed, and its **Yo-kai was given again** each time you came in.&#13;
-- **Mount Wildwood** and **Uptown Springdale**: a Terror Time reward came back on every visit.&#13;
-- A few quest scenes in Uptown, Mount Wildwood, the Hot Springs and Yo-kai World also no longer wait to replay.&#13;
-&#13;
-Each of these scenes now sets its flag in place of the scene, exactly as the game does when it plays. Found by checking every scene the mod takes out against every trigger of the game: these are the only ones a trigger asks about.&#13;
-&#13;
----&#13;
-&#13;
-### **Client**&#13;
-- **A quieter window**: the diagnosis lines (memory addresses, save stamps, map changes, bubble timings...) are no longer shown. They are written to `client_debug.log`, and `/debug` shows them in the window again. **Send that file with a bug report.**&#13;
-- Every command stays: `/tp`, `/warps`, `/spots`, `/goal`, `/installed`...&#13;
-- The Death Link message the other players read is now in English: *"[Player] lost a battle"*.&#13;
-&#13;
----&#13;
-&#13;
-### **Checked for the async**&#13;
-- Multiworlds of **6 Yo-kai Watch 1 players** with different options (Randomize Warp on and off, Nate and Katie, Boss Sanity, traps, Death Link, Skip Cutscenes...): every generation passes, and each player gets their own doors and their own Yo-kai.&#13;
-- PopTracker follows the shuffled doors with **no wrong check** on the 8 test boards.&#13;
-- A player without Medallium Sanity and without Boss Randomization gets no PopTracker pack of their own: they use the release's pack.</content>
-    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.5.10-beta.async"/>
-  </entry>
   <entry>
     <id>https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.1.0</id>
     <title>Big Walk v1.1.0</title>
@@ -1673,5 +1221,520 @@ This version is possible because of the people who kept testing and sending repo
 &#13;
 And thanks to everyone else who played, reported a bug or helped someone in the Discord thread.</content>
     <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.0</id>
+    <title>Dead Rising Deluxe Remaster v2.0.0</title>
+    <updated>2026-12-23T18:17:20+00:00</updated>
+    <author>
+      <name>Str8UpWHITE64</name>
+    </author>
+    <content># DRAP v2.0.0&#13;
+&#13;
+2.0.0 is the biggest update so far. It adds two goals (Psycho and Zombie Genocider), several new kinds of checks (zombie kills per area, KillSanity, ItemSanity, extra PP stickers, Overtime checks), new ways to lock the mall (Split Keys, more Door Locks, Car Keys, a Camera Item), 19 new traps, three multiworld links, and a rebuilt ScoopSanity with a choice of scoop order.&#13;
+&#13;
+It also fixes the problems that hurt most in 1.1.1: the freeze when pressing Connect, "Failed to Save", and survivors vanishing after a reload.&#13;
+&#13;
+### **Seeds made with 1.1.1 do not carry over.** Please read the next section before you install.&#13;
+&#13;
+## Before you update&#13;
+&#13;
+1. **Finish any 1.1.1 seed on 1.1.1.** Area keys, traps, and many checks were renamed, so 2.0.0 cannot continue a seed made with 1.1.1. Generate a new seed for 2.0.0.&#13;
+2. **Archipelago 0.6.7 or newer is required** (1.1.1 needed 0.6.4). Whoever generates needs it too.&#13;
+3. **Replace `drdr.apworld`** in your Archipelago `custom_worlds` folder.&#13;
+4. **Close the game, extract `DRAP_2.0.0.zip` into the game folder, and overwrite everything.** That includes `lua-apclientpp.dll`: the new one is a different build. &#13;
+5. **`re2_fw_config.txt` is new in the zip.** It turns on REFramework's loose file loader, which the PP sticker logo needs, and overwriting resets your other REFramework settings to defaults. If you keep your own config, add `LooseFileLoader_Enabled=true` to it.&#13;
+6. **Do not delete `reframework/data`.** Your per-seed records live there.&#13;
+7. **Make a new YAML from a fresh template** (Generate Template Options in the Archipelago Launcher).&#13;
+&#13;
+### Saves&#13;
+&#13;
+- With **Redirect Saves** on in the client window (the default), each seed now saves to its own folder inside the game folder, under `AP_Saves`, instead of Steam's save store. The folder name starts with your slot name and ends with `_s` and the seed.&#13;
+- These saves are **not backed up to Steam Cloud**. To clean up, delete the folders of seeds you have finished.&#13;
+- Your vanilla saves are untouched, as long as Redirect Saves is on and you connect at the title screen before you load or start a game.&#13;
+- Old `win64_save_AP_*` folders from 1.1.1 stay in Steam's store and still count toward Steam's limit of 30 save files for this game. Once you have finished those seeds you can delete them.&#13;
+&#13;
+## New goals&#13;
+&#13;
+- **Psycho** (`goal: psycho`). Survivors turn hostile once you meet them and you win by killing `number_of_kills` of them yourself (5 to 48, default 25). Rescue checks become `Kill &lt;name&gt;` checks, with milestones at "Kill 5 survivors" through "Kill 48 survivors", and a kill pays the PP the rescue would have. Only Frank's kills count (a survivor who dies within ten seconds of your hit is yours), so a number close to 48 leaves little room for one the zombies get first.&#13;
+- **Zombie Genocider** (`goal: zombie_genocider`). Kill 53,594 zombies spread across every area of the mall. It forces `zombie_kill_tiers: genocide`.&#13;
+- **Savior, Psycho, and Zombie Genocider now finish with a real ending.** When you reach the number you head back to the Security Room and the run plays out its ending. The mission box shows the goal and your progress, and a **Play ending** button appears in the client window once the goal has been sent.&#13;
+- **Ending A is now the default goal.**&#13;
+&#13;
+## New checks&#13;
+&#13;
+- **Zombie kills per area** (`zombie_kill_tiers`: `none`, `easy`, `normal`, `nightmare`, `genocide`; default `easy`). `Kill N zombies in &lt;area&gt;` checks, counted in the area you are standing in. Easy tops out at 100 in the main plazas and Food Court, 50 in small stores and the Warehouse, 500 in Leisure Park, and 1,000 in the Maintenance Tunnel. A new **Kills** tab in the client window shows your count per area.&#13;
+- **KillSanity** (`kill_sanity: true`). Every single kill in an area is a check, up to the top of your Zombie Kill Tier: about 2,300 checks on easy, 6,400 on normal, 15,000 on nightmare, and 53,594 on genocide. Most of the filler it adds (Zombie Guts, Brains, Rotten Flesh) stays in your own world. Genocide has to be allowed by whoever generates, with `killsanity_genocide_allowed: true` under `drdr_options` in their `host.yaml`.&#13;
+- **ItemSanity** (`item_sanity: true`). The first time you pick up each kind of item is a check ("Pick up Katana"), up to 198 of them depending on your other options. Items can't be spawned from the client window in this mode; you find them in the mall. With Restricted Item Mode a pickup waits until that item has been sent. The new [ItemSanity Guide](https://github.com/Str8UpWHITE64/DRAP/blob/main/ItemSanity%20Guide.md) lists where each item is.&#13;
+- **Blender Item Logic** (`blender_item_logic: true`). Puts the Blender in logic, so blended weapons and juices count toward reaching checks. With ItemSanity it adds "Pick up Molotov Cocktail" and seven juice checks.&#13;
+- **Extra PP Stickers** (`extra_pp_stickers: true`). 100 new stickers in places the game has none. Each check is named for its area with a hint of where to look, a photo is worth 1 PP, and new milestones run from "PP Photo XI" to "PP Collector II - Photograph 200 PP Stickers".&#13;
+- **Overtime checks** (Ending S). Finding each of the eight suppressant ingredients, handing each one and the generator to Isabela, each queen, the two gates in the Clock Tower Tunnel, raising the final gate, "Snuff Shot J - Kill Zombie Jessie", and "Primus - Defeat 30 Special Forces bare-handed".&#13;
+- **More checks:** three camera parts, Otis's first call in four areas, "Defeat the convicts", the five Bomb Collector trucks, "Welcome to Hell", "Photojournalist", "Costume Party", "No, Thank You - Defeat at least 100 cultists", "Punisher - Defeat 10 psychopaths", "Psycho Photo - Photograph 4 psychopaths", "Karate Pro - Kill 50 zombies by hand", and "Karate Champ - Kill 100 zombies by hand".&#13;
+- **Rescue milestones** every five survivors from "Good Samaritan - Rescue 5 survivors" to "Shepherd - Rescue 45 survivors", plus "Saint - Rescue 48 survivors". They count as you rescue.&#13;
+- **Filler switches:** `overtime_checks_filler` and `pp_stickers_filler` keep those checks from holding anything you need.&#13;
+&#13;
+## ScoopSanity&#13;
+&#13;
+- **Scoopsanity Order** (`scoopsanity_order`: `shuffled`, `vanilla`, `any_order`; default `shuffled`). `vanilla` keeps the story order. `any_order` lets you start any main scoop you have received from the Scoops tab, one at a time.&#13;
+- **Kent** (`kent_scoop_order`: `progressive`, `separate`; default `progressive`). Progressive puts three copies of Progressive Kent Scoop in the pool, so his days always play in order. Separate makes each day its own item, and they start in the order that you received them.  Once each is completed, you must leave Paradise Plaza and re-enter it to start the next mission.&#13;
+- **Mission box.** The on-screen mission box shows your real current mission in the game's own text, with side boxes for survivors and a compass and map marker that follow shuffled and locked doors. It shows the next step of multi-part cases and tells you when no mission can be started.&#13;
+- **Scoops wait until you can reach them.** A scoop you receive no longer starts behind a locked door. It waits until you can walk there, and the Scoops tab lists it as deferred with what it needs.&#13;
+- **Scoops tab.** Colors show what you can start now, what is running, what is blocked, and what failed, and Side Quests shows a Rescued or Killed counter.&#13;
+- **Special Forces Mode** (`special_forces_mode`: `none`, `item`, `permanent`; default `none`). Puts the Overtime soldiers in the mall during the 72 hours. `item`: a Special Forces item turns them on until you finish "Legendary Soldier - Defeat 10 Special Forces" and "Hella Copter - Shoot down the Special Forces Helicopter", and after that they stay gone for the rest of the seed, even in a new game. `permanent`: they are there from the Jessie cutscene on.&#13;
+- The North Plaza motorcycle is there from Meet Jessie on.&#13;
+- Queens no longer spawn in the mall until you receive the Queen item.&#13;
+&#13;
+## Keys, doors, and vehicles&#13;
+&#13;
+- **Split Keys** (`split_keys: true`). Every entrance has its own key, named for the two areas it joins ("Food Court - Wonderland Plaza Key"). Keys work in both directions.&#13;
+- **Door Locks** (`door_locks: true`, with `door_randomizer: true` and `door_randomizer_mode: paired`). Area keys stay in the pool and lock the shuffled doors by where they lead. A locked door shows where it goes.&#13;
+- **Start With Every Door Key** (`start_with_all_keys: true`). The whole mall is open from the start.&#13;
+- **Car Keys** (`car_keys: true`). The mall's vehicles stay locked until you receive their key: Sedan Key, Sports Car Key, Truck Key, Motorcycle Key, and Convict Humvee Key. Restricted Item Mode turns this on.&#13;
+- **Camera Item** (`camera_item: true`). Frank can raise the camera, but the shutter won't fire until you receive the Camera. Every photo check then requires the Camera item.&#13;
+- **Extra Overtime Keys** (`overtime_progression_gating: true`, Ending S). Isabela won't leave the mall without the Clock Tower Tunnel Key, and the Humvee won't start without the Humvee Key.&#13;
+- **Meat Processing Area Key.** The Meat Processing Area is its own area with its own key. Meet Larry, Complete The Butcher, and PP Stickers 95 and 96 need it, along with some Extra PP Stickers if the option is enabled. &#13;
+- **Cars go through mall doors.** A car at a mall door gets the normal door prompt and takes you through with Frank at the wheel. Followers who didn't fit in the car arrive beside you. Cars, the truck, and the Humvees stay out of the Warehouse, the Security Room, and the Hideout.&#13;
+- **Locked doors name their key.** Standing at a locked door tells you which key it needs.&#13;
+- After the convicts are dead, their Humvee waits in Leisure Park  parking lot, next to the Sedan and Motorcycle.&#13;
+- The door randomizer now also shuffles the second entrance and exit of Carlito's Hideout.&#13;
+&#13;
+## Traps and links&#13;
+&#13;
+- **19 new traps**, for 25 in all: Butterfingers, Last Shot, Where'd Your Inventory Go?, Bald, Boxers, Goddamnit, Donut!, Skipped Arm Day, Oops More Zombies, Potty Mouth, Bonk, 1 HP, Tiny, Giant, Night, Cardio, Invisibility, Knockout Gas, Teleport, and Convicts Respawn.&#13;
+- **Trap Weights** (`trap_weights`). Give each trap a weight. 0 turns it off, 4 is twice as likely as 2, and anything you leave out stays at 1. How many traps there are overall is still `trap_percentage`.&#13;
+- **Trap Link** (`trap_link: true`). Trades traps with other games that support Trap Link.&#13;
+- **DamageLink** (`damage_link: true`, with `damage_link_group` to share only with players in the same group). Damage you take goes out to the multiworld and theirs comes to you. 80 damage points are one health block.&#13;
+- **KnockbackLink** (`knockback_link: true`). Shares being knocked about. It carries no damage.&#13;
+- `/damagelink`, `/knockbacklink`, and `/traplink` (each takes `on` or `off`) switch a link during a session. `/help` lists the commands.&#13;
+- Traps fire at least 30 seconds apart and wait a few seconds after you change area. A trap that arrives at the title screen, or somewhere it can't run, is kept and fires later.&#13;
+&#13;
+## Difficulty and extras&#13;
+&#13;
+- **Spitter Only** (`spitter_only: true`). Spit is your only weapon. It forces Restricted Item Mode and ScoopSanity on, and the Savior goal is capped at 47 because Paul can't be rescued.&#13;
+- **Infinity Drain** (`infinity_drain: true`, `infinity_drain_rate` 30 to 600, default 100). Infinity Mode's health drain in a normal run. The rate is the number of seconds to lose one health block.&#13;
+- **Zombie Spawn Multiplier** (`zombie_spawn_multiplier`, 1 to 5, default 1). Multiplies how many zombies each area spawns.&#13;
+- **Music Shuffle** (`music_shuffle: true`). Shuffles the mall music and the fight and story music, each within its own group. The zip also has a DRAP Music Builder (Windows, Linux, and Steam Deck) for adding your own songs; see [Custom music](https://github.com/Str8UpWHITE64/DRAP/blob/main/docs/MUSIC.md).&#13;
+- PP stickers show the Archipelago logo, the Rooftop vent photo (PP Sticker 100) now has a visible sticker, and the title screen has an Archipelago logo and credits.&#13;
+&#13;
+## Client and quality of life&#13;
+&#13;
+- **Vanilla play with the mod installed.** Until you connect to a slot the mod does nothing: nothing is locked and nothing is sent. In 1.1.1 you were shut in the Security Room.&#13;
+- **Books tab.** Turn each book's effect on or off, or all at once. Book [DIY Fireworks] starts off because it stops the bowling check from registering.&#13;
+- **Connecting.** Connect shows "Connecting..." with a Cancel button. Server, slot, and password are saved once a connection works.&#13;
+- **Universal Tracker.** The tracker can explain why a check is or isn't reachable, names the doors to walk, uses your seed's real door layout, and shows out-of-logic checks as glitched.&#13;
+- **Logs.** Session logs moved to `reframework/data/DRAP/logs/` and are readable: areas, items, and checks by name, with your position and progress every few minutes. The ten newest keep their text. Attach the log of the session where it happened when you report a bug.&#13;
+- **Docs.** The README is shorter and there are new pages for options, saves, music, and troubleshooting under `docs/`.&#13;
+&#13;
+## Changes to what 1.1.1 already had&#13;
+&#13;
+- **No Steam achievements while connected.** The achievement checks are still sent, but the game no longer unlocks the Steam achievement during an Archipelago run.&#13;
+- **Checks carry achievement names**, for example "Zombie Hunter - Kill 1,000 zombies". Psychopath and boss checks say "Defeat" instead of "Kill". "Peace Keeper" needs 5 psychopaths instead of 8.&#13;
+- **Whole-game zombie kill checks follow Zombie Kill Tiers.** 1,000 and 2,000 are always there, 5,000 needs `normal` or higher, and 10,000 needs `genocide`.&#13;
+- **Books and items use the game's own names**, for example Book [Martial Master], Machine Gun, and Juice [Fleetfoot]. The potted plants are now Small Fern, Large Fern, Orange Potted Plant, White Potted Plant, Tall Bushy Plant, and Bamboo Plant.&#13;
+- **PP Bonus checks are per object.** Each oven, stove, treadmill, sandbag, display rack, and dish has its own named check.&#13;
+- **Rescue Simone Ravendark and Rescue Greg Simpson are normal checks again**, and Simone follows you. 1.1.1 kept both filler-only.&#13;
+- **Drivin' Carlito** (ScoopSanity). He stays in the Maintenance Tunnel until you beat him, and "Beat Drivin Carlito" is a normal check. Without ScoopSanity he works as in the normal game and the check only holds filler.&#13;
+- **Restricted Item Mode is stricter.** An item that hasn't been sent can't be picked up or kept. &#13;
+- **Overpowered items.** The Rocket Launcher is now an item, and the Laser Sword and Real Mega Buster appear in the Security Room once sent.&#13;
+- **Overtime checks no longer hold items you need during the 72 hours**, so reaching the goal can't force a restart.&#13;
+- **Cult Limited** keeps the cultists outside the boss room in Colby's so cult checks stay possible.&#13;
+- **Entrance Plaza** shutters open once you have met Jessie, and Everyone Luvs Books opens with the other stores.&#13;
+- **Maintenance Tunnel Access Key** applies as soon as the opening ends instead of waiting for Meet Jessie.&#13;
+- **The Cultists' Hideout exit** puts you in Paradise Plaza instead of Leisure Park, where a locked door could trap you.&#13;
+- **Hostile NPC Trap** waits out cutscenes and psychopath fights. Deaths and knockbacks from links wait until Frank is on foot and out of cutscenes.&#13;
+- **Logic.** Level checks no longer expect PP you can't earn yet, bullet checks need the mall and Meet Jessie, and photo checks count only survivors you can reach. "The Artiste" needs both camera books and an area with zombies, "Group Photo" needs the Maintenance Tunnel, "Freefall" needs the Warehouse, and PP Stickers 98 and 99 no longer need Leisure Park. A car counts for the Leisure Park zombie kill checks up to 500.&#13;
+- **Options** were reordered and their descriptions rewritten. "Number of Survivors" is shown as "Savior Survivor Goal".&#13;
+&#13;
+## Fixes&#13;
+&#13;
+Connecting and saving:&#13;
+&#13;
+- **Pressing Connect could hang the game**, with no crash. Fixed by the new `lua-apclientpp.dll`.&#13;
+- **"Failed to Save".** Steam allows this game 30 save files in total, and every seed used some of them. With Redirect Saves on (the default), seeds now save outside Steam's store.&#13;
+- The game no longer freezes for seconds at a time while reconnecting on a bad connection.&#13;
+- Connecting to a second slot or seed without restarting the game starts clean. Before, the previous run's items, goal progress, and sent checks could carry over.&#13;
+- Slots or seeds whose names differ only in punctuation or non-English characters no longer share a save folder and checks.&#13;
+- DeathLink and on-screen messages keep working after you load another save, and your own DeathLink no longer comes back to kill you a second time.&#13;
+- One bad item no longer drops the rest of the items that arrived with it.&#13;
+&#13;
+Survivors:&#13;
+&#13;
+- **Survivors vanishing after a reload** (including the "duplicate Burt Thompson" case). The game could silently drop survivor records when saving; that cause is fixed.&#13;
+- A killed escort is no longer carried from area to area or counted in your party, and a scoop whose survivors are all dead shows as failed.&#13;
+- Using the Entrance Plaza door while carrying Isabela takes you to the Rooftop so the mission doesn't break.&#13;
+&#13;
+Checks:&#13;
+&#13;
+- **"Get 50 survivors to join" could never be done.** It is now "Pied Piper - Get 48 survivors to join", and it sends once everyone is rescued.&#13;
+- **"Save 10 survivors" and "Save 50 survivors" only counted at the results screen.** The rescue milestones that replace them count as you go.&#13;
+- **Zombie kill checks** send as you kill instead of at the next door. Vehicle kill checks count only this seed's kills; in 1.1.1 your lifetime total could send them at once.&#13;
+- "Reach Level 10!" and the other level milestones send when you level up instead of after the next autosave.&#13;
+- "Escort Isabela to Carlito's Hideout and have a chat" sends when the chat happens, not when you enter Carlito's Hideout.&#13;
+- "Witness Sean in Paradise Plaza" can no longer be lost when A Strange Group finishes first.&#13;
+- A kill of Cliff, Adam, Jo, Paul, or Cletus made while disconnected, or with the scene skipped, is sent in the next session.&#13;
+- A PP sticker is only sent once its photo is taken. PP Sticker 97 could send from the Entrance Plaza.&#13;
+- A check that another player released or collected for you doesn't count toward your goal or finish your scoops until you do it yourself, and it counts once you do.&#13;
+&#13;
+Generation:&#13;
+&#13;
+- `guaranteed_items` uses the count you set.&#13;
+- **Paired door randomizer:** every door now leads back the way you came, and a seed can no longer have a one-way trip between the Security Room and Entrance Plaza. Needs a new seed.&#13;
+- A Dead Rising slot gets the same item pool for the same seed whether it is alone or in a multiworld.&#13;
+&#13;
+Items, traps, and costumes:&#13;
+&#13;
+- Restricted Item Mode: over a long session a dispenser could stay empty after its item arrived, or a restricted one could unlock.&#13;
+- Closing the game before a run's first check no longer loses the skills, waiting traps, kill counts, and book switches you already had.&#13;
+- `vanilla_progression: extra_buffs_only` no longer resets Frank's stats and skills on the first stat item.&#13;
+- A stat upgrade or level-up during Berserker Mode or a speed trap no longer cuts the effect short or gets wiped.&#13;
+- Hostile NPC traps are no longer thrown away after waiting ten minutes.&#13;
+- Going back to the title screen with a trap survivor alive no longer crashes.&#13;
+- The game no longer crashes when a character's weapon disappears in the middle of an attack.&#13;
+- The costume randomizer skips four hats that left Frank headless on the pause screen and four DLC outfits that left the gun aiming off to the side.&#13;
+- Item names in chat are colored by what they are. 1.1.1 showed every item as progression.&#13;
+- The Door Visualizer draws the five doors it was missing.&#13;
+- With the door randomizer, two doors that share a sign now each show where they really go. Carlito's Hideout's two North Plaza doors could both show the second door's destination, and so could the Warehouse and Rooftop doors when those are shuffled.&#13;
+- The welded Security Room door no longer comes back after a cutscene there.&#13;
+&#13;
+Also working now in ScoopSanity:&#13;
+&#13;
+- Psychopath and main scoops that the game left open are closed by the mod, including The Last Resort after its exit cutscene.&#13;
+- Starting a new game on the same seed lets you rescue survivors and complete side scoops again, and the pharmacy key comes back after Medicine Run. Main scoops you have completed stay done, and so do the Special Forces once you have sent them home.&#13;
+- Reloading during a scoop keeps its progress.&#13;
+- Hideout and Image in the Monitor start even when The Butcher or Medicine Run was done first, and The Last Resort's 11am meeting plays from anywhere in the Security Room.&#13;
+- Brad leaves after Odd Old Man and after Backup for Brad as he should, with no second Brad in the Food Court.&#13;
+- Colby's and the Food Court keep their zombies while the cult is active, and Seon's, Entrance Plaza, and the Meat Processing Area keep theirs after the missions that used to empty them.&#13;
+- Overtime: finished cases no longer replay, the clock runs when Overtime is started from the title menu, and with shuffled doors the Hideout's North Plaza door stays normal until the Special Forces have arrived.&#13;
+&#13;
+## Known issues&#13;
+&#13;
+- Expect some crashes. The game is a fickle beast.  If you run into any please report them with the session log.  &#13;
+- Soft locks are still possible. Starting a new game over your current progress is fine: items you have received are given again.&#13;
+- Seeds made with 1.1.1 can't be continued on 2.0.0.&#13;
+- Refused at generation: `item_sanity` with `spitter_only`; `kill_sanity` with `zombie_kill_tiers: genocide` unless the host allows it; `door_locks` with `scoop_sanity` and `randomize_rooftop_service_hallway_doors` together.&#13;
+- Door Locks only works with the paired door randomizer, and Split Keys is ignored when Door Locks is on.&#13;
+- Special Forces Mode, Kent Scoop Order, and the Convicts Respawn Trap only work with ScoopSanity.&#13;
+- KillSanity adds a lot of checks and makes generation slower, most of all on the higher tiers.&#13;
+- A high Zombie Spawn Multiplier costs performance.  Only use this setting if you have a beefy machine.&#13;
+&#13;
+## Special Thanks&#13;
+&#13;
+- **RazgrizEast, Mr_Rippe, and Ice300** helped a ton with bug finding, testing, and suggestions.  This would not be possible without these three.&#13;
+&#13;
+## Renamed items and checks&#13;
+&#13;
+&lt;details&gt;&#13;
+&lt;summary&gt;Items (33)&lt;/summary&gt;&#13;
+&#13;
+All 14 area keys: "... key" is now "... Key" (Al Fresca Plaza, Carlito's Hideout, Colby's Movieland, Crislip's Home Saloon, Entrance Plaza, Food Court, Leisure Park, Maintenance Tunnel, North Plaza, Paradise Plaza, Rooftop, Seon's Food and Stuff, Warehouse, Wonderland Plaza).&#13;
+&#13;
+| 1.1.1 | 2.0.0 |&#13;
+|---|---|&#13;
+| Slow Trap | Skipped Leg Day Trap |&#13;
+| Juice [Quickstep] | Juice [Fleetfoot] |&#13;
+| Fire Ax | Fire Axe |&#13;
+| Machinegun | Machine Gun |&#13;
+| Heavy Machinegun | Heavy Machine Gun |&#13;
+| Pickaxe | Pick Axe |&#13;
+| Potted Plant Bamboo | Bamboo Plant |&#13;
+| Potted Plant Small Fern | Large Fern |&#13;
+| Potted Plant Tall Bush | White Potted Plant |&#13;
+| Book [Blender] | Book [Blender Manual] |&#13;
+| Book [Fashion] | Book [Fashion Magazine] |&#13;
+| Book [Firearms] | Book [Gunslinger] |&#13;
+| Book [Firework] | Book [DIY Fireworks] |&#13;
+| Book [Focus] | Book [Photo Op] |&#13;
+| Book [Hypnosis] | Book [Hypnotism Tips] |&#13;
+| Book [Martial Arts] | Book [Martial Master] |&#13;
+| Book [Monster Pitcher] | Book [Pitcher Almanac] |&#13;
+| Book [Recycle] | Book [Recycling] |&#13;
+| Book [Toy] | Book [Toy Modding] |&#13;
+&#13;
+&lt;/details&gt;&#13;
+&#13;
+&lt;details&gt;&#13;
+&lt;summary&gt;Checks renamed (57)&lt;/summary&gt;&#13;
+&#13;
+| 1.1.1 | 2.0.0 |&#13;
+|---|---|&#13;
+| Kill Kent on day 3 | Defeat Kent on day 3 |&#13;
+| Kill Roger and Jack (and Thomas if you want) and chat with Wayne | Defeat Roger and Jack (and Thomas if you want) and chat with Wayne |&#13;
+| Kill Adam | Defeat Adam |&#13;
+| Kill Jo | Defeat Jo |&#13;
+| Kill Cletus | Defeat Cletus |&#13;
+| Kill Cliff | Defeat Cliff |&#13;
+| Kill Sean | Defeat Sean |&#13;
+| Find Greg's secret passage | Mall Worker - Find the secret passageway |&#13;
+| Gather the suppressants and generator and talk to Isabela | Scramble for a Suppressant |&#13;
+| Give Isabela 5 queens | Honey Hunt |&#13;
+| Reach the end of the tunnel with Isabela | Proceed through the cave with Isabela |&#13;
+| Reach max level | Level Max - Reach level 50 |&#13;
+| Kill 500 zombies by vehicle | Road Rage - Kill 500 zombies with vehicles |&#13;
+| Kill 1000 zombies by vehicle | Road Warrior - Kill 1,000 zombies with vehicles |&#13;
+| Walk a quarter marathon | Quarter Marathon Runner - Cover a distance of 6.55 miles |&#13;
+| Change into 5 new outfits | Sharp Dresser - Change into 5 different costumes |&#13;
+| Change into 46 new outfits | Clothes Horse - Change into every costume |&#13;
+| Encounter 10 survivors | Meet and Greet - Encounter 10 survivors |&#13;
+| Encounter 50 survivors | Social Butterfly - Encounter 50 survivors |&#13;
+| Get 50 survivors to join | Pied Piper - Get 48 survivors to join |&#13;
+| Kill 1000 zombies | Zombie Hunter - Kill 1,000 zombies |&#13;
+| Kill 2000 zombies | Zombie Slayer - Kill 2,000 zombies |&#13;
+| Kill 5000 zombies | Zombie Exterminator - Kill 5,000 zombies |&#13;
+| Kill 10000 zombies | Zombie Killer - Kill 10,000 zombies |&#13;
+| Kill 10 Special Forces | Legendary Soldier - Defeat 10 Special Forces |&#13;
+| Fire 30 bullets | Taking Aim - Fire 30 bullets |&#13;
+| Fire 300 bullets | Bullet Point - Fire 300 bullets |&#13;
+| Ride zombies for 50 feet | Zombie Road - Ride zombies for 33 feet |&#13;
+| Kill 1 psychopath | Self Defense - Defeat a psychopath |&#13;
+| Kill 8 psychopaths | Peace Keeper - Defeat 5 psychopaths |&#13;
+| Kill 50 cultists | Not Interested - Defeat at least 50 cultists |&#13;
+| Hit 10 zombies with a parasol | Raining Zombies - Knock aside 10 zombies with a parasol |&#13;
+| Kill 100 zombies with an RPG | Rampage - Defeat 100 enemies with a rocket launcher |&#13;
+| Photograph 10 survivors | Portraiture - Photograph 10 survivors |&#13;
+| Photograph 30 survivors | Census Taker - Photograph 30 survivors |&#13;
+| Photograph 8 psychopaths | Mad House - Photograph 8 psychopaths |&#13;
+| Photograph 10 PP Stickers | PP Photo - Photograph 10 PP Stickers |&#13;
+| Photograph 20 PP Stickers | PP Photo II - Photograph 20 PP Stickers |&#13;
+| Photograph 30 PP Stickers | PP Photo III - Photograph 30 PP Stickers |&#13;
+| Photograph 40 PP Stickers | PP Photo IV - Photograph 40 PP Stickers |&#13;
+| Photograph 50 PP Stickers | PP Photo V - Photograph 50 PP Stickers |&#13;
+| Photograph 60 PP Stickers | PP Photo VI - Photograph 60 PP Stickers |&#13;
+| Photograph 70 PP Stickers | PP Photo VII - Photograph 70 PP Stickers |&#13;
+| Photograph 80 PP Stickers | PP Photo VIII - Photograph 80 PP Stickers |&#13;
+| Photograph 90 PP Stickers | PP Photo IX - Photograph 90 PP Stickers |&#13;
+| Photograph all PP Stickers | PP Collector - Photograph 100 PP Stickers |&#13;
+| Escort 8 survivors at once | Tour Guide - Escort 8 survivors at once |&#13;
+| Frank the pimp | The Grateful Eight - Escort 8 female survivors at once |&#13;
+| Save 10 survivors | Humanist - Rescue 10 survivors |&#13;
+| Save 50 survivors | Saint - Rescue 48 survivors |&#13;
+| Get 10000 PP in one photo | The Artiste - Score 10,000 PP in one photo |&#13;
+| Get 50 targets in one photo | Group Photo - Get 50 targets in one photo |&#13;
+| Fall from a high height | Freefall - Drop from 16 feet |&#13;
+| Bowl over 5 zombies | Strike! - Bowl over 5 zombies with one ball |&#13;
+| Jump a vehicle 50 feet | Stunt Rider - Jump a vehicle 33 feet |&#13;
+| Hit a golf ball 100 feet | Nice Shot! - Hit a golf ball 100 meters |&#13;
+| Use All Microwaves | Use All Ovens |&#13;
+&#13;
+&lt;/details&gt;&#13;
+&#13;
+&lt;details&gt;&#13;
+&lt;summary&gt;Checks replaced by one check per object (46)&lt;/summary&gt;&#13;
+&#13;
+These counted checks are gone. Each object now has its own named check, for example "Use the Oven in Jill's Sandwiches", "Walk on Treadmill 3", or "Break Dish 2 in Row 1 in Chris's Fine Foods".&#13;
+&#13;
+- Use 1 Microwave ... Use 9 Microwaves&#13;
+- Heat a pan on 1 stove ... Heat a pan on 5 stoves&#13;
+- Spin 1 Display Rack ... Spin 4 Display Racks&#13;
+- Walk on 1 Treadmill ... Walk on 6 Treadmills&#13;
+- Destroy 1 Sandbag ... Destroy 4 Sandbags&#13;
+- Break 1 Food Court Wall Plate ... Break 18 Food Court Wall Plates&#13;
+&#13;
+&lt;/details&gt;&#13;
+</content>
+    <link href="https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.3-beta</id>
+    <title>Dicey Dungeons v0.8.3b0</title>
+    <updated>2026-12-23T18:26:21+00:00</updated>
+    <author>
+      <name>Fylcoast</name>
+    </author>
+    <content>## What's Changed&#13;
+* Fix open equipment availability when use equipment from any character… by @Fylcoast in https://github.com/Fylcoast/AP_diceydungeons/pull/107&#13;
+&#13;
+&#13;
+**Full Changelog**: https://github.com/Fylcoast/AP_diceydungeons/compare/v0.8.2-beta...v0.8.3-beta</content>
+    <link href="https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.3-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.0</id>
+    <title>Stardew Valley v8.2.0</title>
+    <updated>2026-12-23T18:44:14+00:00</updated>
+    <author>
+      <name>Kaito Kid</name>
+    </author>
+    <author>
+      <name>Jouramie</name>
+    </author>
+    <author>
+      <name>Witchybun (Mod Support)</name>
+    </author>
+    <author>
+      <name>Noa (Entrance Randomizer)</name>
+    </author>
+    <content># Compatibility Information&#13;
+## `8.2.x` Mods are entirely backwards compatible. They can be used with `8.1.x` multiworlds without issues.&#13;
+## `8.1.x` Mods are not forwards compatible with `8.2.x` multiworlds, but they also should not crash. The new traps just won't work.&#13;
+&#13;
+## Apworld&#13;
+- Fixed an error with long UT explanations&#13;
+- UT should now be capable of auto-fixing most (not all, just the ones that are in slot data) options if they were set up wrong in the yaml. This includes unresolved "random" options for applicable types. Notably, `farm_type` is now auto-fixed.&#13;
+- UT generations should now bypass the forbidden options validations and allow anything (assuming it was allowed on the server when generating)&#13;
+- The festival Strawberry Seeds location now has no multiplier at all on resources other than money&#13;
+- Added 5 new traps (`Zoom Trap`, `Zelda Trap`, `Shorts Trap`, `Slippery Trap` and `Traps Trap`)&#13;
+&#13;
+## Mod&#13;
+- Added baby names&#13;
+- Added a behavior to the higher difficulty Crows trap&#13;
+- Implemented the 5 new traps (`Zoom Trap`, `Zelda Trap`, `Shorts Trap`, `Slippery Trap` and `Traps Trap`)&#13;
+- Fixed an exploit in the Reverse Trap&#13;
+- Added a concise display for debt when multisleeping to not spam the chat too much&#13;
+- Joja members now get access to easy financial assistance for multisleeping</content>
+    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/tag/v1.0.14</id>
+    <title>PAYDAY 2: Criminal Dawn v1.0.4.post11</title>
+    <updated>2026-12-23T20:46:13+00:00</updated>
+    <author>
+      <name>C@:\EM1NAL\</name>
+    </author>
+    <author>
+      <name>jordansds</name>
+    </author>
+    <content>Small update to add support for the new Christmas content. No changes to the APWorld.&#13;
+&#13;
+In case you've somehow missed it, this world is not receiving any major updates and won't be for the foreseeable future because I've been working on a different mod. If you were hoping for a big update, sorry!</content>
+    <link href="https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/tag/v1.0.14"/>
+  </entry>
+  <entry>
+    <id>https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.10</id>
+    <title>Universal Tracker v0.3.10</title>
+    <updated>2026-12-23T21:13:39+00:00</updated>
+    <author>
+      <name>FarisTheAncient</name>
+    </author>
+    <content>## What's Changed&#13;
+* Potential Trackerview scroll fix by @Forzii in https://github.com/FarisTheAncient/Archipelago/pull/158&#13;
+* A Few docs updates&#13;
+* Updated Fuzzer hook output to hopefully be easier to read&#13;
+* make `/explain` fallback to explain_spot and explain_path if explain_rule isn't defined but they are&#13;
+* recent map on load_map (to help with auto-tabbing mostly)&#13;
+&#13;
+## New Contributors&#13;
+* @Forzii made their first contribution in https://github.com/FarisTheAncient/Archipelago/pull/158&#13;
+&#13;
+**Full Changelog**: https://github.com/FarisTheAncient/Archipelago/compare/Tracker_v0.3.9...Tracker_v0.3.10</content>
+    <link href="https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.10"/>
+  </entry>
+  <entry>
+    <id>https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_Addons_v0.1.5</id>
+    <title>Universal Tracker Addons v0.1.5</title>
+    <updated>2026-12-23T21:16:05+00:00</updated>
+    <author>
+      <name>FarisTheAncient</name>
+    </author>
+    <content> * Two new commands, unpassable entrances and unsendable locations&#13;
+    * will list all entrances/locations that are reachable but not in logic with all_state minus a given item&#13;
+    * removes the manually collected inventory if you don't give it an item name&#13;
+&#13;
+**Full Changelog**: https://github.com/FarisTheAncient/Archipelago/compare/Tracker_Addons_v0.1.4...Tracker_Addons_v0.1.5</content>
+    <link href="https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_Addons_v0.1.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.8</id>
+    <title>Death's Door v0.5.8</title>
+    <updated>2026-12-23T21:24:41+00:00</updated>
+    <author>
+      <name>rose.as.romeo</name>
+    </author>
+    <author>
+      <name>ChrisIsAwesome</name>
+    </author>
+    <content># Death's Door Archipelago 0.5.8&#13;
+&#13;
+Use apworld 0.5.8 together with mod 0.5.8. Seeds generated with apworld 0.5.x keep working with both (Universal Tracker included).&#13;
+&#13;
+## Universal Tracker (apworld deaths_door 0.5.8)&#13;
+- **Shop marker** on the Hall of Doors map, at the shop, holding all 20 shop upgrade checks (with Shop Upgrades on). With Universal Tracker's split map icons (its default), the square shows every state at once: in logic, out of logic and hinted, each in its own colour.&#13;
+&#13;
+## Mod (ArchipelagoRandomizer 0.5.8)&#13;
+- **Fixed: dying in the Lord of Doors' final fight** put you back somewhere in the Hall of Doors outside the way to the vault, so the escape had to be done again. ItemChanger held back the game's own respawn point in the middle of the hall (one staircase from the vault); the mod now lets that one through.&#13;
+- **Fixed: invisible wall at the Flooded Fortress entrance** when arriving from the fortress side before the Frog King's intro had played. The intro now also starts at the wall, from either side, and the wall goes away with it as usual.&#13;
+- **Stay Visible When Unfocused is now Borderless Fullscreen:** fullscreen also runs as a borderless window, and the setting is found in the game's files by the bytes around it instead of a fixed position, so other stores' builds (like Steam) should work too. Your existing on/off choice is kept.&#13;
+- Respawns and void-outs (falling off and being put back on safe ground) are written to the BepInEx log, to help with bug reports.&#13;
+</content>
+    <link href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.8"/>
+  </entry>
+  <entry>
+    <id>https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.4</id>
+    <title>Pokemon Ranger Shadows of Almia v0.1.4</title>
+    <updated>2026-12-23T21:52:22+00:00</updated>
+    <author>
+      <name>WCutePy</name>
+    </author>
+    <content># bugfix&#13;
+- entering nabiki beach with randomized partners no longer crashes the game&#13;
+- completing the rookie mission no longer completes all missions&#13;
+&#13;
+# bug&#13;
+- partners are not visually randomized on nabiki beach</content>
+    <link href="https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.1-alpha</id>
+    <title>Sonic Unleashed v0.2.1a0</title>
+    <updated>2026-12-23T23:33:39+00:00</updated>
+    <author>
+      <name>TwinklePillar</name>
+    </author>
+    <content># Changelog&#13;
+- Mission Medals are now automatically checked when completing the mission&#13;
+- You can now have multiple connection profiles at once, each with their own save&#13;
+  - Each profile is only compatible with one specific slot in the multiworld&#13;
+- Checked locations now save locally&#13;
+- You are now notified if connection is taking too long or if connection is refused&#13;
+- Location information is now read from a file instead of compiled into the executable&#13;
+&#13;
+# Bug Fixes&#13;
+- Fixed Holoska and Chun-Nan Chip Tapes being swapped&#13;
+- Fixed "Forest Fright" being checked alongside "Tower Terror"&#13;
+- Fixed Mission Gifts using the wrong icon&#13;
+- (Hopefully) Fixed crashing during the incompatible version check&#13;
+- Fixed getting locked out of Apotos Shop if you don't have the Pretty Bouquet&#13;
+- Fixed "Happy Birthday" being checked alongside "Money Troubles"&#13;
+- Reverted the Steam Deck assertion fix&#13;
+&#13;
+Compatible with v0.2.0-alpha</content>
+    <link href="https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.1-alpha"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.1</id>
+    <title>Dead Rising Deluxe Remaster v2.0.1</title>
+    <updated>2026-12-23T23:43:59+00:00</updated>
+    <author>
+      <name>Str8UpWHITE64</name>
+    </author>
+    <content># DRAP v2.0.1&#13;
+&#13;
+A small update that fixes one logic bug in 2.0.0.&#13;
+&#13;
+- **Greg's secret passage now needs the key in logic.** The logic treated the passage from Wonderland Plaza as a way into Paradise Plaza once Out of Control was done, even without the Paradise Plaza Key. In the game, that door stays shut until you have the key. &#13;
+&#13;
+## Updating from 2.0.0&#13;
+&#13;
+1. **Replace `drdr.apworld`** in your Archipelago `custom_worlds` folder. Whoever generates needs the new one too.&#13;
+2. Close the game, extract `DRAP_2.0.1.zip` into the game folder, and overwrite everything. Only the version number changed in the mod, so 2.0.0 still works if you skip this step.&#13;
+&#13;
+**Seeds made with 2.0.0 still work with 2.0.1,** and your tracker will show the right logic once you replace the apworld. The update can't move items in a seed that's already made. If the Paradise Plaza Key was placed where you can't reach it, the host can send it to you, or you can generate a new seed.&#13;
+</content>
+    <link href="https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.11</id>
+    <title>Pokemon Crystal v6.0.11</title>
+    <updated>2026-12-23T23:50:19+00:00</updated>
+    <author>
+      <name>gerbiljames</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+## Bug Fixes&#13;
+- Fix elevators being unable to differentiate between warps on the same map&#13;
+- Fix a slight regression in generation speed&#13;
+&#13;
+_This release is backwards compatible down to 6.0.0._</content>
+    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.11"/>
   </entry>
 </feed>

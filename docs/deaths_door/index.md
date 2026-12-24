@@ -6,7 +6,7 @@ untouched by death - where creatures grow far past their expiry.
 
 
 ## Downloads
-- <a href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/download/v0.5.7/deaths_door.apworld">Latest Version (0.5.1.post3)</a>
+- <a href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/download/v0.5.8/deaths_door.apworld">Latest Version (0.5.8)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
