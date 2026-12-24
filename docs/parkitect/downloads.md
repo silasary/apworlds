@@ -1,12 +1,18 @@
 # Parkitect
 
 ## Latest
-- <a href="https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.1/parkitect.apworld">Latest Version (1.7.0.post3)</a>
+- <a href="https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.2/parkitect.apworld">Latest Version (1.7.0.post5)</a>
 
 ## All Versions
 
-#### v1.7.0.post3
+#### v1.7.0.post5
+- <a href="https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.2/parkitect.apworld">https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.2/parkitect.apworld</a>
+
+#### v1.7.0.post4
 - <a href="https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.1/parkitect.apworld">https://github.com/CrusherRL/AP_Parkitect_World/releases/download/1.7.1/parkitect.apworld</a>
+
+#### v1.7.0.post3
+- <a href="https://github.com/CrusherRL/AP_Parkitect/releases/download/1.7.0/parkitect.apworld">https://github.com/CrusherRL/AP_Parkitect/releases/download/1.7.0/parkitect.apworld</a>
 
 #### v1.7.0.post2
 - <a href="https://github.com/CrusherRL/AP_Parkitect/releases/download/1.7.0/parkitect.apworld">https://github.com/CrusherRL/AP_Parkitect/releases/download/1.7.0/parkitect.apworld</a>
