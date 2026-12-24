@@ -2,199 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-24T00:23:46.025949+00:00</updated>
+  <updated>2026-12-24T06:18:57.523302+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.1.0</id>
-    <title>Big Walk v1.1.0</title>
-    <updated>2026-12-21T10:10:41+00:00</updated>
-    <author>
-      <name>Grizfreak</name>
-    </author>
-    <content># Big Walk Archipelago 1.1.0 TL;DR Changelog
-
----
-
-# 1.1.0: cleanup release
-
-- Mod and apworld move to 1.1.0 together.
-- Bigwalk Mod Protocol v26 -&gt; **v27** 
-- A 1.0.x mod warns about a 1.1 apworld. 
-- From now on, a mod and an apworld whose first two numbers match play together.
-
-## Dropped
-
-**Options** (2 of 102; Archipelago ignores them in an old YAML, with a warning):
-
-| Option | Why | Instead |
-|---|---|---|
-| `gourd_name` | Creates problems with data package | the host names the gourds in game (Settings &gt; Archipelago) |
-| `guests_can_resync` | a session choice, not a seed setting | a host setting in game (Settings &gt; Archipelago) |
-
-**Features:**
-- The mod no longer evaluates the logic itself. `map_tracker: in_logic` is gone (still read, as `all`).
-- The scout of every location at connection. Ids are fixed and verified.
-- Debug settings (77 of them are keybinds) are removed from release builds (they now contains 20 options instead of 114).
-
-## Kept
-
-- `hint_keys`, `zone_locks_local` and `gauntlet_stages_local` stay. They only fill Archipelago's `start_hints` and
-  `local_items` for the player (`Big Keys`, `Zone Locks`, `Gauntlet Doors`), as core worlds do: EarthBound
-  `local_teleports`, Kingdom Hearts 2 `BountyStartingHintToggle`, A Link to the Past `small_key_shuffle: own_world`.
-
-## Changed in the apworld
-
-- The item pool is settled in `create_items`: no item added or removed after it, and no simulated fill before
-  Archipelago's own. Start items and early items are decided there.
-- slot_data is built with `options.as_dict`, and the data package is left as Archipelago makes it.
-- Fix: with Legs in `start_inventory_from_pool` and a very small start, the player got Legs twice.
-- When a seed has too few locations, the error now says what to change properly for these options.
-- The world is packaged using built-in archipelago build apworld tool.
-- Split into modules: `options/`, `rules/`, `data/`.
-
-## Changed in the mod
-
-- Guests resync are host settings in game.
-- The released DLL is a Release build: no debug tool in it.
-- Split by topic: `Core/` (one folder per feature), `Patches/`, `Config/`; `Debug/` is left out of releases.
-
-## Tests and releases
-
-**1.1.0 test run: [[issue link]](https://github.com/Grizfreak/BigWalk-archipelago/issues/38)**
-
-- GitHub Actions on every pull request: the world's tests and Archipelago's general tests (0.6.7 and main), a check
-  that the mod and the apworld compute the same ids, and a fuzzer run by hand (on each release that modifies logic).
-- Each version is played before release and recorded in a public "Release test" issue. Co-op is played on one PC (Windows),
-  on a Debug build with loopback guests, with or without a simulated bad network. The released zip is smoke-tested solo, as
-  host. Not tested: two real PCs, the game's own online network, Linux and the Steam Deck.
-- Releases hold both files under fixed names (`BigWalkArchipelago.zip`, `bigwalk.apworld`).
-
-## Docs
-- Rewritten most of the docs by hand to answer basic questions about how the mod works (see `README.md`, `mod/README.md` and `apworld/README.md`).
-
-## Note
-
-This release was a cleanup done with AI pair-programming, through 36 pull requests that I read before merging them.
-They are [all here](https://github.com/Grizfreak/BigWalk-archipelago/pulls?q=is%3Apr+is%3Amerged); on `master`, their commits are grouped
-by topic, with the same code. The working notes left the repository.
-
-For developers, I'm open to give notes and tools that helps understand the game structure.
-</content>
-    <link href="https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.1.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.2</id>
-    <title>Pokemon Black 2 and White 2 v0.2.0rc2</title>
-    <updated>2026-12-21T10:55:06+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>## 0.2.0-pre.2&#13;
-- Re-sync level cap if it drifts and reset cached cap on reconnect/reset&#13;
-- Fixed `skip_pwt` state advance&#13;
-- Dynamically resolve `skip_nicknames` jump target labels in gift/starter script</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.4</id>
-    <title>DOOM Eternal v0.8.4</title>
-    <updated>2026-12-21T13:03:53+00:00</updated>
-    <author>
-      <name>snowzzrra</name>
-    </author>
-    <content># DOOM Eternal Archipelago v0.8.4&#13;
-&#13;
-Fixes for fights that never end because an enemy spawned stuck above, below or outside the arena, hints missing after reconnecting, and generation creating victory requirements your goal doesn't use.&#13;
-&#13;
-Use **Mod 0.8.4** with **Sentinel Core 2.0.3** and **APWorld 0.8.4**.&#13;
-&#13;
-## Compatibility&#13;
-&#13;
-- Rooms generated with APWorld 0.8.0 through 0.8.3 still work with Mod 0.8.4. The encounter and hint fixes apply to them too, no new room needed.&#13;
-- Your YAMLs still work without changes.&#13;
-&#13;
-## Encounters&#13;
-&#13;
-- ARC Complex, Mario's Restaurant (the Berserk arena): fixed the fight never ending. A Pinky the randomizer kept as a Pinky spawned under the arena floor and relied on a jump-up animation it didn't get, so the fight waited on it forever. Enemies at those spawns now appear on the arena floor whether they were replaced or not.&#13;
-- ARC Complex, Mario's Restaurant: fixed fodder spawning on the roof and dying over and over. The roof spawns need a jump-down animation, and enemies that didn't get it stayed up there. Fodder now spawns on the arena floor.&#13;
-- Fixed enemies spawning stuck above, below or behind an arena on every map. Many vanilla spawns start with a jump, a drop or a climb into the arena, and the randomizer skips that animation, so the enemy stayed where the jump starts: on a ledge, under the floor or out of bounds, sometimes dying on its own or holding the fight open forever. Enemies at those spawns now appear where the animation would have landed them, or on a nearby floor spawn of the same fight. Flying enemies kept as flyers still spawn in the air.&#13;
-- Blood Swamps: fixed the third torch arena and the Toxic Mire Tree secret encounter never ending (a Cacodemon stuck above the arena and a Gargoyle stuck under it), and most of the enemies that spawned and died near the level borders.&#13;
-- Cultist Base: fixed the Central Hub secret soulsphere (and the master level's hub exit) never unlocking when the kneeling zombies around the hologram were randomized into other demons. Once you kill half of them, the rest die on the spot and the reward unlocks.&#13;
-- If a fight still doesn't end, open the console (`~`) during the fight and run `ap_finish_encounter`.&#13;
-&#13;
-## Hints&#13;
-&#13;
-- Fixed hints from an earlier session not showing after you reconnect to the room. They arrived while the launcher was still connecting and were cleared right after. They now show as soon as the connection finishes.&#13;
-&#13;
-## Generation (APWorld 0.8.4)&#13;
-&#13;
-- Fixed every "Internal Victory Requirement" being created even when your goal doesn't use them. With a goal like Kill the Dark Lord and no additional victory requirements, the spoiler listed requirements for every Slayer Gate, Secret Encounter, Mission Challenge and Weapon Mastery Challenge, and generation did extra work for them. Only the requirements your goal and Additional Victory Requirements actually use are created now. Your goal works the same way and location IDs don't change.&#13;
-- YAMLs made by the launcher no longer start with the long "Speed changes affect: …" comment.&#13;
-&#13;
-## Sentinel Core 2.0.3&#13;
-&#13;
-- Fixed the game sometimes opening without the AP integration, with an empty mission select or a missing save. On slower or busy PCs Sentinel Core could run out of time while checking the game at startup and refused the session. It now has much more time, and if a check still fails, the support report says which one and why.&#13;
-- The launcher installs Sentinel Core 2.0.3 on its own. If it hasn't yet, close DOOM Eternal and use Help → Repair Game Connection.</content>
-    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.8.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/LimeDreaming/C3AP/releases/tag/0.3.0</id>
-    <title>Crash Bandicoot 3: Warped v0.3.0</title>
-    <updated>2026-12-21T13:27:27+00:00</updated>
-    <author>
-      <name>LimeDreaming</name>
-    </author>
-    <content>## Update&#13;
-- Overwritten everything &#13;
-- Disabled DeathLink, AutoStart and Infinte Lives for a moment&#13;
-- Gimmicks and PowerUps are working now!&#13;
-- Fixed the complete .apworld that it pass the fuzz test from [Ionium APTests](https://aptests.ionium.fyi/)&#13;
-- Added ASycne features &#13;
-- Relics are now select able just Sapphire ,Gold or Platinum &#13;
-&#13;
-## What works:&#13;
-&#13;
-- Collecting checks via Crystals, Gems, and Relics.&#13;
-&#13;
-- Checks completed via Regular Exits and Bosses.&#13;
-&#13;
-- N. Cortex is defeatable and you can finish the game in the Normal Goal also 100% Goal&#13;
-&#13;
-## What is NOT working / Not implemented yet:&#13;
-- Need to fix the 105% Goal&#13;
--Live and Wumpa Bundles need to be included&#13;
-- Several options from the .apworld configuration are not functional yet (specifically Traps are currently unavailable).&#13;
-&#13;
-## Known Issues &amp; What needs to be tested:&#13;
-- Start the Client when the Titlescreen is up or it will crash&#13;
-&#13;
-## Need to do&#13;
-- Adding auto connect&#13;
-&#13;
--Finding a way to implement Traps&#13;
-&#13;
--Fixing the Autostart and DeathLink&#13;
-&#13;
-Have fun testing and helping out!&#13;
-&#13;
-And special thanks for the people who tried and tested the other versions and also special thanks to [Sim10XXX](https://github.com/Sim10XXX)</content>
-    <link href="https://github.com/LimeDreaming/C3AP/releases/tag/0.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.3</id>
-    <title>Pokemon Black 2 and White 2 v0.2.0rc3</title>
-    <updated>2026-12-21T14:24:27+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Renamed `talk_to_trainers_without_battling` to `skip_battles`
-- Fixed custom multi battle framework
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.3"/>
-  </entry>
   <entry>
     <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.4</id>
     <title>Pokemon Black 2 and White 2 v0.2.0rc4</title>
@@ -1736,5 +1548,153 @@ A small update that fixes one logic bug in 2.0.0.&#13;
 &#13;
 _This release is backwards compatible down to 6.0.0._</content>
     <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.11"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.2</id>
+    <title>MONOMOON v0.2.2</title>
+    <updated>2026-12-24T00:21:39+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content>Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with versions 0.2.x)</content>
+    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.3</id>
+    <title>Ratchet &amp; Clank 3 v0.8.3</title>
+    <updated>2026-12-24T00:59:10+00:00</updated>
+    <author>
+      <name>Taoshi</name>
+    </author>
+    <author>
+      <name>1theory</name>
+    </author>
+    <author>
+      <name>AmondoVagyok</name>
+    </author>
+    <author>
+      <name>Myth197</name>
+    </author>
+    <author>
+      <name>Yuxia228</name>
+    </author>
+    <content>## RaC3 APWorld v0.8.3
+
+**Branch:** staging  
+**Date:** 2026-12-24 01:07 UTC
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📜 Summary (71 changes since v0.8.2)&lt;/strong&gt;&lt;/summary&gt;
+
+- RAC3: Remove obsolete section in the FAQ about refractor skip not working in some places (f4e60fcfc)
+- RAC3: Defer remote location restoration during respawns and planet transitions (f553da447)
+- RAC3: Fix !collect and /send_location unintentionally collecting locations with shared flags (1cf0da18d)
+- RAC3: Remove Mega Tesla Barrier vendor location when Ratchet's 1 HP Challenge is enabled (e8caaec62)
+- RAC3: Exclude Shield Charger from Omega Arsenal requirements when Ratchet's 1 HP Challenge is enabled (7c21a4928)
+- RAC3: Enable NG+ Start for Museum goal and add Nanofinder trophy failsafe to prevent softlocks (0f577bc5c)
+- RAC3: Extend trophy failsafes to Friend of the Rangers and Annihilation Nation Champion (9c8d232d4)
+- RAC3: Add failsafes for Skill Master and Titanium Collector trophies to prevent Museum goal softlocks (a3b4e5e59)
+- RAC3: Extend Sewer Crystal loss prevention patch to the Aquatos Sewers (d3c09a6f4)
+- RAC3: Fix permanently losing Sewer Crystals when dying after killing King Ameboids on Aquatos main path (53cb6788b)
+- RAC3: Add Galactic Map objective auto scrolling and In Logic counter with Universal Tracker support (bccc5da14)
+- RAC3: Fix /send_location and !collect not updating checked locations until reloading the save (f28ac134b)
+
+&lt;/details&gt;
+
+**Full changelog and compare**: https://github.com/Taoshix/Archipelago-RaC3/compare/v0.8.2...v0.8.3
+
+### [Setup Guide](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/setup_en.md)
+
+### Notes
+This release was automatically generated from the **staging** branch.  
+Latest (main) releases are recommended, as pre-releases (staging) may contain experimental or in-progress changes.
+
+### If a location is broken and does not get sent out
+Go to the server console (locally or via the Archipelago room page) and run:  
+`/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`
+</content>
+    <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.0</id>
+    <title>Fire Emblem Engage v1.0.0</title>
+    <updated>2026-12-24T01:42:16+00:00</updated>
+    <author>
+      <name>khajisertan</name>
+    </author>
+    <content>**Playing a beta campaign?** Keep using your current client, room, and save to finish it. Beta rooms and saves won’t work with 1.0.0.
+
+**Starting a campaign with 1.0.0?** Generate a new room with `fe_engage.apworld` and the included example YAML. Each Engage player should extract `Cobalt.zip` to the SD card root and start a New Game. Use Engage 2.0.0 with Cobalt 1.31.0. [Installation guide](https://github.com/khajisertan/ap-fe-engage/blob/0ef6b619751ca8ba5f7cfee62ff705d326230db4/docs/INSTALL.md)
+
+### What's new
+
+- **Fell Scion.** Any unit in Veyle’s Fell Child class can promote at level 25 with a Master Seal, including randomized recruits using native class eligibility. Fell Scion wears the black outfit, has innate Fell Spirit, and gains 2 HP, 2 Magic, 1 Speed and 1 Resistance. At level 20, a Second Seal resets the class to level 1.
+- **Chapter 8.** The Secret Book is now one check across all difficulties. Look for the Axe Fighter on Normal or Hard and the southwest Mage on Maddening. Wind remains a separate check.
+- **Chapter 19.** An outstanding ambush check starts on the house. When you visit, its marker moves to the Corrupted carrying the reward. Defeat that enemy and clear the map to earn the check.
+- **Time Crystal.** With Archipelago 0.6.9, the generator can move a late randomized Crystal to a reachable filler location after balancing. It considers all affected players together and respects locked placements.
+- **Future updates.** Starting with 1.0.0, our goal is to let you install bug fixes and keep playing on the same room and save. Check each release’s notes before updating an ongoing campaign.
+
+[Player guide](https://github.com/khajisertan/ap-fe-engage/blob/0ef6b619751ca8ba5f7cfee62ff705d326230db4/docs/PLAYER_GUIDE.md) · [Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v0.9.0-beta.5...0ef6b619751ca8ba5f7cfee62ff705d326230db4)</content>
+    <link href="https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/sfleming4587/BazaarArchipelago/releases/tag/v0.9.6</id>
+    <title>The Bazaar v0.9.6</title>
+    <updated>2026-12-24T03:39:23+00:00</updated>
+    <author>
+      <name>Sulldog</name>
+    </author>
+    <content>The Bazaar's new season broke the randomizer - every run showed up as "Unknown" and earned nothing. This release gets you back to playing, brings in the season's new cards, and ships everything we've been building since v0.9.5.
+
+**Seeds made with v0.9.5 keep working** - just swap in the new apworld and reconnect.
+
+## Works on the new season
+- **Runs count again.** The game stopped saying which hero you're playing, so the client now reads it straight from the game. The hero panel on the main menu is back too, with its "locked hero" warning.
+- **The 10 new cards are in**, with their pictures: Chord Blaster, Cranberries, Didgeridoo, Disco Ball Blaster, Dragon's Tongue, Eye Patch, Isolation Chamber, Jabalian Ice Planet, Pedal and Rage Locket.
+- **Tournament runs are left alone** - they never send checks, never get blocked and never send a DeathLink. Ranked plays just like a normal run.
+- **Merchants and events the season removed** are never locked in new seeds (older seeds still load fine).
+- **Pip** shows up on the map now, so it can be locked like any other event.
+
+## New
+- **Level Up: Surprise Me** - Pip's random-reward level-up gets its own lock, just like Shiny!, and counts as a power item.
+- **No more filler.** Leftover checks hold a spare copy of one of your locked cards instead of Spare Change or Pile of Trinkets (Locked Cards now defaults to 100%).
+- **Gold logic option**: how many of a hero's cards you need before Gold monsters are expected of you.
+- **Lock Bypass on a locked event or merchant before you step in**, right from its padlock.
+- **Tracker card packs**: a pack icon next to each hero shows what's in its packs, with pictures.
+- **Tracker and Item Guide** have their own title bar, close button and resize corner, look the same size on every monitor and Windows scaling, and the Tracker can be resized by its corner.
+- Buff pop-ups in yellow, and the client comes to the front when it starts.
+
+## Fixed
+- Pop-ups no longer show up as an empty green box on PCs with a scaled second monitor.
+- The padlock on the Shiny! level-up now shows.
+- `/unblock confirm` really lifts every block, including a locked card kept into a PvP fight.
+- Sell Traps only pick cards you actually hold, a trap whose card is gone clears itself, and a trap no longer dodges while a saved run loads after a game restart.
+- The Tracker no longer shrinks when dragged between monitors, and its text isn't cut off.
+
+Install: download `bazaar.apworld` below and double-click it (or put it in Archipelago's `custom_worlds` folder).
+
+Tracker and Sell Trap icons from [game-icons.net](https://game-icons.net) (CC BY 3.0) - see the README's credits.
+</content>
+    <link href="https://github.com/sfleming4587/BazaarArchipelago/releases/tag/v0.9.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.7</id>
+    <title>HoloCure v0.2.7</title>
+    <updated>2026-12-24T04:53:00+00:00</updated>
+    <author>
+      <name>PippleCultist</name>
+    </author>
+    <content># Improvements&#13;
+&#13;
+- Fixed item level cap logging when it's disabled&#13;
+- Fixed issue with not being able to play on Linux&#13;
+- Added option for starting with special&#13;
+- Made the archipelago holocure client launch the game&#13;
+- Reduced logs from invalid enemy ids&#13;
+- Added better log filters and colors&#13;
+- Added pop up AP info when receiving an item/sending a location&#13;
+&#13;
+# Latest Holocure Version Tested: 0.7.1746645739</content>
+    <link href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.7"/>
   </entry>
 </feed>

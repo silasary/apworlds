@@ -111,8 +111,8 @@ A window with pictures (courtesy of [Bazaar DB](https://bazaardb.gg)) of every c
 - **Search**, **Size**, **Rarity** and **Merchant** filters at the top; **Locked only** shows just the cards you may
   not buy - a great way to learn what they look like.
 - Open it any time with the **Item Guide** button in the header (top left), not just in a shop; the same button or
-  its **X** closes it. It fills the column left of the board, and it's a real window: drag it anywhere, even onto
-  another monitor.
+  its **X** closes it. It fills the column left of the board; drag it by its top row anywhere, even onto another
+  monitor, and resize it from its bottom-right corner. It remembers where you put it.
 - The pictures come inside the apworld, so nothing is downloaded. The first time, they take a moment to get ready;
   until a card's picture is in, you'll see a "no picture" box of the card's size with its name under it.
 
@@ -129,9 +129,13 @@ trophy). Under each hero's card: how many of its checks you've done, and how man
 - **Red:** the hero is still locked.
 - **Grey:** all done!
 
+Next to the trophy, a grey **card icon** (when the hero has card packs in your seed): hover it to see each pack,
+whether it's unlocked, and the pictures of the cards in it. It isn't a check, so it's never coloured.
+
 Hover a square to see its checks (square 3 shows a row per day, Bronze to Legendary); click to keep the list open,
 click again to close it. Heroes that aren't in your seed are dimmed. It's a normal window, so a second monitor works
-great.
+great. Make it bigger or smaller from its bottom-right corner: everything inside grows or shrinks together, in the
+same shape. Like the Item Guide, it looks the same size on every monitor, whatever its display scaling (125%, 150%...).
 
 ### Where the helpers sit
 

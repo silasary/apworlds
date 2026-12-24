@@ -278,6 +278,21 @@
       "title": "The Bazaar for Archipelago v0.9.5",
       "version_simple": "0.9.5",
       "world_version": "0.9.5"
+    },
+    "v0.9.6": {
+      "created_at": "2026-12-24T03:39:23Z",
+      "description": "The Bazaar's new season broke the randomizer - every run showed up as \"Unknown\" and earned nothing. This release gets you back to playing, brings in the season's new cards, and ships everything we've been building since v0.9.5.\n\n**Seeds made with v0.9.5 keep working** - just swap in the new apworld and reconnect.\n\n## Works on the new season\n- **Runs count again.** The game stopped saying which hero you're playing, so the client now reads it straight from the game. The hero panel on the main menu is back too, with its \"locked hero\" warning.\n- **The 10 new cards are in**, with their pictures: Chord Blaster, Cranberries, Didgeridoo, Disco Ball Blaster, Dragon's Tongue, Eye Patch, Isolation Chamber, Jabalian Ice Planet, Pedal and Rage Locket.\n- **Tournament runs are left alone** - they never send checks, never get blocked and never send a DeathLink. Ranked plays just like a normal run.\n- **Merchants and events the season removed** are never locked in new seeds (older seeds still load fine).\n- **Pip** shows up on the map now, so it can be locked like any other event.\n\n## New\n- **Level Up: Surprise Me** - Pip's random-reward level-up gets its own lock, just like Shiny!, and counts as a power item.\n- **No more filler.** Leftover checks hold a spare copy of one of your locked cards instead of Spare Change or Pile of Trinkets (Locked Cards now defaults to 100%).\n- **Gold logic option**: how many of a hero's cards you need before Gold monsters are expected of you.\n- **Lock Bypass on a locked event or merchant before you step in**, right from its padlock.\n- **Tracker card packs**: a pack icon next to each hero shows what's in its packs, with pictures.\n- **Tracker and Item Guide** have their own title bar, close button and resize corner, look the same size on every monitor and Windows scaling, and the Tracker can be resized by its corner.\n- Buff pop-ups in yellow, and the client comes to the front when it starts.\n\n## Fixed\n- Pop-ups no longer show up as an empty green box on PCs with a scaled second monitor.\n- The padlock on the Shiny! level-up now shows.\n- `/unblock confirm` really lifts every block, including a locked card kept into a PvP fight.\n- Sell Traps only pick cards you actually hold, a trap whose card is gone clears itself, and a trap no longer dodges while a saved run loads after a game restart.\n- The Tracker no longer shrinks when dragged between monitors, and its text isn't cut off.\n\nInstall: download `bazaar.apworld` below and double-click it (or put it in Archipelago's `custom_worlds` folder).\n\nTracker and Sell Trap icons from [game-icons.net](https://game-icons.net) (CC BY 3.0) - see the README's credits.\n",
+      "download_url": "https://github.com/sfleming4587/BazaarArchipelago/releases/download/v0.9.6/bazaar.apworld",
+      "has_manifest": true,
+      "hash_sha256": "b8024be0ef01bfffe0a2193e93992bf476425d773e14dd49f7b12c6a6f26d595",
+      "html_url": "https://github.com/sfleming4587/BazaarArchipelago/releases/tag/v0.9.6",
+      "minimum_ap_version": "0.6.4",
+      "size": 12265291,
+      "source_url": "https://api.github.com/repos/sfleming4587/BazaarArchipelago",
+      "tag": "v0.9.6",
+      "title": "v0.9.6 - works on the new season",
+      "version_simple": "0.9.6",
+      "world_version": "0.9.6"
     }
   }
 }
