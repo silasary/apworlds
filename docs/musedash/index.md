@@ -6,14 +6,18 @@ until you have enough to play and complete the goal song!
 
 
 ## Downloads
-- <a href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.39/musedash.apworld">Latest Version (1.5.39)</a>
+- <a href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.40/musedash.apworld">Latest Version (1.5.40)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Muse Dash">English</a>
+- <a href="en_Muse_Dash">English</a>
 
-## Setup Guide
-- <a href="setup_it">Italian</a>
-- <a href="setup_en">English</a>
-- <a href="setup_es">Spanish</a>
+
+### Mod Setup and Use Guide
+
+A guide to setting up the Muse Dash Archipelago Mod on your computer.
+
+- <a href="setup_en">English by DeamonHunter</a>
+- <a href="setup_es">Español by Shiny</a>
+- <a href="setup_it">Italiano by UCSA</a>
 

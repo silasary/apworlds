@@ -46,6 +46,22 @@
       "title": "Megabyte Punch Archipelago 0.9.0 (alpha)",
       "version_simple": "0.9.0",
       "world_version": "0.9.0"
+    },
+    "0.9.1": {
+      "created_at": "2026-12-25T15:23:32Z",
+      "description": "Fixes for the shop and for lost connections. Seeds made with 0.9.0 keep working. Update both the apworld and the mod.\n\n**Shop**\n- Parts you haven't received can be bought with a full inventory. They only send their check, so they need no space.\n- \"Total bits\" updates when bits arrive while you are shopping.\n- A DeathLink that arrives while you are shopping is ignored. It used to respawn you with the shop still open. Traps wait until you leave.\n- The shopkeeper says \"I've sent the chosen part to Archipelago.\" for a part you haven't received.\n\n**Connection and saves**\n- The game shows when the Archipelago server is lost, not only when the client closes.\n- The client no longer sends the game an empty item list for a moment on every connect.\n- A warning appears in the client and in the game when the mod and the apworld have different versions.\n- The mod's progress file survives a crash or power loss while it is being written.\n\n**Requirements:** Megabyte Punch (Steam, Windows), Archipelago 0.6.8 or newer, .NET Framework 3.5, and [BepInEx 5.4.23.5 x86](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) (`BepInEx_win_x86_5.4.23.5.zip`, not included).\n\n**Update from 0.9.0:** double-click `megabyte_punch.apworld` and restart the launcher; close the game, extract `MegabytePunchAP-0.9.1.zip` and run `install.ps1`. New installs: see the [README](https://github.com/padlockRadio/Megabyte-Punch-AP#installation).\n",
+      "download_url": "https://github.com/padlockRadio/Megabyte-Punch-AP/releases/download/0.9.1/megabyte_punch.apworld",
+      "has_manifest": true,
+      "hash_sha256": "a8ce92c9999058e9cb9899df3608faa6d28489761e5c83cb31e9a26a5ebd5d4a",
+      "html_url": "https://github.com/padlockRadio/Megabyte-Punch-AP/releases/tag/0.9.1",
+      "minimum_ap_version": "0.6.8",
+      "prerelease": true,
+      "size": 25705,
+      "source_url": "https://api.github.com/repos/padlockRadio/Megabyte-Punch-AP",
+      "tag": "0.9.1",
+      "title": "Megabyte Punch Archipelago 0.9.1 (alpha)",
+      "version_simple": "0.9.1",
+      "world_version": "0.9.1"
     }
   },
   "webworld_theme": "partyTime"

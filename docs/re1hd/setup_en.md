@@ -12,7 +12,8 @@
 1. Download `re1hd.apworld` from the releases page and place it in Archipelago's
    `custom_worlds` folder.
 2. Copy `Resident Evil HD Remaster.yaml` into Archipelago's `Players` folder, set `name` and
-   choose your options. Every option is described in the file.
+   choose your options. Every option is described in the file; there is more about some of them in
+   [Options in detail](#options-in-detail).
 3. Generate and host the multiworld as usual.
 
 ## Playing
@@ -23,7 +24,8 @@
 3. Play. Picking up a randomised item sends its location; the game briefly shows the original
    item, which the client then removes.
 4. Items received from the multiworld go to the item box (see `received_item_destination`). The
-   Lock Pick and the Book of Curses (Sword Key) always go straight to Jill.
+   Lock Pick and the Book of Curses (Sword Key) always go straight to Jill. Abilities, souls, maps and files
+   need no space: they work as soon as you receive them.
 5. The goal completes automatically: at the helicopter ending for `complete_game`, or on reaching
    the Garden Shed for `mansion_escape`. `/escaped` completes it manually if needed.
 
@@ -40,13 +42,14 @@ After loading an older save, the client re-sends exactly the items that save is 
 
 ## Client window
 
-- **Tracker** tab: the locations you can reach now, and the keys you have.
+- **Tracker** tab: the checks you can do now, by area and room.
+- **Items** tab: the keys, story items, weapons, abilities, souls, maps and files you have, and how often Jill has died in this
+  run. **Pop out** gives it a window of its own, and it can show at both sides of the game while the inventory is open.
 - **Key Map** tab: every floor of the game. Doors are coloured by the key they need and shown
   red until you can open them; one-way doors are green. Jill's room is highlighted using her
-  position in the game. Hover over a room or door for details. With `door_randomisation`, a
-  door's tooltip shows where it leads once you have used it. With `key_map_shortcuts`, buttons
+  position in the game. Hover over a room or door for details. With `key_map_shortcuts`, buttons
   take Jill straight to any typewriter room you have already visited (the screen fades to black,
-  then she is there). With `boss_rush`, each boss room shows a skull until that boss is dead.
+  then she is there). With `boss_rush`, each boss room shows its boss until that boss is dead.
 
 ## Client commands
 
@@ -67,11 +70,37 @@ After loading an older save, the client re-sends exactly the items that save is 
 | `/doorskip on\|off` | Skip door-opening animations. |
 | `/borderless on\|off` | Borderless fullscreen. |
 | `/overlay on\|off` | On-screen messages over the game. |
-| `/tracker on\|off` | Show or hide the Tracker and Key Map tabs. |
+| `/tracker on\|off` | Show or hide the Tracker, Items and Key Map tabs. |
+| `/unstick` | If Jill is stuck after loading a save (fixed camera, no inventory). |
 | `/testtrap <name>` | Try a trap on yourself; nothing is sent to anyone. |
 | `/adopt` | Mark the loaded save as this seed's, if the client does not recognise it. |
 | `/escaped` | Complete your goal manually. |
-| `/learned`, `/boxdebug` | Research and diagnostics. |
+| `/research on\|off` | Show the commands used for finding bugs. Not needed to play. |
+
+## Options in detail
+
+- **Filler items** (what traps, special items and Stars Emblems replace): Handgun Magazine 25%, Green Herb 25%,
+  Shotgun Shells 14%, First Aid Spray 9%, Red Herb 8%, Blue Herb 8%, Grenade Shells 4%, Magnum Rounds 3%, Acid Shells 2%,
+  Incendiary Shells 2%.
+- **`enemy_randomiser`:** ordinary enemies may become a Hunter, Cerberus, crow, Chimera, spider or Crimson Head. A room keeps
+  the same enemies for the whole seed. Rooms with a boss or a story scene keep theirs. With `ungrouped_bosses`, about one room
+  in three also gets a boss. These extra bosses can't block your way, need no soul and don't count for Boss Rush.
+- **`tyrant_stalker`:** it roams the area you are in and changes room every 10 to 15 seconds. Firing a gun draws it towards you.
+  If it finds you, it chases you until you are 3 or more rooms away. When you go to another area it follows about 30 seconds
+  later. It never enters the Drug Room, East Wing Storeroom, Cabin, Residence Storeroom or Lab Item Box Room, and it is gone
+  for good once you beat the real Tyrant. Knocking it down doesn't count for Boss Rush.
+- **`main_hall_defence`:** works once the front door has had its Cerberus scene. Your game is saved first and your items are put
+  away; you start with a Handgun, a knife, some ammo and 750 points. Hits and kills give points for the shop, which is the
+  item box. Dying loads the save and sends no Death Link.
+- **`random_puzzles`:** the Laboratory codes are in Mail to the Chief of Security, Crumpled Memo and Security Protocols; the dog
+  statues in the Keeper's Diary. You receive these files as items.
+- **`door_lock_randomisation`:** each key has as many uses as it has doors. Electronic doors, lifts, ladders, the game's own
+  one-way doors and the doors of save rooms and boss rooms never change.
+- **`boss_souls`:** Lisa Trevor's tomb and the Tyrant's laboratory stay shut until you have their soul. `boss_rush` needs all
+  seven.
+- **`random_start_room`:** the game begins in the Main Hall, and about ten seconds in the client moves Jill to the start room.
+- **`autosave`:** the Ink Ribbons in the starting item box are swapped for a random item.
+- **`game_resolution`:** a resolution higher than your monitor's is skipped.
 
 ## Troubleshooting
 

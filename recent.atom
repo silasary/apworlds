@@ -2,61 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-25T12:18:42.719938+00:00</updated>
+  <updated>2026-12-25T18:20:33.443233+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.3</id>
-    <title>Rift of the Necrodancer v2.2.3</title>
-    <updated>2026-12-22T02:31:48+00:00</updated>
-    <author>
-      <name>studkid</name>
-    </author>
-    <content># Bug Fixes&#13;
-- [APWorld] Fixed some slot specific variables being changed globally&#13;
-- [APWorld] Now properly handles if `filler_weights` or `trap_weights` are removed from the yaml</content>
-    <link href="https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.4</id>
-    <title>Playrooms v0.4.4</title>
-    <updated>2026-12-22T04:17:21+00:00</updated>
-    <author>
-      <name>IncidiousJacob</name>
-    </author>
-    <content>Version 0.4.4&#13;
-&#13;
-Backwards compatible up to 0.4.1&#13;
-&#13;
-Added:&#13;
- - Hotel room locks: Each Hotel room is locked, and has a key to unlock it.&#13;
- - School Classroom Locks: The three Classrooms in school are locked&#13;
- - Poolroom area locks: Added invisible walls that are removed with area unlocks&#13;
- - Properly set up Deathlink for both Cozy, and Normal difficulties.&#13;
-&#13;
-Changes&#13;
- - Renamed Ball Hunt to: Rainbow hunt&#13;
- - Fixed several Logic bugs regarding collectibles, and balls being stuck in the vents&#13;
- - Removed Coffee and fruit basket checks from the location pool temporarily, due to it being too unstable</content>
-    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/threeandthreee/Archipelago/releases/tag/14.1.2</id>
-    <title>Links Awakening DX Beta v14.1.2.post2</title>
-    <updated>2026-12-22T04:36:50+00:00</updated>
-    <author>
-      <name>zig</name>
-    </author>
-    <author>
-      <name>threeandthree</name>
-    </author>
-    <content>- Fix logic for `overworld: open_beach`&#13;
-- Fix tracking of boss rewards&#13;
-- Maybe fix the thing where trade items disappear?</content>
-    <link href="https://github.com/threeandthreee/Archipelago/releases/tag/14.1.2"/>
-  </entry>
   <entry>
     <id>https://github.com/GhostCappy/Archipelago/releases/tag/kssu-v0.3.01</id>
     <title>Kirby Super Star Ultra v0.3.0.post2</title>
@@ -1752,5 +1702,157 @@ Client is unchanged from v0.1.0</content>
     - Fixed location and item count mismatch under certain setting combination.&#13;
     - The APWorld should properly work with Universal Tracker now.</content>
     <link href="https://github.com/TheNooodle/MinishootRandomizer/releases/tag/v0.7.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/tag/v1.5.40</id>
+    <title>Muse Dash v1.5.40</title>
+    <updated>2026-12-25T12:14:15+00:00</updated>
+    <author>
+      <name>DeamonHunter</name>
+    </author>
+    <content># Changes&#13;
+- Updated to The Star Catcher on Christmas Eve&#13;
+&#13;
+# Installation&#13;
+## Melonloader&#13;
+*Melonloader is required to play with this mod.  However reinstalling it is not required on update.*&#13;
+&#13;
+&gt; You can find Muse Dash's folder by finding the game in your steam library, right clicking it and choosing *Manage→Browse Local Files*.&#13;
+&#13;
+### Windows&#13;
+1. Download `MelonLoader.Installer.exe` from https://github.com/LavaGang/MelonLoader/releases/latest and run it.&#13;
+2. Select Muse Dash in the list of games.&#13;
+   - If Muse Dash does not appear, click add game manually then browse to `MuseDash.exe`.&#13;
+3. Click install. &#13;
+    - If the latest version is not working: **Untick Latest and select 0.7.2**&#13;
+&#13;
+### Linux&#13;
+1. Navigate to Muse Dash on steam, open properties and add the following to Launch Options: `WINEDLLOVERRIDES="version=n,b" %command%`&#13;
+2. Download `MelonLoader.Installer.Linux` from https://github.com/LavaGang/MelonLoader/releases/latest and run it.&#13;
+   - You may need to give it permissions to execute.&#13;
+3. Select Muse Dash in the list of games.&#13;
+    - If Muse Dash does not appear, click add game manually then browse to `MuseDash.exe`.&#13;
+4. Click install. On first run, melonloader may install dotnet 6 in order to run.&#13;
+    - If the latest version is not working: **Untick Latest and select 0.7.2**&#13;
+    &#13;
+### Mod Install&#13;
+1.Download `ArchipelagoMuseDash.zip`.&#13;
+2. Head to the Muse Dash folder and open up `/mods/`. If this folder does not exist, run the game and it should appear.&#13;
+3. Extract the contents of the .zip file into mods. Ensure the files are not in a subfolder, this mod is not setup for that yet.&#13;
+4. Run the game. If a new button appears on the start screen the mod was installed correctly.&#13;
+</content>
+    <link href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/tag/v1.5.40"/>
+  </entry>
+  <entry>
+    <id>https://github.com/padlockRadio/Megabyte-Punch-AP/releases/tag/0.9.1</id>
+    <title>Megabyte Punch v0.9.1</title>
+    <updated>2026-12-25T15:23:32+00:00</updated>
+    <author>
+      <name>padlockRadio</name>
+    </author>
+    <content>Fixes for the shop and for lost connections. Seeds made with 0.9.0 keep working. Update both the apworld and the mod.
+
+**Shop**
+- Parts you haven't received can be bought with a full inventory. They only send their check, so they need no space.
+- "Total bits" updates when bits arrive while you are shopping.
+- A DeathLink that arrives while you are shopping is ignored. It used to respawn you with the shop still open. Traps wait until you leave.
+- The shopkeeper says "I've sent the chosen part to Archipelago." for a part you haven't received.
+
+**Connection and saves**
+- The game shows when the Archipelago server is lost, not only when the client closes.
+- The client no longer sends the game an empty item list for a moment on every connect.
+- A warning appears in the client and in the game when the mod and the apworld have different versions.
+- The mod's progress file survives a crash or power loss while it is being written.
+
+**Requirements:** Megabyte Punch (Steam, Windows), Archipelago 0.6.8 or newer, .NET Framework 3.5, and [BepInEx 5.4.23.5 x86](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) (`BepInEx_win_x86_5.4.23.5.zip`, not included).
+
+**Update from 0.9.0:** double-click `megabyte_punch.apworld` and restart the launcher; close the game, extract `MegabytePunchAP-0.9.1.zip` and run `install.ps1`. New installs: see the [README](https://github.com/padlockRadio/Megabyte-Punch-AP#installation).
+</content>
+    <link href="https://github.com/padlockRadio/Megabyte-Punch-AP/releases/tag/0.9.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.6.0-beta</id>
+    <title>Yo-kai Watch 1 v0.6.0b0</title>
+    <updated>2026-12-25T15:39:18+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.5.10-beta.async...v0.6.0-beta&#13;
+&#13;
+&gt; Everything the beta testers' async reported, plus new options. **Every player of a room needs 0.6.0**: update the apworld, restart the Launcher, and generate a new seed. A seed made with 0.5.x plays on, without what is below.&#13;
+&#13;
+---&#13;
+&#13;
+### **New options**&#13;
+- **`boss_scaling`** (default `exp`): a boss moved by Boss Randomization gets the level of the fight it takes. Its level is the EXP its own fight gives in the base game, and its HP and every stat follow the base game's curve. Example: Tarantutor in Hoggles' fight gets × 1.82. `stats` keeps the old formula.&#13;
+- **`boss_exp_exponent`** (default 78): how steeply bosses grow with the EXP of their fight. Higher makes each late boss harder, shuffled or not.&#13;
+- **`boss_strength`** (default 100): every boss's Strength, Spirit, Defense and Speed in percent, as `boss_health` does for HP.&#13;
+- **`exclude_oni_from_boss_multipliers`** (default off): the three Terror Time oni keep the base game's HP and stats, whatever the boss options say.&#13;
+- **`early_infinite_inferno`** (default off): the Infinite Inferno is in logic from chapter 4 with the **Shack Key** (with Randomize Warp: as soon as a door leads there). The 8th circle now asks for the Shack Key as well.&#13;
+- **`lens_speed`** (default 100): how fast the Yo-kai Lens finds a hidden Yo-kai, 100 to 1000 %.&#13;
+&#13;
+---&#13;
+&#13;
+### **Yo-kai and the Medallium**&#13;
+- **Fusions are in logic**, with or without Fusion Randomization: a fused Yo-kai counts once both ingredients do. The fusion items are now **progression**.&#13;
+- **Jibanyan** goes into two fusions but the story gives him once: those fusions need a **wild Jibanyan**, and YSpR always gives him a wild place.&#13;
+- **The chances now mean one thing**: a Yo-kai's weight among the Yo-kai of a spot, **once a Yo-kai shows** (empty searches are not counted); for a wanderer, among those walking its path. The hints, PopTracker, `/spots` and `medallium_minimum_chance` all use it.&#13;
+- **The Medallium's map page** shows where the Yo-kai lives in your seed (YSpR), "???" where it is never wild.&#13;
+- **Quests that send you after a Yo-kai name its first place** in logic in this seed.&#13;
+- **Quest Yo-kai are befriended more easily** (at least 50 %), Medallium Sanity or not.&#13;
+&#13;
+---&#13;
+&#13;
+### **Logic**&#13;
+- **Chapter 8 asks rank B** (it starts behind the Archer house's rank B lock), Matt's gift included.&#13;
+- **Chapter 9's school**: 2F chests 2 and 3, 3F chests 1 and 3 and the 3F shelf need the **Pretty Rib**. The Sheet Music opens nothing.&#13;
+- **SV Snaggerjag's fight waits for the Fishing Rod** (Walkappa blocks the way until he gets his Carp).&#13;
+- **Shady Back Alley**: its rank C Watch Lock can no longer be walked around from the Lonely Waterway side.&#13;
+- **Strange Doc's Shop** is night only.&#13;
+- **The Settle In Bookstore's clerk** is there from chapter 1 (his shop was empty before chapter 7).&#13;
+- **The Hot Springs at night in chapter 4** say "Terror Time first" instead of letting you in early.&#13;
+&#13;
+---&#13;
+&#13;
+### **Randomize Warp**&#13;
+- **The museum's telemirrors**: the inside one leads where the museum's main exit goes, and the outside one is shuffled. By night, the door that leads to the museum's front door lands at the inside mirror.&#13;
+- **Chapter 8's "Go to Eddie's house"** starts at the door that leads to Eddie's house in your seed.&#13;
+- **Abandoned Tunnel East**: coming in by the rank S door, its chests (the Payn Oil) are in logic the way they really open.&#13;
+- **The Oni of Yo-kai World** talk to you as you walk up to their gate.&#13;
+&#13;
+---&#13;
+&#13;
+### **Traps and Death Link**&#13;
+- **Terror Time Trap**: it now plays the **game's own countdown**: Nate is terrified and cannot move, so no door can be taken before it starts. Before chapter 4 the old countdown stays.&#13;
+- **No trap during a Hide-and-Seek** (its timer runs): the trap waits.&#13;
+- **10 seconds between two traps**, and after a Terror Time.&#13;
+- **Death Link during a battle** loses that battle.&#13;
+&#13;
+---&#13;
+&#13;
+### **Hints**&#13;
+- **A quest check's hint starts with the chapter and the Watch rank** its quest starts at.&#13;
+- **Medallium and quest hints say what opens the way**: "(opens with rank C)", "(opens with the Shack Key, chapter 4)".&#13;
+&#13;
+---&#13;
+&#13;
+### **PopTracker**&#13;
+- **Bugs and Fish lines show each species' chance** on a spot: the chance the spot holds a bug (or a fish), times this species' weight among them, at the best time, weather and zone. Rare forms are not counted. Example: *"Long-Horn - Day &amp; Night - all zones but Riverbank; Day - Riverbank (18.9%)"*.&#13;
+&#13;
+---&#13;
+&#13;
+### **Client**&#13;
+- **`/spots Dulluma`**: that Yo-kai's spots on every map, and whether its check is done. Part of a name works too. `/spots` alone still lists the map you are on.&#13;
+- **`/azahar [path]`**: start Azahar on the game, or remember an Azahar the client does not find itself.&#13;
+- **Too old?** At install the client says, in its window and its log, when your apworld, Archipelago or Azahar is older than the seed needs, and why a game dump is refused (a game update installed in Azahar).&#13;
+- **Errors are in English**, with what to do (no more Windows messages in your system's language).&#13;
+- **Stacks are capped at 255**, shops included: the game counts in 8 bits, so 999 was really 231.&#13;
+&#13;
+---&#13;
+&#13;
+### **Upgrading**&#13;
+- Drop the new `yokai_watch_1.apworld` on the Launcher and restart it, then generate a new seed.&#13;
+- Each player opens their own `.apyw1` with the client (**Open Patch**), restarts Azahar, and puts their own `..._PopTracker.zip` in PopTracker's packs folder if they got one.</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.6.0-beta"/>
   </entry>
 </feed>

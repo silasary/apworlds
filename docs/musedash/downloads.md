@@ -1,9 +1,12 @@
 # Muse Dash
 
 ## Latest
-- <a href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.39/musedash.apworld">Latest Version (1.5.39)</a>
+- <a href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.40/musedash.apworld">Latest Version (1.5.40)</a>
 
 ## All Versions
+
+#### v1.5.40
+- <a href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.40/musedash.apworld">https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.40/musedash.apworld</a>
 
 #### v1.5.39
 - <a href="https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.39/musedash.apworld">https://github.com/DeamonHunter/ArchipelagoMuseDash/releases/download/v1.5.39/musedash.apworld</a>

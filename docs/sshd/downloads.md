@@ -1,15 +1,18 @@
 # Skyward Sword HD
 
 ## Latest
-- <a href="https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/0.7.4-1/sshd.apworld">Latest Version (0.7.4.post71)</a>
+- <a href="https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/0.7.4-1/sshd.apworld">Latest Version (0.7.4.post72)</a>
 
 ## All Versions
 
-#### v0.7.4.post71
+#### v0.7.4.post72
 - <a href="https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/0.7.4-1/sshd.apworld">https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/0.7.4-1/sshd.apworld</a>
 
-#### v0.7.4.post70
+#### v0.7.4.post71
 - <a href="https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/0.7.4/sshd.apworld">https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/0.7.4/sshd.apworld</a>
+
+#### v0.7.4.post70
+- <a href="https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/Continuous/sshd.apworld">https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/Continuous/sshd.apworld</a>
 
 #### v0.7.4.post69
 - <a href="https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/Continuous/sshd.apworld">https://github.com/LonLon-Labs/SSHD_APWorld/releases/download/Continuous/sshd.apworld</a>
