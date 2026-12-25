@@ -12,10 +12,10 @@
 See [here](https://archipelago.gg/tutorial/Archipelago/setup_en) for information on setting up Archipelago.
 
 ## Installation
-- Download the .zip file in the latest release of the mod (***NOT THE SOURCE CODE***)
+- Download the .zip file for your platform in the latest release of the mod (***NOT THE SOURCE CODE***)
 - Extract it into a folder of your choosing
-- Copy the `content` folder from your official installation into the same folder as the new exe
+- Copy the `content` folder from your official installation into the same folder as the new executable
 
 ## How to play
-- Run `CutTheRopeArchipelago.exe`
+- Run `CutTheRopeArchipelago.exe` (Windows) or `CutTheRope.sh` (Linux)
 - Edit the connection info and click the "Connect" button

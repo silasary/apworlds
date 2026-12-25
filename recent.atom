@@ -2,62 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-25T06:18:55.234725+00:00</updated>
+  <updated>2026-12-25T12:18:42.719938+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.7</id>
-    <title>Kingdom Hearts III v2.1.7</title>
-    <updated>2026-12-21T23:21:01+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>## Features&#13;
-&#13;
-- New seeds start with your last saved Config settings, including camera controls, gamepad sensitivity and Combo Cam. Each seed remembers its own settings after that.&#13;
-&#13;
-## Bug fixes&#13;
-&#13;
-- Toy Box chest 10 near Customer Service no longer requires Wall Run or Double Flight in logic.&#13;
-- The Yozora portal now takes you straight to the fight without checking your last save point.&#13;
-- Fixed a bug that could send you to Scala after the Keyblade Graveyard.&#13;
-- Disabled Return to Garden while you're dead and on the Game Over screen.&#13;
-- Fixed a potential crash when the randomizer starts up or enables features during gameplay.&#13;
-&#13;
-## 0.2&#13;
-&#13;
-- Fixed flashing on the mirror corridor floor and the lanterns in the mine.&#13;
-- Fixed Demon Tide's exposed core disappearing when switching between Aqua and Sora.&#13;
-- Fixed Aqua being able to cast spells from shortcuts with Links unlocked but Magic still locked.&#13;
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.8</id>
-    <title>Y2ROLL v0.0.8</title>
-    <updated>2026-12-22T01:28:34+00:00</updated>
-    <author>
-      <name>josephwhite</name>
-    </author>
-    <content>Client&#13;
-- New Trap Alias&#13;
-    - Rainbow Trap → Saturation Trap&#13;
-	- Black and White Trap → Grayscale Trap&#13;
-	- Despair Trap → Grayscale Trap&#13;
-	- Gray Scale Trap → Grayscale Trap&#13;
-	- Happy Trap → Smile Trap&#13;
-	- GPS Trap → Minimap Trap&#13;
-	- Zoom Trap → Minimap Trap&#13;
-- Upgraded GodotAP.&#13;
-&#13;
-Apworld&#13;
-- Fix starting levels from being in the itempool&#13;
-&#13;
-**Full Changelog**: https://github.com/josephwhite/Y2ROLL-mods/compare/0.0.7...0.0.8</content>
-    <link href="https://github.com/josephwhite/Y2ROLL-mods/releases/tag/0.0.8"/>
-  </entry>
   <entry>
     <id>https://github.com/studkid/RiftArchipelago/releases/tag/v2.2.3</id>
     <title>Rift of the Necrodancer v2.2.3</title>
@@ -1744,5 +1693,64 @@ Added:&#13;
   - HalfTextures&#13;
  </content>
     <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.1</id>
+    <title>Cut the Rope v0.1.1</title>
+    <updated>2026-12-25T08:21:59+00:00</updated>
+    <author>
+      <name>soopercool101</name>
+    </author>
+    <content>[Setup Guide](https://github.com/soopercool101/Archipelago/blob/5d470acf748270779e9cd946d25b5f3519020c76/worlds/cuttherope/docs/setup_en.md)&#13;
+&#13;
+## v0.1.1&#13;
+- Fix logic for 3-25 individual starsanity&#13;
+&#13;
+Client is unchanged from v0.1.0</content>
+    <link href="https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/TheNooodle/MinishootRandomizer/releases/tag/v0.7.0</id>
+    <title>Minishoot Adventures v0.7.0</title>
+    <updated>2026-12-25T11:37:37+00:00</updated>
+    <author>
+      <name>TheNouillet</name>
+    </author>
+    <content>## [0.7.0] - 2026-12-25&#13;
+&#13;
+### Added&#13;
+&#13;
+- A new setting called "Shop Mode" has been added.&#13;
+    - Set how the shops in the game works. Three different values can be set.&#13;
+    - Bounties : Each merchant have a bounty (for example : "Beat the Dungeon 1 boss"). Fulfilling this bounty allows you to obtain the items for free. Logic of shop locations will correspond to the bounty completion. Known, in-logic bounties will show on the map. Known bounties will show a notification when being completed.&#13;
+    - Wallets : Restrict the maximum number of number crystal to 10. Two progressive wallets can be obtained from the pool, first to raise the cap to 50, and then to remove the cap entirely. Standard enemies can now randomly drop super crystals. Logic of shop locations will correspond to wallet accessibility (and will adapt according to the "Shop Cost Modifier" setting).&#13;
+    - Legacy : No changes are made to shops. Every item for sale logically requires the same conditions to beat Dungeon 5 (only in-logic, the items are available for sale just like in the vanilla game).&#13;
+- Adjusted the way the "Academician" and "Ancient Tablets" work :&#13;
+    - When the "Shop Mode" setting is set to either "Bounties" or "Wallets", the "Academician" will exchange Super Crystals for XP Crystals. If the "Shop Mode" setting is set to "Legacy", the "Academician" will preserve their vanilla behavior.&#13;
+    - Initially, the "Academician" will exchange 10 Super Crystals for 10 XP Crystals.&#13;
+    - The more "Ancient Tablets" you have, the more XP Crystals you will get for 10 Super Crystals (5 additional XP Crystals for each "Ancient Tablet").&#13;
+    - Collecting an "Ancient Tablet" will now automatically inscribe lore to the statue near the "Acamedician".&#13;
+    - "Acamedician" and "Ancient Tablet" are now considered "Helpful" instead of "Filler".&#13;
+- A new setting called "Shuffle Merchants" has been added.&#13;
+    - When set to true, randomizes the 3 merchants that are not in town. The corresponding merchants are the Frogger, the Jar, and the Bush Merchant.&#13;
+    - Each shop has an additional location, and the corresponding merchant must be "obtained" in order to use the shop.&#13;
+    - Note : the "Swamp Shop - Extra" location has been moved to the side of the shop, to make way for the new "Swamp Shop - Front item".&#13;
+- A new setting called "Use Key Rings" has been added.&#13;
+    - When set to true, replaces the small keys of each dungeon with a single key ring that gives all the keys of that dungeon.&#13;
+    - The keyrings follow the "Shuffle Small Keys" option : locked in their dungeon if keys are not shuffled, randomized in the world otherwise.&#13;
+&#13;
+### Changed&#13;
+&#13;
+- Some locations and items have been renamed. See [docs/dev/history/0-7-0-renames.md](docs/dev/history/0-7-0-renames.md) for the full list.&#13;
+    - This means that you may have to change your YAML settings file for Archipelago. Refer to the file above for the replacements.&#13;
+- Changed the way goals are handled :&#13;
+    - Removed the locations "Dungeon 5 - Beat the boss" and "Snow - Beat the Unchosen".&#13;
+    - They are replaced by events named "Dungeon 5 boss beaten" and "Unchosen beaten at Snow" respectively.&#13;
+- Fixed the Spirit Tower showing a purple skull icon on the map when accessible, while having the complection goal being set to "Dungeon 5 and Snow".&#13;
+- Fixed the Unchosen Statue at the Abyss Church not being moved when starting a second new save file, while not having restarted the game.&#13;
+- Fixed various problems regarding the APWorld :&#13;
+    - Fixed location and item count mismatch under certain setting combination.&#13;
+    - The APWorld should properly work with Universal Tracker now.</content>
+    <link href="https://github.com/TheNooodle/MinishootRandomizer/releases/tag/v0.7.0"/>
   </entry>
 </feed>
