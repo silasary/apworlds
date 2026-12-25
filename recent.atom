@@ -2,40 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-25T00:20:33.422970+00:00</updated>
+  <updated>2026-12-25T06:18:55.234725+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.55</id>
-    <title>Mental Omega v1.55.0</title>
-    <updated>2026-12-21T21:49:21+00:00</updated>
-    <author>
-      <name>Mental Omega Randomizer contributors</name>
-    </author>
-    <content>- Expanded Archipelago options with catalogue-based exclusions, starting unlocks, unlimited build-limited buildings, final mission reward restrictions, and enemy buff controls.&#13;
-- Fixed Tier 1 starting units and defenses so excluded units are replaced with allowed alternatives where available.&#13;
-- Fixed cloaked Engineers being unable to capture vehicles on affected missions.&#13;
-- Fixed the launcher auto-updater.&#13;
-- Added Yuri Prime’s missing cameo.&#13;
-- Fixed fire rate upgrades for automatic ammunition recharge and updated the displayed recharge stats.&#13;
-- Prevented unintended enemy Yunru production in affected missions.&#13;
-</content>
-    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.55"/>
-  </entry>
-  <entry>
-    <id>https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.3</id>
-    <title>Metroid Fusion v1.23.3</title>
-    <updated>2026-12-21T23:18:08+00:00</updated>
-    <author>
-      <name>StalledStorm</name>
-    </author>
-    <content>## Changed&#13;
-&#13;
-* Changed slightly how Bounce works for the client, to support tracking in poptracker.</content>
-    <link href="https://github.com/StalledStorm/ArchipelagoMine/releases/tag/v1.23.3"/>
-  </entry>
   <entry>
     <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.1.7</id>
     <title>Kingdom Hearts III v2.1.7</title>
@@ -1204,6 +1175,46 @@ These counted checks are gone. Each object now has its own named check, for exam
     <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.0"/>
   </entry>
   <entry>
+    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.0</id>
+    <title>Flipwitch Forbidden Sex Hex v2.0.0</title>
+    <updated>2026-12-23T20:00:47+00:00</updated>
+    <author>
+      <name>Witchybun</name>
+    </author>
+    <content># Flipwitch Forbidden Sex Hex AP Version 2.0.0&#13;
+&#13;
+Happy Late Solstice everyone!  Or Christmas, whatever.&#13;
+&#13;
+  *Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found.  Or cheat idc.*&#13;
+&#13;
+## New Features/Changes&#13;
+&#13;
+- Object Rando: Randomize an area's (Yellow) Honey Blocks and Ladders!  You can't use them without the item.&#13;
+  - Ex: Without Witchy Woods Honey Blocks, no honey blocks can be bounced on, and you fall through them, in the SCENE Witchy Woods (so its unity scene specific right now).&#13;
+    - This means that these items in Slime Citadel, or Shady Sewers, require Fungal Forest and Spirit City respectively, as they share the same scene.  I'll likely try to break up these areas more later.&#13;
+  - Note: There are a few exceptions, to ensure generation.  For example of the above, Goblin Caves start lets the first one work always, as otherwise you have a game with 0 starting locations.&#13;
+- New Crystal Teleport option: Loose!  The items are randomized, but if you find a warp before you get the item, its unlocked to be used for convenience.&#13;
+- Several locations have changed from "Requires Double Jump" to "Requires Angel Feathers", as being able to triple jump or just have feathers allows access.  Ex: the gacha coin on top of the bathrooms in Spirit City so only Angel Feathers is required.&#13;
+- The Fungal Forest path to Tengoku is now labeled as FF, not TG.  The entirety of Tengoku is now labeled as TG, and not TG/AH.&#13;
+  - This should help with confusion on pot locations and the like.&#13;
+- Some logic changes for more pathing options, for interesting pathing or to reduce logic requirements.&#13;
+- APWorld documentation finally!&#13;
+  - Includes installation guide, as well as some basic information on the randomizer, such as setting exceptions and some required tech for logic that might not be obvious to newer runners.&#13;
+&#13;
+## Bugfixes&#13;
+- Fixed Beatrice's questline breaking on Quest for Sex Sensei option.&#13;
+  - This ensures that the cutscene is still forced to play, requiring the particular gender, and you get the appropriate experience from the cutscene for logic.&#13;
+- Fixed bug where the Fairy Bubble shop location would not send on certain setting combinations.&#13;
+- Fixed deathlink causing items to drop.&#13;
+  - The entire current item list is held and iterated through upon reload.&#13;
+  - There is now a 5 second grace period when you die and reload.&#13;
+  - Not guaranteed to work still, you know how it is.&#13;
+  &#13;
+&#13;
+</content>
+    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/tag/v1.0.14</id>
     <title>PAYDAY 2: Criminal Dawn v1.0.4.post11</title>
     <updated>2026-12-23T20:46:13+00:00</updated>
@@ -1699,5 +1710,39 @@ However, UT might be inaccurate when tracking worlds generated before 0.4.11</co
 - Cross bomb usable with only Cluster bomb fixed (maybe)&#13;
 - Popup options in the randomizer menu</content>
     <link href="https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/tag/v1.6.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.5</id>
+    <title>Playrooms v0.4.5</title>
+    <updated>2026-12-25T03:49:44+00:00</updated>
+    <author>
+      <name>IncidiousJacob</name>
+    </author>
+    <content>Version 0.4.5&#13;
+&#13;
+Backwards compatible with earlier apworlds.&#13;
+Requires Basegame version 1.0.5 or newer&#13;
+&#13;
+Added:&#13;
+- Office Invisible walls&#13;
+ - Office: Front Cubicles locks from the entrance to the cubicles, to the back invisible wall&#13;
+ - Office Back Cubicles From the line of cubicles inline with the elevator hallway back&#13;
+ - Office Elevator Hallway locks the elevator hallway leading to the vent&#13;
+- Lexi the cat: two new checks.&#13;
+ - Find Lexi the cat (get close to her).&#13;
+ - Pet Lexi the cat.&#13;
+- Susanne Trap: a new trap. Susanne appears behind you and follows you for 20–30 seconds.&#13;
+  - Walk and she keeps her distance.&#13;
+  - Sprint and she rushes you and catches you. That's a normal death, and sends a Death Link when that's on.&#13;
+  - In cozy mode she only follows, matching your speed, and can't catch you.&#13;
+- Performance settings: new optional settings in BepInEx\config\ap.playrooms.cfg, under [Performance], for PCs that crash from running out of video memory. All are off by default.&#13;
+  - LowVramLighting: caps lightmap memory and frees old lightmaps after each lighting change, such as nightfall.&#13;
+  - LightmapBudgetMB: the cap for that setting, 768 MB by default.&#13;
+  - RenderAtSetResolution&#13;
+  - NoVolumetricFog&#13;
+  - LowerShadows&#13;
+  - HalfTextures&#13;
+ </content>
+    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.5"/>
   </entry>
 </feed>

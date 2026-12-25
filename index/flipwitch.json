@@ -939,6 +939,20 @@
       "title": "Flipwitch Randomizer v1.1.8",
       "version_simple": "1.1.8",
       "world_version": "1.1.8"
+    },
+    "2.0.0": {
+      "created_at": "2026-12-23T20:00:47Z",
+      "description": "# Flipwitch Forbidden Sex Hex AP Version 2.0.0\r\n\r\nHappy Late Solstice everyone!  Or Christmas, whatever.\r\n\r\n  *Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found.  Or cheat idc.*\r\n\r\n## New Features/Changes\r\n\r\n- Object Rando: Randomize an area's (Yellow) Honey Blocks and Ladders!  You can't use them without the item.\r\n  - Ex: Without Witchy Woods Honey Blocks, no honey blocks can be bounced on, and you fall through them, in the SCENE Witchy Woods (so its unity scene specific right now).\r\n    - This means that these items in Slime Citadel, or Shady Sewers, require Fungal Forest and Spirit City respectively, as they share the same scene.  I'll likely try to break up these areas more later.\r\n  - Note: There are a few exceptions, to ensure generation.  For example of the above, Goblin Caves start lets the first one work always, as otherwise you have a game with 0 starting locations.\r\n- New Crystal Teleport option: Loose!  The items are randomized, but if you find a warp before you get the item, its unlocked to be used for convenience.\r\n- Several locations have changed from \"Requires Double Jump\" to \"Requires Angel Feathers\", as being able to triple jump or just have feathers allows access.  Ex: the gacha coin on top of the bathrooms in Spirit City so only Angel Feathers is required.\r\n- The Fungal Forest path to Tengoku is now labeled as FF, not TG.  The entirety of Tengoku is now labeled as TG, and not TG/AH.\r\n  - This should help with confusion on pot locations and the like.\r\n- Some logic changes for more pathing options, for interesting pathing or to reduce logic requirements.\r\n- APWorld documentation finally!\r\n  - Includes installation guide, as well as some basic information on the randomizer, such as setting exceptions and some required tech for logic that might not be obvious to newer runners.\r\n\r\n## Bugfixes\r\n- Fixed Beatrice's questline breaking on Quest for Sex Sensei option.\r\n  - This ensures that the cutscene is still forced to play, requiring the particular gender, and you get the appropriate experience from the cutscene for logic.\r\n- Fixed bug where the Fairy Bubble shop location would not send on certain setting combinations.\r\n- Fixed deathlink causing items to drop.\r\n  - The entire current item list is held and iterated through upon reload.\r\n  - There is now a 5 second grace period when you die and reload.\r\n  - Not guaranteed to work still, you know how it is.\r\n  \r\n\r\n",
+      "download_url": "https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.0/flipwitch.apworld",
+      "has_manifest": true,
+      "hash_sha256": "04e925be5db2439306c9d07bfda9386bbdcf9a021d02e3469f783fc9defd5eb0",
+      "html_url": "https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.0",
+      "size": 76957,
+      "source_url": "https://api.github.com/repos/Witchybun/FlipwitchAPClient",
+      "tag": "2.0.0",
+      "title": "Flipwitch Randomizer v  2.0.0",
+      "version_simple": "2.0.0",
+      "world_version": "2.0.0"
     }
   }
 }

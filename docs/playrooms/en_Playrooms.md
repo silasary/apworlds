@@ -37,7 +37,8 @@ Configurable: fill the final pit, fill all pits, fill X pits, collect X% of all 
 ## Rainbow Hunt
 
 With the *rainbow_hunt* goal, one ball in each of the seven rooms is a **Rainbow Ball** that slowly cycles through
-colours. Its spot is random but fixed per seed. Picking it up sends a check (*[Room] Rainbow Ball*), and you win
+colours. The seed picks which part of each room it's in (the open part, or one hotel room, classroom or walled-off
+area, each equally likely), and the mod puts it at a random spot there. Picking it up sends a check (*[Room] Rainbow Ball*), and you win
 once you've collected *Rainbow Balls Required* of them (1-7, default 5). Every room stays in the seed, and a toast
 reminds you when you enter a room whose Rainbow Ball you haven't found yet. If *Ballie Required for Goal* is on,
 the goal still needs Ballie too.
@@ -45,8 +46,8 @@ the goal still needs Ballie too.
 Rainbow Hunt adds one item, the **Rainbow Scanner Mod**. Once you have it, the scanner outlines a Rainbow Ball in gold
 and plays the shop's purchase sound when its wave reaches one; before that the scanner works as normal. The Rainbow
 Balls in the Backroom, Poolroom, School, Office and Hotel need the Scanner and the Rainbow Scanner Mod in logic
-(the Backroom's and Hotel's also need Crouch). With Hotel Room Locks or School Classroom Locks on, the Hotel's or
-School's Rainbow Ball also needs every hotel key or every classroom key. The Playroom and Waiting Area ones need nothing extra.
+(the Backroom's and Hotel's also need Crouch). A Rainbow Ball in a hotel room, classroom or walled-off area also needs
+that key or unlock. The Playroom and Waiting Area ones need nothing extra.
 
 Rainbow Hunt needs Playrooms 1.0.5 or newer.
 
@@ -131,6 +132,24 @@ With *School Classroom Locks* on (default), the doors of the School's three clas
 arrives: *Classroom Near Entrance Key*, *Classroom Near Ball Vent Key* and *Projector Classroom Key*. Picking up every
 ball in a classroom sends *School: Clean [Classroom]*. The hallways only need School Access; School % checks above
 what they hold need the keys of classrooms holding enough balls. Sparrow 15 sits in the Projector Classroom.
+
+## Office areas
+
+Invisible walls also close off three parts of the Office:
+
+- **Office: Front Cubicles Unlock** opens the doorway to most of the Office (26,920 balls, the Feeding Bowl, Desk
+  Plant and Sparrows 7 and 8). The other two areas are past it, so they need it too.
+- **Office: Back Cubicles Unlock** opens the back cubicles (9,215 balls).
+- **Office: Elevator Hallway Unlock** opens the elevator hallway (6,307 balls, the Tall Plant and Lexi the cat).
+
+The open strip by the entrance holds 7,558 balls. Lexi has two checks: *Find Lexi the cat* (get close to her) and
+*Pet Lexi the cat*.
+
+## Susanne Trap
+
+Susanne appears behind you and follows you for 20–30 seconds. Walk and she keeps her distance; sprint and she rushes
+you and catches you (a normal death, which sends a Death Link if that's on). In cozy mode she only follows, keeping up
+with you.
 
 ## Poolroom pools
 
