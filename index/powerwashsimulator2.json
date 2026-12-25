@@ -179,6 +179,36 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.5.2",
       "version_simple": "0.5.2",
       "world_version": "0.5.2"
+    },
+    "v0.5.3": {
+      "created_at": "2026-12-24T12:30:17-07:00",
+      "description": "## [0.5.3] - 2026-12-24\r\n\r\n### Fixed\r\n\r\n- **Co-op safety**: completing a co-op job your slot hasn't unlocked no longer credits it to your\r\n  world. It used to record level-hunt goal progress and failsafe-send every location in that job.\r\n  All check paths now respect your own unlock state, so checks can't go out of logic even in\r\n  multiplayer. (Multiplayer itself remains best-effort/untested; progress persistence and the\r\n  shuffles are the untested parts.)\r\n- **Shop checks are disabled unless playing on the AP save slot.** A session whose save-slot\r\n  switch never completed (e.g. connecting while already in a job) could direct AP purchases at\r\n  the default save slot, writing equipment unlocks into the vanilla save. Shop checks now require\r\n  the current slot to be the configured AP slot \u2014 even `ap_save_slot = 0` cannot override this.\r\n  The mismatch is logged once and the F8 panel shows \"(inactive: not on the AP save slot)\" on the\r\n  shop line. Vanilla purchases with your own money behave as vanilla on any slot.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.3/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "84a5913909e45b62541c4f7a78d7a7a0d1f21b8f67fc6054a28b7b406de4dbc5",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 75399,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.3",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.3",
+      "version_simple": "0.5.3",
+      "world_version": "0.5.3"
+    },
+    "v0.5.4": {
+      "created_at": "2026-12-24T16:04:11-07:00",
+      "description": "## [0.5.4] - 2026-12-24\r\n\r\n### Fixed\r\n\r\n- **A permanent shop deadlock could block all remaining shop checks** (reported by a tester):\r\n  a washer and its own cheaper attachments could deadlock each other \u2014 buying the washer\r\n  required its attachments' checks first (cheapest-first ordering), while each attachment\r\n  required the washer first (equipment dependencies). Every remaining item sat behind that pair,\r\n  unreachable with balance to spare, and the seed could never recover.\r\n  Purchase ordering now uses **effective cost**: an attachment sorts after the washer it fits\r\n  (matching the APWorld's logic, which already modeled it this way), so washers become buyable\r\n  before their own attachments. No seed regeneration needed \u2014 existing seeds recover with the\r\n  mod update. This bug was reachable since 0.3.0, so players with Shop Checks enabled should\r\n  update.\r\n\r\n### Added\r\n\r\n- **Shop state dump** (F8 panel, behind the `shop_dump_button` preference, default off): logs the\r\n  balance breakdown and every shop item with the exact reason it cannot be bought right now \u2014\r\n  the debugging tool that pinpointed the deadlock. Turn it on when reporting shop issues.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.4/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "f653f1935ad56960780fce579eb834e84b01bdf93438a4103f5cd455ffb4c1e1",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.4",
+      "minimum_ap_version": "0.6.7",
+      "size": 75399,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.4",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.4",
+      "version_simple": "0.5.4",
+      "world_version": "0.5.4"
     }
   },
   "webworld_theme": "grass"

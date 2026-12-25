@@ -34,20 +34,22 @@ without stopping multiworld generation.
 ## How do I use it?
 
 Every entry consists of 3 to 5 arguments:
-- `map` determines which map (i.e. which encounter table) this entry should be placed into. 
+- `map` determines which map(s) (i.e. which encounter table) this entry should be placed into. 
   You can find a list of all map names [here](plando%20lists.md#all-map-names).
   The map names must match the names on that site exactly (except for casing).
+  You can either write a single map or a list of map.
 - `seasons`/`season` is an optional argument that determines which season(s) this entry should be placed into. 
   However, not all maps support different encounters for different seasons. 
   You can find a list of all maps supporting different seasons 
   [here](plando%20lists.md#maps-that-support-having-different-seasons).
   If the map does not support different seasons, you **have to omit** this argument.
   Else, you can either write a single season or a list of seasons.
-- `method` determines which encounter method this entry should be placed into. 
+- `method` determines which encounter method(s) this entry should be placed into. 
   Allowed method names are `Grass`, `Dark grass`, `Rustling grass`, `Surfing`, `Surfing rippling`, 
   `Fishing`, and `Fishing rippling`.
   Note that the floor of caves/dungeons/etc. count as `Grass` and dust clouds 
   and flying Pokémon's shadows count as `Rustling grass`.
+  You can either write a single method or a list of methods.
 - `slots`/`slot` is an optional argument that determines the exact slot(s) of the entry in the specified method.
   You can either put in a single number, a list of numbers, or omit this argument.
   If omitted, this entry will be placed into all slots of the specified method.
@@ -71,33 +73,39 @@ but it will also not be considered in logic and give no warning or error message
 Pokemon Black and White:
   ...
   encounter_plando:
-    - map: Route 1
-      method: Grass
-      species: Blastoise
-    - map: Route 8
-      season: Summer
-      method: Surfing
-      slot: 4
-      species: Liligant
-    - map: Twist Mountain (Upper Level)
-      seasons:
-        - Spring
-        - Winter
-      method: Grass
-      slots:
-        - 0
-        - 2
-        - 4
-        - 6
-        - 8
-        - 10
-      species:
-        - Snorlax
-        - Snorlax
-        - Dragonite
-        - Bidoof
-        - None
-        - None
+
+  - map: Route 1
+    method: Grass
+    species: Blastoise
+
+  - map: Route 8
+    season: Summer
+    method: Surfing
+    slot: 4
+    species: Liligant
+
+  - map:
+    - Twist Mountain (Upper Level)
+    - Twist Mountain (Middle Level)
+    - Twist Mountain (Lower Level)
+    seasons:
+    - Spring
+    - Winter
+    method:
+    - Grass
+    - Rustling grass
+    slots:
+    - 0
+    - 2
+    - 4
+    - 6
+    - 8
+    - 10
+    species:
+    - Dragonite
+    - Bidoof
+    - None
+    - None
 ```
 
 # Custom encounter rates guide

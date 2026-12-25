@@ -1,9 +1,12 @@
 # Tevi
 
 ## Latest
-- <a href="https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/download/v1.6.5/tevi.apworld">Latest Version (0.7.6)</a>
+- <a href="https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/download/v1.6.6/tevi.apworld">Latest Version (0.7.7)</a>
 
 ## All Versions
+
+#### v0.7.7
+- <a href="https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/download/v1.6.6/tevi.apworld">https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/download/v1.6.6/tevi.apworld</a>
 
 #### v0.7.6
 - <a href="https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/download/v1.6.5/tevi.apworld">https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/download/v1.6.5/tevi.apworld</a>

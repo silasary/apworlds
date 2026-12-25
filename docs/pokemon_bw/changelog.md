@@ -1,6 +1,23 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 0.4.11
+
+- Removed duplicate goals when combined
+- Fixed Dexsanitysanity location groups containing invalid locations when that plugin is not installed
+- Small preparations for the next major update
+- Expanded Encounter Plando to allow defining multiple maps and methods at once
+- Fixed Encounter Plando ignoring merged slots
+- Fixed the battle girl on Tubeline Bridge never appearing again after the Ghetsis cutscene
+- Made fishing have a 100% bite rate if wild pokémon are randomized
+- Fixed the TM/HM Hunt NPC incorrectly saying that HM01 is missing while it's actually any of TMs 93-95 missing
+- Fixed incorrect logic on Undella Bay fishing encounters
+- Added the TM/HM Scientist and the Legends Ranger to the APhone
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 0.4.0
+However, UT might be inaccurate when tracking worlds generated before 0.4.8
+
 ## 0.4.10
 
 - Fixed the Professor Juniper cutscene in Desert Resort repeatedly being played, preventing the player to go into Relic Castle

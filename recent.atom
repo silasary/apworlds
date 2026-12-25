@@ -2,161 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-24T18:19:09.345594+00:00</updated>
+  <updated>2026-12-25T00:20:33.422970+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.2</id>
-    <title>Lethal Crisis v0.1.0.post6</title>
-    <updated>2026-12-21T18:31:46+00:00</updated>
-    <author>
-      <name>HyperGeek</name>
-    </author>
-    <content>Quick patch to avoid sending double quotes to LC. These interfere with the game's ability to write its saves (which is easy enough to work around), but they also seem to do something weird to how it tracks how long Clarino has been dead, which is weird and would require some extra work to get around.&#13;
-&#13;
-This is strictly a patch to the APWorld, so you _will_ need to replace that, but you shouldn't need to re-patch Lethal Crisis.</content>
-    <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.2.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/galdiuz/archipeladoku/releases/tag/v2026.12.22</id>
-    <title>Archipeladoku v2026.12.22</title>
-    <updated>2026-12-21T20:13:43+00:00</updated>
-    <author>
-      <name>Galdiuz</name>
-    </author>
-    <link href="https://github.com/galdiuz/archipeladoku/releases/tag/v2026.12.22"/>
-  </entry>
-  <entry>
-    <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0</id>
-    <title>Refunct v2.2.0</title>
-    <updated>2026-12-21T20:34:25+00:00</updated>
-    <author>
-      <name>Spineraks</name>
-    </author>
-    <content>## Refunct 2.2.0: new Trollfunct minigame!&#13;
-A new minigame which is just a standard normal minigame in which you have to hit 10 buttons.&#13;
-I've made sure it's possible to be completed. Because I mean why wouldn't it be haha</content>
-    <link href="https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.2</id>
-    <title>Ratchet &amp; Clank 3 v0.8.2</title>
-    <updated>2026-12-21T20:54:58+00:00</updated>
-    <author>
-      <name>Taoshi</name>
-    </author>
-    <author>
-      <name>1theory</name>
-    </author>
-    <author>
-      <name>AmondoVagyok</name>
-    </author>
-    <author>
-      <name>Myth197</name>
-    </author>
-    <author>
-      <name>Yuxia228</name>
-    </author>
-    <content>## RaC3 APWorld v0.8.2
-
-**Branch:** staging  
-**Date:** 2026-12-21 21:04 UTC
-
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;📜 Summary (235 changes since v0.8.1)&lt;/strong&gt;&lt;/summary&gt;
-
-- RAC3: Fix level restoration test (cc70d0b58)
-- RAC3: Flush received item writes before marking items as processed (541387125)
-- RAC3: Fix vendor previews resetting weapon levels in server side saves (f60322226)
-- RAC3: Increase default client update rate to 20 Hz and make Metropolis dropship shortcut independent of update speed (73f2465cf)
-- RAC3: Fix !collect incorrectly completing prerequisite locations on reconnect (85791a93c)
-- RAC3: VR Gadget Training skill point and Bash the Bug skill points to challenge descriptions (09c4b3195)
-- RAC3: Clarify Titanium Bolt rewards in VR challenge descriptions (20ca4865a)
-- RAC3: Add special case for blackwater city completion text to talk about requring all 3 missions to be completed (34eb1f27e)
-- RAC3: Fix Vehicle 1 HP Challenge interfering with Death Link by accounting for pending float writes (778036e39)
-- RAC3: Fix server side saves not restoring health when saved with 10 HP (776347a06)
-- RAC3: Fix traps remaining active after pending writes are discarded (5cfc0be56)
-- RAC3: Fix incorrect JP Progressive OmniWrench offsets on Phoenix Rescue and Holostar (71e65164d)
-- RAC3: Fix invalid weapon level IDs causing server side save corruption and Weapon Level-Up filler errors (6d8130987)
-- RAC3: Delay No Ammo Trap and fix server side ammo saving during Cycling Weapons challenges (eca7bbc70)
-- RAC3: Make Monkeying Around skillpoint obtainable with the lightsaber and standstill throws (90436baa8)
-- RAC3: Fix server side save errors when falling back to health and weapon levels without a previous save (ce886ae5c)
-- RAC3: Fix rulebuilder logic oversight about weapon challenges on NG+ (36f517517)
-- RAC3: Check for updates if non-dev build (503479a41)
-- RAC3: Formatting, Spelling and Clean-up (9ed95b955)
-- RAC3: Use extended character set for accented characters rather than removing them and move message to code cave if longer than 256 bytes (f28141ef6)
-- RAC3: Clear pending writes if the client disconnects in any way (45d907d51)
-- RAC3: Dont force respawn for halo jump if prologue is completed (e33d36e31)
-- RAC3: Remove clank during Klunk fight and fix ship teleport not working after Klunk has been defeated (5c139fefe)
-- RAC3: Switch player pointer to something that doesnt change when using the tyhrraguise (0358d0501)
-- RAC3: Fix inconsistent notification durations on PAL compared to NTSC (a31104a65)
-- RAC3: Fix softlock death link message for PAL (3643228c5)
-- RAC3: Fix wrong option mentioned in handle not enough locations function (1014e22c3)
-- RAC3: Rewrite the en_Ratchet and Clank 3.md file completely (b17f403ae)
-- RAC3: Prevent 0 health and invalid weapon ids to enter server side save (854855b07)
-- RAC3: Fix deathlink for turret on Marcadia and Metropolis Rangers (4a1b3a584)
-- RAC3: Fix 1 hp not properly saying 1/100 on some vehicles on some planets (a4c82dd69)
-- RAC3: Fix Progressive OmniWrench equip bypass and Wrench Only Trap without a wrench (2a071f84b)
-- RAC3: Remove the new obsolete softlock prevention from collect (096d459dc)
-- RAC3: Update setup guides to mention that you should not use a patched iso from other mods (347f7ff20)
-- RAC3: Remove titanium bolts items from the item pool if titanium bolt goal is set to 0 (41932d401)
-- RAC3: Patch out the annoying "You got the Tyhrra-Guise!" message (4e4f6e329)
-- RAC3: raise warning if invalid weapon ids are detected in weapon exp cycler (538a77279)
-- RAC3: Use batching for reading of location addresses (018dd797d)
-- RAC3: Add Phoenix Rescue Refractor Door and Command Center Refractor door and Marcadia T bolt refractor door to Refractor Speedup (9f717f8d6)\n- ...and 35 more commits.
-
-&lt;/details&gt;
-
-**Full changelog and compare**: https://github.com/Taoshix/Archipelago-RaC3/compare/v0.8.1...v0.8.2
-
-### [Setup Guide](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/setup_en.md)
-
-### Notes
-This release was automatically generated from the **staging** branch.  
-Latest (main) releases are recommended, as pre-releases (staging) may contain experimental or in-progress changes.
-
-### If a location is broken and does not get sent out
-Go to the server console (locally or via the Archipelago room page) and run:  
-`/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`
-</content>
-    <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta3</id>
-    <title>Crash Team Racing v0.3.0b3</title>
-    <updated>2026-12-21T21:35:59+00:00</updated>
-    <author>
-      <name>Dowlle</name>
-    </author>
-    <content>## Discord
-
-[Appie's Games](https://discord.com/invite/HxXy4mKQ5E)
-
-CTR Archipelago 0.3.0-beta3 is up for testing. v0.2.4 stays the current stable release. [CTR release notes on AP-Pie](https://beta.ap-pie.com/ctr/releases)
-
-- Randomize time crates on original and custom tracks. Try Risky or Chaos, set your own odds or choose how often crates change during a race.
-- Find up to five Progressive Time Crates for longer freezes and smaller penalties. The FREEZE countdown now sits beside TIME.
-- Relic requirements now account for difficulty, Boost and individual kart stats. Easy logic never requires a Platinum time.
-- Search the custom track Library, filter by race mode and find the version an older room needs.
-- Open **This Seed** to see which track files you're missing and download the ones available in game.
-- Save and share custom track collections, export them to YAML or use short track names directly in your YAML.
-- Set `cup_track_variety` to `prefer_unique` to reduce repeats across cups.
-- Play Solo now puts new seed and import options above your saves. Choose **New seed with same settings** in room Details to play again.
-- Press Square on the Play Solo review screen to preview warp pads before generating a seed.
-- Reusing an Adventure slot for a different seed now starts you on N. Sanity Beach.
-- View received hints in the tracker and see which race or cup leg to visit for a 10 Wumpa check.
-- Spot a pickup you can't reach? Press Square in **Tracker → Checks** to report it.
-- Under **Options → Authoring**, you can share AI racing lines, Relic attempts and pickup reports. Each option starts off.
-- TV World now shows letters in pickup order (C, R, T). Updated the North Pole jump requirement and pickup rules on 18 custom tracks, including Sunken Sprint.
-- Improved rendering and tracker performance. More custom track files are checked in the background.
-- Fixed a rare Itemsanity seed generation failure. The game now warns you if it can't save settings or controls.
-
-Download beta3 manually and unpack it into a fresh folder. Both the Windows ZIP and Linux x86 tarball include Play Solo and the matching APWorld. Use the beta3 client and APWorld together for new seeds. Finish existing rooms with your previous build. [Setup instructions for this build](https://github.com/dowlle/ctr-native-ap/blob/4b77e20a2d3e121ee1140a23410bc3e277902c63/SETUP.md)
-</content>
-    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta3"/>
-  </entry>
   <entry>
     <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.55</id>
     <title>Mental Omega v1.55.0</title>
@@ -1747,5 +1597,107 @@ A YAML with `map_tracker: in_logic` was read as `all` in 1.1.0. It now does what
 online network, Linux and the Steam Deck.&#13;
 </content>
     <link href="https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/WolfBoi008/One-More-Night/releases/tag/3.3.0</id>
+    <title>Manual_OneMoreNight_WolfBoi008 v3.3.0</title>
+    <updated>2026-12-24T20:50:01+00:00</updated>
+    <author>
+      <name>WolfBoi008</name>
+    </author>
+    <content># Known Issues&#13;
+None for now...&#13;
+# Changelog&#13;
+- **Added all content that was added in the 2026 Holiday update.**&#13;
+  - **Added a new Goal Option: Spreading Holiday Cheer.**&#13;
+  - Added Gift Quota Threat.&#13;
+    - Also comes with a few Checks related to it.&#13;
+  - Added Jolly State of Mind.&#13;
+  - Added 6 new Flashlight Skins.&#13;
+    - Also renamed a few of them to make it clear which Flashlight Skins are which.&#13;
+- Removed some Placeholder content.&#13;
+- Added Broken Difficulty as Placeholder content until it's functional in-game.&#13;
+- Made some logic adjustments due to State of Mind changes. May be reverted if accidentally made incorrect.&#13;
+- Changed the Custom Presets Option to use `OptionList` instead of `OptionSet`, which should make the four choices appear in the intended order in the Template YAML.</content>
+    <link href="https://github.com/WolfBoi008/One-More-Night/releases/tag/3.3.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.3</id>
+    <title>MONOMOON v0.2.2.post2</title>
+    <updated>2026-12-24T21:55:17+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content># Changlog&#13;
+- Fixed logic in waterworks&#13;
+&#13;
+Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with versions 0.2.x)</content>
+    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.11</id>
+    <title>Pokemon Black and White v0.4.11</title>
+    <updated>2026-12-24T22:40:17+00:00</updated>
+    <author>
+      <name>BlastSlimey</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+- Removed duplicate goals when combined&#13;
+- Fixed Dexsanitysanity location groups containing invalid locations when that plugin is not installed&#13;
+- Small preparations for the next major update&#13;
+- Expanded Encounter Plando to allow defining multiple maps and methods at once&#13;
+- Fixed Encounter Plando ignoring merged slots&#13;
+- Fixed the battle girl on Tubeline Bridge never appearing again after the Ghetsis cutscene&#13;
+- Made fishing have a 100% bite rate if wild pokémon are randomized&#13;
+- Fixed the TM/HM Hunt NPC incorrectly saying that HM01 is missing while it's actually any of TMs 93-95 missing&#13;
+- Fixed incorrect logic on Undella Bay fishing encounters&#13;
+- Added the TM/HM Scientist and the Legends Ranger to the APhone&#13;
+&#13;
+### Is this version compatible with older multiworld slots and save files?&#13;
+Yes, back to 0.4.0&#13;
+However, UT might be inaccurate when tracking worlds generated before 0.4.11</content>
+    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.11"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.8</id>
+    <title>HoloCure v0.2.8</title>
+    <updated>2026-12-24T22:49:27+00:00</updated>
+    <author>
+      <name>PippleCultist</name>
+    </author>
+    <content># Improvements&#13;
+&#13;
+- Fix item level location option not disabling the corresponding locations when disabled&#13;
+&#13;
+# Latest Holocure Version Tested: 0.7.1746645739</content>
+    <link href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.8"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/tag/v1.6.6</id>
+    <title>Tevi v0.7.7</title>
+    <updated>2026-12-24T22:52:41+00:00</updated>
+    <author>
+      <name>BlackSoulKnight</name>
+    </author>
+    <content>## Change Log&#13;
+&#13;
+### Apworld&#13;
+- removed Options: `Open Morose`, `Popup X`&#13;
+&#13;
+### Logic&#13;
+- Morose City from Teleporter -&gt; logic removed because blocks are not there anymore&#13;
+- Verdazure Sea West - Money Room X: 17 Y: 19 fixed -&gt; removed Cluster bombs&#13;
+- Magma Depths Parkour room possible with slide instead of slide + airy powder&#13;
+&#13;
+### Universal Tracker&#13;
+- Player Tracking added&#13;
+- some enemy shards moved to a nearby room (only visual)&#13;
+&#13;
+### Client&#13;
+- more teleporter scattered around (no items to unlock them)&#13;
+- Cross bomb usable with only Cluster bomb fixed (maybe)&#13;
+- Popup options in the randomizer menu</content>
+    <link href="https://github.com/BlackSoulKnight/Tevi_Randomizer/releases/tag/v1.6.6"/>
   </entry>
 </feed>

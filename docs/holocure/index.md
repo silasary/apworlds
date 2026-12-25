@@ -4,7 +4,7 @@ HoloCure is a game inspired by Vampire Survivors with the Hololive Production St
 
 
 ## Downloads
-- <a href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.7/holocure.apworld">Latest Version (0.2.7)</a>
+- <a href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.8/holocure.apworld">Latest Version (0.2.8)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

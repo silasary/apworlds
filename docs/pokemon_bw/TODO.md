@@ -1,15 +1,22 @@
 # Important stuff
 
+for 0.5.0 branch:
+- update option guides with b2w2 backport stuff
+- check whether encounter plando still works with encounter logic rework
+- small change in route 3 connections
+- undella bay fishing logic
+
 apworld
+- fuzz it from time to time again
 - specialized unittests for rando modifiers
 - correlate mods in move data rando not working? => Special unit test cases
 - Keep levels and amount still broken, see unittests
-- route 17 trainer apparently vanilla levels despite distance and sphere scaling
 - black city map id needs to be changed for tracker, because 0 is bad
 - progressive power modifier "resets" halfway through
 - snippet disassembler for script disassembler
 - rare encounters threshold for logic, default at 8
 - switch from ndspy to apnds
+- more npcs onto the aphone
 
 rom
 - trainer flags setzen lassen wo es in den scripts fehlt und dann besiegte trainer IDs ins datastorage
@@ -33,18 +40,15 @@ both
 - import plugin packages and classes while the main apworld itself is getting imported
 - any options with custom code should bundle error messages instead of raising immediately
 - add nested randomness to plando values
+- dex syncing between clients playing the same slot
+- some option with encounter chances
 - rom script changes, some to comply with regions rework:
   - inject item receiver into code that executes AP menu script
   - Go Home button (only after all rom changes listed below are implemented)
   - ############################
   - various events force-teleporting you should be removed
   - cheren+bianca after ghetsis in nuvema town are set to in front of the lab if not triggered immediately
-  - accumula guards send you both ways
   - move striaton gym guide a bit south
-  - striaton parcel man send both ways
-  - route 3 line of pokemon, cleared after wellspring cave events
-  - make n in nacrene trigger independently of nacrene stuff, but together with cheren
-  - pinwheel shadow triad member send both ways
   - move rumination field rocks a bit
   - waking up the desert resort statues says "It was a Darmanitan" -> Change to actual pokemon name
   - relic castle 1f worker send both ways
@@ -82,6 +86,9 @@ both
 - too many pokemon for a trainer written into patch file
 - frequent white screens in player room
 - loot sack grunts broken? apparently not moving even after beating lenora
+- wild pokémon with forms apparently check all forms immediately?
+- route 17 trainer apparently vanilla levels despite distance and sphere scaling
+- palex report of mesprit being caught but never put into datastorage for tracker
 
 # Spreadsheet and sync bugs list because I don't know where else to put them
 
