@@ -209,6 +209,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.5.4",
       "version_simple": "0.5.4",
       "world_version": "0.5.4"
+    },
+    "v0.5.5": {
+      "created_at": "2026-12-25T12:47:27-07:00",
+      "description": "## [0.5.5] - 2026-12-25\r\n\r\n### Fixed\r\n\r\n- **The F8 panel keybind now works.** The game is InputSystem-driven, so legacy\r\n  `Input.GetKeyDown` threw on every call and the panel toggle never fired (this explains why\r\n  the keybind appeared broken since the first release). Panel keys now fall back to the new\r\n  Input System \u2014 the same approach UnityExplorer uses.\r\n- **Universal Tracker: the start map no longer changes on every tracker load.** UT regenerates\r\n  with a fresh random seed each time, so the world's randomized values were re-rolled per load.\r\n  The starting job (and randomized goal levels/amounts for level hunts) are now recovered from\r\n  slot data during regen. Apworld-only fix: update the APWorld and reconnect UT \u2014 no mod update\r\n  or seed regeneration needed.\r\n\r\n### Changed\r\n\r\n- UT's regen hooks were verified with the Archipelago fuzzer (options and randomized-value\r\n  recovery included in the fuzzed generation paths).",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.5/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "bc6d0aa55c47c3da6264aa135f527fa396b9487190ab6e866d6af0993dcf94b9",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.5",
+      "minimum_ap_version": "0.6.7",
+      "size": 75773,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.5",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.5",
+      "version_simple": "0.5.5",
+      "world_version": "0.5.5"
     }
   },
   "webworld_theme": "grass"

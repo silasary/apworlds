@@ -50,6 +50,10 @@ After loading an older save, the client re-sends exactly the items that save is 
   position in the game. Hover over a room or door for details. With `key_map_shortcuts`, buttons
   take Jill straight to any typewriter room you have already visited (the screen fades to black,
   then she is there). With `boss_rush`, each boss room shows its boss until that boss is dead.
+- **The game's own map** uses the Key Map's door colours too: red means you can't open it yet, the key's colour means you have
+  the key, and dark green is a one-way door. Other doors keep the game's colours. A key on the map names the colours of the floor you
+  are looking at. With `tyrant_stalker`, a red skull shows where
+  the Tyrant is (grey while he is down).
 
 ## Client commands
 
@@ -71,6 +75,7 @@ After loading an older save, the client re-sends exactly the items that save is 
 | `/borderless on\|off` | Borderless fullscreen. |
 | `/overlay on\|off` | On-screen messages over the game. |
 | `/tracker on\|off` | Show or hide the Tracker, Items and Key Map tabs. |
+| `/gamemap on\|off` | Door colours and the stalker on the game's own map. |
 | `/unstick` | If Jill is stuck after loading a save (fixed camera, no inventory). |
 | `/testtrap <name>` | Try a trap on yourself; nothing is sent to anyone. |
 | `/adopt` | Mark the loaded save as this seed's, if the client does not recognise it. |

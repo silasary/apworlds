@@ -5,7 +5,7 @@ Every item pickup is shuffled into the multiworld.
 
 
 ## Downloads
-- <a href="https://github.com/TessarionAM/ResidentEvilHD-Archipelago/releases/download/0.9.36/re1hd.apworld">Latest Version (0.9.36)</a>
+- <a href="https://github.com/TessarionAM/ResidentEvilHD-Archipelago/releases/download/0.9.37/re1hd.apworld">Latest Version (0.9.37)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
