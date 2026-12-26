@@ -2,49 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-26T06:24:07.214362+00:00</updated>
+  <updated>2026-12-26T12:15:36.360903+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.7a</id>
-    <title>Jet Set Radio Future v1.0.0.post8</title>
-    <updated>2026-12-22T10:15:38+00:00</updated>
-    <author>
-      <name>rvanmatre50</name>
-    </author>
-    <content>## JSRF Unleashed + Archipelago &#13;
-&#13;
-JSRF Unleashed 0.6.11 with the JSRF Archipelago client built in, now with a **tracker**. It works with seeds made with `jsrf.apworld` **v1.5a**, as before.&#13;
-&#13;
-### New: the tracker&#13;
-Open it with **Archipelago › Tracker…** or **F4** (F4 again closes it). It opens a window beside the game that updates by itself while you play.&#13;
-- **Top:** your goal's progress (Tower Unlock, Graffiti Souls, tag spots, Street Challenges, or Jet ranks).&#13;
-- **Left:** every area, with how many checks you can get now and how many are left. It also says whether the area is locked, has no way in yet, or has its Mystery Tape.&#13;
-- **Right:** the selected area's checks, with soul numbers as the wiki counts them:&#13;
-  - **green:** your items let you get it now (the apworld's own rules);&#13;
-  - **red:** not yet, with the reason;&#13;
-  - **amber:** found in the game, waiting for its area's Unlock;&#13;
-  - **grey:** done.&#13;
-- **Buttons:**&#13;
-  - **All** or **Can get now**;&#13;
-  - **Hide done**;&#13;
-  - **Always on top**, which keeps it over the game, also in full screen.&#13;
-&#13;
-### Playing&#13;
-1. Download **JSRF-Unleashed-Archipelago-0.6.11-ap2-windows-x86_64.zip** below and unzip it anywhere. If you have alpha 1, use a new folder, or replace the old folder's files: your settings and saves aren't in the download.&#13;
-2. Run **JSRF Unleashed.exe**. The first time, Windows may warn about an unsigned program: click **More info**, then **Run anyway**. Then point it at your own copy of Jet Set Radio Future (USA).&#13;
-3. **Archipelago › Connect…**: enter the server, your slot name and the password.&#13;
-4. Start a New Game in an empty save slot.&#13;
-&#13;
-You still need Archipelago with `jsrf.apworld` v1.0a to make your YAML and to generate. Playing needs only this download.&#13;
-&#13;
-This is an early alpha, played on Windows only. It is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed), so please report problems in this repository's Issues, with your `last-run.log`, and not to JSRF Unleashed.&#13;
-&#13;
-The source is in this repository's [`jsrf-unleashed`](jsrf-unleashed) folder, with how to build it.</content>
-    <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.7a"/>
-  </entry>
   <entry>
     <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0-rc1</id>
     <title>DOOM Eternal v0.9.0rc1</title>
@@ -1911,5 +1873,38 @@ Thank you for testing, sharing saves and circling map squares for me! Please kee
 - The client now makes sure that it is applying patches and items to games with the ID SLUS-21820&#13;
 - Fixed a bug where the "Spyro Elements Handling" option would be overwritten by "Cynder Elements Handling" when the options were passed into Universal Tracker, which led to improper tracking in some cases</content>
     <link href="https://github.com/IcyPenguin28/DotDAP/releases/tag/0.3.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha1</id>
+    <title>Crash Team Racing v0.4.0a1</title>
+    <updated>2026-12-26T09:34:23+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord | ALPHA 1 • TESTING ONLY
+
+**This is an early test build. Bugs may block progression, and saves may stop working in later builds.** [Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E).
+
+Prefer the previous beta? [Download CTR Archipelago 0.3.0-beta3](https://github.com/dowlle/ctr-native-ap/releases/tag/v0.3.0-beta3).
+
+Extract into a **new folder**. Start a **new room and save slot**. Finish existing games with your previous version. Both platform downloads include Play Solo and the matching APWorld.
+
+### Changes since beta3
+
+- Moved to CTR Expanded and doubled the Play Solo presets from four to eight.
+- Added racer teams, custom rivals, progressive drift boosts and grids of up to 16 karts.
+- Separated timed Relic checks from the Relic item pool and removed their stat requirements.
+- Updated Hit Character logic, grouped shared checks in the tracker and restored Kart Setup during races.
+- Added new crystal layouts for The North Bowl, Parking Lot and Lab Basement, and updated Cortex Vortex to 1.2.0.
+
+### Known issues
+
+- Seed generation can occasionally stop with a FillError. Generate again with a new seed. A fix is planned after alpha1.
+- The three new crystal arenas have only had automated test drives. Tell us if a crystal is hard to reach or a time limit feels wrong.
+
+Cortex Vortex by Lockheart is the only bundled custom track. No custom racers are included. [Full release notes on AP-Pie](https://beta.ap-pie.com/ctr/releases)
+
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha1"/>
   </entry>
 </feed>

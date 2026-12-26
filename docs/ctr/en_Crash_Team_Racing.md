@@ -62,6 +62,19 @@ every item comes back to you, so most of your checks will give you a
 progressive item. If the seed does not have enough locations for them,
 generation stops with an error that suggests which options to change.
 
+### Slide boosts and Blue Fire
+
+Max Powerslide Boosts sets how many boosts one powerslide can give, and
+Progressive Powerslide makes them items: one per slide boost, for everybody, for
+each racer, or as part of the Progressive Boost items. Blue Fire can come from
+super turbo pads, from every turbo pad, or from both in two steps, and Blue Fire
+Upgrades gives it items of its own. A slide boost item works once the racer has
+boost, and a Blue Fire item once they have Ultimate Sacred Fire.
+
+A check that needs boost, Ultimate Sacred Fire or Blue Fire then also needs one,
+two or three slide boosts from the same racer, but never more than Max
+Powerslide Boosts.
+
 ### Logic Difficulty
 
 Boss races always need your first boost, and more if their track needs it.
@@ -69,7 +82,8 @@ Oxide Station needs Ultimate Sacred Fire to finish unless Shortcut Knowledge
 is `hard`. Cortex Vortex always needs Ultimate Sacred Fire.
 
 Platinum Time Trials need two boosts on `easy` and `medium`, and three on
-`easy` with Progressive Boost: Blue Fire on. `hard` keeps each track's own
+`easy` with Progressive Boost: Blue Fire on. With separate super pad and all pad
+upgrades it is the last one on tracks without a super turbo pad. `hard` keeps each track's own
 Platinum requirement.
 
 ### Hit Character Checks
@@ -81,6 +95,28 @@ Slide Coliseum or Turbo Track. When that race is not in your seed, Keys
 unlock the racer instead: Fake Crash at 1 Key, Penta Penguin at 2, N. Tropy at
 3 and N. Oxide at 4. Up to three unlocked racers join a race, and racers you
 have not hit yet get a seat first.
+
+### Relic time checks
+
+Each eligible Relic Race awards Sapphire and Gold time checks by default.
+Platinum is optional. This example keeps Sapphire, skips Gold and adds
+Platinum, even if the item pool has no Platinum Relics.
+
+```yaml
+relic_time_checks:
+  sapphire: true
+  gold: false
+  platinum: true
+```
+
+In an older YAML, setting the number of Gold Relics to zero also removed
+Gold time checks. For a new room, set `gold: false` under `relic_time_checks`
+to keep those checks off. A smaller item count no longer selects a random
+subset of races. Existing rooms keep their original selection.
+
+The base Relic counts in `item_pool` still govern what gates and goals can
+ask for. You can keep Relic items and turn off all three time checks if
+there are enough other checks for your items. Perfect has its own switch.
 
 ### Relic Race Perfect Checks
 
@@ -158,6 +194,12 @@ checks with it. With Progressive Boost on, its finish checks need two Progressiv
 Boosts. On its own pad the Trophy Race and CTR Challenge are two laps and the
 Relic Race is three; cup races follow the cup lap setting.
 
+### Skin Unlocks
+
+Installed skins are free to use. A skin you list in `skin_unlocks`, with the `id`
+from its character.ini and a name, becomes a filler item instead: you can pick it
+once you have `Skin: <name>`. Nothing you need is behind a skin.
+
 ### Racer-Locked Warp Pads
 
 A pad can only take a lock if the seed randomized its requirement, so the
@@ -171,6 +213,16 @@ unlock. He still races against you in his boss races, and in ordinary races
 once Hit Character adds him to the field.
 
 ### Trap Weights
+
+The three Expanded traps start at weight 0. Give a trap a positive weight to
+include it. `classic_gta` rotates an overhead camera with your kart.
+`wrong_kart_game` charges a boost while drifting once you have a slide boost.
+`tilt_panic` rolls the camera and pulls your kart sideways, even in the air.
+The camera traps can be visually intense. They follow your local Trap Duration.
+
+The separate `allow_chaos` option lets you opt into random visual effects in
+the AP hub for this session. It defaults to off. This permission never enables
+the weighted AP traps by itself.
 
 The keys are `icy_road`, `low_gravity`, `forced_usf`, `forced_boost`,
 `first_person`, `wumpa_wipeout`, `flatten`, `item_reroll`, `forced_use`,
@@ -221,6 +273,59 @@ are never changed to make a seed work: a rule that cannot work stops
 generation with an error that names the pad, the item and the count. The
 option needs randomized or random_without_4_keys unlock requirements, and
 random_without_4_keys refuses a rule of 4 Keys.
+
+### Warp Pad Tracks
+
+Put chosen tracks on chosen warp pads. Everything else is drawn around them:
+
+```yaml
+cortex_vortex_track: in_pool
+custom_tracks: [garden-speedway]
+warp_pad_tracks:
+  Crash Cove: cortex-vortex
+  "Roo's Tubes": garden-speedway
+  Hot Air Skyway: Coco Park
+```
+
+Pads take the same names as in Warp Pad Rules, tracks the same names as in
+Required Entries. The track has to be one your seed can use, and goes on one pad
+only. Crystal Challenge and Gem Cup pads take a track only with Pad Placement on
+shuffle. With vanilla Pad Placement the original tracks stay on their own pads.
+
+### Hub Gate and Garage Requirements
+
+`hub_gate_requirements: randomized` gives the doors to Gemstone Valley, Glacier
+Park, Citadel City and the Cups Room an item and a count of their own instead of
+1, 2, 3 and 2 Keys. `hub_gate_requirement_level` sets how large they are. The
+Lost Ruins open with Gemstone Valley, Citadel City still lies behind Glacier Park,
+and the Cups Room behind Gemstone Valley. If no draw can be paid with the checks in
+front of the doors, they ask for their usual Keys.
+
+`garage_requirements` decides whether the four boss garages follow your warp pad
+requirements (`same_as_pads`), ask for 4, 8, 12 and 16 Trophies (`vanilla`) or draw
+an item and a count (`randomized`). N. Oxide's garage always needs 4 Keys.
+
+### Hidden Mode and Reveal Settings
+
+`hidden_mode: true` keeps the places your seed shuffled secret: warp pads, cup
+races, and boss garages show `??????` until you go there. Pads you filled with
+`warp_pad_tracks` stay named. Trackers outside the game, chat and the spoiler log
+can give routes away.
+
+`reveal_pad_rewards` and `reveal_box_colors` set when warp pads show their prizes
+and AP item boxes their colours: `always`, `after_unlock` (once you receive Warp
+Pad Preview or AP Box Colours) or `never`. `spoiler_items` and
+`color_boxes_by_item` keep working.
+
+`reveal_pickups` does the same for crates, Wumpa Fruit and CTR letters that are
+checks, with AP Pickup Colours as its item. It is `never` by default: what you can
+collect is green. Crates and fruit out of logic stay red.
+
+### Max Race Karts
+
+Above 8, each Trophy Race and CTR Challenge pad and each cup except the Purple
+Gem Cup draws its own number of karts, from 8 up to `max_race_karts` (at most 16).
+Both races on a pad have the same number. Your spoiler log lists them.
 
 ### Relic Race time boxes
 
