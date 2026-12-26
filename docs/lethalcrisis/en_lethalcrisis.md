@@ -11,7 +11,10 @@ export a config file.
 
 ## What is the objective of the randomizer?
 
-The objective is to get Stage 17B's D rank, achieving the game's true ending.
+The objective is to get one of three ranks, depending on the options selected:
+- Stage 17B's D rank, achieving the game's true ending,
+- Stage 16's D rank, achieving the game's normal ending, or
+- Stage 9's D rank, rendering Clarino dead and the world doomed.
 
 ## What items and locations get shuffled?
 
@@ -26,4 +29,7 @@ Items from other games will appear in the rank unlock screen with the Archipelag
 
 - All ranks are revealed as soon as their corresponding stages are.
 - The Stage 7B and Stage 10B unlocks are still tracked as individual items, but functionally act as progressive unlocks: once Stage 16's D rank is achieved, having one unlock item will reveal Stage 7B, and the second will reveal 10B.
-- In the current release, revealing 10B reveals all of the B stages through 17B, which _somewhat_ trivializes the endgame. This is on the list for fixing, but it is what it is for now.
+- Stage progression is more linear, with none of the lockouts that occur at certain points in the normal game:
+    - 7B is added to the list after 16 once 16 has been beaten and you have at least one stage unlock.
+    - 10B is added to the list after 7B once 16 has been beaten and you have both stage unlocks.
+    - The later B stages are unlocked by completing the previous one, as they would be in normal play.

@@ -6,7 +6,7 @@ and collect the pieces of the Star Rod to restore the Fountain of Dreams.
 
 
 ## Downloads
-- <a href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld">Latest Version (0.1.0)</a>
+- <a href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.2.0/kirbynidl.apworld">Latest Version (0.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

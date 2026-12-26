@@ -1,9 +1,12 @@
 # Kirby Nightmare in Dream Land
 
 ## Latest
-- <a href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld">Latest Version (0.1.0)</a>
+- <a href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.2.0/kirbynidl.apworld">Latest Version (0.2.0)</a>
 
 ## All Versions
+
+#### v0.2.0
+- <a href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.2.0/kirbynidl.apworld">https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.2.0/kirbynidl.apworld</a>
 
 #### v0.1.0
 - <a href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld">https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.1.0/kirbynidl.apworld</a>

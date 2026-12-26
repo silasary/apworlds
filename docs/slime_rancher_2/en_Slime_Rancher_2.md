@@ -38,6 +38,7 @@ You can find items wherever the corresponding checks are enabled for your seed. 
 * Polestar Provisions shop purchases
 * Conservatory expansions
 * Rancher CommStation conversations, depending on your Conversation Checks setting
+* Gigi's conversations in the Grey Labyrinth
 
 ## What are the item name groups?
 
@@ -61,7 +62,9 @@ The groups you can use for Slime Rancher 2 are:
 * Region Access Mode controls whether zone gates behave as in vanilla, require a Region Access item, or bundle
   Region Access with an automatically granted zone teleporter blueprint.
 * Conversation Checks controls whether rancher CommStation conversations are turned into location checks instead of
-  granting their gifts directly.
+  granting their gifts directly. Progressive Rancher Contact locks those calls behind items that unlock the ranchers
+  one at a time.
+* Conversation Wait Time shortens or lengthens the in-game days ranchers wait between calls.
 
 ## What do I do if I have a problem?
 

@@ -53,7 +53,10 @@ edit it to your liking. Every option, with its description, is on the
 | `drone_access_key` | Lock every Research Drone, archives included, behind one Drone Access Key (default: off) |
 | `randomize_ghostly_drones` | Include Ghostly Drones (default: off) |
 | `region_access_mode` | `vanilla` (default), `locations` (gates need an access item), `bundled` (plus teleporter) |
-| `conversation_checks` | Which rancher conversation gifts become location checks (`none` / `conditional` / `all`) |
+| `conversation_checks` | Which rancher calls are location checks: `none` (default), `conditional` (10) or `all` (79) |
+| `progressive_rancher_contact` | Lock the ranchers' calls behind 5 Progressive Rancher Contact items (default: off) |
+| `randomize_gigi_conversations` | Include 18 of Gigi's Grey Labyrinth conversations (default: off) |
+| `conversation_wait_time` | Percentage of the vanilla waits between rancher calls, 10 to 200 (default: 100) |
 | `death_link` | Dying sends a death to all DeathLink players (default: off) |
 
 ## Offline Play

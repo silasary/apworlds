@@ -26,6 +26,10 @@ the categories you have are filled.
   foundation, in any deal, and clearing a deal.
 - **Goal:** clear a deal, which takes every key.
 
+How far up a foundation the logic expects you to get grows with every key you hold, Draw One and
+each Extra Pass: on Medium, one key alone is up to the three, one key and Draw One up to the five,
+two keys up to the four, and two keys with both passes up to the six.
+
 ### Spot the Difference
 
 - **Items:** each scene in your world except the one you start with, and four Antennas. The
@@ -37,12 +41,21 @@ the categories you have are filled.
 
 ### Wordrace
 
-- **Items:** each vowel except the ones you start with (A, plus one more at random by default), and
-  Field Sections. The field is cut into six sections and three of them start open (by default); each
-  Field Section opens one more, in an order your seed picks.
+- **Items:** each vowel except the ones you start with (A, plus one more at random by default), the
+  consonants N, R, S and T except the two you start with, and Field Sections. The field is cut into
+  six sections and four of them start open (by default); each Field Section opens one more, in an
+  order your seed picks.
 - **Checks:** reaching a score in a single round, every 150 points up to your target score, and
-  finding a word of four letters, and one of five, in a round.
-- **Goal:** reach the target score (1500 by default) in one round.
+  finding a word of four, five, six and seven letters in a round.
+- **Goal:** reach the target score (1200 by default) in one round.
+
+### Difficulty
+
+`difficulty` (easy, medium or hard; medium by default) sets how good a player the logic counts on.
+Easy expects a little less than an ordinary player scores, and one card less up each Solitaire
+foundation. Hard expects a quarter more in Yacht, twice the median in Wordrace and two cards more up
+each foundation, and lets the target scores go higher: up to 200 in Yacht and 4200 in Wordrace.
+Spot the Difference is the same at every difficulty.
 
 The world's goal is every game you switched on complete. Items received during a game count at once,
 in the game under way.

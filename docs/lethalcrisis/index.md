@@ -4,7 +4,7 @@ Lethal Crisis is a sidescrolling action game.
 
 
 ## Downloads
-- <a href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/download/v0.2.2/lethalcrisis.apworld">Latest Version (0.1.0.post6)</a>
+- <a href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/download/v0.3.0/lethalcrisis.apworld">Latest Version (0.3.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -23,7 +23,7 @@ Finally, use savestates as your own risk!
 ### Notes on Ability Logic: 
 - Logic will expect you to take abilities from one level to another. If you have access to an ability anywhere, the logic expects you to be able to use it anywhere
 - Light is logically required for the 4-6 Big Switch, but NOT for the 3-6 1up. Of course, you can get the 4-6 Big Switch any time if you know where it is
-- Items placed behind gordos or spikes will expect you to have an ability like Burning that allows obtaining them without getting hit. Damage boosts are considered OOL, even on the "Advanced Logic" setting. 
+- Items placed behind Gordos or spikes will expect you to have an ability like Burning that allows obtaining them without getting hit. Damage boosts are considered OOL, even on the "Advanced Logic" setting. 
 
 ### Notes on Mixes: 
 - No locked abilities can be obtained through the mix roulette, only unlocked abilities. 
@@ -75,11 +75,15 @@ Starting a new file with collected items will cause all collected items to be aw
     Use this option if you want a less linear progression through the game. 
 
 - `Advanced Logic`
-    Incorporates several difficult, obscure, or unintuitive tricks into item placement logic. Examples include
+    Incorporates difficult, obscure, or unintuitive tricks into item placement logic. Examples include
     - Using a double star from inhaling two enemies at once to destroy metal blocks
     - Using Crash to light fuses
     - Breaking metal blocks with inconvenient placement using unideal abilities (ie, 6-6 Big Switch with Wheel)
     - Using various abilities to break blocks through walls or from below in ways would seem impossible (ie, 2-4 laser room with cutter)
+
+- `Lock Levels`
+    Locks the individual levels in each world behind Key items that must be collected. Adds Keys for every normal level in the game to the item pool.
+    - You will start with at least 1 Key for a level in World 1, and more than 1 if the required Star Rod Pieces is increased -- up to all 4 World 1 keys at > 49 required pieces.
 
 - `Ability Shuffle`
     Randomizes the copy ability given by every enemy, midboss, and inhalable boss projectile in the game, with some restrictions. Great for Replayability!
@@ -95,6 +99,15 @@ Starting a new file with collected items will cause all collected items to be aw
     - Some very restrictive configurations may throw logic errors
     - The Light ability and its associated enemy cannot be Plando'd
 
+- `Level Shuffle`
+    Shuffles the position of every normal level in the game. Any numbered door could lead to any level in any world! More replayability! 
+
+- `Level Plando`
+    Specify how any specific level in the game is shuffled with Level Shuffle, ie 1-1: 7-6 to make the Vegetable Valley 1 door lead to Rainbow Resort 6. Any level not specified
+    as a source or destination will be randomized as normal. And naturally, specifying the same level twice as a destination will raise a configuration error.
+    - Requires Level Shuffle to be enabled to take effect
+    - Some extremely specific and restrictive combinations may cause logic errors (as in, not enough checks in early Worlds)
+
 - `Lock Bonus Doors`:
     Locks all doors to minigames and other side areas (Arenas, Museums, Warp Star Stations) until the correponding key is obtained. Adds Bonus door keys to the item pool.
     If this option is disabled while Warp Station Skips are enabled, then Warp Stations will still be locked behind keys. 
@@ -107,6 +120,9 @@ Starting a new file with collected items will cause all collected items to be aw
 
 - `Maximum Vitality`:
     Number of health segments Kirby can possibly obtain. Can be any number of 1-6. A number of vitality items equal to this minus the starting vitality will be added to the item pool. 
+
+- `Kracko Requires Hi-Jump`
+    If True, access to the Hi-Jump ability is logically required to beat Kracko
 
 ## Client Commands
 
@@ -124,3 +140,4 @@ Starting a new file with collected items will cause all collected items to be aw
 
 - `/find {ability}`
     Lists all enemies that yield the specified Copy Ability, ie "/find Hammer", if that ability has been unlocked. Works with or without ability shuffle on.
+    Also shows the door that leads to a specified level, ie "/find 1-1", if level shuffle is on.

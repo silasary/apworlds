@@ -9,14 +9,21 @@ arrive as items from across the multiworld.
 
 
 ## Downloads
-- <a href="https://github.com/Rhelys/SlimeRancher2-AP/releases/download/v0.17.1/slime_rancher_2.apworld">Latest Version (0.17.1)</a>
+- <a href="https://github.com/Rhelys/SlimeRancher2-AP/releases/download/v0.18.0/slime_rancher_2.apworld">Latest Version (0.18.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Slime Rancher 2">English</a>
+- <a href="en_Slime_Rancher_2">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
-## Other Documentation files
-- <a href="conversations_en">conversations_en</a>
+### Multiworld Setup Guide
+
+A guide to setting up Slime Rancher 2 with Archipelago.
+
+- <a href="setup_en">English by Rhelys</a>
+### Conversation Checks Guide
+
+Which rancher conversations become location checks, and what unlocks each one.
+
+- <a href="conversations_en">English by Rhelys</a>
+

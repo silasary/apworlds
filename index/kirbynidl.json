@@ -129,6 +129,20 @@
       "title": "0.1.0 Ability Randomization",
       "version_simple": "0.1.0",
       "world_version": "0.1.0"
+    },
+    "v0.2.0": {
+      "created_at": "2026-12-26T17:00:33Z",
+      "description": "This release adds two major new features: Level Lock and Level Shuffle options\r\n\r\n## Level Shuffle\r\n- Shuffle the order of all normal levels in the game. Any numbered level door can lead to any other level! \r\n- Customize your shuffle experience with Level Plando, allowing you to control where specific levels end up\r\n- Great for replayability and shaking up typical playthrough routes\r\n\r\n## Level Lock\r\n- Lock numbered levels behind AP Key items. \r\n- Adds 39 keys for every level in the game (besides starting level(s)) to the item pool\r\n- Makes start more restictive and the game more difficult in the early phase. Really heightens the sense of progression!\r\n\r\n## Other\r\n- New minor option \"Kracko Requires Hi-Jump\" makes the Hi-Jump ability logically required to beat the World 4 boss. Useful if you're having trouble figuring out the ascent phase of the fight. \r\n- Minor logic changes, revise one location name in 4-5\r\n- Tighten up client level / world tracking variables for potential auto-tab use by Poptracker\r\n\r\n## Full Changelog\r\n- 12/9/26\r\n    - Add hook for level entrance redirection in ASM for level shuffle\r\n- 12/14/26\r\n    - Add generation logic for level shuffle and level lock options\r\n- 12/15/26\r\n    - Add coordinates for level doors to patch\r\n    - Add client handling for level lock\r\n    - Add level shuffle table to spoiler log write\r\n    - Add Throw to Advanced Logic for 6-1 Big Switch\r\n- 12/16/26\r\n    - Debug logic/gen/in-game level shuffle and level lock\r\n    - Add \"return level\" procedure for level shuffle in client\r\n- 12/21/26\r\n    - Add tests for level lock and level shuffle\r\n    - Debug/QA Level Shuffle in-game\r\n    - Add \"Kracko Requires Hi-Jump\" option\r\n    - Update 6-1 Metal Blocks and 2-4 Laser Room #2 Advanced Logic\r\n    - Upgrade /find command to find levels when level shuffle is on\r\n- 12/22/26\r\n    - Debug and QA level lock. \r\n    - Add procedure for giving more than 1 sphere 0 key with level lock and high required piece count, to prevent fill errors\r\n    - Change name of first location in 4-5\r\n- 12/23/26\r\n    - QA\r\n    - Allow /find level to work on any level, regardless of progression status\r\n    - Handle extended hint information with level shuffle. \r\n- 12/24/26\r\n    - Final QA\r\n    - Revise Advanced logic for 5-5 cannon/Big Switch\r\n- 12/26/26\r\n    - Prepare for release",
+      "download_url": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/download/v0.2.0/kirbynidl.apworld",
+      "has_manifest": false,
+      "hash_sha256": "092ad778c2f8d9953560f72faee5190cc79bfc29bd7240ad97020aa8771a9b27",
+      "html_url": "https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.2.0",
+      "size": 150497,
+      "source_url": "https://api.github.com/repos/VizCount467/Kirby-NIDL-AP",
+      "tag": "v0.2.0",
+      "title": "0.2.0 Level Lock & Shuffle",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
     }
   }
 }

@@ -5,7 +5,7 @@ You&#x27;ll have to use your wits in this quirky adventure to seduce everyone ar
 
 
 ## Downloads
-- <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.1/flipwitch.apworld">Latest Version (2.0.1)</a>
+- <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.2/flipwitch.apworld">Latest Version (2.0.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

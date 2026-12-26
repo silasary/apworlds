@@ -1,262 +1,289 @@
-# Slime Rancher 2 — CommStation Conversation Checks
+# Slime Rancher 2 — Conversation Checks
 
-## What are conversation checks?
+This guide covers which rancher conversations can be location checks, what makes each one happen,
+and why some take so long. The timings were read from the game itself (game update 1.3).
 
-When `conversation_checks` is set to `conditional` or `all`, CommStation calls from your
-rancher neighbours become Archipelago location checks.  In vanilla, conversations deliver
-gifts (gadget blueprints, decoration blueprints, or upgrade components) directly.
-In Archipelago mode the gift is suppressed and replaced by an AP check — whatever the
-server has placed at that location is sent to the appropriate player instead.
+## The options
 
-Conversations are triggered automatically when you open the CommStation; you do not
-interact with an object in the world.  Some conversations appear immediately on your first
-visit, while others require in-game time to pass or specific events to occur first.
+| Option | What it does |
+|---|---|
+| `conversation_checks` | Which CommStation calls are checks: `none` (default), `conditional` (10) or `all` (79) |
+| `progressive_rancher_contact` | Locks the calls behind five items that unlock the ranchers one at a time (default: off) |
+| `randomize_gigi_conversations` | Makes 18 of Gigi's Grey Labyrinth conversations checks (default: off) |
+| `conversation_wait_time` | Scales the waits between calls, from 10% to 200% (default: 100%) |
+
+**`none`** — No calls are checks, and ranchers give their vanilla gifts. Three gifts still arrive
+as Archipelago items instead, because every seed treats them as items: the Radiant Projector
+Blueprint, the Archive Key Component and the Refinery Link.
+
+**`conditional`** — Each rancher's first call and the calls tied to progress. They are marked in the
+tables below. The last arrives after about 20 in-game days.
+
+**`all`** — Every call, decoration blueprints and stories included. The last arrives after about
+89 in-game days, so this suits long asynchronous games, or a lower `conversation_wait_time`.
+
+When a call is a check, its vanilla gift is replaced by whatever Archipelago placed there.
+
+With `exclude_rng_slimes` on, `BOb: Yolky 1` is not a check, because it needs a Yolky encounter.
+
+## Progressive Rancher Contact
+
+Many calls need nothing but time, so without this option they can hold items needed early in the
+seed. Turning on `progressive_rancher_contact` adds five **Progressive Rancher Contact** items to the
+pool and moves the calls later. It needs `conversation_checks` set to `conditional` or `all`.
+
+No rancher calls until you receive the first one. Each copy lets the next rancher call:
+
+1. Viktor
+2. Mochi
+3. Ogden
+4. Thora
+5. BOb
+
+A contact lets a rancher call; their other requirements and waits still apply. Until then the
+rancher simply behaves like someone you haven't met yet.
+
+## How calls are chosen
+
+- Each rancher has several lists: a story, one or more sets of gifts, and small talk.
+- **Each list hands out one call at a time**, then waits several in-game days before the next.
+  That wait is why a full set of gifts takes so long.
+- Most lists open only after a certain story call, so whatever that call needs, the whole list needs.
+- Once a set is well under way, ranchers also send repeat gifts. These are never checks, and they
+  can push the next new gift back by a day or so.
+- When a rancher has nothing new, calling them plays a short line of small talk (the game calls these
+  "deflects"). These are never checks.
+
+A new call waits at the CommStation until you take it, but **the next wait only starts once you
+do**. Visiting the station every in-game day is the fastest way through. Sleeping passes the time.
+
+## How long it takes
+
+Assuming one CommStation visit per in-game day and every other requirement already met:
+
+| `conversation_wait_time` | Last call with `all` | Last call with `conditional` |
+|---|---|---|
+| 200% | day 178 | day 40 |
+| 100% (default) | day 89 | day 20 |
+| 50% | day 42 | day 12 |
+| 25% | day 28 | day 8 |
+| 10% | day 20 | day 8 |
+
+The "Earliest day" columns below use the same assumptions at 100%, counting from Viktor's first call.
 
 ---
 
-## The `conversation_checks` option
+## Viktor
 
-### `none` (default)
+**First call:** after activating any Research Drone, or 2 in-game days in the Conservatory.
 
-No conversations are location checks.  Ranchers give their vanilla gifts directly and
-no CommStation calls appear in the tracker — except three gifts that are Archipelago items in
-every seed, so the mod suppresses them in every mode: the Radiant Projector Blueprint
-(`ViktorStoryCipher4`), the Archive Key Component (`MochiStoryDrones3`) and the Refinery Link
-(`MochiIntroCall`).
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Viktor: Intro Call | Home Teleporter Yellow | Yes | 0 |
 
-### `conditional`
+**Story** — starts 4 days after his first call, then every 4 days, in order. The Radiant Projector
+call also needs the Boom Gordo (Ember Valley) or the Flutter Gordo (Starlight Strand) popped.
 
-**10 conversations** with confirmed zone-access or sequential-chain unlock conditions are
-added to the location pool.  These are the only conversations that have meaningful gameplay
-gates, so they are safe for synchronous (real-time) multiworld games.
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Viktor: Cipher 1 | — |  | 4 |
+| Viktor: Cipher 2 | — |  | 8 |
+| Viktor: Cipher 3 | — |  | 12 |
+| Viktor: Radiant Projector Blueprint | Radiant Projector (always an Archipelago item) | Yes | 16 |
 
-| Location Name | Debug Name | Trigger Condition |
-|---|---|---|
-| Viktor: Intro Call | `ViktorIntroCall` | Any Research Drone activated **or** 2+ in-game days in the Conservatory — gives Home Teleporter Yellow |
-| Viktor: Radiant Projector Blueprint | `ViktorStoryCipher4` | Either the Flutter Gordo **or** the Boom Gordo has been burst |
-| Mochi: Intro Call | `MochiIntroCall` | 1 in-game day after `ViktorIntroCall` fires — gives Refinery Link |
-| Ogden: Intro Call | `OgdenIntroCall` | 2 in-game days after `MochiIntroCall` fires — gives Portable Water Tap |
-| Thora: Intro Call | `ThoraIntroCall` | 3 in-game days after `OgdenIntroCall` fires — gives Taming Bell |
-| Thora: Gordo Snare Advanced | `ThoraGift2` | Available via Thora's gift sequence after her intro call |
-| BOb: Intro Call | `BObGift1Intro` | Visited Ember Valley (2+ days ago) **and** Starlight Strand (2+ days ago) **and** `ThoraIntroCall` fired (1+ day ago) — gives Rainbow Mound |
-| BOb: Rainbow Lumps Blueprint | `BObGift2` | 1 in-game day after `BOb: Intro Call` fires |
-| BOb: Yolky 1 | `BObYolky1` | 1 in-game day after `BOb: Rainbow Lumps Blueprint` fires |
-| Mochi: Archive Key | `MochiStoryDrones3` | `MochiStoryDrones2` completed **and** both Grey Labyrinth gate Research Drones activated |
+**Home teleporters** — start 3 days after Cipher 2, then every 5 days, in order.
 
-#### ViktorIntroCall — the chain anchor
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Viktor: Home Teleporter Blue | Home Teleporter Blue |  | 11 |
+| Viktor: Home Teleporter Red | Home Teleporter Red |  | 17 |
+| Viktor: Home Teleporter Green | Home Teleporter Green |  | 22 |
 
-`ViktorIntroCall` is the standalone call that starts the entire Mochi→Ogden→Thora intro
-chain.  It fires when **either** of the following is true:
+**Teleporters** — start 5 days after Home Teleporter Green, then every 7 days, in order.
 
-- You have activated any Research Drone (Gigi's journal drones)
-- You have spent 2 or more in-game days in the Conservatory
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Viktor: Teleporter Pink | Teleporter (Pink) |  | 27 |
+| Viktor: Teleporter Blue | Teleporter (Blue) |  | 34 |
+| Viktor: Teleporter Grey | Teleporter (Grey) |  | 41 |
+| Viktor: Teleporter Violet | Teleporter (Violet) |  | 48 |
 
-`Viktor: Intro Call` **is** a location check in the `conditional` tier.  In vanilla it delivers
-a Home Teleporter Yellow; in AP mode this becomes an AP check at that location.
+**Decorations** — start 1 day after Cipher 1, then every 5 days, in order.
 
----
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Viktor: Large Pinwheel Blueprint | Large Pinwheel |  | 5 |
+| Viktor: Small Pinwheel Blueprint | Small Pinwheel |  | 10 |
+| Viktor: Streamer Blueprint | Streamer |  | 15 |
+| Viktor: Streamer Scarf Blueprint | Streamer Scarf |  | 20 |
+| Viktor: Simple Flag Blueprint | Simple Flag |  | 25 |
+| Viktor: Wind Socks Blueprint | Wind Socks |  | 30 |
+| Viktor: Attention Flag Blueprint | Attention Flag |  | 35 |
+| Viktor: Cautious Flag Blueprint | Cautious Flag |  | 40 |
+| Viktor: Curious Flag Blueprint | Curious Flag |  | 45 |
 
-### `all`
+**Gadget Introduction** (`Viktor: Gadget Introduction`; gives the Med Station, Simple Table and
+Simple Chair) — has no wait. It needs his first call and the Resource Harvester
+crafted at the Fabricator. Receiving the Resource Harvester as an item does not count.
 
-> ⚠️ **Recommended for async (asynchronous) games only.**
->
-> Many conversations are gated behind real-world time delays of 1–3 in-game days each.
-> The full chain of all 121 conversations can take many play sessions to complete.
-> In a synchronous game where other players are waiting on your checks, this mode is
-> likely to become a bottleneck.  Use `conditional` for synchronous play.
+## Mochi
 
-Every CommStation conversation becomes a location check — **121 locations** in total
-across all ranchers.  This includes:
+**First call:** 1 day after Viktor's (day 1).
+`Mochi: Intro Call` is in `conditional`. Its vanilla gift, the Refinery Link, is always an Archipelago item.
 
-- All 10 conversations from the `conditional` tier (above)
-- All functional gift conversations not gated by a specific condition
-- All decoration blueprint gifts
-- All story / lore / cipher conversations
-- All deflect dialogue (conversations with no gift, triggered when all other calls are spent)
+**Everything else Mochi says needs one of these four Research Drones activated**, plus the Drone
+Access Key if your seed uses it:
 
-The full list is organised by rancher below.
+- Ember Valley - Before 3-geyser main area
+- Ember Valley - Below Angler ruins
+- Starlight Strand - Start of Blue area
+- Starlight Strand - In front of Honey Gordo
 
----
+**Story** — starts 5 days after her first call, then every 5 days, in order. The Archive Key call also
+needs the Grey Labyrinth Gate drones in **both** Ember Valley and Starlight Strand.
 
-## Full Conversation List (all tier)
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Mochi: Drone Story 1 | — |  | 6 |
+| Mochi: Drone Story 2 | — |  | 11 |
+| Mochi: Archive Key | Archive Key Component (always an Archipelago item) | Yes | 16 |
 
-> Conversations with a `*` are also included in the `conditional` tier.
+**Gifts** — start 3 days after Drone Story 1, then every 4 days.
 
-### Viktor
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Mochi: Market Link | Market Link |  | 9 |
+| Mochi: Root Arches Blueprint | Root Arches |  | 13 |
+| Mochi: Violet Swirl Shroom Blueprint | Violet Swirl Shroom |  | 17 |
+| Mochi: Short Pink Coral Columns Blueprint | Short Pink Coral Columns |  | 21 |
+| Mochi: Ash Blooms Blueprint | Ash Blooms |  | 25 |
+| Mochi: Tall Ashwood Blueprint | Tall Ashwood |  | 29 |
+| Mochi: Short Red Ashwood Blueprint | Short Red Ashwood |  | 33 |
+| Mochi: Rounded Magma Pool Blueprint | Rounded Magma Pool |  | 37 |
+| Mochi: Pink Glow Shroom Blueprint | Pink Glow Shroom |  | 41 |
+| Mochi: Gnarled Ashwood Blueprint | Gnarled Ashwood |  | 45 |
+| Mochi: Azure Glow Shroom Blueprint | Azure Glow Shroom |  | 49 |
+| Mochi: Medium Red Ashwood Blueprint | Medium Red Ashwood |  | 53 |
 
-| Location Name | Debug Name | Gift / Notes |
-|---|---|---|
-| Viktor: Intro Call `*` | `ViktorIntroCall` | Gift: Home Teleporter Yellow — starts the intro chain |
-| Viktor: Teleporter Pink | `ViktorGift1_TeleporterPink` | Blueprint: Teleporter (Pink) |
-| Viktor: Teleporter Blue | `ViktorGift2_TeleporterBlue` | Blueprint: Teleporter (Blue) |
-| Viktor: Teleporter Grey | `ViktorGift3_TeleporterGrey` | Blueprint: Teleporter (Grey) |
-| Viktor: Teleporter Violet | `ViktorGift4_TeleporterViolet` | Blueprint: Teleporter (Violet) |
-| Viktor: Home Teleporter Blue | `ViktorGift_TeleporterHome1Blue` | Blueprint: Home Teleporter (Blue) |
-| Viktor: Home Teleporter Red | `ViktorGift_TeleporterHome2Red` | Blueprint: Home Teleporter (Red) |
-| Viktor: Home Teleporter Green | `ViktorGift_TeleporterHome3Green` | Blueprint: Home Teleporter (Green) |
-| Viktor: Radiant Projector Blueprint `*` | `ViktorStoryCipher4` | Blueprint: Energy Beam Node — requires Flutter or Boom Gordo burst |
-| Viktor: Gadget Introduction | `ViktorGift_GadgetIntro` | Blueprints: Med Station, Simple Table, Simple Chair |
-| Viktor: Large Pinwheel Blueprint | `ViktorGift_PinwheelLarge` | Blueprint: Large Pinwheel (decoration) |
-| Viktor: Small Pinwheel Blueprint | `ViktorGift_PinwheelSmall` | Blueprint: Small Pinwheel (decoration) |
-| Viktor: Streamer Blueprint | `ViktorGift_StreamerSimple` | Blueprint: Streamer (decoration) |
-| Viktor: Streamer Scarf Blueprint | `ViktorGift_StreamerScarf` | Blueprint: Streamer Scarf (decoration) |
-| Viktor: Simple Flag Blueprint | `ViktorGift_FlagSimple` | Blueprint: Simple Flag (decoration) |
-| Viktor: Wind Socks Blueprint | `ViktorGift_Windsocks` | Blueprint: Wind Socks (decoration) |
-| Viktor: Attention Flag Blueprint | `ViktorGift_FlagAttention` | Blueprint: Attention Flag (decoration) |
-| Viktor: Cautious Flag Blueprint | `ViktorGift_FlagCautious` | Blueprint: Cautious Flag (decoration) |
-| Viktor: Curious Flag Blueprint | `ViktorGift_FlagCurious` | Blueprint: Curious Flag (decoration) |
-| Viktor: Cipher 1 | `ViktorStoryCipher1` | No gift — lore / story |
-| Viktor: Cipher 2 | `ViktorStoryCipher2` | No gift — lore / story |
-| Viktor: Cipher 3 | `ViktorStoryCipher3` | No gift — lore / story |
-| Viktor: Deflect 1 | `ViktorDeflect1` | No gift — deflect dialogue |
-| Viktor: Deflect 2 | `ViktorDeflect2` | No gift — deflect dialogue |
-| Viktor: Deflect 3 | `ViktorDeflect3` | No gift — deflect dialogue |
+## Ogden
 
-### Mochi
+**First call:** 2 days after Mochi's (day 3).
+`Ogden: Intro Call` is in `conditional`. Vanilla gift: Portable Water Tap.
 
-| Location Name | Debug Name | Gift / Notes |
-|---|---|---|
-| Mochi: Intro Call `*` | `MochiIntroCall` | Blueprint: Refinery Link (an AP item in every mode) — 1 day after ViktorIntroCall |
-| Mochi: Market Link | `MochiGift1` | Blueprint: Market Link |
-| Mochi: Archive Key `*` | `MochiStoryDrones3` | Upgrade component: Archive Key Component — requires both labyrinth gate drones |
-| Mochi: Root Arches Blueprint | `MochiGift3` | Blueprint: Root Arches (decoration) |
-| Mochi: Violet Swirl Shroom Blueprint | `MochiGift4` | Blueprint: Violet Swirl Shroom (decoration) |
-| Mochi: Short Pink Coral Columns Blueprint | `MochiGift6` | Blueprint: Short Pink Coral Columns (decoration) |
-| Mochi: Ash Blooms Blueprint | `MochiGift7` | Blueprint: Ash Blooms (decoration) |
-| Mochi: Tall Ashwood Blueprint | `MochiGift8` | Blueprint: Tall Ashwood (decoration) |
-| Mochi: Short Red Ashwood Blueprint | `MochiGift9` | Blueprint: Short Red Ashwood (decoration) |
-| Mochi: Rounded Magma Pool Blueprint | `MochiGift10` | Blueprint: Rounded Magma Pool (decoration) |
-| Mochi: Pink Glow Shroom Blueprint | `MochiGiftRelocated1` | Blueprint: Pink Glow Shroom (decoration — fires when gadget not yet placed) |
-| Mochi: Gnarled Ashwood Blueprint | `MochiGiftRelocated2` | Blueprint: Gnarled Ashwood (decoration — fires when gadget not yet placed) |
-| Mochi: Azure Glow Shroom Blueprint | `MochiGiftRelocated3` | Blueprint: Azure Glow Shroom (decoration — fires when gadget not yet placed) |
-| Mochi: Medium Red Ashwood Blueprint | `MochiGiftRelocated4` | Blueprint: Medium Red Ashwood (decoration — fires when gadget not yet placed) |
-| Mochi: Drone Story 1 | `MochiStoryDrones1` | No gift — lore / story |
-| Mochi: Drone Story 2 | `MochiStoryDrones2` | No gift — lore / story |
-| Mochi: Deflect 1 | `MochiDeflect1` | No gift — deflect dialogue |
-| Mochi: Deflect 2 | `MochiDeflect2` | No gift — deflect dialogue |
-| Mochi: Deflect 3 | `MochiDeflect3` | No gift — deflect dialogue |
+**Everything else Ogden says needs a visit to Ember Valley.**
 
-### Ogden
+**Story** — starts 4 days after his first call, then every 4 days, in order. Rainbow Story 2 also needs
+a visit to Starlight Strand, and Rainbow Story 3 comes after it.
 
-| Location Name | Debug Name | Gift / Notes |
-|---|---|---|
-| Ogden: Intro Call `*` | `OgdenIntroCall` | Blueprint: Portable Water Tap — 2 days after MochiIntroCall |
-| Ogden: Super Hydro Turret | `OgdenGift1` | Blueprint: Super Hydro Turret |
-| Ogden: Portable Scare Slime | `OgdenGift3` | Blueprint: Portable Scare Slime |
-| Ogden: Tall Emerald Cypress Blueprint | `OgdenGift4` | Blueprint: Tall Emerald Cypress (decoration) |
-| Ogden: Emerald Shrubs Blueprint | `OgdenGift6` | Blueprint: Emerald Shrubs (decoration) |
-| Ogden: Amber Shrubs Blueprint | `OgdenGift7` | Blueprint: Amber Shrubs (decoration) |
-| Ogden: Ochre Poppies Blueprint | `OgdenGift8` | Blueprint: Ochre Poppies (decoration) |
-| Ogden: Emerald Vine Trellis Blueprint | `OgdenGift9` | Blueprint: Emerald Vine Trellis (decoration) |
-| Ogden: Pink Bonsai Blueprint | `OgdenGift10` | Blueprint: Pink Bonsai (decoration) |
-| Ogden: Azure Shrubs Blueprint | `OgdenGiftRelocated1` | Blueprint: Azure Shrubs (decoration — fires when gadget not yet placed) |
-| Ogden: Amber Cypress Blueprint | `OgdenGiftRelocated3` | Blueprint: Amber Cypress (decoration — fires when gadget not yet placed) |
-| Ogden: Medium Pink Coral Columns Blueprint | `OgdenGiftRelocated4` | Blueprint: Medium Pink Coral Columns (decoration — fires when gadget not yet placed) |
-| Ogden: Rainbow Story 1 | `OgdenStoryRainbow1` | No gift — lore / story |
-| Ogden: Rainbow Story 2 | `OgdenStoryRainbow2` | No gift — lore / story; requires Starlight Strand visited |
-| Ogden: Rainbow Story 3 | `OgdenStoryRainbow3` | No gift — lore / story |
-| Ogden: Deflect 1 | `OgdenDeflect1` | No gift — deflect dialogue |
-| Ogden: Deflect 2 | `OgdenDeflect2` | No gift — deflect dialogue |
-| Ogden: Deflect 3 | `OgdenDeflect3` | No gift — deflect dialogue |
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Ogden: Rainbow Story 1 | — |  | 7 |
+| Ogden: Rainbow Story 2 | — |  | 11 |
+| Ogden: Rainbow Story 3 | — |  | 15 |
 
-### Thora
+**Gifts** — start 3 days after Rainbow Story 1, then every 5 days.
 
-| Location Name | Debug Name | Gift / Notes |
-|---|---|---|
-| Thora: Intro Call `*` | `ThoraIntroCall` | Blueprint: Taming Bell — 3 days after OgdenIntroCall |
-| Thora: Gordo Snare Advanced `*` | `ThoraGift2` | Blueprint: Gordo Snare Advanced |
-| Thora: Pink Mangrove Blueprint | `ThoraGift1` | Blueprint: Pink Mangrove (decoration) |
-| Thora: Rainbow Grass Blueprint | `ThoraGift3` | Blueprint: Rainbow Grass (decoration) |
-| Thora: Pink Grass Blueprint | `ThoraGift4` | Blueprint: Pink Grass (decoration) |
-| Thora: Amber Grass Blueprint | `ThoraGift5` | Blueprint: Amber Grass (decoration) |
-| Thora: Short Palm Blueprint | `ThoraGift6` | Blueprint: Short Palm (decoration) |
-| Thora: Green Grass Blueprint | `ThoraGift7` | Blueprint: Green Grass (decoration) |
-| Thora: Red Grass Blueprint | `ThoraGift8` | Blueprint: Red Grass (decoration) |
-| Thora: Goldpetal Flowers Blueprint | `ThoraGiftRelocated1` | Blueprint: Goldpetal Flowers (decoration — fires when gadget not yet placed) |
-| Thora: Azure Grass Blueprint | `ThoraGiftRelocated2` | Blueprint: Azure Grass (decoration — fires when gadget not yet placed) |
-| Thora: Cinder Spike Blossoms Blueprint | `ThoraGiftRelocated3` | Blueprint: Cinder Spike Blossoms (decoration — fires when gadget not yet placed) |
-| Thora: Sunfire Daisies Blueprint | `ThoraGiftRelocated4` | Blueprint: Sunfire Daisies (decoration — fires when gadget not yet placed) |
-| Thora: Big News 1 | `ThoraStoryBigNews1` | No gift — lore / story |
-| Thora: Big News 2 | `ThoraStoryBigNews2` | No gift — lore / story |
-| Thora: Big News 3 | `ThoraStoryBigNews3` | No gift — lore / story |
-| Thora: Deflect 1 | `ThoraDeflect1` | No gift — deflect dialogue |
-| Thora: Deflect 2 | `ThoraDeflect2` | No gift — deflect dialogue |
-| Thora: Deflect 3 | `ThoraDeflect3` | No gift — deflect dialogue |
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Ogden: Super Hydro Turret | Super Hydro Turret |  | 10 |
+| Ogden: Portable Scare Slime | Portable Scare Slime |  | 16 |
+| Ogden: Tall Emerald Cypress Blueprint | Tall Emerald Cypress |  | 22 |
+| Ogden: Emerald Shrubs Blueprint | Emerald Shrubs |  | 28 |
+| Ogden: Amber Shrubs Blueprint | Amber Shrubs |  | 34 |
+| Ogden: Ochre Poppies Blueprint | Ochre Poppies |  | 40 |
+| Ogden: Emerald Vine Trellis Blueprint | Emerald Vine Trellis |  | 46 |
+| Ogden: Pink Bonsai Blueprint | Pink Bonsai |  | 52 |
+| Ogden: Azure Shrubs Blueprint | Azure Shrubs |  | 58 |
+| Ogden: Amber Cypress Blueprint | Amber Cypress |  | 64 |
+| Ogden: Medium Pink Coral Columns Blueprint | Medium Pink Coral Columns |  | 70 |
 
-### BOb
+## Thora
 
-| Location Name | Debug Name | Gift / Notes |
-|---|---|---|
-| BOb: Intro Call `*` | `BObGift1Intro` | Blueprint: Rainbow Mound — requires EV + Strand visited (2+ days) and ThoraIntroCall (1+ day) |
-| BOb: Rainbow Lumps Blueprint `*` | `BObGift2` | Blueprint: Rainbow Lumps — 1 day after BOb: Intro Call |
-| BOb: Yolky 1 `*` | `BObYolky1` | No gift — story call; 1 day after BOb's first gift fires |
-| BOb: Thin Cave Pillar Blueprint | `BObGift3` | Blueprint: Thin Cave Pillar (decoration) |
-| BOb: Rock Clump Blueprint | `BObGift4` | Blueprint: Rock Clump (decoration) |
-| BOb: Short Magma Clump Blueprint | `BObGift6` | Blueprint: Short Magma Clump (decoration) |
-| BOb: Rock Fragments Blueprint | `BObGiftRelocated1` | Blueprint: Rock Fragments (decoration — fires when gadget not yet placed) |
-| BOb: Stalagmite Cluster Blueprint | `BObGiftRelocated2` | Blueprint: Stalagmite Cluster (decoration — fires when gadget not yet placed) |
-| BOb: Rock Cluster Blueprint | `BObGiftRelocated3` | Blueprint: Rock Cluster (decoration — fires when gadget not yet placed) |
-| BOb: Sharp Boulder Blueprint | `BObGiftRelocated4` | Blueprint: Sharp Boulder (decoration — fires when gadget not yet placed) |
+**First call:** 3 days after Ogden's (day 6).
+`Thora: Intro Call` is in `conditional`. Vanilla gift: Taming Bell. Thora's calls need only time.
 
-### Gigi
+**Story** — starts 5 days after her first call, then every 5 days, in order.
 
-All Gigi conversations occur in or around the Grey Labyrinth / Prismacore area.
-These are triggered by entering specific locations or progressing the main story,
-not by time delays.
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Thora: Big News 1 | — |  | 11 |
+| Thora: Big News 2 | — |  | 16 |
+| Thora: Big News 3 | — |  | 21 |
 
-| Location Name | Debug Name | Gift / Notes |
-|---|---|---|
-| Gigi: Intro | `GigiIntro` | No gift — introductory call |
-| Gigi: Intro Alt | `GigiIntroAlt` | No gift — alternate intro call |
-| Gigi: Hub | `GigiHub` | No gift — lore |
-| Gigi: Shadow Plort | `GigiShadowPlort` | No gift — lore about Shadow Plorts |
-| Gigi: Architecture | `GigiArchitecture` | No gift — lore |
-| Gigi: Detector | `GigiDetector` | No gift — lore |
-| Gigi: Detector Alt | `GigiDetectorAlt` | No gift — alternate lore |
-| Gigi: Secret | `GigiSecret` | No gift — lore |
-| Gigi: Dream World | `GigiDreamWorld` | No gift — lore |
-| Gigi: Dream Gold | `GigiDreamGold` | No gift — lore |
-| Gigi: End (Temp) | `GigiEndTemp` | No gift — temporary end-state dialogue |
-| Gigi: Bad Connection | `GigiBadConnection` | No gift — lore |
-| Gigi: Entering Terrarium | `GigiEnteringTerrarium` | No gift — location-triggered |
-| Gigi: Miniature Museum | `GigiMiniatureMuseum` | No gift — location-triggered |
-| Gigi: Outside Gold Room | `GigiOutsideGoldRoom` | No gift — location-triggered |
-| Gigi: Alcove With Tree | `GigiAlcoveWithTree` | No gift — location-triggered |
-| Gigi: Core Intro | `GigiCore_Intro` | No gift — Prismacore entry |
-| Gigi: Rewards Kiosk | `GigiRewardsKiosk` | No gift — kiosk interaction |
-| Gigi: Plort Reminder | `GigiRewardsKiosk_PlortReminder` | No gift — reminder |
-| Gigi: Harmonizer Reminder | `GigiRewardsKiosk_HarmonizerReminder` | No gift — reminder |
-| Gigi: Post-Game Dialog | `GigiRewardsKiosk_PostGameDialog` | No gift — post-story |
-| Gigi: Boss Fight Prompt | `GigiRewardsKiosk_BossFightPrompt` | No gift — boss prompt |
-| Gigi: Harmonizer Quest | `GigiCore_HarmonizerQuest` | No gift — quest beat |
-| Gigi: Hydro Shower | `GigiCore_HydroShower` | No gift — puzzle hint |
-| Gigi: Needs Water Tank | `GigiCore_NeedsWaterTank` | No gift — puzzle hint |
-| Gigi: Start Fight | `GigiCore_StartFight` | No gift — boss encounter |
-| Gigi: Start Fight Alt | `GigiCore_StartFightAlt` | No gift — boss encounter alternate |
-| Gigi: Retry Fight | `GigiCore_RetryFight` | No gift — retry prompt |
-| Gigi: Fight Complete | `GigiCore_FightComplete` | No gift — story beat |
-| Gigi: Post Game | `GigiCore_PostGame` | No gift — post-game |
+**Gifts** — start 3 days after Big News 1, then every 6 days.
+
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| Thora: Pink Mangrove Blueprint | Pink Mangrove |  | 14 |
+| Thora: Gordo Snare Advanced | Gordo Snare Advanced | Yes | 20 |
+| Thora: Rainbow Grass Blueprint | Rainbow Grass |  | 26 |
+| Thora: Pink Grass Blueprint | Pink Grass |  | 33 |
+| Thora: Amber Grass Blueprint | Amber Grass |  | 40 |
+| Thora: Short Palm Blueprint | Short Palm |  | 47 |
+| Thora: Green Grass Blueprint | Green Grass |  | 54 |
+| Thora: Red Grass Blueprint | Red Grass |  | 61 |
+| Thora: Goldpetal Flowers Blueprint | Goldpetal Flowers |  | 68 |
+| Thora: Azure Grass Blueprint | Azure Grass |  | 75 |
+| Thora: Cinder Spike Blossoms Blueprint | Cinder Spike Blossoms |  | 82 |
+| Thora: Sunfire Daisies Blueprint | Sunfire Daisies |  | 89 |
+
+## BOb
+
+**First call:** 1 day after Thora's, and 2 days after your first visits to Ember Valley **and**
+Starlight Strand (day 7). `BOb: Intro Call` is in `conditional`. Vanilla gift: Rainbow Mound.
+
+**Gifts** — start 5 days after the first call, then every 5 days.
+
+| Location | Gives in vanilla | Also in `conditional` | Earliest day |
+|---|---|---|---|
+| BOb: Rainbow Lumps Blueprint | Rainbow Lumps | Yes | 12 |
+| BOb: Thin Cave Pillar Blueprint | Thin Cave Pillar |  | 18 |
+| BOb: Rock Clump Blueprint | Rock Clump |  | 24 |
+| BOb: Short Magma Clump Blueprint | Short Magma Clump |  | 30 |
+| BOb: Rock Fragments Blueprint | Rock Fragments |  | 36 |
+| BOb: Stalagmite Cluster Blueprint | Stalagmite Cluster |  | 42 |
+| BOb: Rock Cluster Blueprint | Rock Cluster |  | 48 |
+| BOb: Sharp Boulder Blueprint | Sharp Boulder |  | 54 |
+
+**Yolky call** (`BOb: Yolky 1`, in `conditional`) — 1 day after the first call, once you have
+encountered a Yolky Slime (day 8). Gives nothing in vanilla.
 
 ---
 
-## How "GiftRelocated" Conversations Work
+## Gigi
 
-Some conversations are marked `GiftRelocated` (e.g. `BObGiftRelocated1`).  In vanilla,
-these fire if a decoration gadget has already been placed in the world — the rancher
-"moves" the gift to somewhere you can reach.  Their condition is `NONE_OF: gadget placed`,
-meaning they only fire if you have **not** yet placed the gadget.
+Gigi doesn't use the CommStation. She talks through projectors around the Grey Labyrinth, so her
+conversations come from exploring and from story progress, with no waits. They are checks only with
+`randomize_gigi_conversations` on. That option works with any `conversation_checks` setting and has no
+effect with the `labyrinth_open` goal.
 
-In Archipelago, blueprint gifts are suppressed (they become AP checks), so the
-`NONE_OF: gadget placed` condition is always satisfied.  This means all Relocated
-conversations will eventually fire normally as part of the gift sequence.
+All 18 need Grey Labyrinth access. The one marked * also needs everything the Prismacore fight needs:
+the Nullifier, all five Harmonizers rung, the Water Tank, and the Prisma Shards in a shard hunt.
 
----
+- **Intro Alt** plays when you talk to an entrance projector again after **Intro**.
+- **Detector** counts whichever version you hear; it changes once you own the Disruption Detector.
+- The Disruption Detector she offers in that talk is always an Archipelago item, with this option on or
+  off. If the seed had no room for it, there isn't one.
+- Her reminders and the talks during and after the fight are never checks, because they can be
+  skipped for good.
+- Most of her projectors shut down after the game's ending. Stabilizing the Prismacore sends any of
+  these checks you missed.
 
-## In-Game Day Reference
-
-Delays are counted on the in-game clock, which only runs while you are playing — not while
-paused or at the menus.  An in-game day is much shorter than a typical play session, so several
-pass in one sitting.  Most time-delayed conversations unlock 1–3 in-game days after the call
-before them, so the intro chain (Mochi → Ogden → Thora) takes at least **6 in-game days** from
-the time `ViktorIntroCall` fires, and BOb's first call needs at least one more day after
-Thora's.
+- Gigi: Intro
+- Gigi: Intro Alt
+- Gigi: Hub
+- Gigi: Shadow Plort
+- Gigi: Architecture
+- Gigi: Detector
+- Gigi: Secret
+- Gigi: Dream World
+- Gigi: Dream Gold
+- Gigi: End (Temp)
+- Gigi: Entering Terrarium
+- Gigi: Miniature Museum
+- Gigi: Outside Gold Room
+- Gigi: Alcove With Tree
+- Gigi: Core Intro
+- Gigi: Rewards Kiosk
+- Gigi: Hydro Shower
+- Gigi: Start Fight *
