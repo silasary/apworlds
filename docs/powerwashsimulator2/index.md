@@ -4,7 +4,7 @@ PowerWash Simulator 2 randomizer (job unlocks + cleaning checks).
 
 
 ## Downloads
-- <a href="https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.5/powerwashsimulator2.apworld">Latest Version (0.5.5)</a>
+- <a href="https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.6/powerwashsimulator2.apworld">Latest Version (0.5.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -93,6 +93,22 @@
       "title": "ver. 0.2.0 - The Elemental Update",
       "version_simple": "0.2.0",
       "world_version": "0.2.0"
+    },
+    "0.3.0": {
+      "created_at": "2026-12-26T04:11:41Z",
+      "description": "## Additions:\r\n- Added several new options\r\n  - New goal conditions:\r\n    - Defeat Malefor: The original goal that has always been present up to this point. Goal is reached when Malefor is defeated in his lair, which is always the last chapter unlocked.\r\n    - Elite Hunter: The goal is reached when the specified number of elite enemies are defeated\r\n      - The number that must be reached is handled via another new option: Elite Hunter Threshold\r\n    - Clear Chapters: The goal is reached when the specified number of chapters is cleared\r\n      - The number that must be reached is handled via another new option: Clear Chapters Threshold\r\n  - Always Defeat Malefor: Enable this on Elite Hunter or Clear Chapters to have your goal condition unlock Malefor's Lair, which, upon completion, will trigger your goal instead\r\n  - Hyper Enemies: Enemies and elite enemies have double their attack strength and speed. Bosses remain unaffected.\r\n  - Enemy Health Scaling: Enemies can have their vanilla story mode HP (1x), vanilla chapter mode HP (2x), or even 0.5x their vanilla max health\r\n  - Burned Lands Threshold: Guarantee a number of chapters will be unlocked prior to the Burned Lands in a game with shuffled chapters\r\n  - Fewer Elite Element Requirements: Make logic less restrictive when going after elites that can wear multiple masks\r\n  - Full Restore on Spawn: Your dragons will now start and respawn with their max health and mana\r\n  - Fix Broken Armors: Restores developer-intended functionality for Spyro's Silver Helmet and Cynder's Silver Tail that was never fixed for the final game\r\n- Options are now separated into option groups\r\n- Fire and Poison can now be shuffled into the item pool\r\n- The client now has more verbose logging\r\n- Universal Tracker support is now baked into the client\r\n\r\n## Changes:\r\n- The color of the Ice Elite Mask was changed to be more blue when randomizing elites\r\n- The Alliance Gallery now has logic to check if the player has access to a level ideal for chain grabbing smaller enemies\r\n  - These levels include:\r\n    - Catacombs\r\n    - Twilight Falls\r\n    - Valley of Avalar\r\n    - Dragon City\r\n    - Ruins of Warfang\r\n    - Burned Lands\r\n    - Floating Islands\r\n- Adjusted logic in The Destroyer to no longer require wall running for the Red Health Crystal and Green Magic Crystal on the Right Arm\r\n- The client window title has been changed to \"Archipelago Spyro DotD Client\"\r\n\r\n## Known Issues:\r\n- Please see the [GitHub Issues page](https://github.com/IcyPenguin28/DotDAP/issues?q=is%3Aissue+state%3Aopen+label%3Abug) for known bugs\r\n\r\n## Fixes:\r\n- Patches are re-applied on reboot if they're not detected by the time the player presses START on the title screen\r\n- The client now makes sure that it is applying patches and items to games with the ID SLUS-21820\r\n- Fixed a bug where the \"Spyro Elements Handling\" option would be overwritten by \"Cynder Elements Handling\" when the options were passed into Universal Tracker, which led to improper tracking in some cases",
+      "download_url": "https://github.com/IcyPenguin28/DotDAP/releases/download/0.3.0/spyro_dotd.apworld",
+      "has_manifest": true,
+      "hash_sha256": "cdb0b02b9666f7d55cc5f37e38c2105bcd10c7c7ae8dc106731e8efed8e94fda",
+      "html_url": "https://github.com/IcyPenguin28/DotDAP/releases/tag/0.3.0",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 122514,
+      "source_url": "https://api.github.com/repos/IcyPenguin28/DotDAP",
+      "tag": "0.3.0",
+      "title": "ver. 0.3.0 - The Options Galore Update",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0.post2"
     }
   },
   "webworld_theme": "grass"
