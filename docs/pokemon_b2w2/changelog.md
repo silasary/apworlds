@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.0-pre.8
+- Added Morty to the World Leaders PopTracker bitmap and added intermediate Skyarrow Bridge runner stop events to `TRACKED_EVENTS`
+
+## 0.2.0-pre.7
+- Fixed swapped Caitlin/Marshal tracker flags and narrowed `event_defeat_colress` to P2 Laboratory flag
+- Moved Black 2 Route 21 Plasma Frigate switches off legendary flags, Regi chamber off catch-rate decimal var, and `starting_money` marker off `fast_level_up`
+- Reset per-slot client caches on disconnect/setup, guarded infinite Rare Candy/Repel bag writes, and flushed `RECEIVED_ITEMS_VAR` in a `finally:` block in `receive_items`
+- Made Ranger gift and Virbank Gym script patches label-independent
+- Fixed disassembler range typo, `ModifyLevels.__init__` `NameError`, silent Black 2 fallback on corrupt `slot_data.json`, `"One per pokemon"` covering hidden abilities, `Trainersanity` max being too high, and added `prevent_sweep=True` on helper collections during generation
+- Renamed `test/` modules to `test_*.py` for unittest discovery and removed unnecessary tests
+- Removed silent `except Exception: pass` wrappers across ROM patchers/randomisers, tightened client/ROM exception handlers, and fixed `script_editing.py` bounds/recursion bugs on script `1258` that previously aborted `patch_scripted_trainer_battles` early
+- Separated Gym Leader Badge checks (`2414..2421`, set at the badge dialogue alongside the badge popup) from Trainersanity checks (`1673..1680`, including Challenge Mode battles) so both send and display in order; also added Trainersanity popups for variable-ID trainers in Virbank Gym and Opelucid Gym
+- Added `silent` mode to `randomise_music` and APtransceiver to disable all BGM while keeping SFX
+- Relocated and renamed the Humilau City couple's Celestial Tower bell gift check and quest start event to `Aspertia City - Gift from couple in southeast house after ringing Celestial Tower bell` when starting in Humilau City
+- Thanks palex
+
 ## 0.2.0-pre.6
 - Fixed `low_hp_music` and `gym_final_mon_music` silencing battle music instead of keeping the original track playing when disabled
 - Fixed PopTracker event tracking and switched DataStorage updates to additive update/or merges so reloads/crashes don't wipe tracker state

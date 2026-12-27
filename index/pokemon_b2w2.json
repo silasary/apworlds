@@ -399,6 +399,38 @@
       "title": "Pokemon B2W2 Archipelago v0.2.0-pre.6 (Pre-release)",
       "version_simple": "0.2.0",
       "world_version": "0.2.0rc6"
+    },
+    "v0.2.0-pre.7": {
+      "created_at": "2026-12-27T16:40:47Z",
+      "description": "- Fixed swapped Caitlin/Marshal tracker flags and narrowed `event_defeat_colress` to P2 Laboratory flag\n- Moved Black 2 Route 21 Plasma Frigate switches off legendary flags, Regi chamber off catch-rate decimal var, and `starting_money` marker off `fast_level_up`\n- Reset per-slot client caches on disconnect/setup, guarded infinite Rare Candy/Repel bag writes, and flushed `RECEIVED_ITEMS_VAR` in a `finally:` block in `receive_items`\n- Made Ranger gift and Virbank Gym script patches label-independent\n- Fixed disassembler range typo, `ModifyLevels.__init__` `NameError`, silent Black 2 fallback on corrupt `slot_data.json`, `\"One per pokemon\"` covering hidden abilities, `Trainersanity` max being too high, and added `prevent_sweep=True` on helper collections during generation\n- Renamed `test/` modules to `test_*.py` for unittest discovery and removed unnecessary tests\n- Removed silent `except Exception: pass` wrappers across ROM patchers/randomisers, tightened client/ROM exception handlers, and fixed `script_editing.py` bounds/recursion bugs on script `1258` that previously aborted `patch_scripted_trainer_battles` early\n- Separated Gym Leader Badge checks (`2414..2421`, set at the badge dialogue alongside the badge popup) from Trainersanity checks (`1673..1680`, including Challenge Mode battles) so both send and display in order; also added Trainersanity popups for variable-ID trainers in Virbank Gym and Opelucid Gym\n- Added `silent` mode to `randomise_music` and APtransceiver to disable all BGM while keeping SFX\n- Relocated and renamed the Humilau City couple's Celestial Tower bell gift check and quest start event to `Aspertia City - Gift from couple in southeast house after ringing Celestial Tower bell` when starting in Humilau City\n- Thanks palex\n",
+      "download_url": "https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.2.0-pre.7/pokemon_b2w2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "e8fd31b8be15d71217368f6d8aa63f2478e5d3aa815a3c1864c53f87e0c85c93",
+      "html_url": "https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 457254,
+      "source_url": "https://api.github.com/repos/Voltar1a/B2W2-Archipelago",
+      "tag": "v0.2.0-pre.7",
+      "title": "Pokemon B2W2 Archipelago v0.2.0-pre.7 (Pre-release)",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0rc7"
+    },
+    "v0.2.0-pre.8": {
+      "created_at": "2026-12-27T17:16:58Z",
+      "description": "- Added Morty to the World Leaders PopTracker bitmap and added intermediate Skyarrow Bridge runner stop events to `TRACKED_EVENTS`\n",
+      "download_url": "https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.2.0-pre.8/pokemon_b2w2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "3f58d9ed9e1dde86cc7908617531d9a75deeea2a6b2cb318bde1cea5d2579fce",
+      "html_url": "https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 457433,
+      "source_url": "https://api.github.com/repos/Voltar1a/B2W2-Archipelago",
+      "tag": "v0.2.0-pre.8",
+      "title": "Pokemon B2W2 Archipelago v0.2.0-pre.8 (Pre-release)",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0rc8"
     }
   },
   "webworld_theme": "ocean"

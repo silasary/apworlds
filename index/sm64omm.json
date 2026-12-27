@@ -1,7 +1,7 @@
 {
   "authors": [
     "N00byKing",
-    "Odyssey Mario's Moveset fork"
+    "JokerFactor"
   ],
   "description": "The first Super Mario game to feature 3D gameplay, it features freedom of movement within a large open world based on polygons,\ncombined with traditional Mario gameplay, visual style, and characters.",
   "flags": [
@@ -69,6 +69,20 @@
       "title": "v0.1.2",
       "version_simple": "0.1.0",
       "world_version": "0.1.0.post3"
+    },
+    "v0.2.0": {
+      "created_at": "2026-12-27T17:45:13Z",
+      "description": "Coins, Blocks, Traps\r\n\r\n- Re-added Sparkly Stars. **It is recommended to not have Move/Capture Randomization and Sparkly Stars enabled at the same time. As it currently stands, every Sparkly Star has every move and capture as a requirement until more rigorous testing is done.**\r\n- Fixed logic so the Wet-Dry World Pink-Gold Star requires the WDW cannon\r\n- Crystal Stars no longer require Pink Gold Stars to be unlocked & finished before you can enable them, if Sparkly Stars are enabled.\r\n- Removed the yaml option to disable the Toad capture.\r\n- Added capture-sanity as a yaml option, every unique capture sends a check\r\n-- With capture-sanity on, MIPS still appears after you've gotten both of his stars, until you capture him\r\n- Added coin-sanity as a yaml option, a chosen percentage of individual coins send checks (each red or blue coin is one check)\r\n- Added permanent coin collection as a yaml option\r\n- When permanent coins are enabled, enemies give you their coins upon capture\r\n- Added block-sanity as a yaml option\r\n- Added hue-shift as a yaml option- Added traps, trap weight, and trap percentage as a yaml option\r\n-- Traps can be turned on or off individually (the Rainbow trap can be a problem for people with epilepsy)\r\n- New item sent/received messages now replace the old one instead of waiting in a queue\r\n- Added an unlocked-items screen (press Z in the pause menu)",
+      "download_url": "https://github.com/CosmoGray/sm64ap-omm/releases/download/v0.2.0/sm64omm.apworld",
+      "has_manifest": true,
+      "hash_sha256": "8dd45b71be11f3e621a79057d6746f9b93b3549fb5ea35aed33e6348c4b4c44c",
+      "html_url": "https://github.com/CosmoGray/sm64ap-omm/releases/tag/v0.2.0",
+      "size": 64574,
+      "source_url": "https://api.github.com/repos/CosmoGray/sm64ap-omm",
+      "tag": "v0.2.0",
+      "title": "v0.2.0 - The CBT Update",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
     }
   }
 }

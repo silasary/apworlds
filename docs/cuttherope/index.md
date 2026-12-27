@@ -5,7 +5,7 @@ Use your mouse to cut the ropes and release delicious bundles of candy into Om N
 
 
 ## Downloads
-- <a href="https://github.com/soopercool101/Archipelago/releases/download/CTRAP.v0.1.1/cuttherope.apworld">Latest Version (0.1.1)</a>
+- <a href="https://github.com/soopercool101/Archipelago/releases/download/CTRAP.v0.1.2/cuttherope.apworld">Latest Version (0.1.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

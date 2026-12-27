@@ -5,7 +5,7 @@ combined with traditional Mario gameplay, visual style, and characters.
 
 
 ## Downloads
-- <a href="https://github.com/CosmoGray/sm64ap-omm/releases/download/v0.1.2/sm64omm.apworld">Latest Version (0.1.0.post3)</a>
+- <a href="https://github.com/CosmoGray/sm64ap-omm/releases/download/v0.2.0/sm64omm.apworld">Latest Version (0.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

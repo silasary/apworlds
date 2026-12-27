@@ -2,26 +2,20 @@
 
 ## Coming in 0.3.0
 
-* Dexsanity and dexcountsanity
-* Deathlink
-* Adding BW1 areas for more locations with supplied ROM
-* Plando'ing starters
-* Traps (ideas, not final):
-  * Inflict party statuses or modify active battle stats
-  * Remove EVs or drain PP from party Pokémon
-  * Disable Running Shoes/Bicycle, make floors slippery for a while, or trigger Teleport effects
-  * Trigger sudden trainer/wild battles or swap a party member for a random equal-level Pokémon
-  * Xtransceiver calls, mid-battle Explosion, Sandstorm
+* Dexsanity and Dexcountsanity (with optional breeding and starter logic)
+* BW1 areas, classic gyms, and music (with a supplied B/W1 ROM)
+* Version-exclusive area swaps across Unova
+* Traps (status, faint, money, encounter, PP drain, warp, movement/control, and weather effects) and configurable DeathLink
+* Starter plando and reworked ability randomisation with a blacklist
+* Co-op/save-recovery sync and PopTracker Tracker ID support
+* Extra check pool and request / Pokédex / TM Collector logic options
+* More QoL and cosmetics (e.g. manual phenomena, expanded playable character sprites)
 
 ## Planned for Beyond
 
-### Sanities and Content
 
 * Shopsanity and Grottosanity (Hidden Grottos)
 * PWT integration, Pokéstar Studios sanity, and Memory Link/N's Pokémon goal
-
-### Map, Randomisation and Misc
-
 * Entrance randomiser (dungeons, gyms, interiors, gates; coupled/uncoupled/plando) and randomised Fly unlocks
-* Base stats, types, evolutions, breeding, type chart, and TM compatibility
+* Base stats, types, evolutions, type chart, and TM compatibility
 * Multiworld Wonder Trading

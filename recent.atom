@@ -2,165 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-27T12:18:11.291293+00:00</updated>
+  <updated>2026-12-27T18:16:38.188391+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6</id>
-    <title>Final Fantasy Resonance v1.1.6</title>
-    <updated>2026-12-23T20:25:42+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the second full release, and it replaces v1.0.1 as the stable version. Characters, Visions and Mastery Ranks can have their skills shuffled now, there's DeathLink, a music shuffle and a PopTracker map tracker, and a bug that made some bosses vanish is fixed. If you skipped the tester builds (v1.1.0 to v1.1.5), everything from them is summed up below.&#13;
-&#13;
-SoriiOnABudget contributed the music shuffle and the map tracker, wrote the first version of DeathLink, and added Chloe's weapon event. Thank you! And thanks to everyone who tested and sent logs.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.6, build `4ce0630a`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.6, build `f3b49dfb`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-| `ffr_poptracker_maps_1.1.6.zip` | PopTracker pack, beta (pack build `f1aaa09a`) |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the files from this release together. The mod logs `version 1.1.6 (build 4ce0630a)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.6 (build f3b49dfb)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, because there are new scripts in it. Put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- If you're in the middle of a seed, you should be able to keep playing it. You get the boss fix, the scaling changes and the menu changes right away, and the client will mention that the seed came from another build. I haven't played a 1.0 seed all the way through on this version, so send me your log if anything looks off.&#13;
-- The new options, checks and logic need a new seed.&#13;
-- Your old yamls still work, and the new options stay off until you add them. &#13;
-- I tested on the game as updated on 2026-12-10, on UE4SS v3.0.1 Beta and v4.0.0.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### Shuffled skills&#13;
-&#13;
-All of these are off by default.&#13;
-&#13;
-- `shuffle_party_skills` turns each skill a character learns by level into a check, and the skill itself into an item. Limit Bursts are never shuffled. `party_skill_level_cutoff` (40 by default) leaves later skills alone, and `party_skill_items` picks one item per skill or progressive ones.&#13;
-- `shuffle_vision_awakening` turns each Vision's awakenings 1 to 3 into checks, sent when the moogle awakens it. The skills work as soon as their item arrives, even if you haven't been to the moogle. In the menus, a gold star is an awakening you did, and a small blue star means its item is in.&#13;
-- `shuffle_mastery_ranks` turns the ranks that teach a skill (1, 3, 5, 7 and 9) into checks. `mastery_rank_checks` picks whether any character can earn them or each character has their own, which can add 832 checks, so save that one for long seeds. `mastery_rank_items` picks one item per rank or progressive ones, and `mastery_rank_cutoff` is 7 by default.&#13;
-- Each of the three also has a `chaos` setting that deals the skills out first, so Sakura might learn Rain's Tackle.&#13;
-- `mixed_skill_chaos` puts the characters' and the Visions' skills in one pool. Rain can learn a Vision's Blade Dance, and Cloud can come with Fina's Arcane Guard. The Mastery Rank skills join in if `shuffle_mastery_ranks` is on.&#13;
-&#13;
-The Level Up window, the Awakening Level tab and the Mastery Bonuses list show what each check holds.&#13;
-&#13;
-### DeathLink&#13;
-&#13;
-Turn on `death_link` in your yaml, or type `/deathlink` in the client to switch it mid-game. When your whole party falls in a battle, everyone else with DeathLink on dies too. When someone else dies, an enemy hits your party, and `death_link_mode` picks how:&#13;
-&#13;
-- `death` (the default) casts Execution, and you lose the battle.&#13;
-- `doom` gives each member three of their own turns to win before they fall.&#13;
-- `hp_loss` takes a percentage of everyone's max HP, set by `death_link_hp_loss`.&#13;
-&#13;
-If you aren't in a battle, it waits for your next one.&#13;
-&#13;
-### PopTracker map tracker (beta)&#13;
-&#13;
-- Checks have pins on the game's own maps, and the map follows you as you play. Boss, side quest and shop pins are there too.&#13;
-- It tracks your party, Visions, key items, bosses and continent unlocks, and it counts the checks in logic and the ones you've done. Hinted checks are marked.&#13;
-- You need PopTracker 0.31 or newer. Drop the zip into its `packs` folder without unzipping it, and take any older FFR pack out. The full guide is in [docs/poptracker.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/poptracker.md).&#13;
-&#13;
-### Music&#13;
-&#13;
-- `music_shuffle` swaps map music with other map music and battle music with other battle music. `per_track` keeps the same swaps all game, and `every_area` rolls again each time you enter an area.&#13;
-- With the shuffle off, the Cave of Waters plays Luka's song and Leviathan's fight plays his own theme. The open world start skips the story scenes that set those up.&#13;
-&#13;
-### New checks&#13;
-&#13;
-- Umbra is a boss in the Wandering Lands, with an item and a Crystal Fragment. He's in the hardest tier.&#13;
-- Chloe's weapon event in Felicitas is a side quest check. The Ancient Bow she used to give is in the item pool, and with `include_chamber_of_arms` on it opens a twelfth fight there, against Dabih.&#13;
-&#13;
-### Boss fix&#13;
-&#13;
-- In v1.0.0 and v1.0.1, clearing the first two Arena ranks marked Lazarov and Archwitch Fina as beaten. They never showed up, and their checks went out without a fight. Finishing the game did the same to Guardian.&#13;
-- They come back on existing saves too, and bosses you really beat stay beaten.&#13;
-&#13;
-### Also changed&#13;
-&#13;
-- **AP: Scaling level cap** (25 to 99) is a new setting in the **Archipelago** menu. Scaled enemies and bosses stop growing at the level you pick. It starts at 99, which means no cap.&#13;
-- Regular enemies lose 6% of their HP and power for each empty party slot. Bosses keep their 12%.&#13;
-- `final_boss_fragments` defaults to 25, down from 34, and `shop_price_max` defaults to 3,000 gil, down from 5,000.&#13;
-- `early_healing_vision` can also place a healing skill early for one of your starting characters, if party skills are shuffled.&#13;
-- Logic only counts a continent once you can get to it. It wants Lux before Odin's Shadow and Bahamut, and Tellus in the Forest Path before the North Woods and the Wandering Lands.&#13;
-- The welcome window and the **Seed** tab list everything your seed has on.&#13;
-&#13;
-### Please give feedback&#13;
-&#13;
-- How hard were Umbra and Dabih at your level? I had the scaling turned way down for Umbra.&#13;
-- If you play in French, German, Japanese or anything else besides English, open a shop with shopsanity on. The slots should show Archipelago items, but I haven't been able to test that one.&#13;
-- If you use `mastery_rank_items: progressive` with `mastery_rank_checks: each_character`, does an item with a character's name on it give the skill to that character only?&#13;
-- If you're on an older seed with side quests on, do Chloe's weapon event. You should get the real Ancient Bow.&#13;
-- In the tracker, are the pins in the right places, and do the red and green checks match what you can reach?&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine.&#13;
-- If you turn on a lot of shuffles but very few checks, generation can stop with "Turn off a shuffle option". There isn't enough room for all the items, so turn on more checks or turn off a shuffle.&#13;
-- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They're back as soon as you leave the screen.&#13;
-- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
-- The three Mog Tag quests, Aileen's Forge, the merchant ships and the skill checks are in the tracker's lists and have no pin on a map. With an older seed, the tracker may list checks that seed doesn't have.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/tag/v1.0.14</id>
-    <title>PAYDAY 2: Criminal Dawn v1.0.4.post11</title>
-    <updated>2026-12-23T20:46:13+00:00</updated>
-    <author>
-      <name>C@:\EM1NAL\</name>
-    </author>
-    <author>
-      <name>jordansds</name>
-    </author>
-    <content>Small update to add support for the new Christmas content. No changes to the APWorld.&#13;
-&#13;
-In case you've somehow missed it, this world is not receiving any major updates and won't be for the foreseeable future because I've been working on a different mod. If you were hoping for a big update, sorry!</content>
-    <link href="https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/tag/v1.0.14"/>
-  </entry>
-  <entry>
-    <id>https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.10</id>
-    <title>Universal Tracker v0.3.10</title>
-    <updated>2026-12-23T21:13:39+00:00</updated>
-    <author>
-      <name>FarisTheAncient</name>
-    </author>
-    <content>## What's Changed&#13;
-* Potential Trackerview scroll fix by @Forzii in https://github.com/FarisTheAncient/Archipelago/pull/158&#13;
-* A Few docs updates&#13;
-* Updated Fuzzer hook output to hopefully be easier to read&#13;
-* make `/explain` fallback to explain_spot and explain_path if explain_rule isn't defined but they are&#13;
-* recent map on load_map (to help with auto-tabbing mostly)&#13;
-&#13;
-## New Contributors&#13;
-* @Forzii made their first contribution in https://github.com/FarisTheAncient/Archipelago/pull/158&#13;
-&#13;
-**Full Changelog**: https://github.com/FarisTheAncient/Archipelago/compare/Tracker_v0.3.9...Tracker_v0.3.10</content>
-    <link href="https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_v0.3.10"/>
-  </entry>
-  <entry>
-    <id>https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_Addons_v0.1.5</id>
-    <title>Universal Tracker Addons v0.1.5</title>
-    <updated>2026-12-23T21:16:05+00:00</updated>
-    <author>
-      <name>FarisTheAncient</name>
-    </author>
-    <content> * Two new commands, unpassable entrances and unsendable locations&#13;
-    * will list all entrances/locations that are reachable but not in logic with all_state minus a given item&#13;
-    * removes the manually collected inventory if you don't give it an item name&#13;
-&#13;
-**Full Changelog**: https://github.com/FarisTheAncient/Archipelago/compare/Tracker_Addons_v0.1.4...Tracker_Addons_v0.1.5</content>
-    <link href="https://github.com/FarisTheAncient/Archipelago/releases/tag/Tracker_Addons_v0.1.5"/>
-  </entry>
   <entry>
     <id>https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.8</id>
     <title>Death's Door v0.5.8</title>
@@ -1743,5 +1589,64 @@ Compatible with 0.6.0 APWorld and Seeds&#13;
 - Made set-based option ordering and skip_intro_gender deterministic and removed a duplicate key in location_rules.py
 </content>
     <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.2</id>
+    <title>Cut the Rope v0.1.2</title>
+    <updated>2026-12-27T15:21:21+00:00</updated>
+    <author>
+      <name>soopercool101</name>
+    </author>
+    <content>[Setup Guide](https://github.com/soopercool101/Archipelago/blob/5d470acf748270779e9cd946d25b5f3519020c76/worlds/cuttherope/docs/setup_en.md)&#13;
+&#13;
+## v0.1.2&#13;
+- Fix star mapping and logic for 2-4 individual starsanity&#13;
+&#13;
+Client is unchanged from v0.1.0</content>
+    <link href="https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0a</id>
+    <title>Refunct v2.2.0a0</title>
+    <updated>2026-12-27T16:30:03+00:00</updated>
+    <author>
+      <name>Spineraks</name>
+    </author>
+    <content># Refunct 2.2.0a&#13;
+- Fix: data packages are now only requested once.&#13;
+- Same apworld &amp; yaml as 2.2.0.</content>
+    <link href="https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0a"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7</id>
+    <title>Pokemon Black 2 and White 2 v0.2.0rc7</title>
+    <updated>2026-12-27T16:40:47+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed swapped Caitlin/Marshal tracker flags and narrowed `event_defeat_colress` to P2 Laboratory flag
+- Moved Black 2 Route 21 Plasma Frigate switches off legendary flags, Regi chamber off catch-rate decimal var, and `starting_money` marker off `fast_level_up`
+- Reset per-slot client caches on disconnect/setup, guarded infinite Rare Candy/Repel bag writes, and flushed `RECEIVED_ITEMS_VAR` in a `finally:` block in `receive_items`
+- Made Ranger gift and Virbank Gym script patches label-independent
+- Fixed disassembler range typo, `ModifyLevels.__init__` `NameError`, silent Black 2 fallback on corrupt `slot_data.json`, `"One per pokemon"` covering hidden abilities, `Trainersanity` max being too high, and added `prevent_sweep=True` on helper collections during generation
+- Renamed `test/` modules to `test_*.py` for unittest discovery and removed unnecessary tests
+- Removed silent `except Exception: pass` wrappers across ROM patchers/randomisers, tightened client/ROM exception handlers, and fixed `script_editing.py` bounds/recursion bugs on script `1258` that previously aborted `patch_scripted_trainer_battles` early
+- Separated Gym Leader Badge checks (`2414..2421`, set at the badge dialogue alongside the badge popup) from Trainersanity checks (`1673..1680`, including Challenge Mode battles) so both send and display in order; also added Trainersanity popups for variable-ID trainers in Virbank Gym and Opelucid Gym
+- Added `silent` mode to `randomise_music` and APtransceiver to disable all BGM while keeping SFX
+- Relocated and renamed the Humilau City couple's Celestial Tower bell gift check and quest start event to `Aspertia City - Gift from couple in southeast house after ringing Celestial Tower bell` when starting in Humilau City
+- Thanks palex
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8</id>
+    <title>Pokemon Black 2 and White 2 v0.2.0rc8</title>
+    <updated>2026-12-27T17:16:58+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Added Morty to the World Leaders PopTracker bitmap and added intermediate Skyarrow Bridge runner stop events to `TRACKED_EVENTS`
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8"/>
   </entry>
 </feed>
