@@ -5,7 +5,7 @@ Roll through an extensive single-player campaign filled with dangerous obstacles
 
 
 ## Downloads
-- <a href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0-prerelease/miuultra.apworld">Latest Version (0.4.0.post2)</a>
+- <a href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/download/v0.4.0/miuultra.apworld">Latest Version (0.4.0.post2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

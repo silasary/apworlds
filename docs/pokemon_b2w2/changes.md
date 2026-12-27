@@ -36,7 +36,7 @@ Main-story roadblocks work bidirectionally to support non-linear and random star
 ## APtransceiver
 The Xtransceiver (on START button) is replaced with the APtransceiver, giving access to:
 - **PC**: Access Pokémon storage from anywhere.
-- **Field Moves**: Teleport, Dig, Fly (to visited towns once you have HM02 Fly), and Flash (once you have TM70 Flash).
+- **Field Moves**: Teleport (usable anywhere, including indoors and caves), Dig, Fly (to visited towns once you have HM02 Fly), and Flash (once you have TM70 Flash).
 - **Services**: Free on-demand Move Reminder, Move Deleter, and Name Rater.
 - **World State**: Switch to any unlocked season or day of the week, and switch the Underground Ruins chamber (Rock Peak, Iron, Iceberg).
 - **AP Info**: View recent received items, change the Check Log Filter, and check per-goal progress breakdowns (remaining badges, legendaries, top trainers, TMs/HMs, and World Leaders by region).
@@ -46,7 +46,7 @@ The Xtransceiver (on START button) is replaced with the APtransceiver, giving ac
 ## World Leaders, Starting Town & Scaling
 - **World Leaders**: Optional Gen 1-4 Gym Leaders (32) and Champions (5, including Steven & Wallace and Red) spawned across Unova with custom dialogue, VS cut-ins, post-battle gifts, and Trainersanity support.
 - **Starting Town Randomisation**: Swaps your Aspertia house into another Unova town (13 main-story towns, or 18 with postgame Extra Logic), automatically enables Living Room Starter, and adapts spheres and level scaling to your starting town.
-- **Level Scaling & Level Caps**: Optional sphere-based wild and trainer scaling (`adjust_levels`, `modify_levels`) with level-appropriate evolutions and leader healing items, plus optional level caps (`badges`, `items`, `items_badge_gated`, `sphere`) that unlock to Lv. 100 after Hall of Fame.
+- **Level Scaling & Level Caps**: Optional sphere-based wild and trainer scaling (`adjust_levels`, `modify_levels`) with level-appropriate evolutions and leader healing items, plus optional level caps (`badges`, `items`, `items_badge_gated`, `sphere`) that unlock to Lv. 100 after Hall of Fame. Item-based level caps gate Gym Leaders only.
 
 ## Missables & Relaxed Check Requirements
 - **Autocollected missables**:

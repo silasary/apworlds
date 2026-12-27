@@ -1,9 +1,12 @@
 # HoloCure
 
 ## Latest
-- <a href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.8/holocure.apworld">Latest Version (0.2.8)</a>
+- <a href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.9/holocure.apworld">Latest Version (0.2.9)</a>
 
 ## All Versions
+
+#### v0.2.9
+- <a href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.9/holocure.apworld">https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.9/holocure.apworld</a>
 
 #### v0.2.8
 - <a href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.8/holocure.apworld">https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/download/v0.2.8/holocure.apworld</a>

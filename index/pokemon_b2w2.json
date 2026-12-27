@@ -383,6 +383,22 @@
       "title": "Pokemon B2W2 Archipelago v0.2.0-pre.5 (Pre-release)",
       "version_simple": "0.2.0",
       "world_version": "0.2.0rc5"
+    },
+    "v0.2.0-pre.6": {
+      "created_at": "2026-12-27T10:49:10Z",
+      "description": "- Fixed `low_hp_music` and `gym_final_mon_music` silencing battle music instead of keeping the original track playing when disabled\n- Fixed PopTracker event tracking and switched DataStorage updates to additive update/or merges so reloads/crashes don't wipe tracker state\n- Fixed Zekrom/Reshiram flag collision with Drayden/Marlon\n- Fixed Iron/Iceberg Key flag collision with TM/HM Hunt and added reconnect resync\n- Fixed leaving the P2 Laboratory Plasma Frigate warping to Route 21 after beating Colress\n- Allowed APtransceiver Teleport to be used indoors and in caves\n- Moved item-based level-cap gating from gym entrances to Gym Leaders only, made `sphere_cap_milestones` monotonically non-decreasing, and fixed live level-cap sync crash\n- Added generation-logic Archipelago Events for future stuff and cleanliness\n- Pruned strictly post-Hall-of-Fame checks for Champion goals when `extra_logic` is `post_game_included` or `all`\n- Removed unnecessary Flash requirement from the Regis\n- Fixed bridge runner quest logic\n- Renamed Humilau couple location\n- Made set-based option ordering and skip_intro_gender deterministic and removed a duplicate key in location_rules.py\n",
+      "download_url": "https://github.com/Voltar1a/B2W2-Archipelago/releases/download/v0.2.0-pre.6/pokemon_b2w2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "f9d3c71060ed6613e7b8afca87e6516f01b77f690bfb676305f7311f606572d3",
+      "html_url": "https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.6",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 458654,
+      "source_url": "https://api.github.com/repos/Voltar1a/B2W2-Archipelago",
+      "tag": "v0.2.0-pre.6",
+      "title": "Pokemon B2W2 Archipelago v0.2.0-pre.6 (Pre-release)",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0rc6"
     }
   },
   "webworld_theme": "ocean"

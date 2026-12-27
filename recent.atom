@@ -2,66 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-27T06:22:11.851958+00:00</updated>
+  <updated>2026-12-27T12:18:11.291293+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.0</id>
-    <title>Flipwitch Forbidden Sex Hex v2.0.0</title>
-    <updated>2026-12-23T20:00:47+00:00</updated>
-    <author>
-      <name>Witchybun</name>
-    </author>
-    <content># Flipwitch Forbidden Sex Hex AP Version 2.0.0&#13;
-&#13;
-Happy Late Solstice everyone!  Or Christmas, whatever.&#13;
-&#13;
-  *Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found.  Or cheat idc.*&#13;
-&#13;
-## New Features/Changes&#13;
-&#13;
-- Object Rando: Randomize an area's (Yellow) Honey Blocks and Ladders!  You can't use them without the item.&#13;
-  - Ex: Without Witchy Woods Honey Blocks, no honey blocks can be bounced on, and you fall through them, in the SCENE Witchy Woods (so its unity scene specific right now).&#13;
-    - This means that these items in Slime Citadel, or Shady Sewers, require Fungal Forest and Spirit City respectively, as they share the same scene.  I'll likely try to break up these areas more later.&#13;
-  - Note: There are a few exceptions, to ensure generation.  For example of the above, Goblin Caves start lets the first one work always, as otherwise you have a game with 0 starting locations.&#13;
-- New Crystal Teleport option: Loose!  The items are randomized, but if you find a warp before you get the item, its unlocked to be used for convenience.&#13;
-- Several locations have changed from "Requires Double Jump" to "Requires Angel Feathers", as being able to triple jump or just have feathers allows access.  Ex: the gacha coin on top of the bathrooms in Spirit City so only Angel Feathers is required.&#13;
-- The Fungal Forest path to Tengoku is now labeled as FF, not TG.  The entirety of Tengoku is now labeled as TG, and not TG/AH.&#13;
-  - This should help with confusion on pot locations and the like.&#13;
-- Some logic changes for more pathing options, for interesting pathing or to reduce logic requirements.&#13;
-- APWorld documentation finally!&#13;
-  - Includes installation guide, as well as some basic information on the randomizer, such as setting exceptions and some required tech for logic that might not be obvious to newer runners.&#13;
-&#13;
-## Bugfixes&#13;
-- Fixed Beatrice's questline breaking on Quest for Sex Sensei option.&#13;
-  - This ensures that the cutscene is still forced to play, requiring the particular gender, and you get the appropriate experience from the cutscene for logic.&#13;
-- Fixed bug where the Fairy Bubble shop location would not send on certain setting combinations.&#13;
-- Fixed deathlink causing items to drop.&#13;
-  - The entire current item list is held and iterated through upon reload.&#13;
-  - There is now a 5 second grace period when you die and reload.&#13;
-  - Not guaranteed to work still, you know how it is.&#13;
-  &#13;
-&#13;
-</content>
-    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.1</id>
-    <title>Flipwitch Forbidden Sex Hex v2.0.1</title>
-    <updated>2026-12-23T20:00:47+00:00</updated>
-    <author>
-      <name>Witchybun</name>
-    </author>
-    <content>Quick update.&#13;
-&#13;
-*Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found. Or cheat idc.*&#13;
-&#13;
-##Bugfix&#13;
-- Added ladder to logic to get to Lava Ruins Bottom.</content>
-    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.1"/>
-  </entry>
   <entry>
     <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6</id>
     <title>Final Fantasy Resonance v1.1.6</title>
@@ -1757,5 +1702,46 @@ Compatible with 0.6.0 APWorld and Seeds&#13;
     /level World 1-3 Starcoin 3&#13;
   ```</content>
     <link href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.9</id>
+    <title>HoloCure v0.2.9</title>
+    <updated>2026-12-27T08:02:06+00:00</updated>
+    <author>
+      <name>PippleCultist</name>
+    </author>
+    <content># Improvements&#13;
+&#13;
+- Added randomization of main weapon/skills/special&#13;
+- Prevented the same popup from showing more than once&#13;
+- Added an option to hide completed locations&#13;
+- Fixed issue with not being able to connect if item level locations is disabled&#13;
+- Fixed issue with weapons/items not able to level up if there's not enough&#13;
+&#13;
+# Latest Holocure Version Tested: 0.7.1746645739</content>
+    <link href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.9"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.6</id>
+    <title>Pokemon Black 2 and White 2 v0.2.0rc6</title>
+    <updated>2026-12-27T10:49:10+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed `low_hp_music` and `gym_final_mon_music` silencing battle music instead of keeping the original track playing when disabled
+- Fixed PopTracker event tracking and switched DataStorage updates to additive update/or merges so reloads/crashes don't wipe tracker state
+- Fixed Zekrom/Reshiram flag collision with Drayden/Marlon
+- Fixed Iron/Iceberg Key flag collision with TM/HM Hunt and added reconnect resync
+- Fixed leaving the P2 Laboratory Plasma Frigate warping to Route 21 after beating Colress
+- Allowed APtransceiver Teleport to be used indoors and in caves
+- Moved item-based level-cap gating from gym entrances to Gym Leaders only, made `sphere_cap_milestones` monotonically non-decreasing, and fixed live level-cap sync crash
+- Added generation-logic Archipelago Events for future stuff and cleanliness
+- Pruned strictly post-Hall-of-Fame checks for Champion goals when `extra_logic` is `post_game_included` or `all`
+- Removed unnecessary Flash requirement from the Regis
+- Fixed bridge runner quest logic
+- Renamed Humilau couple location
+- Made set-based option ordering and skip_intro_gender deterministic and removed a duplicate key in location_rules.py
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.6"/>
   </entry>
 </feed>

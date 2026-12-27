@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.0-pre.6
+- Fixed `low_hp_music` and `gym_final_mon_music` silencing battle music instead of keeping the original track playing when disabled
+- Fixed PopTracker event tracking and switched DataStorage updates to additive update/or merges so reloads/crashes don't wipe tracker state
+- Fixed Zekrom/Reshiram flag collision with Drayden/Marlon
+- Fixed Iron/Iceberg Key flag collision with TM/HM Hunt and added reconnect resync
+- Fixed leaving the P2 Laboratory Plasma Frigate warping to Route 21 after beating Colress
+- Allowed APtransceiver Teleport to be used indoors and in caves
+- Moved item-based level-cap gating from gym entrances to Gym Leaders only, made `sphere_cap_milestones` monotonically non-decreasing, and fixed live level-cap sync crash
+- Added generation-logic Archipelago Events for future stuff and cleanliness
+- Pruned strictly post-Hall-of-Fame checks for Champion goals when `extra_logic` is `post_game_included` or `all`
+- Removed unnecessary Flash requirement from the Regis
+- Fixed bridge runner quest logic
+- Renamed Humilau couple location
+- Made set-based option ordering and skip_intro_gender deterministic and removed a duplicate key in location_rules.py
+
+## 0.2.0-pre.5
+- Fixed Route 4 Colress/Route 5 Charles dynamic side detection
+- Kept backward-compatible `talk_to_trainer_without_battling` alias alongside `skip_battles`
+
 ## 0.2.0-pre.4
 - Fixed issue with Trainersanity textboxes causing fading issues
 
