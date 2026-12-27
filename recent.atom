@@ -2,284 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-26T18:18:19.910821+00:00</updated>
+  <updated>2026-12-27T00:21:04.056715+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.5</id>
-    <title>Final Fantasy Resonance v1.1.5</title>
-    <updated>2026-12-22T21:37:05+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the sixth tester build on the 1.1 line, and if it holds up, I plan to make the 1.1 line the regular release next, so this is a great time to break things! SoriiOnABudget reworked the PopTracker maps and added a new check. I also fixed a bug that affected some bosses appearing.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.5, build `d768d986`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.5, build `fa2ecaa3`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
-| `ffr_poptracker_maps_1.1.5.zip` | PopTracker pack, beta (pack build `6130aae7`) |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod, the apworld and the tracker pack from this release together.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- If you're in the middle of a seed, you can keep playing it. You get the boss fix, the level cap and the menu fixes right away, and the client will mention that the seed came from another build. Chloe's new check and the new defaults need a new seed.&#13;
-- Your old yamls still work. If yours came from an older template, it still says 34 fragments and 5,000 gil, so change those yourself if you want the new defaults.&#13;
-- For the tracker, drop the pack zip into PopTracker's `packs` folder without unzipping it, and take the 1.1.4 zip out. Both have the same pack name, so PopTracker can open the old one by mistake. The full guide is in [docs/poptracker.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/poptracker.md).&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### Missing bosses&#13;
-&#13;
-- Clearing the first two Arena ranks marked Lazarov and Archwitch Fina as beaten. They never showed up, and their checks went out without a fight. Finishing the game did the same to Guardian.&#13;
-&#13;
-### PopTracker maps (beta)&#13;
-&#13;
-- Bosses, side quests and shops have pins now, placed where the fight, the reward or the shopkeeper is.&#13;
-- A dungeon's rooms are joined into one picture, with the part you're in lit up. A place's pin on the world map shows the checks inside it.&#13;
-- Counters at the top of the **Items** tab show how many checks are in logic and how many you've done.&#13;
-- Checks that Archipelago has hinted are marked on the map.&#13;
-- Each continent unlock has its own color and short name.&#13;
-- The six checks that had no pin in 1.1.4 have one now.&#13;
-&#13;
-### A new check from Chloe&#13;
-&#13;
-- Chloe's weapon event in Felicitas is a check when side quests are on. It opens up after Secrets Unearthed.&#13;
-- The Ancient Bow she used to give is in the item pool. With `include_chamber_of_arms` on, it opens Dabih's pedestal, which makes twelve Chamber of Arms fights.&#13;
-- In a seed made before 1.1.5, Chloe still gives you the real Ancient Bow.&#13;
-&#13;
-### Also changed&#13;
-&#13;
-- **AP: Scaling level cap** (25 to 99) is a new setting in the **Archipelago** menu. Scaled enemies and bosses stop growing at the level you pick. It starts at 99, which means no cap, and you can change it at any time.&#13;
-- In mixed chaos, passives a character has learned now show up in their Skills list, after the active skills.&#13;
-- Shops and Arena rewards should show the Archipelago items when you play in a language other than English. I haven't been able to test this one in game yet.&#13;
-- `final_boss_fragments` now defaults to 25, down from 34, and `shop_price_max` defaults to 3,000 gil, down from 5,000.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- Make a new seed with side quests and `include_chamber_of_arms` on, then do Chloe's event after Secrets Unearthed. She should give you an Archipelago item and no Ancient Bow. I haven't played this one in game yet.&#13;
-- Once you receive the Ancient Bow, fight Dabih in the Chamber of Arms. Did the check go out, and how hard was he at your level?&#13;
-- If you're on an older seed, do Chloe's event there. You should get the real Ancient Bow.&#13;
-- Clear Arena rank 1 before you fight Lazarov. He should still be on Zoldaad Castle's balcony, and no check for him should go out.&#13;
-- Load the new tracker pack. Does the map follow you, are the pins in the right places, and does PopTracker stay smooth while the counters update?&#13;
-- Take a look at these pins, because they may be a little off: the item shops at Capital Station and Mozul Station, Mysidia's accessory shop, the Emperor in Zoldaad Castle, and The Hunger in Kolobos Ruins.&#13;
-- If you play in French, German, Japanese or anything else besides English, open a shop with shopsanity on. Do the slots show Archipelago items?&#13;
-- Set a level cap and play past it. Do fights and rewards still feel right?&#13;
-- In a mixed chaos seed, open **Equipment &amp; Abilities** on someone who has received a passive. Is it under **Skills**?&#13;
-- Send `UE4SS.log` for anything odd.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- The three Mog Tag quests, Aileen's Forge, the merchant ships and the skill checks are in the tracker's lists and have no pin on a map.&#13;
-- If you use the new tracker pack with an older seed, it may list Chloe's and Dabih's checks even though that seed doesn't have them.&#13;
-- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine.&#13;
-- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They're back as soon as you leave the screen.&#13;
-- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.5"/>
-  </entry>
-  <entry>
-    <id>https://github.com/blitzashspear/ap-yhtwtg/releases/tag/release-1.2.0</id>
-    <title>You Have to Win the Game v1.2.0</title>
-    <updated>2026-12-23T00:53:37+00:00</updated>
-    <author>
-      <name>blitzashspear</name>
-    </author>
-    <content>Added proton/wine compatibility for Linux (@MetraxDev).</content>
-    <link href="https://github.com/blitzashspear/ap-yhtwtg/releases/tag/release-1.2.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.8a</id>
-    <title>Jet Set Radio Future v1.0.0.post9</title>
-    <updated>2026-12-23T02:42:46+00:00</updated>
-    <author>
-      <name>rvanmatre50</name>
-    </author>
-    <content>## JSRF Archipelago v1.8a: traps&#13;
- &#13;
-A new **`jsrf.apworld` (v1.8a)** and a new **JSRF Unleashed download (0.6.11-ap3)** with six trap items and quieter notices. Update both: seeds from v1.8a need the 0.6.11-ap3 download for their traps to work.&#13;
- &#13;
-### New: traps&#13;
-Traps are off by default. Turn them on in the Options Creator's new **Traps** panel, and they take the place of some Spray Can and Health Refills.&#13;
- &#13;
-| Trap | What it does |&#13;
-| --- | --- |&#13;
-| Spray Can Spill | you drop half of your spray cans |&#13;
-| Death's Door | your health goes down to 1 |&#13;
-| Leaky Cans | for 20 seconds, spray cans you pick up don't count |&#13;
-| Backwards Day | for 15 seconds, left and right are swapped |&#13;
-| Butterfingers | for 15 seconds, jump and spray swap buttons |&#13;
-| Speed Limit | for 15 seconds, your top speed is capped and boosting is off |&#13;
- &#13;
-- **Traps By:** Percent of Filler (**Trap Percent**, 0–100) or Set Number (**Trap Count**, 0–500).&#13;
-- **Trap Mix:**&#13;
-  - **Equal:** an even split between the six traps.&#13;
-  - **Random Weights:** a random weight for each trap per seed, with no trap more than a third of the traps. The spoiler log lists the mix.&#13;
-- With 6 or more traps, every trap shows up at least once.&#13;
-- **In the game:**&#13;
-  - A trap waits until you have been skating in an area for a moment, then the traps go off one at a time, with a notice in salmon.&#13;
-  - The timers only run while you skate in an area.&#13;
-  - No trap can cause a game over or a Death Link.&#13;
-  - A trap never goes off twice, even after a restart or reconnect.&#13;
- &#13;
-### Quieter notices&#13;
-Your own checks no longer show "Graffiti Soul N: check sent" or "Check: …" lines. What a check held still shows ("You found your own …", "You sent … to …"), and so does a check held until its area's Unlock.&#13;
- &#13;
-### Updating&#13;
-1. **The apworld:** download **jsrf.apworld** below and put it in Archipelago's `custom_worlds` folder, replacing the old one. Or use **Install APWorld** in the Launcher.&#13;
-2. **The game:** download **JSRF-Unleashed-Archipelago-0.6.11-ap3-windows-x86_64.zip** below and unzip it to a new folder, or over your old one. Your settings and saves aren't in the download, so they're kept.&#13;
-3. Run **JSRF Unleashed.exe**, then **Archipelago › Connect…**, and start a New Game in an empty save slot.&#13;
- &#13;
-Mixing versions shows a warning when you connect:&#13;
-- An older download ignores the traps in a v1.9a seed.&#13;
-- A seed made with v1.7a still plays on the new download, without traps.&#13;
- &#13;
-This is an alpha, played on Windows only. The download is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed). Please report problems in this repository's Issues, with your `last-run.log`, and not to JSRF Unleashed.</content>
-    <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.8a"/>
-  </entry>
-  <entry>
-    <id>https://github.com/frieseca/APBombermanLand2Touch/releases/tag/v1.1.0</id>
-    <title>Bomberman Land Touch! 2 v1.1.0</title>
-    <updated>2026-12-23T04:17:29+00:00</updated>
-    <author>
-      <name>Pika</name>
-    </author>
-    <content>NEW FEATURES&#13;
--Added options to the game! There are now options to enable high scores, require the final boss, add location checks for all new rooms discovered, and add in extra pieces to help with BKs.&#13;
-&#13;
-BUG FIXES&#13;
--Fixed logic issue with NPCs being locked in sunny tower preventing some checks from being completed&#13;
--Opened up logic for star C softlocks to be accessible by either regular bomb OR beating the soccer minigame which removes the boulder&#13;
--Properly blocked items in the shop from being bought that shouldn't be able to be bought&#13;
--Fixed bug with distribution of lightning piece moon in aqua route&#13;
--Made it so aqua route does not soft lock you if you already have the evil key and go to get it again&#13;
--Made it so less softlocks occur when zombie mode triggers partially early with the unravel revel minigame&#13;
-&#13;
-&#13;
-Randomizer Features&#13;
--Supports playing through the full game and ends when exiting the evil palace and triggering the end game cutscene.&#13;
--Supports both the Aqua Route and Pink Route of the game&#13;
-&#13;
-Locations&#13;
-&#13;
-All 45 Minigames + Bomberhouses&#13;
-All Minigame Challenges VS a Computer Opponent&#13;
-All Treasure Chests&#13;
-All Event Rewards&#13;
-All Stamps&#13;
-One Store Bought Item per Zone&#13;
-Items&#13;
--Star, Moon, Sun, Earth Pieces, Heart, Lightning, and Rainbow&#13;
--Tokens&#13;
--All Keys&#13;
--All Equippable Hats, Cloaks, and Items.&#13;
--Ink for all Stamps&#13;
--Minecart Ticket, Boat Ticket, Starbomber's Blessing of Flight, and Sunny Tower Cannon Access&#13;
--Optionally all 45 minigame high scores and 31 room discoveries.&#13;
-&#13;
-Installation&#13;
-Install the Archipelago client according to the [AP Website] (https://archipelago.gg/tutorial/Archipelago/setup_en)&#13;
-Download the prereq installer for [BizHawk]&#13;
-(https://tasvideos.org/Bizhawk) and run it. Then download the latest release of BizHawk.&#13;
-Install the APWorld into the archipelago client and generate a game using your YAML file (as of now the only YAML setting is your name).&#13;
-Open the BizHawk Client through the Archipelago client.&#13;
-In BizHawk open your legally aquired ROM of Bomberman Land Touch! 2 (USA).&#13;
-Go to Archipelago/Data/Lua and drag the connector_bizhawk_generic.lua file onto the BizHawk emulator.&#13;
-Connect in the open BizHawk client to the server using your slot name and the port number.&#13;
-You should now be connected! Start a new save file in save file 1 because I don't know if using a different one affects anything! The game can be played entirely with a mouse, except microphone minigames which are triggered with M. Don't be afraid to slow down the emulator if a game is too hard (cough boom tunes cough).&#13;
-&#13;
-Current weird quirks&#13;
--Shop Checks are done by bringing the tokens required to buy the minecart ticket, boat ticket, or worn broom to their related shop. Until you bring these tokens which will immediately buy the check, the warping for this shop will not be unlocked. Some tokens are in the randomizer, but at any time you can beat a minigame's high score to get a token. Because of the accessibility of these, tokens are not in logic and you are expected to get some this way. (Tokens are added into logic if high scores are on as this way of getting tokens is removed.)&#13;
-&#13;
--Stamps cannot be collected until you have the ink for that stamp. Once you have all stamps you can turn them in at the Earth Zone turn in to unlock the warp and check.&#13;
-&#13;
--The guards blocking the minecart, boat, and cannon are removed when you receive them as an item. Technically if you beat the cosplay challenge, you can just talk to the cannon guard to make him go away. This is not intended so don't do it. Or do. I'm not your dad.&#13;
-&#13;
-DISCLAIMERS AND WARNINGS&#13;
-Through my testing there are currently a few ways to get stuck/make checks inaccessible. I have programmed out the worst of these and programmed in logic allowing the player to play around these for others. This does require being intentional and I would recommend making save states throughout your playthrough. Be warned that while loading from a save state WILL give you all items you have received, you will need to go rebeat any minigames and challenges that are not in your save state.&#13;
-&#13;
-Softlocked without a regular bomb (NOW ALSO WORKS IF YOU CLEAR THE BOULDER WITH THE SOCCER MINIGAME):&#13;
--Three spots in the game dump you in Star C which you will be stuck in if you don't have a regular bomb. Things in these locations will NEVER have the regular bomb and neither will Star C itself, so you can avoid entering these until you have a regular bomb to avoid being soft locked.&#13;
-&#13;
-Tightrope to the Earth Zone Sage (if you fall off you go to Star C).&#13;
-Vortexes in Star D (if you get sucked in you go to Star C).&#13;
-Doing the Boat in Sun Zone (this will ALWAYS go to Star C).&#13;
-Flying to the evil palace requires specific items if you want to get back and also requires specific items to go forward. Unless you are confident you can beat the game, I would not recommend flying to the evil palace unless you have:&#13;
-The Forest Key (this is required to enter the palace anyway)&#13;
-The Fire Key (this allows you to leave the palace area)&#13;
-15 Star Pieces (this allows you to leave Earth A&#13;
-&#13;
-Taking the Minecart:&#13;
-If you take the minecart to Sun Zone, make sure you have bought an item from one of the other zones so that you can warp back or else you may be trapped behind a 10 star piece gate in Sun Zone.&#13;
-&#13;
-The Mini Zone in Star Castle:&#13;
-When you are in the mini zone there are 5 checks to get. If you get the 3 the game thinks are important you will be locked out of the mini zone when you leave. Make sure to get all 5 while you are in there!&#13;
-&#13;
-Zombie Mode:&#13;
-Before entering the section of the game where people are zombified I HIGHLY recommend saving, as you will be temporarily blocked out of most checks. This area was hard to test and it is possible that it could trigger before you have completed everything prior. This section of the game is entered when you talk to evil bomber in Earth A.&#13;
-There are two places I have identified softlocks that are not currently covered. They are easy to mess up so just load a save from right before if you screw them up.&#13;
-1. When you end up in the castle after zombie mode triggers there are a number of ways that you can get locked based on items in your inventory. I have tried to make the code prevent as many of these as possible. The safest way to get out of this situation is to talk to people in this order. First talk to starbomber, then talk to pink/aqua, then talk to pink/aqua again. This should resolve things in every case I have seen. Their dialogue may not make sense at the time based on items you have.&#13;
-2.  If you are doing Aqua's route and have already gotten the evil key chest in the circus earlier in the run, you must go back and open the chest again to progress the story. The code recloses this chest so you can open it again. If you fall off the trampoline in this sequence and situation though you will become soft locked and need to reload. ALWAYS SAVE BEFORE DOING THIS IF THE CIRCUMSTANCES ABOVE ARE TRUE.</content>
-    <link href="https://github.com/frieseca/APBombermanLand2Touch/releases/tag/v1.1.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/tathxo/DSAP/releases/tag/v0.3.3</id>
-    <title>Dark Souls Remastered v0.3.3</title>
-    <updated>2026-12-23T04:34:30+00:00</updated>
-    <author>
-      <name>Noka</name>
-    </author>
-    <author>
-      <name>ArsonAssassin</name>
-    </author>
-    <content># Version 0.3.3 - AP Colors for Pickups, Firelink Safety, plus Fixes&#13;
-[Setup Guide](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/setup_en.md)&#13;
-[Game Info](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/en_Dark%20Souls%20Remastered.md)&#13;
-&#13;
-### Version update -&gt; 0.3.3. **Client is compatible with all 0.3.x generated apworlds**. &#13;
-* Apworld changes are only to support applying the new optional `APPickupColorsPatch.apdsr` patch.&#13;
-**Make sure your host generates with a v0.3.x apworld.**.&#13;
-&#13;
-### Features&#13;
-* Add support for "Item Pickup Colors" via optional patch&#13;
-* Block events for Lautrec killing Anastacia &amp; leaving, so Firelink Shrine bonfire does not get snuffed even when you ring both bells. Only works while client is connected - so if you've already satisfied the trigger conditions on your save, you must connect with the client before loading into your save.&#13;
-&#13;
-### Fixes&#13;
-* Remove "Pause on Gesture menu" option and capability - the game would automatically remove the pause hook, so this is removed unless I can find a better place for the hook.&#13;
-* Avoid re-sending Lordvessel and Lord Souls to player on reconnect after they've been placed&#13;
-* Fix /unstuck and unstuck button not sending player to Firelink Shrine.&#13;
-* (Internal) Fix intentional Delay() calls in certain functions not working right&#13;
-&#13;
-&#13;
-## Steps to upgrade to get v0.3.3's functionality if you're already in a 0.3.x generated world:&#13;
-1. Download new apworld, double-click it to install.&#13;
-2. Download the Colors patch (`APPickupColorsPatch.apdsr`)&#13;
-3. Open the Archipelago Launcher. If it was already open, close it first.&#13;
-4. Drag-n-drop Colors patch onto AP Launcher&#13;
-5. Relaunch the game.&#13;
-6. Download, extract, and run the new Client (`dsr-Windows-x64.zip` -&gt; `DSAP.Desktop.exe`). If the old one was open, close it first. Then connect again.</content>
-    <link href="https://github.com/tathxo/DSAP/releases/tag/v0.3.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/silasary/Archipelago/releases/tag/apworld_manager-0.0.28</id>
-    <title>APWorld Manager v0.0.28</title>
-    <updated>2026-12-23T11:06:19+00:00</updated>
-    <author>
-      <name>silasary</name>
-    </author>
-    <content>* Respect prerelease setting for worlds that haven't been installed yet</content>
-    <link href="https://github.com/silasary/Archipelago/releases/tag/apworld_manager-0.0.28"/>
-  </entry>
   <entry>
     <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0</id>
     <title>DOOM Eternal v0.9.0</title>
@@ -773,6 +500,111 @@ Happy Late Solstice everyone!  Or Christmas, whatever.&#13;
 ##Bugfix&#13;
 - Added ladder to logic to get to Lava Ruins Bottom.</content>
     <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6</id>
+    <title>Final Fantasy Resonance v1.1.6</title>
+    <updated>2026-12-23T20:25:42+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is the second full release, and it replaces v1.0.1 as the stable version. Characters, Visions and Mastery Ranks can have their skills shuffled now, there's DeathLink, a music shuffle and a PopTracker map tracker, and a bug that made some bosses vanish is fixed. If you skipped the tester builds (v1.1.0 to v1.1.5), everything from them is summed up below.&#13;
+&#13;
+SoriiOnABudget contributed the music shuffle and the map tracker, wrote the first version of DeathLink, and added Chloe's weapon event. Thank you! And thanks to everyone who tested and sent logs.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.6, build `4ce0630a`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.6, build `f3b49dfb`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options |&#13;
+| `ffr_poptracker_maps_1.1.6.zip` | PopTracker pack, beta (pack build `f1aaa09a`) |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the files from this release together. The mod logs `version 1.1.6 (build 4ce0630a)` to `UE4SS.log` when it loads, and the client prints `world version 1.1.6 (build f3b49dfb)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, because there are new scripts in it. Put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- If you're in the middle of a seed, you should be able to keep playing it. You get the boss fix, the scaling changes and the menu changes right away, and the client will mention that the seed came from another build. I haven't played a 1.0 seed all the way through on this version, so send me your log if anything looks off.&#13;
+- The new options, checks and logic need a new seed.&#13;
+- Your old yamls still work, and the new options stay off until you add them. &#13;
+- I tested on the game as updated on 2026-12-10, on UE4SS v3.0.1 Beta and v4.0.0.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### Shuffled skills&#13;
+&#13;
+All of these are off by default.&#13;
+&#13;
+- `shuffle_party_skills` turns each skill a character learns by level into a check, and the skill itself into an item. Limit Bursts are never shuffled. `party_skill_level_cutoff` (40 by default) leaves later skills alone, and `party_skill_items` picks one item per skill or progressive ones.&#13;
+- `shuffle_vision_awakening` turns each Vision's awakenings 1 to 3 into checks, sent when the moogle awakens it. The skills work as soon as their item arrives, even if you haven't been to the moogle. In the menus, a gold star is an awakening you did, and a small blue star means its item is in.&#13;
+- `shuffle_mastery_ranks` turns the ranks that teach a skill (1, 3, 5, 7 and 9) into checks. `mastery_rank_checks` picks whether any character can earn them or each character has their own, which can add 832 checks, so save that one for long seeds. `mastery_rank_items` picks one item per rank or progressive ones, and `mastery_rank_cutoff` is 7 by default.&#13;
+- Each of the three also has a `chaos` setting that deals the skills out first, so Sakura might learn Rain's Tackle.&#13;
+- `mixed_skill_chaos` puts the characters' and the Visions' skills in one pool. Rain can learn a Vision's Blade Dance, and Cloud can come with Fina's Arcane Guard. The Mastery Rank skills join in if `shuffle_mastery_ranks` is on.&#13;
+&#13;
+The Level Up window, the Awakening Level tab and the Mastery Bonuses list show what each check holds.&#13;
+&#13;
+### DeathLink&#13;
+&#13;
+Turn on `death_link` in your yaml, or type `/deathlink` in the client to switch it mid-game. When your whole party falls in a battle, everyone else with DeathLink on dies too. When someone else dies, an enemy hits your party, and `death_link_mode` picks how:&#13;
+&#13;
+- `death` (the default) casts Execution, and you lose the battle.&#13;
+- `doom` gives each member three of their own turns to win before they fall.&#13;
+- `hp_loss` takes a percentage of everyone's max HP, set by `death_link_hp_loss`.&#13;
+&#13;
+If you aren't in a battle, it waits for your next one.&#13;
+&#13;
+### PopTracker map tracker (beta)&#13;
+&#13;
+- Checks have pins on the game's own maps, and the map follows you as you play. Boss, side quest and shop pins are there too.&#13;
+- It tracks your party, Visions, key items, bosses and continent unlocks, and it counts the checks in logic and the ones you've done. Hinted checks are marked.&#13;
+- You need PopTracker 0.31 or newer. Drop the zip into its `packs` folder without unzipping it, and take any older FFR pack out. The full guide is in [docs/poptracker.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/docs/poptracker.md).&#13;
+&#13;
+### Music&#13;
+&#13;
+- `music_shuffle` swaps map music with other map music and battle music with other battle music. `per_track` keeps the same swaps all game, and `every_area` rolls again each time you enter an area.&#13;
+- With the shuffle off, the Cave of Waters plays Luka's song and Leviathan's fight plays his own theme. The open world start skips the story scenes that set those up.&#13;
+&#13;
+### New checks&#13;
+&#13;
+- Umbra is a boss in the Wandering Lands, with an item and a Crystal Fragment. He's in the hardest tier.&#13;
+- Chloe's weapon event in Felicitas is a side quest check. The Ancient Bow she used to give is in the item pool, and with `include_chamber_of_arms` on it opens a twelfth fight there, against Dabih.&#13;
+&#13;
+### Boss fix&#13;
+&#13;
+- In v1.0.0 and v1.0.1, clearing the first two Arena ranks marked Lazarov and Archwitch Fina as beaten. They never showed up, and their checks went out without a fight. Finishing the game did the same to Guardian.&#13;
+- They come back on existing saves too, and bosses you really beat stay beaten.&#13;
+&#13;
+### Also changed&#13;
+&#13;
+- **AP: Scaling level cap** (25 to 99) is a new setting in the **Archipelago** menu. Scaled enemies and bosses stop growing at the level you pick. It starts at 99, which means no cap.&#13;
+- Regular enemies lose 6% of their HP and power for each empty party slot. Bosses keep their 12%.&#13;
+- `final_boss_fragments` defaults to 25, down from 34, and `shop_price_max` defaults to 3,000 gil, down from 5,000.&#13;
+- `early_healing_vision` can also place a healing skill early for one of your starting characters, if party skills are shuffled.&#13;
+- Logic only counts a continent once you can get to it. It wants Lux before Odin's Shadow and Bahamut, and Tellus in the Forest Path before the North Woods and the Wandering Lands.&#13;
+- The welcome window and the **Seed** tab list everything your seed has on.&#13;
+&#13;
+### Please give feedback&#13;
+&#13;
+- How hard were Umbra and Dabih at your level? I had the scaling turned way down for Umbra.&#13;
+- If you play in French, German, Japanese or anything else besides English, open a shop with shopsanity on. The slots should show Archipelago items, but I haven't been able to test that one.&#13;
+- If you use `mastery_rank_items: progressive` with `mastery_rank_checks: each_character`, does an item with a character's name on it give the skill to that character only?&#13;
+- If you're on an older seed with side quests on, do Chloe's weapon event. You should get the real Ancient Bow.&#13;
+- In the tracker, are the pins in the right places, and do the red and green checks match what you can reach?&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- On a new game that starts at Dirnado, no random battles come on the world map until you save and load (or walk into a town and back out). Other starts are fine.&#13;
+- If you turn on a lot of shuffles but very few checks, generation can stop with "Turn off a shuffle option". There isn't enough room for all the items, so turn on more checks or turn off a shuffle.&#13;
+- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They're back as soon as you leave the screen.&#13;
+- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
+- The three Mog Tag quests, Aileen's Forge, the merchant ships and the skill checks are in the tracker's lists and have no pin on a map. With an older seed, the tracker may list checks that seed doesn't have.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6"/>
   </entry>
   <entry>
     <id>https://github.com/CATEM1NAL/PD2-Criminal-Dawn/releases/tag/v1.0.14</id>
@@ -1545,6 +1377,52 @@ Client is unchanged from v0.1.0</content>
     <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.6.0-beta"/>
   </entry>
   <entry>
+    <id>https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.2</id>
+    <title>Dead Rising Deluxe Remaster v2.0.2</title>
+    <updated>2026-12-25T18:27:58+00:00</updated>
+    <author>
+      <name>Str8UpWHITE64</name>
+    </author>
+    <content># DRAP v2.0.2&#13;
+&#13;
+Fixes two crashes, several ways checks could go missing, and Restricted Item Mode's pickup block.&#13;
+&#13;
+## Crashes&#13;
+&#13;
+- **Butterfingers and Where'd Your Inventory Go? no longer crash the game.** Both could cause a crash a little while after they went off.&#13;
+- **The random starting costume no longer crashes the game.** The outfit now goes on while an area loads, so you may see it a moment later than before.&#13;
+&#13;
+## Checks and the server&#13;
+&#13;
+- **Checks are sent again after a server is restored from an older save.** Before, checks the restored server was missing were taken as already sent and never went out again.&#13;
+- **Switching slots no longer loses checks.** If you changed slots without closing the game, a mission you had finished on the first slot sent nothing on the second. The new slot also starts with its own opened areas, stickers, and traps.&#13;
+- **Zombie kill counts are saved to the server.** A new save, or another computer on the same slot, picks up where you left off.&#13;
+&#13;
+## Gameplay&#13;
+&#13;
+- **Restricted Item Mode now blocks pickups.** You can't pick up an item until it has been sent to you. The block was meant to do this before, but it never worked.&#13;
+- **The ScoopSanity clock stays frozen.** If you connected to a new seed while already playing, the clock could start running until your next load.&#13;
+&#13;
+## Multiworld links&#13;
+&#13;
+- **KnockbackLink sends hits other games can feel.** They're about 20 times stronger, and knockbacks that only push up now move Frank too.&#13;
+- **TrapLink understands 14 more trap names** from other games.&#13;
+&#13;
+## Trackers&#13;
+&#13;
+- **Stunt Rider shows in glitched logic** once you have the Motorcycle Key and can reach Leisure Park, if Car Keys is on. Seeds play and fill the same as before.&#13;
+&#13;
+## Updating from 2.0.0 or 2.0.1&#13;
+&#13;
+1. Close the game, extract `DRAP_2.0.2.zip` into the game folder, and overwrite everything.&#13;
+2. Replace `drdr.apworld` in your Archipelago `custom_worlds` folder. It only changes the tracker logic for Stunt Rider, so the host doesn't need the new one.&#13;
+&#13;
+**Seeds made with 2.0.0 and 2.0.1 work with 2.0.2,** and you can update in the middle of one.&#13;
+&#13;
+</content>
+    <link href="https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.2"/>
+  </entry>
+  <entry>
     <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.1</id>
     <title>Stardew Valley v8.2.0.post2</title>
     <updated>2026-12-26T02:01:38+00:00</updated>
@@ -1940,7 +1818,7 @@ Bugfix:&#13;
   </entry>
   <entry>
     <id>https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.2.0</id>
-    <title>Kirby Nightmare in Dream Land v0.2.0</title>
+    <title>Kirby Nightmare in Dream Land v0.2.0.post2</title>
     <updated>2026-12-26T17:00:33+00:00</updated>
     <author>
       <name>VizCount467</name>
@@ -1950,6 +1828,7 @@ Bugfix:&#13;
 ## Level Shuffle&#13;
 - Shuffle the order of all normal levels in the game. Any numbered level door can lead to any other level! &#13;
 - Customize your shuffle experience with Level Plando, allowing you to control where specific levels end up&#13;
+- Forgot where a certain level is? Use the  upgraded /find command, ie `/find 1-1`. Hints also include their shuffled address automatically.&#13;
 - Great for replayability and shaking up typical playthrough routes&#13;
 &#13;
 ## Level Lock&#13;
@@ -2007,20 +1886,214 @@ Bugfix:&#13;
 and it is replaced without warning. For something that stays put, use the
 [latest release](https://github.com/m-this/tf2-archipelago/releases/latest).
 
-Built from `b555fc3331a24554a58d26f620823f0f09005cb0`.
+Built from `b0b75f7371997c16ae2752eda57ff21a89e4a8a8`.
 
 ## Downloads
 
 - [tf2ap.exe](https://github.com/m-this/tf2-archipelago/releases/download/nightly/tf2ap.exe) for Windows
 - [tf2ap-linux-amd64](https://github.com/m-this/tf2-archipelago/releases/download/nightly/tf2ap-linux-amd64) for Linux
 
-## Since v1.18.16
+## Since v1.18.17
 
-- fix(apworld): do not count medal checks as room for unlocks
-- fix(apworld): redraw a mission when the start is too short
-- fix(apworld): keep a place for the ticket to the next mission
-- fix(ci): only look at Windows releases when watching for SigMod
 </content>
     <link href="https://github.com/m-this/tf2-archipelago/releases/tag/nightly"/>
+  </entry>
+  <entry>
+    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.17</id>
+    <title>Team Fortress 2 Mann vs Machine v1.18.17</title>
+    <updated>2026-12-26T18:50:22+00:00</updated>
+    <author>
+      <name>mathis</name>
+    </author>
+    <content>&lt;p align="center"&gt;
+  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
+    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
+  &lt;/a&gt;
+  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
+    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
+
+## Changes
+
+### Fixed
+
+- **Fewer seeds fail to generate.** A short run, or one with per-class weapon
+  slots or required weapon buffs, sometimes stopped on "No more spots to place
+  items" because the start mission filled up before the ticket to the next one
+  was placed. That ticket now keeps a place. No option changes.
+- **A run no longer starts on a mission too short to open the next one.** With
+  few missions, medals on clears and required weapon buffs, about one seed in
+  thirty could not be generated at all. The draw now swaps one mission for
+  another, or adds one when no swap works, and the generation log names the
+  swap. If nothing in the pool fits, the error lists the options to change.
+  A solo seed that already generated keeps its missions.
+- **Medals on clears no longer leave a run one check short.** The draw counted
+  the checks the medals sit on as free for unlocks, so a run of one or two
+  missions could fail to generate. It now draws one more mission. In a
+  multiworld with medals on clears, some seeds that already generated now draw
+  an extra mission or two.
+
+
+## Windows
+
+Download **`tf2ap.exe`** above. Run it. It installs everything else.
+
+Windows will warn you, and it is a false positive. The exe unpacks archives and
+starts a game server without a code signature, which looks like a virus to a
+scanner. Click **More info**, then **Run anyway**, or check it below first.
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
+
+## Linux
+
+Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
+
+```sh
+chmod +x tf2ap-linux-amd64
+./tf2ap-linux-amd64
+```
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
+
+## Docker
+
+Download **`compose.yaml`** and **`env.example`**:
+
+```sh
+mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
+base=https://github.com/m-this/tf2-archipelago/releases/latest/download
+curl -fsSLO "$base/compose.yaml"
+curl -fsSL -o .env "$base/env.example"
+```
+
+Set `SRCDS_RCONPW` in `.env`, then:
+
+```sh
+docker compose --profile seed run --rm seed   # writes ./seed
+docker compose up -d
+```
+
+Upload the file from `seed/` at
+[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
+port into `AP_PORT`.
+
+[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
+
+## Other assets
+
+| File | For |
+| --- | --- |
+| `tf2_mvm.apworld` | The official Archipelago app. |
+| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
+| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
+| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
+
+## Checking what you downloaded
+
+**`SHA256SUMS`** is attached to this release. It holds the hash of every file
+here, computed by the workflow that built them.
+
+```powershell
+Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
+```
+
+```sh
+sha256sum -c SHA256SUMS --ignore-missing    # Linux
+```
+
+Each binary carries a signed record of the commit and the workflow that built
+it:
+
+```sh
+gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
+```
+
+The binaries are scanned on VirusTotal, and the reports are linked at the end of
+these notes. Expect a few heuristic detections and no named malware family. The
+source is all in the repository, and `make launcher` rebuilds the exe on your
+own machine.
+
+## Code signing policy
+
+Free code signing for open source projects, provided by
+[SignPath.org](https://signpath.org), with a certificate from the
+[SignPath Foundation](https://signpath.org).
+
+&gt; [!WARNING]
+&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
+&gt; unsigned, and Windows warns about it until that changes.
+
+
+## What's Changed
+* fix(ci): only look at Windows releases when watching for SigMod by @m-this in https://github.com/m-this/tf2-archipelago/pull/317
+* fix(apworld): keep a place for the ticket to the next mission by @m-this in https://github.com/m-this/tf2-archipelago/pull/318
+* fix(apworld): redraw a mission when the start is too short by @m-this in https://github.com/m-this/tf2-archipelago/pull/319
+* fix(apworld): do not count medal checks as room for unlocks by @m-this in https://github.com/m-this/tf2-archipelago/pull/320
+* chore(release): v1.18.17 by @m-this in https://github.com/m-this/tf2-archipelago/pull/321
+
+
+**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.16...v1.18.17
+
+## VirusTotal
+
+- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/ZGJiMjg0ZjgwNTFjNTA4MWMwZTNhYjhhZjgyMzYyNjg6MTc5ODMxMTQ3Ng==/detection)
+- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZTk1NDNiYjlkMzNiM2Y0Mzk1OGI3NTJiYjMxMjJmOGY6MTc5ODMxMTQ3OA==/detection)
+</content>
+    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.17"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha2</id>
+    <title>Crash Team Racing v0.4.0a2</title>
+    <updated>2026-12-26T19:13:59+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord | ALPHA 2 • TESTING ONLY
+
+**This is an early test build. Bugs may block progression, and saves may stop working in later builds.** [Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E).
+
+Extract into a **new folder**. Both platform downloads include Play Solo and the matching APWorld.
+
+### Fixed since alpha1
+
+- Rooms with a Cortex Vortex Relic Race were refused, even with the bundled track. This also hit most Trophy Hunt seeds. A room you made with alpha1 works in this version.
+- Most seeds that stopped with a FillError now generate. If hardly any check is open at the start, you begin with your first Boost.
+- The track list showed the bundled Cortex Vortex as 1.1.5. It is 1.2.0.
+- Play Solo lists the bundled Cortex Vortex again, and you can make a new seed from a saved room that has it.
+
+### Known issues
+
+- A FillError can still happen, but very rarely. Generate again with a new seed.
+- If Enter closes the Archipelago form and your text is gone, use numpad Enter or a controller.
+- If a track collection you saved in alpha1 shows Cortex Vortex as missing, add the track again.
+- The three new crystal arenas have only had automated test drives. Tell us if a crystal is hard to reach or a time limit feels wrong.
+
+New in 0.4.0? See the [alpha1 notes](https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha1).
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.6</id>
+    <title>Playrooms v0.4.6</title>
+    <updated>2026-12-26T19:40:07+00:00</updated>
+    <author>
+      <name>IncidiousJacob</name>
+    </author>
+    <content>Version 0.4.6&#13;
+&#13;
+Backwards compatible with older apworlds&#13;
+Requires basegame 1.0.5 or newer&#13;
+&#13;
+Added:&#13;
+- Waiting room hallway locks: Left, Centre, and Right&#13;
+&#13;
+Bugfixes:&#13;
+- Fixed scare traps not triggering correctly&#13;
+- Fixed a bug that made the player lose all items they received in a day if they die. The mod will now resync it's items with the server when  loading back in after dying&#13;
+- Locked the slides in poolroom from being used before centre pool is unlocked, as doing so would trap you in the pool&#13;
+- Added a 3 second grace period to the Susanne Trap, giving the player a chance to stop running before she will start her chase sequence, she will also issue a warning, i recommend not running when she's around.&#13;
+</content>
+    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.6"/>
   </entry>
 </feed>

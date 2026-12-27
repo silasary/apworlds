@@ -83,8 +83,9 @@ checks, and skills.exe sells them normally (they then only affect the real coffe
 
 ## Scare Trap
 
-The Scare Trap fires a horror event in the room you're standing in, picking one you haven't seen yet when it
-can. Like any scare, it sends that scare's check if Scaresanity is on. It isn't in the pool in cozy mode.
+The Scare Trap makes one of the scares in the room you're standing in appear, picking one you haven't seen yet
+when it can. Most of them wait until you look away or turn around, so keep moving. If your room has none, it
+uses one close to you instead. Like any scare, it sends that scare's check if Scaresanity is on. It isn't in the pool in cozy mode.
 
 ## Scares
 
@@ -147,7 +148,8 @@ The open strip by the entrance holds 7,558 balls. Lexi has two checks: *Find Lex
 
 ## Susanne Trap
 
-Susanne appears behind you and follows you for 20–30 seconds. Walk and she keeps her distance; sprint and she rushes
+Susanne appears behind you and follows you for 20–30 seconds. For the first 3 seconds she only tells you to stop
+running. After that, walk and she keeps her distance; sprint and she rushes
 you and catches you (a normal death, which sends a Death Link if that's on). In cozy mode she only follows, keeping up
 with you.
 
@@ -161,13 +163,29 @@ Invisible walls close off three parts of the Poolroom until their item arrives:
 
 The rest of the Poolroom (13,135 balls) only needs Poolroom Access. Each Poolroom % check needs that many balls
 from the open part plus the unlocked areas. The walls stop balls too, Ball Pick Up never takes balls from a closed
-area, and the Poolroom Rainbow Ball never lands in one.
+area, and the Poolroom Rainbow Ball never lands in one. The slides don't work while the centre pool is closed,
+so you can't slide into it and get stuck.
+
+## Waiting Area hallways
+
+Invisible walls close off three hallways of the Waiting Area until their item arrives:
+
+- **Waiting Area: Left Hallway Unlock** opens the left hallway (2,379 balls and Sparrow 16).
+- **Waiting Area: Centre Hallway Unlock** opens the centre hallway (2,626 balls, Sparrow 3 and the Gramophone).
+- **Waiting Area: Right Hallway Unlock** opens the right hallway (2,301 balls and the Bookshelf).
+
+The rest of the Waiting Area only needs Waiting Area Access.
 
 ## Death Link
 
 With Death Link on, a death from another player turns the lights out, like the Lights Out Trap (nothing happens
 if it's already night). You send a death when you get caught in normal mode, or, in cozy mode, when you're locked
 out of the office at night and sent back (at most once per night).
+
+## Dying in normal mode
+
+A death sends you back to your last save. Any items that arrived after that save are given to you again when you
+respawn.
 
 ## Logic notes
 

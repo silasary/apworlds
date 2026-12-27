@@ -426,6 +426,21 @@
       "title": "DRAP v2.0.1",
       "version_simple": "2.0.1",
       "world_version": "2.0.1"
+    },
+    "2.0.2": {
+      "created_at": "2026-12-25T18:27:58Z",
+      "description": "# DRAP v2.0.2\r\n\r\nFixes two crashes, several ways checks could go missing, and Restricted Item Mode's pickup block.\r\n\r\n## Crashes\r\n\r\n- **Butterfingers and Where'd Your Inventory Go? no longer crash the game.** Both could cause a crash a little while after they went off.\r\n- **The random starting costume no longer crashes the game.** The outfit now goes on while an area loads, so you may see it a moment later than before.\r\n\r\n## Checks and the server\r\n\r\n- **Checks are sent again after a server is restored from an older save.** Before, checks the restored server was missing were taken as already sent and never went out again.\r\n- **Switching slots no longer loses checks.** If you changed slots without closing the game, a mission you had finished on the first slot sent nothing on the second. The new slot also starts with its own opened areas, stickers, and traps.\r\n- **Zombie kill counts are saved to the server.** A new save, or another computer on the same slot, picks up where you left off.\r\n\r\n## Gameplay\r\n\r\n- **Restricted Item Mode now blocks pickups.** You can't pick up an item until it has been sent to you. The block was meant to do this before, but it never worked.\r\n- **The ScoopSanity clock stays frozen.** If you connected to a new seed while already playing, the clock could start running until your next load.\r\n\r\n## Multiworld links\r\n\r\n- **KnockbackLink sends hits other games can feel.** They're about 20 times stronger, and knockbacks that only push up now move Frank too.\r\n- **TrapLink understands 14 more trap names** from other games.\r\n\r\n## Trackers\r\n\r\n- **Stunt Rider shows in glitched logic** once you have the Motorcycle Key and can reach Leisure Park, if Car Keys is on. Seeds play and fill the same as before.\r\n\r\n## Updating from 2.0.0 or 2.0.1\r\n\r\n1. Close the game, extract `DRAP_2.0.2.zip` into the game folder, and overwrite everything.\r\n2. Replace `drdr.apworld` in your Archipelago `custom_worlds` folder. It only changes the tracker logic for Stunt Rider, so the host doesn't need the new one.\r\n\r\n**Seeds made with 2.0.0 and 2.0.1 work with 2.0.2,** and you can update in the middle of one.\r\n\r\n",
+      "download_url": "https://github.com/Str8UpWHITE64/DRAP/releases/download/2.0.2/drdr.apworld",
+      "has_manifest": true,
+      "hash_sha256": "6eb74e19aae48f7b0d8286b0972ad05ac41cae3a0575ab77dff34d787bf6f077",
+      "html_url": "https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.2",
+      "minimum_ap_version": "0.6.7",
+      "size": 547790,
+      "source_url": "https://api.github.com/repos/Str8UpWHITE64/DRAP",
+      "tag": "2.0.2",
+      "title": "DRAP v2.0.2",
+      "version_simple": "2.0.2",
+      "world_version": "2.0.2"
     }
   }
 }

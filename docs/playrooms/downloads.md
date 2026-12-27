@@ -1,9 +1,12 @@
 # Playrooms
 
 ## Latest
-- <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.6-rc/playrooms.apworld">Latest Version (0.4.6rc0)</a>
+- <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.6/playrooms.apworld">Latest Version (0.4.6)</a>
 
 ## All Versions
+
+#### v0.4.6
+- <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.6/playrooms.apworld">https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.6/playrooms.apworld</a>
 
 #### v0.4.6rc0
 - <a href="https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.6-rc/playrooms.apworld">https://github.com/IncidiousJacob/Playrooms-AP/releases/download/0.4.6-rc/playrooms.apworld</a>

@@ -1,9 +1,12 @@
 # Final Fantasy Resonance
 
 ## Latest
-- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/1.1.5/ff_resonance.apworld">Latest Version (1.1.5)</a>
+- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/1.1.6/ff_resonance.apworld">Latest Version (1.1.6)</a>
 
 ## All Versions
+
+#### v1.1.6
+- <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/1.1.6/ff_resonance.apworld">https://github.com/wrjones104/ffresonance-archipelago/releases/download/1.1.6/ff_resonance.apworld</a>
 
 #### v1.1.5
 - <a href="https://github.com/wrjones104/ffresonance-archipelago/releases/download/1.1.5/ff_resonance.apworld">https://github.com/wrjones104/ffresonance-archipelago/releases/download/1.1.5/ff_resonance.apworld</a>

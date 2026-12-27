@@ -20,6 +20,5 @@ The game name sent to the server is `Super Mario 64 OMM`. To play the stock `Sup
 add `--sm64ap_game "Super Mario 64"`.
 
 ## Notes
-- OMM moves and captures are not in logic, with one exception: **every Bowser fight needs Cappy Throw and Capture Bob-omb** (OMM's
-  Bowser is beaten by capturing a flaming Bob-omb). If you do not randomize them, you have them from the start.
+- OMM moves and captures are never in logic: the game can be completed without them.
 - The spin pound is unlocked by the Ground Pound item, and the wall slide by the Wall Kick item.

@@ -19,10 +19,7 @@ On top of that:
 - **Capture Randomizer** locks each enemy type (Goomba, Koopa, Bob-omb, ...) until you find its capture item.
   Variants of an enemy share an item (for example huge and tiny Goombas are covered by "Capture Goomba").
 
-None of these items are required to reach a location, with one exception: **every Bowser fight needs Cappy Throw and Capture Bob-omb**,
-because OMM's Bowser is beaten by capturing a flaming Bob-omb, which starts with a Cappy throw. This covers the three regular
-Bowsers and the two Sparkly Stars fights, and so every goal. If you do not randomize those two items, you have them from the start
-and nothing is asked of them.
+None of these items are ever required to reach a location: the game can be completed without them.
 
 ## What happens to the item pool?
 OMM has no lives, so these items take the place of 1Up Mushrooms first. If there are not enough 1Up Mushrooms,
