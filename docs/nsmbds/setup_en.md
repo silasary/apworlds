@@ -80,6 +80,7 @@ complete step 1, then skip to step 5.
    address for your room and click **Connect**. When asked for a slot name,
    enter the player name from your YAML file. Enter the room password if
    there is one. If someone else is hosting, they can give you these details.
+   You can connect and enter your slot name before launching BizHawk.
 
 10. Wait for the client to connect to both BizHawk and the Archipelago server.
     The **Emulator Feed** (the messages shown in BizHawk) should display:

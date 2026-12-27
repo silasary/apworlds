@@ -2,450 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-27T00:21:04.056715+00:00</updated>
+  <updated>2026-12-27T06:22:11.851958+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0</id>
-    <title>DOOM Eternal v0.9.0</title>
-    <updated>2026-12-23T17:14:03+00:00</updated>
-    <author>
-      <name>snowzzrra</name>
-    </author>
-    <content># DOOM Eternal Archipelago v0.9.0&#13;
-&#13;
-Linux now works the same way Windows does. The launcher no longer talks to the game through helper programs started inside Proton; Sentinel Core connects straight to the launcher on your own computer, on Windows and on Linux alike.&#13;
-&#13;
-Use **Mod 0.9.0** with **Sentinel Core 2.1.0** and **APWorld 0.9.0**.&#13;
-&#13;
-## Compatibility&#13;
-&#13;
-- Rooms generated with APWorld 0.8.0 through 0.8.4 still work, no new room needed. Your current campaigns and saves carry over.&#13;
-- Mod 0.9.0 needs Sentinel Core 2.1.0, and the launcher installs it on its own. Mod 0.8.x keeps using Sentinel Core 2.0.3.&#13;
-- **Linux:** replace your whole Steam launch option with `WINEDLLOVERRIDES="msimg32=n,b" %command%`. The launcher shows the line and warns you if you still have the old one with `run_bridge.sh`.&#13;
-- **Windows:** nothing to change.&#13;
-- The launcher asks you to reinstall the room mod once after updating. Your room and saves are kept.&#13;
-- **If you tested 0.9.0-rc1 with a Sentinel Core you picked yourself:** open Help &gt; Advanced and select **Use automatic downloads** to switch to the released one.&#13;
-&#13;
-## Linux&#13;
-&#13;
-- Fixed the mission select staying empty and the first items taking minutes or never arriving. Every step used to start a Windows program through Proton, about 2 seconds each, and the queue never caught up.&#13;
-- Fixed DOOM Eternal not starting, or Steam showing it running with nothing on screen, while the launcher was open. A program the launcher started inside Proton kept the game's Proton session busy outside Steam.&#13;
-- Fixed the game never connecting on some Linux setups, so items didn't show up and checks weren't sent ([#10](https://github.com/snowzzrra/DoomEternal-AP-Mod/issues/10)).&#13;
-- Fixed saves that could not recover after the game crashed or was force closed: DOOM got stuck on "Checking with Bethesda.net" on every start. Restarting a mission and starting a Master Level had the same problem on Linux.&#13;
-- Quitting the game no longer leaves a process behind that Steam keeps counting as running.&#13;
-&#13;
-## Game connection (all platforms)&#13;
-&#13;
-- Sentinel Core connects to the launcher over a local connection on 127.0.0.1, protected by a key that changes every session. Nothing leaves your computer and the key never goes into support reports.&#13;
-- The mission select is built first after you load in, before checkpoint, fast travel and goal checks.&#13;
-- The Ammo Refill hotkey works from inside the game, with the same key as before.&#13;
-- Weapon masteries, mission challenges and deaths are read from the running game instead of from your save files.&#13;
-- The support report shows the game connection state: whether the launcher is listening, whether Sentinel Core connected, and why a connection was refused.&#13;
-&#13;
-## Goal&#13;
-&#13;
-- Fixed beating the Icon of Sin not always completing Final Sin or the goal. The check now comes from the real end of the mission, with or without the ending cutscenes. Reinstall the room mod when the launcher asks.&#13;
-&#13;
-## Slayer Gates&#13;
-&#13;
-- The Slayer Gate Key is given again on every visit until you beat that gate in the game. Before, it was held back when the server already had the gate checked (a collect, for example), or for good when one delivery failed.&#13;
-- UAC Atlantica Facility and The Holt send their Slayer Gate check as soon as the fight ends. Before, dying or leaving in the next few seconds could lose it.&#13;
-&#13;
-## Enemies&#13;
-&#13;
-- Fixed Cultist Base getting stuck in the room with the eight hanging cages. Some of the enemies that replaced the caged ones spawned far below the arena, so the door never opened. The same spots are fixed in the Master Level. Reinstall the room mod when the launcher asks.&#13;
-- Fixed an enemy in Nekravol Part II that could spawn behind the door that only opens when it dies.&#13;
-&#13;
-## Launcher&#13;
-&#13;
-- Fixed the launcher freezing for a while after you close the game or save a support report. Checking a room used to take about 4 seconds and ran several times in a row; each check now takes under a second.&#13;
-- If DOOM Eternal is opened before the room is ready, the message says to close it and wait, and the room gets ready by itself as soon as the game closes.&#13;
-- The room mod installs on Windows PCs that don't have the OpenSSL files some versions of Windows include. The launcher now uses its own.&#13;
-- If the game can't open the room's save, the launcher says so instead of showing "Recovering checkpoint" forever.&#13;
-- Fixed the launcher asking for the room details while already connected.&#13;
-- Saving a support report shows that it's working and where the file went, right next to the button.&#13;
-- The launcher and Sentinel Core logs only record what changed, so they write far less to your disk.&#13;
-&#13;
-## Sentinel Core 2.1.0&#13;
-&#13;
-- Reads Steam Cloud saves more reliably while Steam is still syncing, and the support report says exactly why a save couldn't be read.&#13;
-- If the room's folder is missing from your Steam saves, it is restored from the last checkpoint kept on your computer. It never replaces files that are already there.&#13;
-- Only works with Mod 0.9.0 or newer.&#13;
-&#13;
-## Thank you&#13;
-&#13;
-This version is possible because of the people who kept testing and sending reports, especially on Linux:&#13;
-&#13;
-- **dnf king**, **EvelynMiku4eva**, **fanglavitz** and **Badhamknibbs**, for the reports and test runs behind the new Linux support.&#13;
-- **Dopi** and **Luukex**, for the Slayer Gate reports.&#13;
-&#13;
-And thanks to everyone else who played, reported a bug or helped someone in the Discord thread.</content>
-    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.0</id>
-    <title>Dead Rising Deluxe Remaster v2.0.0</title>
-    <updated>2026-12-23T18:17:20+00:00</updated>
-    <author>
-      <name>Str8UpWHITE64</name>
-    </author>
-    <content># DRAP v2.0.0&#13;
-&#13;
-2.0.0 is the biggest update so far. It adds two goals (Psycho and Zombie Genocider), several new kinds of checks (zombie kills per area, KillSanity, ItemSanity, extra PP stickers, Overtime checks), new ways to lock the mall (Split Keys, more Door Locks, Car Keys, a Camera Item), 19 new traps, three multiworld links, and a rebuilt ScoopSanity with a choice of scoop order.&#13;
-&#13;
-It also fixes the problems that hurt most in 1.1.1: the freeze when pressing Connect, "Failed to Save", and survivors vanishing after a reload.&#13;
-&#13;
-### **Seeds made with 1.1.1 do not carry over.** Please read the next section before you install.&#13;
-&#13;
-## Before you update&#13;
-&#13;
-1. **Finish any 1.1.1 seed on 1.1.1.** Area keys, traps, and many checks were renamed, so 2.0.0 cannot continue a seed made with 1.1.1. Generate a new seed for 2.0.0.&#13;
-2. **Archipelago 0.6.7 or newer is required** (1.1.1 needed 0.6.4). Whoever generates needs it too.&#13;
-3. **Replace `drdr.apworld`** in your Archipelago `custom_worlds` folder.&#13;
-4. **Close the game, extract `DRAP_2.0.0.zip` into the game folder, and overwrite everything.** That includes `lua-apclientpp.dll`: the new one is a different build. &#13;
-5. **`re2_fw_config.txt` is new in the zip.** It turns on REFramework's loose file loader, which the PP sticker logo needs, and overwriting resets your other REFramework settings to defaults. If you keep your own config, add `LooseFileLoader_Enabled=true` to it.&#13;
-6. **Do not delete `reframework/data`.** Your per-seed records live there.&#13;
-7. **Make a new YAML from a fresh template** (Generate Template Options in the Archipelago Launcher).&#13;
-&#13;
-### Saves&#13;
-&#13;
-- With **Redirect Saves** on in the client window (the default), each seed now saves to its own folder inside the game folder, under `AP_Saves`, instead of Steam's save store. The folder name starts with your slot name and ends with `_s` and the seed.&#13;
-- These saves are **not backed up to Steam Cloud**. To clean up, delete the folders of seeds you have finished.&#13;
-- Your vanilla saves are untouched, as long as Redirect Saves is on and you connect at the title screen before you load or start a game.&#13;
-- Old `win64_save_AP_*` folders from 1.1.1 stay in Steam's store and still count toward Steam's limit of 30 save files for this game. Once you have finished those seeds you can delete them.&#13;
-&#13;
-## New goals&#13;
-&#13;
-- **Psycho** (`goal: psycho`). Survivors turn hostile once you meet them and you win by killing `number_of_kills` of them yourself (5 to 48, default 25). Rescue checks become `Kill &lt;name&gt;` checks, with milestones at "Kill 5 survivors" through "Kill 48 survivors", and a kill pays the PP the rescue would have. Only Frank's kills count (a survivor who dies within ten seconds of your hit is yours), so a number close to 48 leaves little room for one the zombies get first.&#13;
-- **Zombie Genocider** (`goal: zombie_genocider`). Kill 53,594 zombies spread across every area of the mall. It forces `zombie_kill_tiers: genocide`.&#13;
-- **Savior, Psycho, and Zombie Genocider now finish with a real ending.** When you reach the number you head back to the Security Room and the run plays out its ending. The mission box shows the goal and your progress, and a **Play ending** button appears in the client window once the goal has been sent.&#13;
-- **Ending A is now the default goal.**&#13;
-&#13;
-## New checks&#13;
-&#13;
-- **Zombie kills per area** (`zombie_kill_tiers`: `none`, `easy`, `normal`, `nightmare`, `genocide`; default `easy`). `Kill N zombies in &lt;area&gt;` checks, counted in the area you are standing in. Easy tops out at 100 in the main plazas and Food Court, 50 in small stores and the Warehouse, 500 in Leisure Park, and 1,000 in the Maintenance Tunnel. A new **Kills** tab in the client window shows your count per area.&#13;
-- **KillSanity** (`kill_sanity: true`). Every single kill in an area is a check, up to the top of your Zombie Kill Tier: about 2,300 checks on easy, 6,400 on normal, 15,000 on nightmare, and 53,594 on genocide. Most of the filler it adds (Zombie Guts, Brains, Rotten Flesh) stays in your own world. Genocide has to be allowed by whoever generates, with `killsanity_genocide_allowed: true` under `drdr_options` in their `host.yaml`.&#13;
-- **ItemSanity** (`item_sanity: true`). The first time you pick up each kind of item is a check ("Pick up Katana"), up to 198 of them depending on your other options. Items can't be spawned from the client window in this mode; you find them in the mall. With Restricted Item Mode a pickup waits until that item has been sent. The new [ItemSanity Guide](https://github.com/Str8UpWHITE64/DRAP/blob/main/ItemSanity%20Guide.md) lists where each item is.&#13;
-- **Blender Item Logic** (`blender_item_logic: true`). Puts the Blender in logic, so blended weapons and juices count toward reaching checks. With ItemSanity it adds "Pick up Molotov Cocktail" and seven juice checks.&#13;
-- **Extra PP Stickers** (`extra_pp_stickers: true`). 100 new stickers in places the game has none. Each check is named for its area with a hint of where to look, a photo is worth 1 PP, and new milestones run from "PP Photo XI" to "PP Collector II - Photograph 200 PP Stickers".&#13;
-- **Overtime checks** (Ending S). Finding each of the eight suppressant ingredients, handing each one and the generator to Isabela, each queen, the two gates in the Clock Tower Tunnel, raising the final gate, "Snuff Shot J - Kill Zombie Jessie", and "Primus - Defeat 30 Special Forces bare-handed".&#13;
-- **More checks:** three camera parts, Otis's first call in four areas, "Defeat the convicts", the five Bomb Collector trucks, "Welcome to Hell", "Photojournalist", "Costume Party", "No, Thank You - Defeat at least 100 cultists", "Punisher - Defeat 10 psychopaths", "Psycho Photo - Photograph 4 psychopaths", "Karate Pro - Kill 50 zombies by hand", and "Karate Champ - Kill 100 zombies by hand".&#13;
-- **Rescue milestones** every five survivors from "Good Samaritan - Rescue 5 survivors" to "Shepherd - Rescue 45 survivors", plus "Saint - Rescue 48 survivors". They count as you rescue.&#13;
-- **Filler switches:** `overtime_checks_filler` and `pp_stickers_filler` keep those checks from holding anything you need.&#13;
-&#13;
-## ScoopSanity&#13;
-&#13;
-- **Scoopsanity Order** (`scoopsanity_order`: `shuffled`, `vanilla`, `any_order`; default `shuffled`). `vanilla` keeps the story order. `any_order` lets you start any main scoop you have received from the Scoops tab, one at a time.&#13;
-- **Kent** (`kent_scoop_order`: `progressive`, `separate`; default `progressive`). Progressive puts three copies of Progressive Kent Scoop in the pool, so his days always play in order. Separate makes each day its own item, and they start in the order that you received them.  Once each is completed, you must leave Paradise Plaza and re-enter it to start the next mission.&#13;
-- **Mission box.** The on-screen mission box shows your real current mission in the game's own text, with side boxes for survivors and a compass and map marker that follow shuffled and locked doors. It shows the next step of multi-part cases and tells you when no mission can be started.&#13;
-- **Scoops wait until you can reach them.** A scoop you receive no longer starts behind a locked door. It waits until you can walk there, and the Scoops tab lists it as deferred with what it needs.&#13;
-- **Scoops tab.** Colors show what you can start now, what is running, what is blocked, and what failed, and Side Quests shows a Rescued or Killed counter.&#13;
-- **Special Forces Mode** (`special_forces_mode`: `none`, `item`, `permanent`; default `none`). Puts the Overtime soldiers in the mall during the 72 hours. `item`: a Special Forces item turns them on until you finish "Legendary Soldier - Defeat 10 Special Forces" and "Hella Copter - Shoot down the Special Forces Helicopter", and after that they stay gone for the rest of the seed, even in a new game. `permanent`: they are there from the Jessie cutscene on.&#13;
-- The North Plaza motorcycle is there from Meet Jessie on.&#13;
-- Queens no longer spawn in the mall until you receive the Queen item.&#13;
-&#13;
-## Keys, doors, and vehicles&#13;
-&#13;
-- **Split Keys** (`split_keys: true`). Every entrance has its own key, named for the two areas it joins ("Food Court - Wonderland Plaza Key"). Keys work in both directions.&#13;
-- **Door Locks** (`door_locks: true`, with `door_randomizer: true` and `door_randomizer_mode: paired`). Area keys stay in the pool and lock the shuffled doors by where they lead. A locked door shows where it goes.&#13;
-- **Start With Every Door Key** (`start_with_all_keys: true`). The whole mall is open from the start.&#13;
-- **Car Keys** (`car_keys: true`). The mall's vehicles stay locked until you receive their key: Sedan Key, Sports Car Key, Truck Key, Motorcycle Key, and Convict Humvee Key. Restricted Item Mode turns this on.&#13;
-- **Camera Item** (`camera_item: true`). Frank can raise the camera, but the shutter won't fire until you receive the Camera. Every photo check then requires the Camera item.&#13;
-- **Extra Overtime Keys** (`overtime_progression_gating: true`, Ending S). Isabela won't leave the mall without the Clock Tower Tunnel Key, and the Humvee won't start without the Humvee Key.&#13;
-- **Meat Processing Area Key.** The Meat Processing Area is its own area with its own key. Meet Larry, Complete The Butcher, and PP Stickers 95 and 96 need it, along with some Extra PP Stickers if the option is enabled. &#13;
-- **Cars go through mall doors.** A car at a mall door gets the normal door prompt and takes you through with Frank at the wheel. Followers who didn't fit in the car arrive beside you. Cars, the truck, and the Humvees stay out of the Warehouse, the Security Room, and the Hideout.&#13;
-- **Locked doors name their key.** Standing at a locked door tells you which key it needs.&#13;
-- After the convicts are dead, their Humvee waits in Leisure Park  parking lot, next to the Sedan and Motorcycle.&#13;
-- The door randomizer now also shuffles the second entrance and exit of Carlito's Hideout.&#13;
-&#13;
-## Traps and links&#13;
-&#13;
-- **19 new traps**, for 25 in all: Butterfingers, Last Shot, Where'd Your Inventory Go?, Bald, Boxers, Goddamnit, Donut!, Skipped Arm Day, Oops More Zombies, Potty Mouth, Bonk, 1 HP, Tiny, Giant, Night, Cardio, Invisibility, Knockout Gas, Teleport, and Convicts Respawn.&#13;
-- **Trap Weights** (`trap_weights`). Give each trap a weight. 0 turns it off, 4 is twice as likely as 2, and anything you leave out stays at 1. How many traps there are overall is still `trap_percentage`.&#13;
-- **Trap Link** (`trap_link: true`). Trades traps with other games that support Trap Link.&#13;
-- **DamageLink** (`damage_link: true`, with `damage_link_group` to share only with players in the same group). Damage you take goes out to the multiworld and theirs comes to you. 80 damage points are one health block.&#13;
-- **KnockbackLink** (`knockback_link: true`). Shares being knocked about. It carries no damage.&#13;
-- `/damagelink`, `/knockbacklink`, and `/traplink` (each takes `on` or `off`) switch a link during a session. `/help` lists the commands.&#13;
-- Traps fire at least 30 seconds apart and wait a few seconds after you change area. A trap that arrives at the title screen, or somewhere it can't run, is kept and fires later.&#13;
-&#13;
-## Difficulty and extras&#13;
-&#13;
-- **Spitter Only** (`spitter_only: true`). Spit is your only weapon. It forces Restricted Item Mode and ScoopSanity on, and the Savior goal is capped at 47 because Paul can't be rescued.&#13;
-- **Infinity Drain** (`infinity_drain: true`, `infinity_drain_rate` 30 to 600, default 100). Infinity Mode's health drain in a normal run. The rate is the number of seconds to lose one health block.&#13;
-- **Zombie Spawn Multiplier** (`zombie_spawn_multiplier`, 1 to 5, default 1). Multiplies how many zombies each area spawns.&#13;
-- **Music Shuffle** (`music_shuffle: true`). Shuffles the mall music and the fight and story music, each within its own group. The zip also has a DRAP Music Builder (Windows, Linux, and Steam Deck) for adding your own songs; see [Custom music](https://github.com/Str8UpWHITE64/DRAP/blob/main/docs/MUSIC.md).&#13;
-- PP stickers show the Archipelago logo, the Rooftop vent photo (PP Sticker 100) now has a visible sticker, and the title screen has an Archipelago logo and credits.&#13;
-&#13;
-## Client and quality of life&#13;
-&#13;
-- **Vanilla play with the mod installed.** Until you connect to a slot the mod does nothing: nothing is locked and nothing is sent. In 1.1.1 you were shut in the Security Room.&#13;
-- **Books tab.** Turn each book's effect on or off, or all at once. Book [DIY Fireworks] starts off because it stops the bowling check from registering.&#13;
-- **Connecting.** Connect shows "Connecting..." with a Cancel button. Server, slot, and password are saved once a connection works.&#13;
-- **Universal Tracker.** The tracker can explain why a check is or isn't reachable, names the doors to walk, uses your seed's real door layout, and shows out-of-logic checks as glitched.&#13;
-- **Logs.** Session logs moved to `reframework/data/DRAP/logs/` and are readable: areas, items, and checks by name, with your position and progress every few minutes. The ten newest keep their text. Attach the log of the session where it happened when you report a bug.&#13;
-- **Docs.** The README is shorter and there are new pages for options, saves, music, and troubleshooting under `docs/`.&#13;
-&#13;
-## Changes to what 1.1.1 already had&#13;
-&#13;
-- **No Steam achievements while connected.** The achievement checks are still sent, but the game no longer unlocks the Steam achievement during an Archipelago run.&#13;
-- **Checks carry achievement names**, for example "Zombie Hunter - Kill 1,000 zombies". Psychopath and boss checks say "Defeat" instead of "Kill". "Peace Keeper" needs 5 psychopaths instead of 8.&#13;
-- **Whole-game zombie kill checks follow Zombie Kill Tiers.** 1,000 and 2,000 are always there, 5,000 needs `normal` or higher, and 10,000 needs `genocide`.&#13;
-- **Books and items use the game's own names**, for example Book [Martial Master], Machine Gun, and Juice [Fleetfoot]. The potted plants are now Small Fern, Large Fern, Orange Potted Plant, White Potted Plant, Tall Bushy Plant, and Bamboo Plant.&#13;
-- **PP Bonus checks are per object.** Each oven, stove, treadmill, sandbag, display rack, and dish has its own named check.&#13;
-- **Rescue Simone Ravendark and Rescue Greg Simpson are normal checks again**, and Simone follows you. 1.1.1 kept both filler-only.&#13;
-- **Drivin' Carlito** (ScoopSanity). He stays in the Maintenance Tunnel until you beat him, and "Beat Drivin Carlito" is a normal check. Without ScoopSanity he works as in the normal game and the check only holds filler.&#13;
-- **Restricted Item Mode is stricter.** An item that hasn't been sent can't be picked up or kept. &#13;
-- **Overpowered items.** The Rocket Launcher is now an item, and the Laser Sword and Real Mega Buster appear in the Security Room once sent.&#13;
-- **Overtime checks no longer hold items you need during the 72 hours**, so reaching the goal can't force a restart.&#13;
-- **Cult Limited** keeps the cultists outside the boss room in Colby's so cult checks stay possible.&#13;
-- **Entrance Plaza** shutters open once you have met Jessie, and Everyone Luvs Books opens with the other stores.&#13;
-- **Maintenance Tunnel Access Key** applies as soon as the opening ends instead of waiting for Meet Jessie.&#13;
-- **The Cultists' Hideout exit** puts you in Paradise Plaza instead of Leisure Park, where a locked door could trap you.&#13;
-- **Hostile NPC Trap** waits out cutscenes and psychopath fights. Deaths and knockbacks from links wait until Frank is on foot and out of cutscenes.&#13;
-- **Logic.** Level checks no longer expect PP you can't earn yet, bullet checks need the mall and Meet Jessie, and photo checks count only survivors you can reach. "The Artiste" needs both camera books and an area with zombies, "Group Photo" needs the Maintenance Tunnel, "Freefall" needs the Warehouse, and PP Stickers 98 and 99 no longer need Leisure Park. A car counts for the Leisure Park zombie kill checks up to 500.&#13;
-- **Options** were reordered and their descriptions rewritten. "Number of Survivors" is shown as "Savior Survivor Goal".&#13;
-&#13;
-## Fixes&#13;
-&#13;
-Connecting and saving:&#13;
-&#13;
-- **Pressing Connect could hang the game**, with no crash. Fixed by the new `lua-apclientpp.dll`.&#13;
-- **"Failed to Save".** Steam allows this game 30 save files in total, and every seed used some of them. With Redirect Saves on (the default), seeds now save outside Steam's store.&#13;
-- The game no longer freezes for seconds at a time while reconnecting on a bad connection.&#13;
-- Connecting to a second slot or seed without restarting the game starts clean. Before, the previous run's items, goal progress, and sent checks could carry over.&#13;
-- Slots or seeds whose names differ only in punctuation or non-English characters no longer share a save folder and checks.&#13;
-- DeathLink and on-screen messages keep working after you load another save, and your own DeathLink no longer comes back to kill you a second time.&#13;
-- One bad item no longer drops the rest of the items that arrived with it.&#13;
-&#13;
-Survivors:&#13;
-&#13;
-- **Survivors vanishing after a reload** (including the "duplicate Burt Thompson" case). The game could silently drop survivor records when saving; that cause is fixed.&#13;
-- A killed escort is no longer carried from area to area or counted in your party, and a scoop whose survivors are all dead shows as failed.&#13;
-- Using the Entrance Plaza door while carrying Isabela takes you to the Rooftop so the mission doesn't break.&#13;
-&#13;
-Checks:&#13;
-&#13;
-- **"Get 50 survivors to join" could never be done.** It is now "Pied Piper - Get 48 survivors to join", and it sends once everyone is rescued.&#13;
-- **"Save 10 survivors" and "Save 50 survivors" only counted at the results screen.** The rescue milestones that replace them count as you go.&#13;
-- **Zombie kill checks** send as you kill instead of at the next door. Vehicle kill checks count only this seed's kills; in 1.1.1 your lifetime total could send them at once.&#13;
-- "Reach Level 10!" and the other level milestones send when you level up instead of after the next autosave.&#13;
-- "Escort Isabela to Carlito's Hideout and have a chat" sends when the chat happens, not when you enter Carlito's Hideout.&#13;
-- "Witness Sean in Paradise Plaza" can no longer be lost when A Strange Group finishes first.&#13;
-- A kill of Cliff, Adam, Jo, Paul, or Cletus made while disconnected, or with the scene skipped, is sent in the next session.&#13;
-- A PP sticker is only sent once its photo is taken. PP Sticker 97 could send from the Entrance Plaza.&#13;
-- A check that another player released or collected for you doesn't count toward your goal or finish your scoops until you do it yourself, and it counts once you do.&#13;
-&#13;
-Generation:&#13;
-&#13;
-- `guaranteed_items` uses the count you set.&#13;
-- **Paired door randomizer:** every door now leads back the way you came, and a seed can no longer have a one-way trip between the Security Room and Entrance Plaza. Needs a new seed.&#13;
-- A Dead Rising slot gets the same item pool for the same seed whether it is alone or in a multiworld.&#13;
-&#13;
-Items, traps, and costumes:&#13;
-&#13;
-- Restricted Item Mode: over a long session a dispenser could stay empty after its item arrived, or a restricted one could unlock.&#13;
-- Closing the game before a run's first check no longer loses the skills, waiting traps, kill counts, and book switches you already had.&#13;
-- `vanilla_progression: extra_buffs_only` no longer resets Frank's stats and skills on the first stat item.&#13;
-- A stat upgrade or level-up during Berserker Mode or a speed trap no longer cuts the effect short or gets wiped.&#13;
-- Hostile NPC traps are no longer thrown away after waiting ten minutes.&#13;
-- Going back to the title screen with a trap survivor alive no longer crashes.&#13;
-- The game no longer crashes when a character's weapon disappears in the middle of an attack.&#13;
-- The costume randomizer skips four hats that left Frank headless on the pause screen and four DLC outfits that left the gun aiming off to the side.&#13;
-- Item names in chat are colored by what they are. 1.1.1 showed every item as progression.&#13;
-- The Door Visualizer draws the five doors it was missing.&#13;
-- With the door randomizer, two doors that share a sign now each show where they really go. Carlito's Hideout's two North Plaza doors could both show the second door's destination, and so could the Warehouse and Rooftop doors when those are shuffled.&#13;
-- The welded Security Room door no longer comes back after a cutscene there.&#13;
-&#13;
-Also working now in ScoopSanity:&#13;
-&#13;
-- Psychopath and main scoops that the game left open are closed by the mod, including The Last Resort after its exit cutscene.&#13;
-- Starting a new game on the same seed lets you rescue survivors and complete side scoops again, and the pharmacy key comes back after Medicine Run. Main scoops you have completed stay done, and so do the Special Forces once you have sent them home.&#13;
-- Reloading during a scoop keeps its progress.&#13;
-- Hideout and Image in the Monitor start even when The Butcher or Medicine Run was done first, and The Last Resort's 11am meeting plays from anywhere in the Security Room.&#13;
-- Brad leaves after Odd Old Man and after Backup for Brad as he should, with no second Brad in the Food Court.&#13;
-- Colby's and the Food Court keep their zombies while the cult is active, and Seon's, Entrance Plaza, and the Meat Processing Area keep theirs after the missions that used to empty them.&#13;
-- Overtime: finished cases no longer replay, the clock runs when Overtime is started from the title menu, and with shuffled doors the Hideout's North Plaza door stays normal until the Special Forces have arrived.&#13;
-&#13;
-## Known issues&#13;
-&#13;
-- Expect some crashes. The game is a fickle beast.  If you run into any please report them with the session log.  &#13;
-- Soft locks are still possible. Starting a new game over your current progress is fine: items you have received are given again.&#13;
-- Seeds made with 1.1.1 can't be continued on 2.0.0.&#13;
-- Refused at generation: `item_sanity` with `spitter_only`; `kill_sanity` with `zombie_kill_tiers: genocide` unless the host allows it; `door_locks` with `scoop_sanity` and `randomize_rooftop_service_hallway_doors` together.&#13;
-- Door Locks only works with the paired door randomizer, and Split Keys is ignored when Door Locks is on.&#13;
-- Special Forces Mode, Kent Scoop Order, and the Convicts Respawn Trap only work with ScoopSanity.&#13;
-- KillSanity adds a lot of checks and makes generation slower, most of all on the higher tiers.&#13;
-- A high Zombie Spawn Multiplier costs performance.  Only use this setting if you have a beefy machine.&#13;
-&#13;
-## Special Thanks&#13;
-&#13;
-- **RazgrizEast, Mr_Rippe, and Ice300** helped a ton with bug finding, testing, and suggestions.  This would not be possible without these three.&#13;
-&#13;
-## Renamed items and checks&#13;
-&#13;
-&lt;details&gt;&#13;
-&lt;summary&gt;Items (33)&lt;/summary&gt;&#13;
-&#13;
-All 14 area keys: "... key" is now "... Key" (Al Fresca Plaza, Carlito's Hideout, Colby's Movieland, Crislip's Home Saloon, Entrance Plaza, Food Court, Leisure Park, Maintenance Tunnel, North Plaza, Paradise Plaza, Rooftop, Seon's Food and Stuff, Warehouse, Wonderland Plaza).&#13;
-&#13;
-| 1.1.1 | 2.0.0 |&#13;
-|---|---|&#13;
-| Slow Trap | Skipped Leg Day Trap |&#13;
-| Juice [Quickstep] | Juice [Fleetfoot] |&#13;
-| Fire Ax | Fire Axe |&#13;
-| Machinegun | Machine Gun |&#13;
-| Heavy Machinegun | Heavy Machine Gun |&#13;
-| Pickaxe | Pick Axe |&#13;
-| Potted Plant Bamboo | Bamboo Plant |&#13;
-| Potted Plant Small Fern | Large Fern |&#13;
-| Potted Plant Tall Bush | White Potted Plant |&#13;
-| Book [Blender] | Book [Blender Manual] |&#13;
-| Book [Fashion] | Book [Fashion Magazine] |&#13;
-| Book [Firearms] | Book [Gunslinger] |&#13;
-| Book [Firework] | Book [DIY Fireworks] |&#13;
-| Book [Focus] | Book [Photo Op] |&#13;
-| Book [Hypnosis] | Book [Hypnotism Tips] |&#13;
-| Book [Martial Arts] | Book [Martial Master] |&#13;
-| Book [Monster Pitcher] | Book [Pitcher Almanac] |&#13;
-| Book [Recycle] | Book [Recycling] |&#13;
-| Book [Toy] | Book [Toy Modding] |&#13;
-&#13;
-&lt;/details&gt;&#13;
-&#13;
-&lt;details&gt;&#13;
-&lt;summary&gt;Checks renamed (57)&lt;/summary&gt;&#13;
-&#13;
-| 1.1.1 | 2.0.0 |&#13;
-|---|---|&#13;
-| Kill Kent on day 3 | Defeat Kent on day 3 |&#13;
-| Kill Roger and Jack (and Thomas if you want) and chat with Wayne | Defeat Roger and Jack (and Thomas if you want) and chat with Wayne |&#13;
-| Kill Adam | Defeat Adam |&#13;
-| Kill Jo | Defeat Jo |&#13;
-| Kill Cletus | Defeat Cletus |&#13;
-| Kill Cliff | Defeat Cliff |&#13;
-| Kill Sean | Defeat Sean |&#13;
-| Find Greg's secret passage | Mall Worker - Find the secret passageway |&#13;
-| Gather the suppressants and generator and talk to Isabela | Scramble for a Suppressant |&#13;
-| Give Isabela 5 queens | Honey Hunt |&#13;
-| Reach the end of the tunnel with Isabela | Proceed through the cave with Isabela |&#13;
-| Reach max level | Level Max - Reach level 50 |&#13;
-| Kill 500 zombies by vehicle | Road Rage - Kill 500 zombies with vehicles |&#13;
-| Kill 1000 zombies by vehicle | Road Warrior - Kill 1,000 zombies with vehicles |&#13;
-| Walk a quarter marathon | Quarter Marathon Runner - Cover a distance of 6.55 miles |&#13;
-| Change into 5 new outfits | Sharp Dresser - Change into 5 different costumes |&#13;
-| Change into 46 new outfits | Clothes Horse - Change into every costume |&#13;
-| Encounter 10 survivors | Meet and Greet - Encounter 10 survivors |&#13;
-| Encounter 50 survivors | Social Butterfly - Encounter 50 survivors |&#13;
-| Get 50 survivors to join | Pied Piper - Get 48 survivors to join |&#13;
-| Kill 1000 zombies | Zombie Hunter - Kill 1,000 zombies |&#13;
-| Kill 2000 zombies | Zombie Slayer - Kill 2,000 zombies |&#13;
-| Kill 5000 zombies | Zombie Exterminator - Kill 5,000 zombies |&#13;
-| Kill 10000 zombies | Zombie Killer - Kill 10,000 zombies |&#13;
-| Kill 10 Special Forces | Legendary Soldier - Defeat 10 Special Forces |&#13;
-| Fire 30 bullets | Taking Aim - Fire 30 bullets |&#13;
-| Fire 300 bullets | Bullet Point - Fire 300 bullets |&#13;
-| Ride zombies for 50 feet | Zombie Road - Ride zombies for 33 feet |&#13;
-| Kill 1 psychopath | Self Defense - Defeat a psychopath |&#13;
-| Kill 8 psychopaths | Peace Keeper - Defeat 5 psychopaths |&#13;
-| Kill 50 cultists | Not Interested - Defeat at least 50 cultists |&#13;
-| Hit 10 zombies with a parasol | Raining Zombies - Knock aside 10 zombies with a parasol |&#13;
-| Kill 100 zombies with an RPG | Rampage - Defeat 100 enemies with a rocket launcher |&#13;
-| Photograph 10 survivors | Portraiture - Photograph 10 survivors |&#13;
-| Photograph 30 survivors | Census Taker - Photograph 30 survivors |&#13;
-| Photograph 8 psychopaths | Mad House - Photograph 8 psychopaths |&#13;
-| Photograph 10 PP Stickers | PP Photo - Photograph 10 PP Stickers |&#13;
-| Photograph 20 PP Stickers | PP Photo II - Photograph 20 PP Stickers |&#13;
-| Photograph 30 PP Stickers | PP Photo III - Photograph 30 PP Stickers |&#13;
-| Photograph 40 PP Stickers | PP Photo IV - Photograph 40 PP Stickers |&#13;
-| Photograph 50 PP Stickers | PP Photo V - Photograph 50 PP Stickers |&#13;
-| Photograph 60 PP Stickers | PP Photo VI - Photograph 60 PP Stickers |&#13;
-| Photograph 70 PP Stickers | PP Photo VII - Photograph 70 PP Stickers |&#13;
-| Photograph 80 PP Stickers | PP Photo VIII - Photograph 80 PP Stickers |&#13;
-| Photograph 90 PP Stickers | PP Photo IX - Photograph 90 PP Stickers |&#13;
-| Photograph all PP Stickers | PP Collector - Photograph 100 PP Stickers |&#13;
-| Escort 8 survivors at once | Tour Guide - Escort 8 survivors at once |&#13;
-| Frank the pimp | The Grateful Eight - Escort 8 female survivors at once |&#13;
-| Save 10 survivors | Humanist - Rescue 10 survivors |&#13;
-| Save 50 survivors | Saint - Rescue 48 survivors |&#13;
-| Get 10000 PP in one photo | The Artiste - Score 10,000 PP in one photo |&#13;
-| Get 50 targets in one photo | Group Photo - Get 50 targets in one photo |&#13;
-| Fall from a high height | Freefall - Drop from 16 feet |&#13;
-| Bowl over 5 zombies | Strike! - Bowl over 5 zombies with one ball |&#13;
-| Jump a vehicle 50 feet | Stunt Rider - Jump a vehicle 33 feet |&#13;
-| Hit a golf ball 100 feet | Nice Shot! - Hit a golf ball 100 meters |&#13;
-| Use All Microwaves | Use All Ovens |&#13;
-&#13;
-&lt;/details&gt;&#13;
-&#13;
-&lt;details&gt;&#13;
-&lt;summary&gt;Checks replaced by one check per object (46)&lt;/summary&gt;&#13;
-&#13;
-These counted checks are gone. Each object now has its own named check, for example "Use the Oven in Jill's Sandwiches", "Walk on Treadmill 3", or "Break Dish 2 in Row 1 in Chris's Fine Foods".&#13;
-&#13;
-- Use 1 Microwave ... Use 9 Microwaves&#13;
-- Heat a pan on 1 stove ... Heat a pan on 5 stoves&#13;
-- Spin 1 Display Rack ... Spin 4 Display Racks&#13;
-- Walk on 1 Treadmill ... Walk on 6 Treadmills&#13;
-- Destroy 1 Sandbag ... Destroy 4 Sandbags&#13;
-- Break 1 Food Court Wall Plate ... Break 18 Food Court Wall Plates&#13;
-&#13;
-&lt;/details&gt;&#13;
-</content>
-    <link href="https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.3-beta</id>
-    <title>Dicey Dungeons v0.8.3b0</title>
-    <updated>2026-12-23T18:26:21+00:00</updated>
-    <author>
-      <name>Fylcoast</name>
-    </author>
-    <content>## What's Changed&#13;
-* Fix open equipment availability when use equipment from any character… by @Fylcoast in https://github.com/Fylcoast/AP_diceydungeons/pull/107&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/Fylcoast/AP_diceydungeons/compare/v0.8.2-beta...v0.8.3-beta</content>
-    <link href="https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.3-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.0</id>
-    <title>Stardew Valley v8.2.0</title>
-    <updated>2026-12-23T18:44:14+00:00</updated>
-    <author>
-      <name>Kaito Kid</name>
-    </author>
-    <author>
-      <name>Jouramie</name>
-    </author>
-    <author>
-      <name>Witchybun (Mod Support)</name>
-    </author>
-    <author>
-      <name>Noa (Entrance Randomizer)</name>
-    </author>
-    <content># Compatibility Information&#13;
-## `8.2.x` Mods are entirely backwards compatible. They can be used with `8.1.x` multiworlds without issues.&#13;
-## `8.1.x` Mods are not forwards compatible with `8.2.x` multiworlds, but they also should not crash. The new traps just won't work.&#13;
-&#13;
-## Apworld&#13;
-- Fixed an error with long UT explanations&#13;
-- UT should now be capable of auto-fixing most (not all, just the ones that are in slot data) options if they were set up wrong in the yaml. This includes unresolved "random" options for applicable types. Notably, `farm_type` is now auto-fixed.&#13;
-- UT generations should now bypass the forbidden options validations and allow anything (assuming it was allowed on the server when generating)&#13;
-- The festival Strawberry Seeds location now has no multiplier at all on resources other than money&#13;
-- Added 5 new traps (`Zoom Trap`, `Zelda Trap`, `Shorts Trap`, `Slippery Trap` and `Traps Trap`)&#13;
-&#13;
-## Mod&#13;
-- Added baby names&#13;
-- Added a behavior to the higher difficulty Crows trap&#13;
-- Implemented the 5 new traps (`Zoom Trap`, `Zelda Trap`, `Shorts Trap`, `Slippery Trap` and `Traps Trap`)&#13;
-- Fixed an exploit in the Reverse Trap&#13;
-- Added a concise display for debt when multisleeping to not spam the chat too much&#13;
-- Joja members now get access to easy financial assistance for multisleeping</content>
-    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.0"/>
-  </entry>
   <entry>
     <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.0</id>
     <title>Flipwitch Forbidden Sex Hex v2.0.0</title>
@@ -2095,5 +1656,106 @@ Bugfixes:&#13;
 - Added a 3 second grace period to the Susanne Trap, giving the player a chance to stop running before she will start her chase sequence, she will also issue a warning, i recommend not running when she's around.&#13;
 </content>
     <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.0</id>
+    <title>Marble It Up! Ultra v0.4.0.post2</title>
+    <updated>2026-12-26T23:50:38+00:00</updated>
+    <author>
+      <name>KitLemonfoot</name>
+    </author>
+    <author>
+      <name>thearst3rd</name>
+    </author>
+    <content>**NOTABLE:** Added Checkpointsanity! You may choose if every level checkpoint is a check. There are three modes to this option:&#13;
+- `locations_only`: Only adds the Checkpoints as locations. Respawning is not affected.&#13;
+- `items_per_chapter`: Adds "Checkpoint Access" useful items that enable respawning at checkpoints across an entire chapter.&#13;
+- `items_per_level`: Adds "Checkpoint Access" useful items that enable respawning at checkpoints from level-to-level.&#13;
+&#13;
+**NOTABLE:** You can now choose how many levels in the final chapter are needed to goal! This can range from just 1 to all 12.&#13;
+- This applies to both arcs; if you play with both simultaneously, you will need to complete that amount of levels in both goal arcs.&#13;
+- You can also choose if you would like the levels to be chosen from the bottom of the list of levels (similar to how it is now), or chosen randomly.&#13;
+- Completion of goal levels is *not* affected by `!collect` or `!send_location`: a goal level will show up as light blue if it has not been completed yet, and grey if it has.&#13;
+- The levels needed to goal will be written to the multiworld's spoiler.&#13;
+&#13;
+**NOTABLE:** Added YAML-less Universal Tracker support.&#13;
+&#13;
+**GENERAL:** `Sugar Rush` no longer requires Boost for base completion.&#13;
+**CLIENT:** Made acquisition of Blast a little less fussy.&#13;
+&#13;
+**NOTE:** If you are upgrading from v0.3.0 or earlier, *you will need to fully reinstall the mod*. You can do this by deleting the ArchipelagoMIUU folder in `Marble It Up!/Mods/` folder, then extracting the contents of `ArchipelagoMIUU_v0.4.0.zip` to the `Mods` folder.</content>
+    <link href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.4-beta</id>
+    <title>Dicey Dungeons v0.8.4b0</title>
+    <updated>2026-12-27T01:46:05+00:00</updated>
+    <author>
+      <name>Fylcoast</name>
+    </author>
+    <content>## What's Changed&#13;
+- Backstage location removed when not needed for goal (prevent world generation warnings with Full accessibility)&#13;
+&#13;
+&#13;
+**Full Changelog**: https://github.com/Fylcoast/AP_diceydungeons/compare/v0.8.3-beta...v0.8.4-beta</content>
+    <link href="https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.4-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha3</id>
+    <title>Crash Team Racing v0.4.0a3</title>
+    <updated>2026-12-27T02:40:24+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord | ALPHA 3 • TESTING ONLY
+
+[Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E). This is an early test build. Bugs can block progress. Keep a backup of your saves.
+
+Extract into a **new folder**. The Windows and Linux downloads include Play Solo and the matching APWorld.
+
+### Changes since alpha2
+
+- Fixed a crash when changing racers or entering another event after Purple Gem Cup.
+- Fixed queued voice lines playing as the previous racer after a switch.
+- Fixed explosions hitting karts on the far side of Cortex Vortex.
+- The client now keeps the previous session log. If you restart after a crash, save `CTR Archipelago.previous.log` before launching again.
+
+Thanks to DeadmenShiro for the crash reports and the Penta voice example. We’re still investigating a separate report at the end of The North Bowl.
+
+[Full release notes](https://beta.ap-pie.com/ctr/releases)
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.1</id>
+    <title>New Super Mario Bros. DS v0.6.1</title>
+    <updated>2026-12-27T02:42:52+00:00</updated>
+    <author>
+      <name>Lemix028</name>
+    </author>
+    <content>**NSMBDS 0.6.1 is finally the first stable release!**&#13;
+&#13;
+Compatible with 0.6.0 APWorld and Seeds&#13;
+&#13;
+### Features&#13;
+&#13;
+- Fast Start: Set `fast_start: true` to start with the Grassland Tower Key when Tower &amp; Castle Keys are enabled. This gives you more locations right from the start.&#13;
+&#13;
+### Fixes&#13;
+&#13;
+- Fixed a Windows client freeze that could happen when moving the window between monitors.&#13;
+- Fixed sound effects that stopped playing when music randomizer was enabled.&#13;
+&#13;
+### Changes&#13;
+&#13;
+- You can now connect to your Slot before opening BizHawk.&#13;
+- `/level` now shows what you still need to reach a level entrance. If you look up a specific check, it also shows any unmet requirements for that check. &#13;
+  Example Commands:&#13;
+  ```&#13;
+    /level W1-3&#13;
+    /level W1-3 Starcoin 3&#13;
+    /level World 1-3 Starcoin 3&#13;
+  ```</content>
+    <link href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.1"/>
   </entry>
 </feed>

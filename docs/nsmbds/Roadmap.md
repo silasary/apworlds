@@ -2,7 +2,7 @@
 
 ## Current
 
-- Add Minigame support
+- Add only Minigames Goal (exclude normal game)
 - Movesanity
 - Level Randomization
 - Killsanity

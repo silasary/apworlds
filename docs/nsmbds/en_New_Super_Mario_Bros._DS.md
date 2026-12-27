@@ -131,6 +131,9 @@ With this option off, these routes do not need Keys.
 The route to Bowser's Castle also requires clearing the level at the
 World 8-Tower 2 entrance.
 
+With **Fast Start** (`fast_start: true`), the Grassland Tower Key starts in your
+inventory. It unlocks the World 1-Tower path.
+
 ### Star Coin signs
 
 Signs need Star Coins. **Star Coin gates always use tiers**.
@@ -210,8 +213,8 @@ The client command `/level` finds level entrances:
 
 | Command | Result |
 |---|---|
-| `/level W3-3` | Entrance for the original World 3-3 level. |
-| `/level World 3-3 Star Coin 3` | Entrance for that check. |
+| `/level W3-3` | Entrance for the original World 3-3 level and any unmet access rules. |
+| `/level World 3-3 Star Coin 3` | Entrance and any unmet requirements for that check. |
 | `/level world 3` | Levels on the World 3 map. |
 | `/level all` | All level entrances. |
 
@@ -392,8 +395,8 @@ world maps separately, or mix both groups. Mixed music can place a world-map
 track in a level or a level track on a world map.
 
 Music choices stay consistent for the seed. Boss music, ambience, jingles,
-menus, minigames, and Power-Up themes are unchanged. Level music retains the
-BAH cues that enemies react to.
+menus, minigames, and Power-Up themes are unchanged. Enemies still react to
+the BAH cues at the original times for each area.
 
 ## Other
 
