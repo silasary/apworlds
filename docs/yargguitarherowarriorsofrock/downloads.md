@@ -1,9 +1,12 @@
 # YARGGuitarHeroWarriorsOfRock
 
 ## Latest
-- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGGuitarHeroWarriorsOfRock.apworld">Latest Version (26.9.17.post3)</a>
+- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGGuitarHeroWarriorsOfRock.apworld">Latest Version (26.12.27)</a>
 
 ## All Versions
+
+#### v26.12.27
+- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGGuitarHeroWarriorsOfRock.apworld">https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGGuitarHeroWarriorsOfRock.apworld</a>
 
 #### v26.9.17.post3
 - <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGGuitarHeroWarriorsOfRock.apworld">https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGGuitarHeroWarriorsOfRock.apworld</a>

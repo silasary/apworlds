@@ -1,11 +1,5 @@
 # Important stuff
 
-for 0.5.0 branch:
-- update option guides with b2w2 backport stuff
-- check whether encounter plando still works with encounter logic rework
-- small change in route 3 connections
-- undella bay fishing logic
-
 apworld
 - fuzz it from time to time again
 - specialized unittests for rando modifiers

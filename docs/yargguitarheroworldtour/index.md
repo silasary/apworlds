@@ -6,13 +6,17 @@ and maybe get some free items from your fans!
 
 
 ## Downloads
-- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGGuitarHeroWorldTour.apworld">Latest Version (26.9.17.post3)</a>
+- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGGuitarHeroWorldTour.apworld">Latest Version (26.9.17.post4)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up YARG for MultiWorld.
+
+- <a href="setup_en">English by Energymaster22</a>
 
 ## Other Documentation files
 - <a href="en_YARG">en_YARG</a>

@@ -4,7 +4,7 @@ Archipelago World implementation for New Super Mario Bros. DS.
 
 
 ## Downloads
-- <a href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.1/nsmbds.apworld">Latest Version (0.6.1)</a>
+- <a href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.2/nsmbds.apworld">Latest Version (0.6.2)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

@@ -9,5 +9,5 @@ Solve a Crossword puzzle!
 
 ## Game Information
 
-## Setup Guide
+
 

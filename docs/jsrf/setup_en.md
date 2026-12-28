@@ -2,74 +2,75 @@
 
 ## Required software
 
-- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.8 or newer.
-- JSRF Unleashed 0.6.10 on Windows, set up with your own copy of Jet Set Radio Future. Make sure the game runs on its
-  own before you go on.
-- `jsrf.apworld`, release v1.0a.
+- [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.8 or newer, to make your options
+  file and generate.
+- `jsrf.apworld`, release v1.9a.
+- `JSRF-Unleashed-Archipelago-0.6.11-ap4-windows-x86_64.zip`: JSRF Unleashed with the Archipelago client built in. Both
+  files are on the Releases page of the jsrf-archipelago repository.
+- Windows 10 or 11, 64-bit, with graphics drivers for OpenGL 3.3.
+- Your own copy of Jet Set Radio Future (USA): the game's files, or a disc image of it. No game files come with the
+  download.
 
-The client only works on Windows, because it reads and writes the running game's memory.
+You don't need a separate client: the game connects to Archipelago by itself.
 
 ## Installing the world
 
 1. Close the Archipelago Launcher if it is open.
 2. Copy `jsrf.apworld` into the `custom_worlds` folder of your Archipelago install, for example
    `C:\ProgramData\Archipelago\custom_worlds`. **Install APWorld** in the Launcher does the same.
-3. Open the Launcher. **Jet Set Radio Future Client** is now in its list.
 
 ## Making your options file
 
-Open **Options Creator** in the Launcher and pick Jet Set Radio Future, or use the player options page. The options are
-grouped as on that page:
+Open **Options Creator** in the Launcher and pick Jet Set Radio Future. The options are grouped as on that page:
 
 - **Goal:** Defeat Gouji, or Jet Ranks (with how many Jets you need).
 - **Gouji's Tower:** what opens the Tower: Graffiti Soul items, and optionally tag spots and Street Challenges.
 - **Starting Out:** your starting area and starting character. Tick **Random?** for a random pick.
 - **Checks:** which kinds of checks are in the seed (see the game page for the full list).
+- **Traps:** how many traps take the place of refills (Traps By, Trap Percent or Trap Count) and how they are mixed
+  (Trap Mix). Off by default.
 
-Then generate the game the usual Archipelago way, or give the file to whoever hosts.
+Then generate the game the usual Archipelago way, or give the file to whoever hosts. The archipelago.gg website can host
+a JSRF game you generated yourself, but it can't generate one, because JSRF is a custom world.
 
 ## Joining a game
 
-1. Start JSRF Unleashed.
-2. In the Launcher, open **Jet Set Radio Future Client**. Enter the server address (for example `archipelago.gg:38281`)
-   and connect, then enter your slot name.
-3. Wait for **Found the game.** in the client window. Keep the client running the whole time you play, and start it
-   before you skate into any area.
-4. Start a **New Game**. Corn tells you which area is open, then the client takes you to the free-skate Garage. The
-   client ties this save to your seed and says **This save is now tied to this seed.**
+1. Unzip the download anywhere and run **JSRF Unleashed.exe**. The first time, Windows may say it protected your PC
+   (the program isn't signed): click **More info**, then **Run anyway**. It then asks where to keep its settings, and
+   where your game is: the folder with `default.xbe` in it, or the folder with your disc image (`.iso`), which it offers
+   to unpack once.
+2. In the game's window (the menu bar is hidden in full screen; F11 switches), open **Archipelago > Connect...** and
+   enter the server (for example `archipelago.gg:12345`), your slot name and the room's password, if it has one. It
+   remembers them and connects by itself next time.
+3. Start a **New Game** in an empty save slot. Corn explains the rules and names your starting area, then sends you to
+   the free-skate Garage.
 
-To keep playing later, start the game and the client again and load the same save.
+To keep playing later, start the game and load the same save: it connects by itself.
 
-A save from another seed is left alone: the client sends nothing from it. If you started this seed's New Game while the
-client was closed, load that save and type `/usesave`.
+A save is tied to its seed, and a save from another seed sends nothing. Keep one save slot per seed.
+**Archipelago > Use This Save** ties the loaded save to your seed anyway.
 
 ## Playing
 
-- The Garage is your hub. Use its doors to reach the areas you have unlocked.
+- The Garage is your hub. Use its doors to reach the areas you have unlocked. Skate into an area you don't have yet,
+  and Corn stops you and sends you back.
 - An area's Street Challenges open when you have its Mystery Tape item. You can still pick up the tape lying in the
   level: that is a check of its own.
-- Roboy offers an area's Test Runs once you hold every Graffiti Soul of that area. After a Test Run, the client takes you
-  back to the free-skate Garage through the character select.
-- When Gouji's Tower is open, talk to Corn in the Garage. Say Yes to go, or No to come back to it later.
-
-## Client commands
-
-| Command | What it shows or does |
-| --- | --- |
-| `/goal` | Your goal and how far along you are. |
-| `/unlocks` | Which areas are open, and how many checks are held for areas still locked. |
-| `/tapes` | Which Mystery Tape items you have. |
-| `/checks` | Whether the loaded save is tied to this seed, and how many checks of each kind are done. |
-| `/usesave` | Ties the loaded save to this seed. |
-
-Archipelago's own commands work too, such as `/received`, `/missing` and `/help`.
+- Roboy offers an area's Test Runs once you hold every Graffiti Soul of that area. After a Test Run you are brought back
+  to the free-skate Garage.
+- Corn in the Garage tells you what your goal still needs. With the Gouji goal, once everything is in, he asks whether
+  you want to go to Gouji's Tower. Say Yes to go, or No to come back to it later.
+- Notices at the bottom left show what you found, what you received and what you sent.
+- **Archipelago > Tracker...** (or F4) opens a tracker beside the game: what you can get now, area by area.
+- **Archipelago > Custom Graffiti...** puts your own pictures on the game's graffiti designs.
+- For hints and chat, run the Archipelago Text Client beside the game, connected to the same slot.
 
 ## Troubleshooting
 
-- **"jsrf_recomp.exe is not running. Start the game first."** Start JSRF Unleashed. The client finds it by itself.
-- **"Found the game, but without write access"**: Windows kept the client from changing the game. Start the game and the
-  Launcher the same way: both normally, or both as administrator.
-- **"This seed was made with JSRF v…, but this client is v…"**: install the `jsrf.apworld` the seed was made with, or
-  generate a new seed.
-- **Something else went wrong:** send these two files with your report: the newest `JSRFClient_*.txt` in Archipelago's
-  `logs` folder, and `last-run.log` in your JSRF Unleashed folder.
+- **The tracker says "Waiting for the game":** it only hears from the game while the game runs, not while it is paused,
+  loading or on the title screen. Keep playing and it fills in.
+- **"Seed made with JSRF v...; this JSRF Unleashed is for v...: some checks may not work"**: use the `jsrf.apworld` and
+  the download of the same release, or generate a new seed with this release's `jsrf.apworld`.
+- **Something else went wrong:** report it on the jsrf-archipelago repository and attach `last-run.log` and the `logs`
+  folder. They are beside **JSRF Unleashed.exe** if you keep the settings in its own folder, and in
+  `%LOCALAPPDATA%\JSRF Unleashed` otherwise.

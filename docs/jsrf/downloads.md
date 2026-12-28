@@ -1,9 +1,12 @@
 # Jet Set Radio Future
 
 ## Latest
-- <a href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.8a/jsrf.apworld">Latest Version (1.0.0.post9)</a>
+- <a href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.9a/jsrf.apworld">Latest Version (1.0.0.post10)</a>
 
 ## All Versions
+
+#### v1.0.0.post10
+- <a href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.9a/jsrf.apworld">https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.9a/jsrf.apworld</a>
 
 #### v1.0.0.post9
 - <a href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.8a/jsrf.apworld">https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/download/v1.8a/jsrf.apworld</a>

@@ -1,9 +1,12 @@
 # YARGAllSetlists
 
 ## Latest
-- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGAllSetlists.apworld">Latest Version (26.10.3.post2)</a>
+- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGAllSetlists.apworld">Latest Version (26.12.27)</a>
 
 ## All Versions
+
+#### v26.12.27
+- <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGAllSetlists.apworld">https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.12.27/YARGAllSetlists.apworld</a>
 
 #### v26.10.3.post2
 - <a href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGAllSetlists.apworld">https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/download/26.10.08/YARGAllSetlists.apworld</a>

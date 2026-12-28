@@ -1,9 +1,15 @@
 # Flipwitch Forbidden Sex Hex
 
 ## Latest
-- <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.2/flipwitch.apworld">Latest Version (2.0.2)</a>
+- <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.4/flipwitch.apworld">Latest Version (2.0.4)</a>
 
 ## All Versions
+
+#### v2.0.4
+- <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.4/flipwitch.apworld">https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.4/flipwitch.apworld</a>
+
+#### v2.0.3
+- <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.3/flipwitch.apworld">https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.3/flipwitch.apworld</a>
 
 #### v2.0.2
 - <a href="https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.2/flipwitch.apworld">https://github.com/Witchybun/FlipwitchAPClient/releases/download/2.0.2/flipwitch.apworld</a>

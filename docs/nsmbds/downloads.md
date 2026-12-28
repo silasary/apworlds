@@ -1,9 +1,12 @@
 # New Super Mario Bros. DS
 
 ## Latest
-- <a href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.1/nsmbds.apworld">Latest Version (0.6.1)</a>
+- <a href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.2/nsmbds.apworld">Latest Version (0.6.2)</a>
 
 ## All Versions
+
+#### v0.6.2
+- <a href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.2/nsmbds.apworld">https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.2/nsmbds.apworld</a>
 
 #### v0.6.1
 - <a href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.1/nsmbds.apworld">https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/download/nsmbds-v0.6.1/nsmbds.apworld</a>

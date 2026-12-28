@@ -39,7 +39,7 @@
       "tag": "v0.1.1",
       "title": "v0.1.1",
       "version_simple": "0.0.0",
-      "world_version": "0.0.0"
+      "world_version": "0.0.0.post2"
     },
     "v0.1.2": {
       "created_at": "2026-05-31T16:21:54Z",
@@ -54,7 +54,7 @@
       "tag": "v0.1.2",
       "title": "v0.1.2",
       "version_simple": "0.0.0",
-      "world_version": "0.0.0.post2"
+      "world_version": "0.0.0.post3"
     },
     "v0.1.3": {
       "created_at": "2026-06-03T02:14:30Z",
@@ -69,7 +69,7 @@
       "tag": "v0.1.3",
       "title": "",
       "version_simple": "0.0.0",
-      "world_version": "0.0.0.post3"
+      "world_version": "0.0.0.post4"
     },
     "v0.1.4": {
       "created_at": "2026-06-03T02:14:30Z",
@@ -84,7 +84,7 @@
       "tag": "v0.1.4",
       "title": "",
       "version_simple": "0.0.0",
-      "world_version": "0.0.0.post4"
+      "world_version": "0.0.0.post5"
     },
     "v0.1.5": {
       "created_at": "2026-06-06T15:20:41Z",
@@ -99,7 +99,7 @@
       "tag": "v0.1.5",
       "title": "",
       "version_simple": "0.0.0",
-      "world_version": "0.0.0.post5"
+      "world_version": "0.0.0.post6"
     },
     "v0.1.6": {
       "created_at": "2026-09-09T00:01:09Z",
@@ -114,7 +114,22 @@
       "tag": "v0.1.6",
       "title": "v0.1.6",
       "version_simple": "0.0.0",
-      "world_version": "0.0.0.post6"
+      "world_version": "0.0.0.post7"
+    },
+    "v0.2.0": {
+      "created_at": "2025-02-16T20:40:27Z",
+      "description": "* Better documentation for yaml files\r\n* Support for having a puzzle \"library\" - picks at random from a set of crosswords and keeps track of what you've already played\r\n* Archipelago launcher plugin that bundles yaml in puz file and has puzzle library integration\r\n\r\nTo use the new puzzle library features:\r\n\r\nIn your yaml config set `puzzle_library_glob` to a glob (e.g. `\"puzzle_dir/*.puz\"`) of the puzzles to choose from. And set `puzzle_library_record_path` to a path where a record of which puzzles have been played will be stored. Every time a world is generated with this yaml, it will pick a puzzle at random matching the glob, and record that it's been used. If someone else is hosting the rando, you can instead use the \"Crossword Resolve Yaml\" plugin from the archipelago launcher. This will pack your puzzle into your yaml as a single file to give to the host, and mark it as played on your local system. Different yamls can use the same or different `puzzle_library_record_path`s so that if you have multiple people using a system you can keep track of who has solved which crosswords. \r\n\r\n",
+      "download_url": "https://github.com/jm771/apworld_crossword/releases/download/v0.2.0/crossword.apworld",
+      "has_manifest": true,
+      "hash_sha256": "59161c52f1bbf1b1fbff8e3e7c829d1c8c42718cf39b30946bc518184815b8d9",
+      "html_url": "https://github.com/jm771/apworld_crossword/releases/tag/v0.2.0",
+      "minimum_ap_version": "0.6.0",
+      "size": 9280,
+      "source_url": "https://api.github.com/repos/jm771/apworld_crossword",
+      "tag": "v0.2.0",
+      "title": "",
+      "version_simple": "0.0.0",
+      "world_version": "0.0.0"
     }
   },
   "webworld_theme": "grass"

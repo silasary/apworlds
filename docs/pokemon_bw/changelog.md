@@ -1,6 +1,16 @@
 # Changelog
 Versions are sorted in ascending order, i.e. the most recent changes are at the top.
 
+## 0.4.12
+
+- Removed the badge gates cutscenes
+- Fixed the route 4 worker and the parcel man pushing you in the incorrect direction if you don't have the required item
+- Fixed the Shadow Triad member always letting you pass regardless of whether you have the item
+
+### Is this version compatible with older multiworld slots and save files?
+Yes, back to 0.4.0
+However, UT might be inaccurate when tracking worlds generated before 0.4.11
+
 ## 0.4.11
 
 - Removed duplicate goals when combined
@@ -16,7 +26,7 @@ Versions are sorted in ascending order, i.e. the most recent changes are at the 
 
 ### Is this version compatible with older multiworld slots and save files?
 Yes, back to 0.4.0
-However, UT might be inaccurate when tracking worlds generated before 0.4.8
+However, UT might be inaccurate when tracking worlds generated before 0.4.11
 
 ## 0.4.10
 

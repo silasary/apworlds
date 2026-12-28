@@ -2,436 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-27T18:16:38.188391+00:00</updated>
+  <updated>2026-12-28T00:21:23.630581+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.8</id>
-    <title>Death's Door v0.5.8</title>
-    <updated>2026-12-23T21:24:41+00:00</updated>
-    <author>
-      <name>rose.as.romeo</name>
-    </author>
-    <author>
-      <name>ChrisIsAwesome</name>
-    </author>
-    <content># Death's Door Archipelago 0.5.8&#13;
-&#13;
-Use apworld 0.5.8 together with mod 0.5.8. Seeds generated with apworld 0.5.x keep working with both (Universal Tracker included).&#13;
-&#13;
-## Universal Tracker (apworld deaths_door 0.5.8)&#13;
-- **Shop marker** on the Hall of Doors map, at the shop, holding all 20 shop upgrade checks (with Shop Upgrades on). With Universal Tracker's split map icons (its default), the square shows every state at once: in logic, out of logic and hinted, each in its own colour.&#13;
-&#13;
-## Mod (ArchipelagoRandomizer 0.5.8)&#13;
-- **Fixed: dying in the Lord of Doors' final fight** put you back somewhere in the Hall of Doors outside the way to the vault, so the escape had to be done again. ItemChanger held back the game's own respawn point in the middle of the hall (one staircase from the vault); the mod now lets that one through.&#13;
-- **Fixed: invisible wall at the Flooded Fortress entrance** when arriving from the fortress side before the Frog King's intro had played. The intro now also starts at the wall, from either side, and the wall goes away with it as usual.&#13;
-- **Stay Visible When Unfocused is now Borderless Fullscreen:** fullscreen also runs as a borderless window, and the setting is found in the game's files by the bytes around it instead of a fixed position, so other stores' builds (like Steam) should work too. Your existing on/off choice is kept.&#13;
-- Respawns and void-outs (falling off and being put back on safe ground) are written to the BepInEx log, to help with bug reports.&#13;
-</content>
-    <link href="https://github.com/Chris-Is-Awesome/DDArchipelagoRandomizer/releases/tag/v0.5.8"/>
-  </entry>
-  <entry>
-    <id>https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.4</id>
-    <title>Pokemon Ranger Shadows of Almia v0.1.4</title>
-    <updated>2026-12-23T21:52:22+00:00</updated>
-    <author>
-      <name>WCutePy</name>
-    </author>
-    <content># bugfix&#13;
-- entering nabiki beach with randomized partners no longer crashes the game&#13;
-- completing the rookie mission no longer completes all missions&#13;
-&#13;
-# bug&#13;
-- partners are not visually randomized on nabiki beach</content>
-    <link href="https://github.com/WCutePy/ArchipelagoAlmia/releases/tag/ranger-v0.1.4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.1-alpha</id>
-    <title>Sonic Unleashed v0.2.1a0</title>
-    <updated>2026-12-23T23:33:39+00:00</updated>
-    <author>
-      <name>TwinklePillar</name>
-    </author>
-    <content># Changelog&#13;
-- Mission Medals are now automatically checked when completing the mission&#13;
-- You can now have multiple connection profiles at once, each with their own save&#13;
-  - Each profile is only compatible with one specific slot in the multiworld&#13;
-- Checked locations now save locally&#13;
-- You are now notified if connection is taking too long or if connection is refused&#13;
-- Location information is now read from a file instead of compiled into the executable&#13;
-&#13;
-# Bug Fixes&#13;
-- Fixed Holoska and Chun-Nan Chip Tapes being swapped&#13;
-- Fixed "Forest Fright" being checked alongside "Tower Terror"&#13;
-- Fixed Mission Gifts using the wrong icon&#13;
-- (Hopefully) Fixed crashing during the incompatible version check&#13;
-- Fixed getting locked out of Apotos Shop if you don't have the Pretty Bouquet&#13;
-- Fixed "Happy Birthday" being checked alongside "Money Troubles"&#13;
-- Reverted the Steam Deck assertion fix&#13;
-&#13;
-Compatible with v0.2.0-alpha</content>
-    <link href="https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.1-alpha"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.1</id>
-    <title>Dead Rising Deluxe Remaster v2.0.1</title>
-    <updated>2026-12-23T23:43:59+00:00</updated>
-    <author>
-      <name>Str8UpWHITE64</name>
-    </author>
-    <content># DRAP v2.0.1&#13;
-&#13;
-A small update that fixes one logic bug in 2.0.0.&#13;
-&#13;
-- **Greg's secret passage now needs the key in logic.** The logic treated the passage from Wonderland Plaza as a way into Paradise Plaza once Out of Control was done, even without the Paradise Plaza Key. In the game, that door stays shut until you have the key. &#13;
-&#13;
-## Updating from 2.0.0&#13;
-&#13;
-1. **Replace `drdr.apworld`** in your Archipelago `custom_worlds` folder. Whoever generates needs the new one too.&#13;
-2. Close the game, extract `DRAP_2.0.1.zip` into the game folder, and overwrite everything. Only the version number changed in the mod, so 2.0.0 still works if you skip this step.&#13;
-&#13;
-**Seeds made with 2.0.0 still work with 2.0.1,** and your tracker will show the right logic once you replace the apworld. The update can't move items in a seed that's already made. If the Paradise Plaza Key was placed where you can't reach it, the host can send it to you, or you can generate a new seed.&#13;
-</content>
-    <link href="https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.11</id>
-    <title>Pokemon Crystal v6.0.11</title>
-    <updated>2026-12-23T23:50:19+00:00</updated>
-    <author>
-      <name>gerbiljames</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-## Bug Fixes&#13;
-- Fix elevators being unable to differentiate between warps on the same map&#13;
-- Fix a slight regression in generation speed&#13;
-&#13;
-_This release is backwards compatible down to 6.0.0._</content>
-    <link href="https://github.com/gerbiljames/Archipelago-Crystal/releases/tag/6.0.11"/>
-  </entry>
-  <entry>
-    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.2</id>
-    <title>MONOMOON v0.2.2</title>
-    <updated>2026-12-24T00:21:39+00:00</updated>
-    <author>
-      <name>chickentuna</name>
-    </author>
-    <content>Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with versions 0.2.x)</content>
-    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.3</id>
-    <title>Ratchet &amp; Clank 3 v0.8.3</title>
-    <updated>2026-12-24T00:59:10+00:00</updated>
-    <author>
-      <name>Taoshi</name>
-    </author>
-    <author>
-      <name>1theory</name>
-    </author>
-    <author>
-      <name>AmondoVagyok</name>
-    </author>
-    <author>
-      <name>Myth197</name>
-    </author>
-    <author>
-      <name>Yuxia228</name>
-    </author>
-    <content>## RaC3 APWorld v0.8.3
-
-**Branch:** staging  
-**Date:** 2026-12-24 01:07 UTC
-
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;📜 Summary (71 changes since v0.8.2)&lt;/strong&gt;&lt;/summary&gt;
-
-- RAC3: Remove obsolete section in the FAQ about refractor skip not working in some places (f4e60fcfc)
-- RAC3: Defer remote location restoration during respawns and planet transitions (f553da447)
-- RAC3: Fix !collect and /send_location unintentionally collecting locations with shared flags (1cf0da18d)
-- RAC3: Remove Mega Tesla Barrier vendor location when Ratchet's 1 HP Challenge is enabled (e8caaec62)
-- RAC3: Exclude Shield Charger from Omega Arsenal requirements when Ratchet's 1 HP Challenge is enabled (7c21a4928)
-- RAC3: Enable NG+ Start for Museum goal and add Nanofinder trophy failsafe to prevent softlocks (0f577bc5c)
-- RAC3: Extend trophy failsafes to Friend of the Rangers and Annihilation Nation Champion (9c8d232d4)
-- RAC3: Add failsafes for Skill Master and Titanium Collector trophies to prevent Museum goal softlocks (a3b4e5e59)
-- RAC3: Extend Sewer Crystal loss prevention patch to the Aquatos Sewers (d3c09a6f4)
-- RAC3: Fix permanently losing Sewer Crystals when dying after killing King Ameboids on Aquatos main path (53cb6788b)
-- RAC3: Add Galactic Map objective auto scrolling and In Logic counter with Universal Tracker support (bccc5da14)
-- RAC3: Fix /send_location and !collect not updating checked locations until reloading the save (f28ac134b)
-
-&lt;/details&gt;
-
-**Full changelog and compare**: https://github.com/Taoshix/Archipelago-RaC3/compare/v0.8.2...v0.8.3
-
-### [Setup Guide](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/setup_en.md)
-
-### Notes
-This release was automatically generated from the **staging** branch.  
-Latest (main) releases are recommended, as pre-releases (staging) may contain experimental or in-progress changes.
-
-### If a location is broken and does not get sent out
-Go to the server console (locally or via the Archipelago room page) and run:  
-`/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`
-</content>
-    <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.0</id>
-    <title>Fire Emblem Engage v1.0.0</title>
-    <updated>2026-12-24T01:42:16+00:00</updated>
-    <author>
-      <name>khajisertan</name>
-    </author>
-    <content>**Playing a beta campaign?** Keep using your current client, room, and save to finish it. Beta rooms and saves won’t work with 1.0.0.
-
-**Starting a campaign with 1.0.0?** Generate a new room with `fe_engage.apworld` and the included example YAML. Each Engage player should extract `Cobalt.zip` to the SD card root and start a New Game. Use Engage 2.0.0 with Cobalt 1.31.0. [Installation guide](https://github.com/khajisertan/ap-fe-engage/blob/0ef6b619751ca8ba5f7cfee62ff705d326230db4/docs/INSTALL.md)
-
-### What's new
-
-- **Fell Scion.** Any unit in Veyle’s Fell Child class can promote at level 25 with a Master Seal, including randomized recruits using native class eligibility. Fell Scion wears the black outfit, has innate Fell Spirit, and gains 2 HP, 2 Magic, 1 Speed and 1 Resistance. At level 20, a Second Seal resets the class to level 1.
-- **Chapter 8.** The Secret Book is now one check across all difficulties. Look for the Axe Fighter on Normal or Hard and the southwest Mage on Maddening. Wind remains a separate check.
-- **Chapter 19.** An outstanding ambush check starts on the house. When you visit, its marker moves to the Corrupted carrying the reward. Defeat that enemy and clear the map to earn the check.
-- **Time Crystal.** With Archipelago 0.6.9, the generator can move a late randomized Crystal to a reachable filler location after balancing. It considers all affected players together and respects locked placements.
-- **Future updates.** Starting with 1.0.0, our goal is to let you install bug fixes and keep playing on the same room and save. Check each release’s notes before updating an ongoing campaign.
-
-[Player guide](https://github.com/khajisertan/ap-fe-engage/blob/0ef6b619751ca8ba5f7cfee62ff705d326230db4/docs/PLAYER_GUIDE.md) · [Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v0.9.0-beta.5...0ef6b619751ca8ba5f7cfee62ff705d326230db4)</content>
-    <link href="https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/sfleming4587/BazaarArchipelago/releases/tag/v0.9.6</id>
-    <title>The Bazaar v0.9.6</title>
-    <updated>2026-12-24T03:39:23+00:00</updated>
-    <author>
-      <name>Sulldog</name>
-    </author>
-    <content>The Bazaar's new season broke the randomizer - every run showed up as "Unknown" and earned nothing. This release gets you back to playing, brings in the season's new cards, and ships everything we've been building since v0.9.5.
-
-**Seeds made with v0.9.5 keep working** - just swap in the new apworld and reconnect.
-
-## Works on the new season
-- **Runs count again.** The game stopped saying which hero you're playing, so the client now reads it straight from the game. The hero panel on the main menu is back too, with its "locked hero" warning.
-- **The 10 new cards are in**, with their pictures: Chord Blaster, Cranberries, Didgeridoo, Disco Ball Blaster, Dragon's Tongue, Eye Patch, Isolation Chamber, Jabalian Ice Planet, Pedal and Rage Locket.
-- **Tournament runs are left alone** - they never send checks, never get blocked and never send a DeathLink. Ranked plays just like a normal run.
-- **Merchants and events the season removed** are never locked in new seeds (older seeds still load fine).
-- **Pip** shows up on the map now, so it can be locked like any other event.
-
-## New
-- **Level Up: Surprise Me** - Pip's random-reward level-up gets its own lock, just like Shiny!, and counts as a power item.
-- **No more filler.** Leftover checks hold a spare copy of one of your locked cards instead of Spare Change or Pile of Trinkets (Locked Cards now defaults to 100%).
-- **Gold logic option**: how many of a hero's cards you need before Gold monsters are expected of you.
-- **Lock Bypass on a locked event or merchant before you step in**, right from its padlock.
-- **Tracker card packs**: a pack icon next to each hero shows what's in its packs, with pictures.
-- **Tracker and Item Guide** have their own title bar, close button and resize corner, look the same size on every monitor and Windows scaling, and the Tracker can be resized by its corner.
-- Buff pop-ups in yellow, and the client comes to the front when it starts.
-
-## Fixed
-- Pop-ups no longer show up as an empty green box on PCs with a scaled second monitor.
-- The padlock on the Shiny! level-up now shows.
-- `/unblock confirm` really lifts every block, including a locked card kept into a PvP fight.
-- Sell Traps only pick cards you actually hold, a trap whose card is gone clears itself, and a trap no longer dodges while a saved run loads after a game restart.
-- The Tracker no longer shrinks when dragged between monitors, and its text isn't cut off.
-
-Install: download `bazaar.apworld` below and double-click it (or put it in Archipelago's `custom_worlds` folder).
-
-Tracker and Sell Trap icons from [game-icons.net](https://game-icons.net) (CC BY 3.0) - see the README's credits.
-</content>
-    <link href="https://github.com/sfleming4587/BazaarArchipelago/releases/tag/v0.9.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.7</id>
-    <title>HoloCure v0.2.7</title>
-    <updated>2026-12-24T04:53:00+00:00</updated>
-    <author>
-      <name>PippleCultist</name>
-    </author>
-    <content># Improvements&#13;
-&#13;
-- Fixed item level cap logging when it's disabled&#13;
-- Fixed issue with not being able to play on Linux&#13;
-- Added option for starting with special&#13;
-- Made the archipelago holocure client launch the game&#13;
-- Reduced logs from invalid enemy ids&#13;
-- Added better log filters and colors&#13;
-- Added pop up AP info when receiving an item/sending a location&#13;
-&#13;
-# Latest Holocure Version Tested: 0.7.1746645739</content>
-    <link href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.2</id>
-    <title>Parkitect v1.7.0.post5</title>
-    <updated>2026-12-24T09:02:24+00:00</updated>
-    <author>
-      <name>Crusher</name>
-    </author>
-    <content>Well as usual you find all information at the [mod](https://github.com/CrusherRL/AP_Parkitect/releases/tag/1.7.0)!&#13;
-&#13;
-Fixed missing file for scenarios</content>
-    <link href="https://github.com/CrusherRL/AP_Parkitect_World/releases/tag/1.7.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.2.0</id>
-    <title>Kingdom Hearts III v2.2.0</title>
-    <updated>2026-12-24T09:57:13+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>## Features&#13;
-&#13;
-- Map icons now default to Auto. The minimap and large map skip junk chests, hide Lucky Emblems once you reach the last randomized milestone, and show ingredients you still need. Set an icon type to On to show all remaining pickups of that type.&#13;
-- Added Banish Aerial Dodge. This removes Aerial Dodge from Sora's starting abilities and the item pool.&#13;
-- Turn off Enable Friend Unlocks to start with every party member available. Party Members and Mixed portal unlocks still require Friend Unlocks.&#13;
-- Added `Theme: Copyright` to the Melody of Memory song filters. It groups Openings &amp; Story Themes and Disney Film Songs together.&#13;
-- The color randomizer uses Christmas colors on December 24 and 25.&#13;
-&#13;
-## KH3 Client&#13;
-&#13;
-- You can now back up your vanilla saves from the Config tab. If you already have a backup, Restore Vanilla KH3 archives your current saves, removes the AP mod and seed files, and puts your vanilla saves back.&#13;
-- The client now leaves saves in place when it can't verify which seed they belong to.&#13;
-- Your last saved in-game Config settings carry over when you switch seeds.&#13;
-&#13;
-## Characters&#13;
-&#13;
-- Press Tab to swap with your Combat Ally on keyboard. &#13;
-- 0.2 Aqua now gets your earned HP and MP bonuses.&#13;
-&#13;
-## Bug fixes&#13;
-&#13;
-- Fixed a crash that could happen when Aqua joined the party.&#13;
-- Fixed missing attack hitboxes when swapping characters with a transformed Keyblade.&#13;
-- Fixed character swaps getting stuck if the new character took too long to load.&#13;
-- Fixed the settings shortcut opening while using the Gummiphone or playing Classic Kingdom.&#13;
-</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.2.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.2.0</id>
-    <title>Big Walk v1.2.0</title>
-    <updated>2026-12-24T15:51:46+00:00</updated>
-    <author>
-      <name>Grizfreak</name>
-    </author>
-    <content># Big Walk Archipelago 1.2.0 TL;DR Changelog&#13;
-&#13;
-- Update both files: the mod for every player, the apworld for whoever generates the seed.&#13;
-- Bigwalk Mod Protocol unchanged (**v27**).&#13;
-- A 1.1 mod warns about a 1.2 apworld.&#13;
-&#13;
-## New&#13;
-&#13;
-- **Archipelago logo on the title screen**, its circles arriving with the splash music (#40).&#13;
-- **The map and the hub's sign know what is in logic again** (#42, #45). 1.1.0 had dropped it; the mod's result is now&#13;
-  compared with Archipelago's own in the tests.&#13;
-  - `map_tracker: in_logic`: only the checks you can do now, and those a hint points to.&#13;
-  - `map_tracker: all`: every check left, those out of logic small and dark.&#13;
-  - `tracker_board`: the sign counts the checks left and those in logic, and names a few.&#13;
-- **Hinted checks stand out on the map**: larger, in full colour, raised on a glowing gold wire (#47).&#13;
-&#13;
-A YAML with `map_tracker: in_logic` was read as `all` in 1.1.0. It now does what it says.&#13;
-&#13;
-## Fixed&#13;
-&#13;
-- The Green Dome key could not be placed when its door was already open (#43). For a game stuck on this in 1.1, on the&#13;
-  Archipelago server: `/send_location &lt;player&gt; Green Dome Tower Key Deposit`&#13;
-&#13;
-## Changed&#13;
-&#13;
-- Tiles, drawings and poses are drawn with Archipelago's `world.random` (#41).&#13;
-&#13;
-## Known&#13;
-&#13;
-- With the map on, the game freezes for a few seconds while the world loads. This is not new.&#13;
-- A solo seed with `lock_running: early` sometimes fails to generate for lack of room: generate again.&#13;
-&#13;
-## Tests&#13;
-&#13;
-**1.2.0 test run: [[issue link]](https://github.com/Grizfreak/BigWalk-archipelago/issues/48)**, with what was played and what was not. Not tested: two real PCs, the game's own&#13;
-online network, Linux and the Steam Deck.&#13;
-</content>
-    <link href="https://github.com/Grizfreak/BigWalk-archipelago/releases/tag/1.2.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/WolfBoi008/One-More-Night/releases/tag/3.3.0</id>
-    <title>Manual_OneMoreNight_WolfBoi008 v3.3.0</title>
-    <updated>2026-12-24T20:50:01+00:00</updated>
-    <author>
-      <name>WolfBoi008</name>
-    </author>
-    <content># Known Issues&#13;
-None for now...&#13;
-# Changelog&#13;
-- **Added all content that was added in the 2026 Holiday update.**&#13;
-  - **Added a new Goal Option: Spreading Holiday Cheer.**&#13;
-  - Added Gift Quota Threat.&#13;
-    - Also comes with a few Checks related to it.&#13;
-  - Added Jolly State of Mind.&#13;
-  - Added 6 new Flashlight Skins.&#13;
-    - Also renamed a few of them to make it clear which Flashlight Skins are which.&#13;
-- Removed some Placeholder content.&#13;
-- Added Broken Difficulty as Placeholder content until it's functional in-game.&#13;
-- Made some logic adjustments due to State of Mind changes. May be reverted if accidentally made incorrect.&#13;
-- Changed the Custom Presets Option to use `OptionList` instead of `OptionSet`, which should make the four choices appear in the intended order in the Template YAML.</content>
-    <link href="https://github.com/WolfBoi008/One-More-Night/releases/tag/3.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.3</id>
-    <title>MONOMOON v0.2.2.post2</title>
-    <updated>2026-12-24T21:55:17+00:00</updated>
-    <author>
-      <name>chickentuna</name>
-    </author>
-    <content># Changlog&#13;
-- Fixed logic in waterworks&#13;
-&#13;
-Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with versions 0.2.x)</content>
-    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.3.0</id>
-    <title>Lethal Crisis v0.3.0</title>
-    <updated>2026-12-24T21:56:08+00:00</updated>
-    <author>
-      <name>HyperGeek</name>
-    </author>
-    <content>- Modified the title screen to refuse to start a game or load a file until the connection to the AP client is established.&#13;
-- Modified the save and load calls to use per-seed save files instead of sharing the same three files for every game.&#13;
-- Added a few new options:&#13;
-  - Goal selection to consider the rando complete at stage 9 or 16 in addition to the existing 17B.&#13;
-  - Can now toggle all applications to start at level 3.&#13;
-  - Can require all score ranks to require a chaining weapon for logic.&#13;
-  - A "UGS Safety" option that enforces my personal fallback strats will always be viable in logic. I was torn on this one, because it feels like it takes some of the fun out of the rando, but that's why it's an option.&#13;
-&#13;
-This version requires updating the APWorld and repatching Lethal Crisis. You will also need to spin up a new multiworld to take advantage of the new features.</content>
-    <link href="https://github.com/HyperGeek7/LethalCrisis-AP/releases/tag/v0.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.11</id>
-    <title>Pokemon Black and White v0.4.11</title>
-    <updated>2026-12-24T22:40:17+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-- Removed duplicate goals when combined&#13;
-- Fixed Dexsanitysanity location groups containing invalid locations when that plugin is not installed&#13;
-- Small preparations for the next major update&#13;
-- Expanded Encounter Plando to allow defining multiple maps and methods at once&#13;
-- Fixed Encounter Plando ignoring merged slots&#13;
-- Fixed the battle girl on Tubeline Bridge never appearing again after the Ghetsis cutscene&#13;
-- Made fishing have a 100% bite rate if wild pokémon are randomized&#13;
-- Fixed the TM/HM Hunt NPC incorrectly saying that HM01 is missing while it's actually any of TMs 93-95 missing&#13;
-- Fixed incorrect logic on Undella Bay fishing encounters&#13;
-- Added the TM/HM Scientist and the Legends Ranger to the APhone&#13;
-&#13;
-### Is this version compatible with older multiworld slots and save files?&#13;
-Yes, back to 0.4.0&#13;
-However, UT might be inaccurate when tracking worlds generated before 0.4.11</content>
-    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.11"/>
-  </entry>
   <entry>
     <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.8</id>
     <title>HoloCure v0.2.8</title>
@@ -1169,6 +744,22 @@ Bugfix:&#13;
     <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.2"/>
   </entry>
   <entry>
+    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.3</id>
+    <title>Flipwitch Forbidden Sex Hex v2.0.3</title>
+    <updated>2026-12-26T16:27:25+00:00</updated>
+    <author>
+      <name>Witchybun</name>
+    </author>
+    <content>And yet another.&#13;
+&#13;
+*Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found. Or cheat idc.*&#13;
+&#13;
+Bugfix:&#13;
+- Added rules for Cemetery A to Park and Stairwell Mid to Park for Goblin Crystal.&#13;
+  - Additionally removed the crystal rule for Waterfall Tomb chest due to it being redundant.</content>
+    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.3"/>
+  </entry>
+  <entry>
     <id>https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.2.0</id>
     <title>Kirby Nightmare in Dream Land v0.2.0.post2</title>
     <updated>2026-12-26T17:00:33+00:00</updated>
@@ -1639,6 +1230,21 @@ Client is unchanged from v0.1.0</content>
     <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7"/>
   </entry>
   <entry>
+    <id>https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.1</id>
+    <title>Marble It Up! Ultra v0.4.1</title>
+    <updated>2026-12-27T17:07:22+00:00</updated>
+    <author>
+      <name>KitLemonfoot</name>
+    </author>
+    <author>
+      <name>thearst3rd</name>
+    </author>
+    <content>**APWORLD:** Fixed a duplicate checkpoint in Medieval Machinations.&#13;
+**APWORLD:** Fixed a bug where Ultra Arc victory rule would request Gold Completion Medals.&#13;
+**APWORLD:** Made random goal level selection code suck less.</content>
+    <link href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.1"/>
+  </entry>
+  <entry>
     <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8</id>
     <title>Pokemon Black 2 and White 2 v0.2.0rc8</title>
     <updated>2026-12-27T17:16:58+00:00</updated>
@@ -1648,5 +1254,117 @@ Client is unchanged from v0.1.0</content>
     <content>- Added Morty to the World Leaders PopTracker bitmap and added intermediate Skyarrow Bridge runner stop events to `TRACKED_EVENTS`
 </content>
     <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.2</id>
+    <title>New Super Mario Bros. DS v0.6.2</title>
+    <updated>2026-12-27T17:55:40+00:00</updated>
+    <author>
+      <name>Lemix028</name>
+    </author>
+    <content>Compatible with 0.6.0 and 0.6.1 APWorld and Seeds&#13;
+&#13;
+This update only contains fixes related to seed generation and Ionium compatibility.&#13;
+&#13;
+### Fixes&#13;
+- Fixed rare generation errors.&#13;
+- Improved minigame option validation.&#13;
+- Improved generation stability.</content>
+    <link href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.12</id>
+    <title>Pokemon Black and White v0.4.12</title>
+    <updated>2026-12-27T18:24:47+00:00</updated>
+    <author>
+      <name>BlastSlimey</name>
+    </author>
+    <content># Changelog&#13;
+&#13;
+- Removed the badge gates cutscenes&#13;
+- Fixed the route 4 worker and the parcel man pushing you in the incorrect direction if you don't have the required item&#13;
+- Fixed the Shadow Triad member always letting you pass regardless of whether you have the item&#13;
+&#13;
+### Is this version compatible with older multiworld slots and save files?&#13;
+Yes, back to 0.4.0&#13;
+However, UT might be inaccurate when tracking worlds generated before 0.4.11</content>
+    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.12"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.0</id>
+    <title>Kingdom Hearts III v2.3.0</title>
+    <updated>2026-12-27T19:48:32+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>**Start a new seed for 2.3.0.** After updating, open KH3 Config and run **Patch Game** before launching KH3. Old saves in Documents stay where they are.&#13;
+&#13;
+## KH3 Client&#13;
+&#13;
+- Each seed and player slot gets its own save folder.&#13;
+- On Linux, the client checks the native Epic Games Launcher first. You can still select Heroic or Steam in **KH3 Dir**.&#13;
+&#13;
+## Randomizer&#13;
+&#13;
+- Checks set to Junk now give local consumables like Potions and stay out of the AP check total.&#13;
+- Ingredientsanity now respects your Junk world settings. Pickups in those worlds won't count toward randomized ingredient checks.&#13;
+&#13;
+## Data Battles&#13;
+&#13;
+- You can enter the Garden of Assemblage in Radiant Garden without Oathkeeper. Each Data Battle unlocks separately, and locked portals show what you need.&#13;
+&#13;
+## Bug fixes&#13;
+&#13;
+- Fixed a Linux launch issue with Melody of Memory when KH3 is running through Wine.&#13;
+- Fixed lava titan when randomized</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/tag/26.12.27</id>
+    <title>YARGRockBand3 v26.10.3.post3</title>
+    <updated>2026-12-27T20:54:32+00:00</updated>
+    <author>
+      <name>Energymaster22</name>
+    </author>
+    <author>
+      <name>thedrummonger</name>
+    </author>
+    <author>
+      <name>GirlWithoutAFairy</name>
+    </author>
+    <content>- Added Christmas Keys 3 to YARGAllSetlists&#13;
+- Modified YARGGuitarHeroWarriorsOfRock. The default yaml template no longer fails to generate and the world should (hopefully) pass ionium's unit tests</content>
+    <link href="https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/tag/26.12.27"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.4</id>
+    <title>MONOMOON v0.2.4</title>
+    <updated>2026-12-27T21:03:12+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content>**Fixes**:&#13;
+- Updated to match MONOMOON v1.0.44&#13;
+- Logic fixes&#13;
+- Fixed item sent popup causing softlocks&#13;
+- Fixed no abilities in game when shuffle_abilities is off&#13;
+&#13;
+Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with versions 0.2.x)</content>
+    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.4</id>
+    <title>Flipwitch Forbidden Sex Hex v2.0.4</title>
+    <updated>2026-12-27T21:54:29+00:00</updated>
+    <author>
+      <name>Witchybun</name>
+    </author>
+    <content>Logic problems abound and why you wait.&#13;
+&#13;
+*Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found. Or cheat idc.*&#13;
+&#13;
+Bugfix:&#13;
+- Split Vertical Junction up to force generation to take the mini-bridge -&gt; puzzle path.</content>
+    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.4"/>
   </entry>
 </feed>

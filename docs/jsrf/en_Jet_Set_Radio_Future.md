@@ -6,7 +6,7 @@ You play the city as it is after the story: the free-skate chapter, with the Gar
 until its Unlock item arrives. You start with one area (Dogenzaka Hill unless you choose another) and one character
 (Beat unless you choose another). Everything else you need comes from the multiworld.
 
-If you skate into an area you don't have yet, Corn stops you and the client sends you back to the Garage.
+If you skate into an area you don't have yet, Corn stops you and sends you back to the Garage.
 
 ## What counts as a check?
 
@@ -31,6 +31,9 @@ If you skate into an area you don't have yet, Corn stops you and the client send
   levels.
 - Gouji's Tower Unlock.
 - Filler: Spray Can Refill and Health Refill, which top up your cans or health the moment they arrive.
+- Traps, if the Traps options turn them on: Spray Can Spill, Death's Door, Auto Boost, Leaky Cans, Backwards Day,
+  Butterfingers and Speed Limit. A trap waits until you have been skating in an area for a moment. None of them can
+  cause a game over or a Death Link.
 
 ## What is the goal?
 
@@ -48,10 +51,10 @@ In a Jet Ranks seed Gouji's Tower is optional.
 
 Yes, with the Death Link option. You send a death when your health runs out or when you lose a rival gang battle. A
 death from someone else knocks you out the game's own way: game over and back to the main menu. Continue or start a New
-Game; the client puts back everything you had done in this seed. A death that arrives while you are in the Garage waits
+Game; everything you had done in this seed is put back. A death that arrives while you are in the Garage waits
 until you skate into an area.
 
 ## What does another world's item look like in this game?
 
-Items have no shape in the game itself. When you collect a check, the client window shows what you found and who it
-belongs to. Items you receive appear as a notice over the game screen.
+Items have no shape in the game itself. When you collect a check, a notice at the bottom left of the game shows what
+you found and who it belongs to. Items you receive appear the same way.
