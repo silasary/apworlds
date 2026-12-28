@@ -5,6 +5,7 @@
   "game": "Fire Emblem Engage",
   "github": "https://github.com/khajisertan/ap-fe-engage",
   "manifest_fields": [
+    "flags",
     "minimum_ap_version",
     "world_version"
   ],
@@ -68,6 +69,21 @@
       "title": "Release 1.0.0",
       "version_simple": "1.0.0",
       "world_version": "1.0.0"
+    },
+    "v1.0.1": {
+      "created_at": "2026-12-28T15:15:24Z",
+      "description": "**Already playing 1.0.0?** Keep your room, save and client. No reinstall is needed. This update fixes room generation and tracker logic. It does not move items in existing rooms.\n\n**Starting a new campaign?** Hosts should use the 1.0.1 `fe_engage.apworld`. The included example YAML is ready to customize, and 1.0.0 player YAMLs still work. The included `Cobalt.zip` is identical to the 1.0.0 client for Engage 2.0.0 with Cobalt 1.31.0. If you're finishing a beta campaign, keep using the client that came with it.\n\n### What's fixed\n\n- **Regional keys.** Some rooms failed to generate when no filler remained in the right part of the campaign. The generator can now swap a key with equipment belonging to the same player, using a seal only as a last resort. Key timing stays the same.\n- **Item availability.** Archipelago tools can inspect all 211 items. Generation still rejects starting items, forced placements and shared rewards that a recipient can't use because of DLC or EngageLink settings.\n- **Shopsanity.** Universal Tracker and the spoiler log now agree on when stock unlocks. The generator checks that there's a route without replaying missions for gold. If a purchase appears in the spoiler log before you can afford it, you may need to buy checks in a different order.\n\n[Installation guide](https://github.com/khajisertan/ap-fe-engage/blob/v1.0.1/docs/INSTALL.md) \u00b7 [Player guide](https://github.com/khajisertan/ap-fe-engage/blob/v1.0.1/docs/PLAYER_GUIDE.md) \u00b7 [Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v1.0.0...v1.0.1)\n",
+      "download_url": "https://github.com/khajisertan/ap-fe-engage/releases/download/v1.0.1/fe_engage.apworld",
+      "has_manifest": true,
+      "hash_sha256": "983d53d2da7084b9149730a9baf0a192e081e7fc7ba6ccba01688620c6f5105b",
+      "html_url": "https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 58752,
+      "source_url": "https://api.github.com/repos/khajisertan/ap-fe-engage",
+      "tag": "v1.0.1",
+      "title": "Release 1.0.1",
+      "version_simple": "1.0.1",
+      "world_version": "1.0.1"
     }
   }
 }

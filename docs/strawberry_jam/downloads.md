@@ -1,9 +1,12 @@
 # Celeste: Strawberry Jam
 
 ## Latest
-- <a href="https://github.com/rubys37/StrawberryJamArchipelago/releases/download/v0.7.2-beta/strawberry_jam.apworld">Latest Version (0.7.2b0)</a>
+- <a href="https://github.com/rubys37/StrawberryJamArchipelago/releases/download/v0.7.3-beta/strawberry_jam.apworld">Latest Version (0.7.3b0)</a>
 
 ## All Versions
+
+#### v0.7.3b0
+- <a href="https://github.com/rubys37/StrawberryJamArchipelago/releases/download/v0.7.3-beta/strawberry_jam.apworld">https://github.com/rubys37/StrawberryJamArchipelago/releases/download/v0.7.3-beta/strawberry_jam.apworld</a>
 
 #### v0.7.2b0
 - <a href="https://github.com/rubys37/StrawberryJamArchipelago/releases/download/v0.7.2-beta/strawberry_jam.apworld">https://github.com/rubys37/StrawberryJamArchipelago/releases/download/v0.7.2-beta/strawberry_jam.apworld</a>

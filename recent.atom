@@ -2,146 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-28T12:17:32.327612+00:00</updated>
+  <updated>2026-12-28T18:19:49.661932+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.1</id>
-    <title>Stardew Valley v8.2.0.post2</title>
-    <updated>2026-12-26T02:01:38+00:00</updated>
-    <author>
-      <name>Kaito Kid</name>
-    </author>
-    <author>
-      <name>Jouramie</name>
-    </author>
-    <author>
-      <name>Witchybun (Mod Support)</name>
-    </author>
-    <author>
-      <name>Noa (Entrance Randomizer)</name>
-    </author>
-    <content>## Mod&#13;
-- Fixed the Z-order of the Cookie Clicker buttons that could prevent a texture from being visible&#13;
-- Added a new config: EnableBiasedMuseumItemChances&#13;
-  - When enabled, Artifact spots will have a booster chance of providing artifacts that are still needed for either the museum, or a location check.&#13;
-  - Does not allow artifact spots to spawn an item they usually wouldn't spawn. It has to be a possibility, to get boosted&#13;
-  - The boost is fair across all the possible drops. Vanilla code was changed to not roll them sequentially. This means this will affect predictors.&#13;
-  - More features might come in the future, related to this config toggle, for example geode drops.</content>
-    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ItsSeras/Laika-Aged-Through-Blood-Archipelago/releases/tag/v-0.1.8</id>
-    <title>Laika: Aged Through Blood v0.1.8</title>
-    <updated>2026-12-26T03:16:01+00:00</updated>
-    <author>
-      <name>Seras</name>
-    </author>
-    <content>Merry Christmas, Wastelanders! Dinner’s on Jakob this time. Laika AP now has **224 checks by default** and four ways to win. If you’d like to finish a run by cooking Grandma’s Meatballs, this one’s for you.
-
-**Campfire cooking and victory**
-
-- Learn a new dish at any campfire to send a check. All 17 recipes count once each. Repeat meals still give you a buff.
-- Cooking now rolls a random buff by default. The result screen shows the dish you made and the effect you’ll get when you eat it. Your ingredients, recipe book and discovery check follow the original dish. Set `randomize_cooking_buffs: false` for the usual effects.
-- Ingredients and **Random Recipe Buff** items can appear as filler. An AP buff costs no ingredients and leaves the recipe for you to discover. Both sources favor effects you don’t have yet. If all types are active, they can refresh one without weakening or shortening it.
-- Control recipe locations with `recipe_checks` and AP buff items with `recipe_buffs`. Both default to true and work independently of cooking randomization.
-- By default, complete **any one** of Bosses, Puppy Gifts, Wastelanders or Recipes to win. The Recipes goal counts all 17 different dishes. Choose 1–17 with `recipe_goal_amount`, even with checks off. Set `goal_amount` up to the number of enabled categories if you want a longer run.
-- The goal checklist tracks discoveries. Recent AP Activity uses a green **[AP] Granted:** prefix and lemon-yellow buff text, including the duration and effect.
-
-**Weapons, Zoot and Zoey**
-
-- Jakob’s first weapon is a guaranteed local Pistol, Sniper Rifle or Machine Gun. You can fire it immediately in Direct and Crafting modes. Use `randomize_first_weapon: false` for the original Pistol start.
-- Weapons received early wait until Jakob hands you your first gun. The log explains the wait. Defeating A Hundred Hungry Beaks can recover a missed first-weapon check.
-- Added 29 purchase checks across Zoot and Zoey. Buying a tier opens the next offer even when the upgrade goes to someone else. Receiving an upgrade leaves its purchase check available.
-- In Crafting, **Craft + AP** builds your weapon and sends a check. If you already have the gun, you can still buy the check separately. Shop previews follow `automatic_purchase_hints` and remember the selected offer.
-- Zoot’s two weapon slots and four Viscera bag upgrades are progressive. With `viscera_protection: all_deaths`, the bags stay out of the pool and the purchases still count.
-- Use `zoot_zoey_legacy: true` to bring back manual upgrades and remove those shop checks and upgrades from the pool.
-
-**Travel, maps and Universal Tracker**
-
-- Interact with each of the 14 large bone shrines for a check. Opening the map or traveling won’t check a shrine. Disable these locations with `teleport_shrine_checks: false`.
-- **Teleport Anywhere** lets you select an unlocked shrine from the regular map. Click empty space to deselect it. Travel still needs a candle or Maya’s Pendant. Use `teleport_anywhere` in YAML or cycle between the room setting, on and off for each save in F1.
-- Map and cassette locations have separate toggles from their rewards. Look for `map_checks`, `map_items`, `cassette_checks` and `cassette_items`.
-- Random Viscera packs range from 100 to 500 in increments of 100. Set `randomize_viscera: false` for the old 300 packs. Named starting packs keep their specified amount.
-- Updated tracker markers and explanations for the new checks and options. Recipes have no fixed map squares because any campfire works. Try `/explain Recipe: Carajillo` in Universal Tracker for an ingredient combination.
-
-**F1 and quality of life**
-
-- Look under Disconnect for **Connected Successfully!** or help with a bad host, invalid port, incorrect slot or password, occupied slot, wrong game, incompatible version or unreachable room.
-- F1 stays responsive during login. Click **Disconnect** to cancel a pending connection or to edit a live connection. On the same PC as your server, use `127.0.0.1` and the port from the server console.
-- Recent AP Activity stays hidden at the title screen. Tidied up the save menu around *Bye Bye Bonnie* and reduced overlay clutter during dialogue and cutscenes.
-- Turning AP off for a save unloads the gameplay hooks. Disconnecting keeps offline AP play available.
-
-**Progression, recovery and fixes**
-
-- Improved item delivery across scene changes and recovery of earned checks after reconnecting. Reopening the same room on another port preserves progress for the matching save, seed and player.
-- Fixed repeat Jar Full of Bugs interactions and improved recovery for placed Puppy Gifts, completed quests, pit encounters and Renato purchases.
-- After Woodcrawler, pick up the flower to open the exit. You can return to Puppy when you receive the actual Heartglaze Flower through AP.
-- Fixed a missed track trigger when dashing during the Caterpillar fight.
-- Press **Ctrl + Shift + F7** while an issue is happening to add a diagnostic snapshot to `BepInEx/LogOutput.log`. Save the log before restarting and review it for personal information before sharing. The [README](https://github.com/ItsSeras/Laika-Aged-Through-Blood-Archipelago/blob/v-0.1.8/README.md#troubleshooting-laikamod-018) covers recovery shortcuts.
-
-**Updating**
-
-Close Laika, replace `LaikaMod.dll` in `BepInEx/plugins`, and update `laika_aged_through_blood.apworld` in Archipelago’s `custom_worlds` folder. The two dependency DLLs are unchanged from v0.1.7. Grab the new player YAML, keep your own name and preferences, and generate a fresh room for the new checks and defaults. Existing rooms keep their generated settings.
-
-Thank you for testing, sharing saves and circling map squares for me! Please keep the feedback coming in the [Laika thread on the Archipelago Discord](https://discord.com/channels/731205301247803413/1491947867345129522). Happy holidays!</content>
-    <link href="https://github.com/ItsSeras/Laika-Aged-Through-Blood-Archipelago/releases/tag/v-0.1.8"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IcyPenguin28/DotDAP/releases/tag/0.3.0</id>
-    <title>The Legend of Spyro: Dawn of the Dragon v0.2.0.post2</title>
-    <updated>2026-12-26T04:11:41+00:00</updated>
-    <author>
-      <name>IcyPenguin_</name>
-    </author>
-    <author>
-      <name>Dragonsoul5000</name>
-    </author>
-    <content>## Additions:&#13;
-- Added several new options&#13;
-  - New goal conditions:&#13;
-    - Defeat Malefor: The original goal that has always been present up to this point. Goal is reached when Malefor is defeated in his lair, which is always the last chapter unlocked.&#13;
-    - Elite Hunter: The goal is reached when the specified number of elite enemies are defeated&#13;
-      - The number that must be reached is handled via another new option: Elite Hunter Threshold&#13;
-    - Clear Chapters: The goal is reached when the specified number of chapters is cleared&#13;
-      - The number that must be reached is handled via another new option: Clear Chapters Threshold&#13;
-  - Always Defeat Malefor: Enable this on Elite Hunter or Clear Chapters to have your goal condition unlock Malefor's Lair, which, upon completion, will trigger your goal instead&#13;
-  - Hyper Enemies: Enemies and elite enemies have double their attack strength and speed. Bosses remain unaffected.&#13;
-  - Enemy Health Scaling: Enemies can have their vanilla story mode HP (1x), vanilla chapter mode HP (2x), or even 0.5x their vanilla max health&#13;
-  - Burned Lands Threshold: Guarantee a number of chapters will be unlocked prior to the Burned Lands in a game with shuffled chapters&#13;
-  - Fewer Elite Element Requirements: Make logic less restrictive when going after elites that can wear multiple masks&#13;
-  - Full Restore on Spawn: Your dragons will now start and respawn with their max health and mana&#13;
-  - Fix Broken Armors: Restores developer-intended functionality for Spyro's Silver Helmet and Cynder's Silver Tail that was never fixed for the final game&#13;
-- Options are now separated into option groups&#13;
-- Fire and Poison can now be shuffled into the item pool&#13;
-- The client now has more verbose logging&#13;
-- Universal Tracker support is now baked into the client&#13;
-&#13;
-## Changes:&#13;
-- The color of the Ice Elite Mask was changed to be more blue when randomizing elites&#13;
-- The Alliance Gallery now has logic to check if the player has access to a level ideal for chain grabbing smaller enemies&#13;
-  - These levels include:&#13;
-    - Catacombs&#13;
-    - Twilight Falls&#13;
-    - Valley of Avalar&#13;
-    - Dragon City&#13;
-    - Ruins of Warfang&#13;
-    - Burned Lands&#13;
-    - Floating Islands&#13;
-- Adjusted logic in The Destroyer to no longer require wall running for the Red Health Crystal and Green Magic Crystal on the Right Arm&#13;
-- The client window title has been changed to "Archipelago Spyro DotD Client"&#13;
-&#13;
-## Known Issues:&#13;
-- Please see the [GitHub Issues page](https://github.com/IcyPenguin28/DotDAP/issues?q=is%3Aissue+state%3Aopen+label%3Abug) for known bugs&#13;
-&#13;
-## Fixes:&#13;
-- Patches are re-applied on reboot if they're not detected by the time the player presses START on the title screen&#13;
-- The client now makes sure that it is applying patches and items to games with the ID SLUS-21820&#13;
-- Fixed a bug where the "Spyro Elements Handling" option would be overwritten by "Cynder Elements Handling" when the options were passed into Universal Tracker, which led to improper tracking in some cases</content>
-    <link href="https://github.com/IcyPenguin28/DotDAP/releases/tag/0.3.0"/>
-  </entry>
   <entry>
     <id>https://github.com/rubys37/StrawberryJamArchipelago/releases/tag/v0.7.0-beta</id>
     <title>Celeste: Strawberry Jam v0.7.0b0</title>
@@ -716,7 +581,7 @@ New in 0.4.0? See the [alpha1 notes](https://github.com/dowlle/ctr-native-ap/rel
   </entry>
   <entry>
     <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.6</id>
-    <title>Playrooms v0.4.6</title>
+    <title>Playrooms v0.4.6.post2</title>
     <updated>2026-12-26T19:40:07+00:00</updated>
     <author>
       <name>IncidiousJacob</name>
@@ -1320,5 +1185,103 @@ We also tested returns from Slide Coliseum after CTR and perfect relic wins. If 
 Thanks to Sora, BEXUS, Hypnoshark and DeadmenShiro for the reports. The separate North Bowl finish report remains open.
 </content>
     <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.1</id>
+    <title>Fire Emblem Engage v1.0.1</title>
+    <updated>2026-12-28T15:15:24+00:00</updated>
+    <author>
+      <name>khajisertan</name>
+    </author>
+    <content>**Already playing 1.0.0?** Keep your room, save and client. No reinstall is needed. This update fixes room generation and tracker logic. It does not move items in existing rooms.
+
+**Starting a new campaign?** Hosts should use the 1.0.1 `fe_engage.apworld`. The included example YAML is ready to customize, and 1.0.0 player YAMLs still work. The included `Cobalt.zip` is identical to the 1.0.0 client for Engage 2.0.0 with Cobalt 1.31.0. If you're finishing a beta campaign, keep using the client that came with it.
+
+### What's fixed
+
+- **Regional keys.** Some rooms failed to generate when no filler remained in the right part of the campaign. The generator can now swap a key with equipment belonging to the same player, using a seal only as a last resort. Key timing stays the same.
+- **Item availability.** Archipelago tools can inspect all 211 items. Generation still rejects starting items, forced placements and shared rewards that a recipient can't use because of DLC or EngageLink settings.
+- **Shopsanity.** Universal Tracker and the spoiler log now agree on when stock unlocks. The generator checks that there's a route without replaying missions for gold. If a purchase appears in the spoiler log before you can afford it, you may need to buy checks in a different order.
+
+[Installation guide](https://github.com/khajisertan/ap-fe-engage/blob/v1.0.1/docs/INSTALL.md) · [Player guide](https://github.com/khajisertan/ap-fe-engage/blob/v1.0.1/docs/PLAYER_GUIDE.md) · [Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v1.0.0...v1.0.1)
+</content>
+    <link href="https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/rubys37/StrawberryJamArchipelago/releases/tag/v0.7.3-beta</id>
+    <title>Celeste: Strawberry Jam v0.7.3b0</title>
+    <updated>2026-12-28T15:16:43+00:00</updated>
+    <author>
+      <name>rubys37</name>
+    </author>
+    <content>**Fixes**&#13;
+* Fixed an error with Raspberry Roots logic.&#13;
+&#13;
+**Compatibility**&#13;
+Multiworlds generated with the previous APWorlds back to v0.5.0 are compatible with the client in this release, You will need to use the /c-old command in order to connect to multiworlds generated with an APWorld older than v0.6.0 when using the new client. &#13;
+However, using the APWorld for universal tracker WILL NOT work with multiworlds generated using an APWorld before v0.6.0. Be aware that there may be logic differences that exist between this APWorld and older versions.&#13;
+&#13;
+**Installation/Connection:** &#13;
+Please check the [README](https://github.com/rubys37/StrawberryJamArchipelago#installation) for information regarding installation and connecting!&#13;
+&#13;
+**Known Issues:**&#13;
+See [README](https://github.com/rubys37/StrawberryJamArchipelago#known-issues) for more information.</content>
+    <link href="https://github.com/rubys37/StrawberryJamArchipelago/releases/tag/v0.7.3-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.7</id>
+    <title>Final Fantasy Resonance v1.1.7</title>
+    <updated>2026-12-28T17:02:11+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is a small patch for v1.1.6. Bosses are less HP-spongey, magic like Lux's Banish follows the scaling now, DeathLinks don't show up in the in-game log (warnings are for wieners!), and the Archipelago save slot labels carry over to other devices. Thanks to everyone who sent boss reports and logs!&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.7, build `be001d79`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.7, build `f3b49dfb`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options (asks for world `1.1.7`) |&#13;
+| `ffr_poptracker_maps_1.1.6.zip` | PopTracker pack, beta (the same file as in v1.1.6) |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Coming from v1.1.6, you only need to replace the `FFRArchipelago` folder in `ue4ss\Mods`. You can keep playing your current seed. The mod logs `version 1.1.7 (build be001d79)` to `UE4SS.log` when it loads.&#13;
+- Nothing in the apworld changed except its version number. If you want to use the new template yaml, put the new apworld in `custom_worlds` too, because the template asks for 1.1.7. Your old yamls still work.&#13;
+- If you already have the v1.1.6 tracker pack, keep it.&#13;
+- Coming from v1.0.1 or older, read the [v1.1.6 release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6) first. That's where the big changes are.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### What's changed since v1.1.6&#13;
+&#13;
+- Scaled bosses have a lot less HP as your party levels up. On Normal it took me ten minutes to beat Lux at level 29, and at level 30 she now has about 45% less HP. Boss level and power come down a little too. The first bosses are the same as before, and the change grows until party level 25.&#13;
+&#13;
+  | Strength | Boss HP at level 25 and up | Boss power | Boss level |&#13;
+  |---|---|---|---|&#13;
+  | Casual | 65% (was 105%) | 90% (was 105%) | 100% (was 103%) |&#13;
+  | Normal | 75% (was 115%) | 100% (was 112%) | 103% (was 112%) |&#13;
+  | Expert | 95% (was 125%) | 110% (was 118%) | 110% (was 115%) |&#13;
+&#13;
+- If you have **AP: Custom scaling** on, your sliders stay as they are, so your bosses keep their old HP. Lower the boss HP slider yourself, or turn Custom off and on again to start over from the new numbers.&#13;
+- Boss power now covers Sanctity, the stat behind Light magic. It used to skip that stat, so spells like Lux's Banish didn't get weaker when boss power went down.&#13;
+- A DeathLink you receive doesn't show a message in the game anymore. You find out when the enemy casts it. The client and `UE4SS.log` still say who it came from.&#13;
+- The gold line on the Load and Save screens, with your slot name and server, now goes along with Steam Cloud. If you play on two computers, update the mod on both and save once on each. Let Steam finish syncing before you switch.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- How do bosses feel on your strength, mostly from party level 20 up? If one is still a slog, or falls over too fast, send me its `battle: won` line from `UE4SS.log`.&#13;
+- How hard do Lux and other bosses with Light magic hit compared to their other attacks?&#13;
+- Do you still take a beating from bosses on Expert? I only played this on Normal.&#13;
+- If you play in a language besides English, open a shop with shopsanity on. The slots should show Archipelago items.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+Same as v1.1.6, see its [release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6).&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.&#13;
+</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.7"/>
   </entry>
 </feed>
