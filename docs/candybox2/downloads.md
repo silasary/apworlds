@@ -1,12 +1,18 @@
 # Candy Box 2
 
 ## Latest
-- <a href="https://github.com/vicr123/Archipelago/releases/download/20261216-1/candybox2.apworld">Latest Version (1.20261216.1)</a>
+- <a href="https://github.com/vicr123/candy-box-2-apworld/releases/download/20261216-2/candybox2.apworld">Latest Version (1.20261216.2)</a>
 
 ## All Versions
 
-#### v1.20261216.1
+#### v1.20261216.2
+- <a href="https://github.com/vicr123/candy-box-2-apworld/releases/download/20261216-2/candybox2.apworld">https://github.com/vicr123/candy-box-2-apworld/releases/download/20261216-2/candybox2.apworld</a>
+
+#### v1.20261216.1.post2
 - <a href="https://github.com/vicr123/Archipelago/releases/download/20261216-1/candybox2.apworld">https://github.com/vicr123/Archipelago/releases/download/20261216-1/candybox2.apworld</a>
+
+#### v1.20261216.1
+- <a href="https://github.com/vicr123/candy-box-2-apworld/releases/download/20261216-1/candybox2.apworld">https://github.com/vicr123/candy-box-2-apworld/releases/download/20261216-1/candybox2.apworld</a>
 
 #### v1.20261104.1
 - <a href="https://github.com/vicr123/Archipelago/releases/download/20261104-1/candybox2.apworld">https://github.com/vicr123/Archipelago/releases/download/20261104-1/candybox2.apworld</a>

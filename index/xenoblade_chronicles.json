@@ -55,6 +55,21 @@
       "title": "v0.1.1",
       "version_simple": "0.1.1",
       "world_version": "0.1.1"
+    },
+    "v0.2.0": {
+      "created_at": "2026-12-28T03:31:08Z",
+      "description": "Feature release adding Collectopaedia randomization, early goal options, and game balancing for quality-of-life.\r\n\r\nSee [Overview (v0.2.0)](https://github.com/WillBAnders/XenobladeChroniclesArchipelago/blob/v0.2.0/worlds/xenoblade_chronicles/docs/en_Xenoblade%20Chronicles.md) and [Setup (v0.2.0)](https://github.com/WillBAnders/XenobladeChroniclesArchipelago/blob/v0.2.0/worlds/xenoblade_chronicles/docs/setup_en.md) docs for detailed information and instructions.\r\n\r\n**WARNING**: Worlds generated with v0.1.z are **not** compatible with the v0.2.0 client (as with many worlds). The game's patch must also be reinstalled with `/xc patch` (as prompted on connection).\r\n\r\n## New Features\r\n - `goal` config option (`metal_face`/`yaldabaoth`/`zanza`): Allows changing the boss required to defeat the game and adjusts locations/items accordingly (~50%, 80%, and 100% of locations respectively).\r\n - `game_balancing` config option (`recommended`/`none`): Allows enabling/disabling game balancing changes for a better experience including character starting arts, placement of rare collectables and quality-of-life items, and the power of received items. See the `game_balancing` config option description for details.\r\n - Collectopaedia (locations): Collectopaedia categories are location checks; `game_balancing=recommended` adds rare collectable items. \r\n - Gems (items): Gems are progressive items with more copies available for notably useful types (e.g. Strength Up, Night Vision, etc.).\r\n    - Quick Step gems have a stronger effect and the max effect is raised to 100% (double speed).\r\n - Item Collected messages: Basic information on received items will be displayed in-game (full information in client).\r\n - `/xc tracker`: Displays information on received items and checked locations.\r\n - Client icon: An Archipelago variant of the Monado; graphics courtesy of Nova/@Sparnova.\r\n - [WIP]: [Community PopTracker](https://github.com/snivy-the-goat/xenoblade-chronicles-poptracker) maintained by @snivy-the-goat; graphics courtesy of Nova/@Sparnova (again!).\r\n\r\n## Changes\r\n - Areas: Bionis' Interior (Third Lung) is now unlocked with Makna Forest rather than a separate Area progressive item.\r\n - Battles: Renamed from \"Bosses\" and added 16 additional story fights as locations.\r\n - Battles: Satorl Guardian and Dragon King Alcar are now recognized as defeated immediately. Consequently, Dragon King Alcar is now properly in Prison Island (Sunken) (instead of Sunken Prison Terrace) and thus no longer requires access to Memory Space.\r\n - Art Manuals: Levels are applied directly without having to read the Manual item.\r\n - \"Seven\" will now be used in multiworld content following conventional anti-spoiler names.\r\n\r\n## Bugfixes\r\n - Logic: Fixed regions for Solid Konev (potential softlock) and Unreliable Rezno (inaccurate but not blocking).\r\n - Unique Monsters: Added Frenzied Bana (overlooked). Note this is a missable quest-exclusive unique monster (as is Lakebed Orthlus).\r\n - Bonus Items: Fixed XP/AP/SP Bonuses being lost if received before the Skills tutorial (all) or joining (Dunban/Seven).\r\n    - Note: Seven now retains 40,000 initial AP previously overwritten by the game (Wii bug, fixed in DE).",
+      "download_url": "https://github.com/WillBAnders/XenobladeChroniclesArchipelago/releases/download/v0.2.0/xenoblade_chronicles.apworld",
+      "has_manifest": true,
+      "hash_sha256": "9dacb85c946e13bdac7b21c5b77960232479d57959e15ca88957dc9b2c242862",
+      "html_url": "https://github.com/WillBAnders/XenobladeChroniclesArchipelago/releases/tag/v0.2.0",
+      "minimum_ap_version": "0.6.8",
+      "size": 54525,
+      "source_url": "https://api.github.com/repos/WillBAnders/XenobladeChroniclesArchipelago",
+      "tag": "v0.2.0",
+      "title": "v0.2.0: Gotta collect 'em all! (unless..?)",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
     }
   },
   "webworld_theme": "grass"

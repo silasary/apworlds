@@ -6,13 +6,16 @@ Items in FFXIV are: access to zones, increases to your soft level cap, and fishi
 
 
 ## Downloads
-- <a href="https://github.com/silasary/APxiv/releases/download/0.32.0/ffxiv.apworld">Latest Version (0.32.0)</a>
+- <a href="https://github.com/silasary/APxiv/releases/download/0.32.1/ffxiv.apworld">Latest Version (0.32.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
+- <a href="en_Final_Fantasy_XIV">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
 
-## Other Documentation files
-- <a href="en_Manual_FFXIV_Silasary">en_Manual_FFXIV_Silasary</a>
+### Multiworld Setup Guide
+
+A guide to setting up Final Fantasy XIV for Archipelago multiworld games.
+
+- <a href="setup_en">English by Silasary</a>
+

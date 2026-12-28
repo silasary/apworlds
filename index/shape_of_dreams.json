@@ -149,6 +149,21 @@
       "title": "v0.6.2",
       "version_simple": "0.6.2",
       "world_version": "0.6.2"
+    },
+    "v0.6.3": {
+      "created_at": "2026-12-28T00:42:53Z",
+      "description": "### New in 0.6.3\n- **No checks above your goal difficulty.** World clears on harder difficulties are left out of the seed, and so is \"Vivid Dream\" unless your goal is Nightmare. By default that leaves 256 checks for an Ominous Dream goal and 211 for Deep Sleep. Winning on a harder difficulty still counts for your goal and still sends the easier clears.\n- **Mastery packs adjust to fit.** If a goal below Nightmare leaves too few checks for your Mastery packs, you get fewer packs that each give more levels, adding up to at least the same total.\n- **In-run items and traps** scale down with the smaller number of checks. Nightmare goals are unchanged.\n\n### Compatibility\nAn apworld-only release: the mod stays at **0.6.1** and needs no update (same data format and `data_hash`). Seeds generated with 0.6.0, 0.6.1 or 0.6.2 keep working. If you use Universal Tracker on one of those seeds with a goal below Nightmare, keep the older apworld until you finish: this one doesn't list the harder clears.\n\n### Download\n- `shape_of_dreams.apworld`: the Archipelago world, for generating seeds. Install it by double-clicking it, or copy it into Archipelago's `custom_worlds` folder. Needs Archipelago 0.6.4 or newer.\n- `Shape.of.Dreams.yaml`: the example player YAML. Change `name`, then put it in Archipelago's `Players` folder.\n- The client mod: subscribe to [Archipelago Randomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3809735647) on the Steam Workshop (version 0.6.1).\n\nSee the [game info page](https://github.com/FruityShuffles/SoDArchipelago/blob/main/apworld/shape_of_dreams/docs/en_Shape%20of%20Dreams.md) and the [setup guide](https://github.com/FruityShuffles/SoDArchipelago/blob/main/apworld/shape_of_dreams/docs/setup_en.md).\n\nSHA-256 of `shape_of_dreams.apworld`: `a7315eef96c0b797348c79c7d3e3bd1d023475e2dc2cd4d1cb40575d79d4091d`\n",
+      "download_url": "https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.3/shape_of_dreams.apworld",
+      "has_manifest": true,
+      "hash_sha256": "a7315eef96c0b797348c79c7d3e3bd1d023475e2dc2cd4d1cb40575d79d4091d",
+      "html_url": "https://github.com/FruityShuffles/SoDArchipelago/releases/tag/v0.6.3",
+      "minimum_ap_version": "0.6.4",
+      "size": 60632,
+      "source_url": "https://api.github.com/repos/FruityShuffles/SoDArchipelago",
+      "tag": "v0.6.3",
+      "title": "v0.6.3",
+      "version_simple": "0.6.3",
+      "world_version": "0.6.3"
     }
   }
 }

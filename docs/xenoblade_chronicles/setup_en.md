@@ -36,7 +36,7 @@
 ## Client Usage/Connection
 
 For instructions on generating/hosting a game, see [Archipelago's guide](https://archipelago.gg/tutorial/Archipelago/setup_en#generating-a-game).
-There are currently no game-specific YAML options.
+Game-specific YAML options are fully documented in the player config file (see also [Overview](en_Xenoblade%20Chronicles.md)).
 
  1. Open the client and ensure it connects to the game - see [Riivolution Patch Installation](#riivolution-patch-installation).
     - The client is _fail-open_, meaning that the client does not lock any behavior until the server is connected and
@@ -44,9 +44,11 @@ There are currently no game-specific YAML options.
     - After idling, the client may lose access to MEM2 game data tables (dolphin-memory-engine bug). If this occurs, the
       client will report an error and refuse to reconnect until the game is saved and restarted.
  2. Connect to the server via Archipelago's client connect UI or `/connect`.
-    - Location/item notifications are shown only in the client, not in-game.
+    - Notices for received items are displayed in-game, but sent items and other messages are only in the client.
  3. Start a new game or load a save _for that server_.
     - The client stores a persistent index of items received on the save to prevent duplicates. Loading saves will give
       only items that have not been received, so switching between old/new saves _for the same server_ is supported. In
       other words, reloading saves made from the same "game" is fine but do not load saves from other servers.
     - Dolphin's `Export Wii Save` option (right-click the game, not a preset) can be used to maintain additional saves.
+ 4. View client commands/documentation with `/xc [subcommand] --help/-h`, e.g. `/xc --help` or `/xc patch -h`.
+    - The client also supports debug commands separately with `/xcdebug` - **use at your own risk**.

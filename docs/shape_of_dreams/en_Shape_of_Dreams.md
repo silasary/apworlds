@@ -17,8 +17,9 @@ There are 302 locations by default. Here are the different categories of checks.
 - **Achievements (93):** completing achievements. You do not get the usual unlock for the achievement.
   That unlock is an item somewhere in the multiworld.
 - **World clears (135):** clearing worlds 1 to 5 as each of the 9 Travelers, on Deep Sleep, Ominous Dream and
-  Nightmare. Winning through any ending clears all worlds. Clearing a world on a harder difficulty also sends
-  that world's checks for the easier difficulties. Nap has no checks, and the worlds of later loops send nothing.
+  Nightmare. Difficulties harder than your goal have no checks. Winning through any ending clears all worlds.
+  Clearing a world on a harder difficulty also sends that world's checks for the easier difficulties. Nap has no
+  checks, and the worlds of later loops send nothing.
 - **Souvenirs (17):** buying souvenirs from the lizard shop. You keep the souvenir.
 - **Shrines (9):** your first use of Pot of Greed, Maw of Doom, Hatred, Paradox, Mirror of Remorse,
   Destiny, Entanglement, Altar of Cleansing and Ascension. Another player's use does not count for you.
@@ -38,13 +39,14 @@ Exclusions take precedence over priorities.
 
 | If you want to… | What to change |
 |---|---|
-| Avoid Nightmare runs | Exclude Nightmare world clears |
+| Avoid harder difficulties | Lower your goal difficulty, which leaves out the checks above it |
 | Avoid achievements that need specific Memories | Exclude Build-Dependent Achievements |
 | Focus on world clears | Exclude Achievements |
 | Skip a Traveler | Exclude that Traveler's checks and lower the number of Travelers needed for your goal |
 | Favor a Traveler | Prioritize that Traveler's checks |
 
-A solo seed needs at least 165 non-excluded locations with default Mastery settings. The
+A solo seed needs at least 165 non-excluded locations with default Mastery settings. By default you have 273,
+or 227 with an Ominous Dream goal and 182 with a Deep Sleep goal. The
 [example YAML](https://github.com/FruityShuffles/SoDArchipelago/blob/main/examples/Shape%20of%20Dreams.yaml)
 lists the location groups, syntax and limits when changing Mastery settings.
 
@@ -78,13 +80,18 @@ for the exact setting names, accepted values and defaults.
 ### Choosing your goal
 
 You choose the difficulty and how many different Travelers must win. The default is Nightmare with all nine
-Travelers. Lowering the goal does not remove checks, so also exclude the checks for difficulties or Travelers
-you plan to skip.
+Travelers.
+
+Checks that need a harder difficulty than your goal are left out: the harder world clears, and "Vivid Dream" unless
+your goal is Nightmare. Winning on a harder difficulty still counts. Needing fewer Travelers does not remove checks,
+so also exclude the checks for Travelers you plan to skip.
 
 ### Mastery, Stardust and constellation growth
 
 You can change the number of Mastery packs per Traveler and the levels each pack gives. The default is eight
 packs of five levels, giving each Traveler 40 mastery: enough for their final story and access to the Starless Path.
+If a goal below Nightmare leaves too few checks for your packs, you get fewer packs that each give more levels,
+adding up to at least the same total.
 
 Turning off passive mastery stops runs from earning mastery, so levels only come from Mastery items. Make sure
 your packs supply at least 40 levels per Traveler if you want to reach the final stories through those items.
@@ -102,8 +109,8 @@ use the vanilla requirements.
 ### Jonas's Wares and the additional item slots
 
 You can change how many wares Jonas offers across the seed, or turn them off. Wares and the 27 shrine, quest
-and artifact checks add item slots. The in-run items and traps options determine what fills those slots.
-Your unlock items and Mastery packs are unchanged.
+and artifact checks add item slots. A goal below Nightmare has fewer checks overall, so it has fewer of these slots.
+The in-run items and traps options determine what fills them. Your unlock items are unchanged.
 
 | In-run items | Traps | Items added |
 |---|---|---|

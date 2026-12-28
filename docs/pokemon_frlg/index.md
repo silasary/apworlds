@@ -7,17 +7,25 @@ earn Badges, help resolve the many crises on the Sevii Islands, and become the P
 
 
 ## Downloads
-- <a href="https://github.com/vyneras/Archipelago/releases/download/1.1.5/pokemon_frlg.apworld">Latest Version (1.1.5)</a>
+- <a href="https://github.com/vyneras/Archipelago/releases/download/1.1.6/pokemon_frlg.apworld">Latest Version (1.1.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Pokemon FireRed and LeafGreen">English</a>
+- <a href="en_Pokemon_FireRed_and_LeafGreen">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to playing Pokémon FireRed and LeafGreen with Archipelago.
+
+- <a href="setup_en">English by Vyneras</a>
+### Usage Guide
+
+A guide to use the Pokemon Gen 3 Adjuster with Pokemon Firered/Leafgreen.
+
+- <a href="adjuster_en">English by RhenaudTheLukark</a>
 
 ## Other Documentation files
-- <a href="adjuster_en">adjuster_en</a>
 - <a href="fly_plando">fly_plando</a>
 - <a href="patch_notes">patch_notes</a>
-- <a href="rom changes">rom changes</a>
+- <a href="rom_changes">rom_changes</a>

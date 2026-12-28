@@ -30,7 +30,9 @@ If you skate into an area you don't have yet, Corn stops you and sends you back 
 - Graffiti Soul items, which count toward Gouji's Tower. These are items, separate from the souls you pick up in the
   levels.
 - Gouji's Tower Unlock.
-- Filler: Spray Can Refill and Health Refill, which top up your cans or health the moment they arrive.
+- Filler: Spray Can Refill and Health Refill, which top up your cans or health the moment they arrive, and Hint Points
+  (10% of the filler by default, Hint Points Items). Each Hint Points item is worth a quarter of a hint (Hint Points
+  Value) in the JSRF Unleashed tracker's Hints page, on top of the points Archipelago gives for your checks.
 - Traps, if the Traps options turn them on: Spray Can Spill, Death's Door, Auto Boost, Leaky Cans, Backwards Day,
   Butterfingers and Speed Limit. A trap waits until you have been skating in an area for a moment. None of them can
   cause a game over or a Death Link.
@@ -56,5 +58,14 @@ until you skate into an area.
 
 ## What does another world's item look like in this game?
 
-Items have no shape in the game itself. When you collect a check, a notice at the bottom left of the game shows what
-you found and who it belongs to. Items you receive appear the same way.
+Every Graffiti Soul lying in a level is drawn as the Archipelago logo. Its glow shows what it holds: plum for a
+progression item, blue for a useful one, white otherwise (traps included). Mystery Tapes carry the Archipelago logo in
+place of their question mark. When you collect a check, a notice at the bottom left of the game shows what you found
+and who it belongs to. Items you receive appear the same way.
+
+## Hints
+
+The JSRF Unleashed tracker's Hints page asks Archipelago for hints on your Area Unlocks, Mystery Tapes, Gouji's Tower
+Unlock and characters. It pays with the hint points Archipelago gives for your checks plus your Hint Points items, and
+lists every hint about your items or your world. Tag spots, souls and characters whose place holds a hinted item show
+in green on the pause map, and hinted tag spots also get green markers in the level.

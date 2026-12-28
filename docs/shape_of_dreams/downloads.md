@@ -1,9 +1,12 @@
 # Shape of Dreams
 
 ## Latest
-- <a href="https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.2/shape_of_dreams.apworld">Latest Version (0.6.2)</a>
+- <a href="https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.3/shape_of_dreams.apworld">Latest Version (0.6.3)</a>
 
 ## All Versions
+
+#### v0.6.3
+- <a href="https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.3/shape_of_dreams.apworld">https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.3/shape_of_dreams.apworld</a>
 
 #### v0.6.2
 - <a href="https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.2/shape_of_dreams.apworld">https://github.com/FruityShuffles/SoDArchipelago/releases/download/v0.6.2/shape_of_dreams.apworld</a>

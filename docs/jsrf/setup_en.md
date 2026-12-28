@@ -4,8 +4,8 @@
 
 - [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest) 0.6.8 or newer, to make your options
   file and generate.
-- `jsrf.apworld`, release v1.9a.
-- `JSRF-Unleashed-Archipelago-0.6.11-ap4-windows-x86_64.zip`: JSRF Unleashed with the Archipelago client built in. Both
+- `jsrf.apworld`, release v1.10a.
+- `JSRF-Unleashed-Archipelago-0.6.11-ap5-windows-x86_64.zip`: JSRF Unleashed with the Archipelago client built in. Both
   files are on the Releases page of the jsrf-archipelago repository.
 - Windows 10 or 11, 64-bit, with graphics drivers for OpenGL 3.3.
 - Your own copy of Jet Set Radio Future (USA): the game's files, or a disc image of it. No game files come with the
@@ -29,6 +29,8 @@ Open **Options Creator** in the Launcher and pick Jet Set Radio Future. The opti
 - **Checks:** which kinds of checks are in the seed (see the game page for the full list).
 - **Traps:** how many traps take the place of refills (Traps By, Trap Percent or Trap Count) and how they are mixed
   (Trap Mix). Off by default.
+- **Multiworld:** Hint Points Items (how much of the filler is Hint Points, 10% by default) and Hint Points Value (how
+  much of a hint each one is worth, a quarter by default).
 
 Then generate the game the usual Archipelago way, or give the file to whoever hosts. The archipelago.gg website can host
 a JSRF game you generated yourself, but it can't generate one, because JSRF is a custom world.
@@ -62,8 +64,15 @@ A save is tied to its seed, and a save from another seed sends nothing. Keep one
   you want to go to Gouji's Tower. Say Yes to go, or No to come back to it later.
 - Notices at the bottom left show what you found, what you received and what you sent.
 - **Archipelago > Tracker...** (or F4) opens a tracker beside the game: what you can get now, area by area.
+- The tracker's **Hints** page asks for hints on your Area Unlocks, Mystery Tapes, Gouji's Tower Unlock and characters,
+  paid with the hint points Archipelago gives for your checks plus your Hint Points items. It also lists every hint
+  about your items or your world, whoever asked for it. In the game, tag spots whose place holds a hinted item show
+  green markers, and the pause map shows hinted tags, souls and characters in green.
+- Graffiti Souls look like Archipelago items. Their glow shows what they hold: plum for a progression item, blue for a
+  useful one, white otherwise.
 - **Archipelago > Custom Graffiti...** puts your own pictures on the game's graffiti designs.
-- For hints and chat, run the Archipelago Text Client beside the game, connected to the same slot.
+- For chat and Archipelago's other `!` commands, run the Archipelago Text Client beside the game, connected to the same
+  slot.
 
 ## Troubleshooting
 
