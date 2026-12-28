@@ -2,57 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-28T06:21:56.525224+00:00</updated>
+  <updated>2026-12-28T12:17:32.327612+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.2</id>
-    <title>Dead Rising Deluxe Remaster v2.0.2</title>
-    <updated>2026-12-25T18:27:58+00:00</updated>
-    <author>
-      <name>Str8UpWHITE64</name>
-    </author>
-    <content># DRAP v2.0.2&#13;
-&#13;
-Fixes two crashes, several ways checks could go missing, and Restricted Item Mode's pickup block.&#13;
-&#13;
-## Crashes&#13;
-&#13;
-- **Butterfingers and Where'd Your Inventory Go? no longer crash the game.** Both could cause a crash a little while after they went off.&#13;
-- **The random starting costume no longer crashes the game.** The outfit now goes on while an area loads, so you may see it a moment later than before.&#13;
-&#13;
-## Checks and the server&#13;
-&#13;
-- **Checks are sent again after a server is restored from an older save.** Before, checks the restored server was missing were taken as already sent and never went out again.&#13;
-- **Switching slots no longer loses checks.** If you changed slots without closing the game, a mission you had finished on the first slot sent nothing on the second. The new slot also starts with its own opened areas, stickers, and traps.&#13;
-- **Zombie kill counts are saved to the server.** A new save, or another computer on the same slot, picks up where you left off.&#13;
-&#13;
-## Gameplay&#13;
-&#13;
-- **Restricted Item Mode now blocks pickups.** You can't pick up an item until it has been sent to you. The block was meant to do this before, but it never worked.&#13;
-- **The ScoopSanity clock stays frozen.** If you connected to a new seed while already playing, the clock could start running until your next load.&#13;
-&#13;
-## Multiworld links&#13;
-&#13;
-- **KnockbackLink sends hits other games can feel.** They're about 20 times stronger, and knockbacks that only push up now move Frank too.&#13;
-- **TrapLink understands 14 more trap names** from other games.&#13;
-&#13;
-## Trackers&#13;
-&#13;
-- **Stunt Rider shows in glitched logic** once you have the Motorcycle Key and can reach Leisure Park, if Car Keys is on. Seeds play and fill the same as before.&#13;
-&#13;
-## Updating from 2.0.0 or 2.0.1&#13;
-&#13;
-1. Close the game, extract `DRAP_2.0.2.zip` into the game folder, and overwrite everything.&#13;
-2. Replace `drdr.apworld` in your Archipelago `custom_worlds` folder. It only changes the tracker logic for Stunt Rider, so the host doesn't need the new one.&#13;
-&#13;
-**Seeds made with 2.0.0 and 2.0.1 work with 2.0.2,** and you can update in the middle of one.&#13;
-&#13;
-</content>
-    <link href="https://github.com/Str8UpWHITE64/DRAP/releases/tag/2.0.2"/>
-  </entry>
   <entry>
     <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.1</id>
     <title>Stardew Valley v8.2.0.post2</title>
@@ -1182,7 +1136,7 @@ However, UT might be inaccurate when tracking worlds generated before 0.4.11</co
   </entry>
   <entry>
     <id>https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/tag/26.12.27</id>
-    <title>YARGLEGORockBand v26.9.17.post4</title>
+    <title>YARGRockBand3 v26.10.3.post3</title>
     <updated>2026-12-27T20:54:32+00:00</updated>
     <author>
       <name>Energymaster22</name>
@@ -1343,5 +1297,28 @@ Too many fixes to name, I will just mention a few notable.&#13;
 &#13;
 # Remove previous versions of this apworld from your custom worlds folder</content>
     <link href="https://github.com/WritingHusky/Twilight_Princess_apworld/releases/tag/v0.4.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha4</id>
+    <title>Crash Team Racing v0.4.0a4</title>
+    <updated>2026-12-28T08:07:42+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord | ALPHA 4 • TESTING ONLY
+
+[Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E). Back up your saves before testing. Extract the Windows or Linux download into a new folder. Both include Play Solo and the matching APWorld.
+
+### Gem Stone Valley
+
+Fixed a crash that could happen when driving into Gem Stone Valley, using Travel or loading a profile saved there. With some combinations of unlocked pads and rewards, the game ran out of space to create the Valley door.
+
+If your profile crashes on startup, keep your save and try loading it with alpha4. A copy of the affected test profile loaded successfully without a reset.
+
+We also tested returns from Slide Coliseum after CTR and perfect relic wins. If you still see a crash, please share the race mode and keep `CTR Archipelago.log`. If you already restarted, save `CTR Archipelago.previous.log` before opening the game again.
+
+Thanks to Sora, BEXUS, Hypnoshark and DeadmenShiro for the reports. The separate North Bowl finish report remains open.
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha4"/>
   </entry>
 </feed>
