@@ -1,0 +1,39 @@
+{
+  "authors": [
+    "snowzzrra"
+  ],
+  "flags": [
+    "after_dark"
+  ],
+  "game": "DOOM: The Dark Ages",
+  "github": "https://github.com/snowzzrra/TheDarkArchipelago",
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "setup_guide_url": "https://github.com/snowzzrra/TheDarkArchipelago/blob/main/docs/INSTALL.md",
+  "sheet_disclosure": [
+    "Minimal",
+    "https://github.com/snowzzrra/TheDarkArchipelago/blob/main/docs/DISCLOSURE.md"
+  ],
+  "sheet_stability": "Unstable",
+  "versions": {
+    "v0.1.0": {
+      "created_at": "2026-12-21T20:04:12Z",
+      "description": "# DOOM: The Dark Ages Archipelago v0.1.0\r\n\r\nThe first public release. The first three chapters of DOOM: The Dark Ages are playable in an Archipelago multiworld, alone or with other games, with every base system in place: weapons, upgrades and currencies as items, Sentinel Shrine purchases and mastery challenges as checks, three chapter orders, traps and DeathLink.\r\n\r\nUse **Mod 0.1.0** with **APWorld 0.1.0**. Both are in the same ZIP.\r\n\r\n## Compatibility\r\n\r\n- You need DOOM: The Dark Ages on **Steam** (build 27066359), [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.7 or newer and the [Atlan Mod Loader](https://github.com/FlavorfulGecko5/EntityAtlan/releases/tag/ModLoader) (made with 10.1). A game update may need a matching mod update.\r\n- **Windows and Linux use the same ZIP.** On Linux, set the Steam launch option to `WINEDLLOVERRIDES=\"winmm=n,b\" %command%`.\r\n- **Linux is experimental.** It hasn't been tested in game yet, so reports are very welcome.\r\n- The Revelations DLC isn't needed and isn't randomized yet.\r\n\r\n## Chapters\r\n\r\n- **Village of Khalim**, **Hebeth** and **Barrier Core**. Finish Barrier Core to win.\r\n- Three chapter orders: **Linear**, **Random Order** (default) and **Chapter Access**, where you find the items that open each chapter.\r\n- Choose which chapters are included, how many you play and how many start open.\r\n\r\n## Checks\r\n\r\n- Gold, life sigils, toys, codex pages, weapon skins, weapon pods and the Hebeth commander.\r\n- All **65 Sentinel Shrine purchases** and **11 Weapon Mastery Challenges**.\r\n- Mission Complete for each chapter.\r\n- **Gold Pile Checks**: one check per group of small piles (default) or one per pile.\r\n- **Add Secret Keys to Pool** turns the Secret Key into a check and an item. Off by default.\r\n\r\n## Items\r\n\r\n- Weapons, melee weapons, shield abilities, runes, every weapon upgrade, and progressive health, armor and ammo.\r\n- **Gold, Rubies and Wraithstones** come from the multiworld and you spend them at the Shrine. The room always has enough for every purchase, plus 20% by default (**Extra Resources**).\r\n- You start with the shield, a random weapon class and a random melee weapon, or pick your own.\r\n- **Split Shield Saw Capabilities** shuffles Block, Parry and Throw Damage as separate items. Off by default.\r\n- Refills, power-ups and **12 traps**, from a Hell Knight at your back to three green fireballs you can parry. Pick which ones appear and how often.\r\n\r\n## In the game\r\n\r\n- Archipelago pickups use a 3D Archipelago logo and show as `?` on the automap until you collect them.\r\n- The Shrine and the mastery challenges show what you'll send and to whom. Looking at one creates a hint for it.\r\n- A feed for items sent and received, and a counter with the checks found in your chapter.\r\n- Each room has its own save. Your regular campaign saves are left alone.\r\n- Lost the connection? Keep playing. Your checks are sent when you reconnect.\r\n- For testing, the console has `noclip`, `notarget` and `killai`.\r\n\r\n## DeathLink\r\n\r\n- **Soft** lets a life sigil save you. **Hardcore** doesn't.\r\n- **Deaths Before Sending** shares one death every so many. Change it during play with `/deaths_before_sending N` in the client.\r\n- It stays off in Pandemonium, Ultra-Nightmare and the Atlan.\r\n\r\n## What's different from DOOM Eternal Archipelago\r\n\r\n- **No launcher.** You use the DOOM The Dark Ages Client from the Archipelago Launcher and open the game through Steam, as always.\r\n- **No room build.** The mod is the same for every room. Install it once and changing rooms only takes connecting to the new one and restarting the game.\r\n- **Archipelago runs inside the game.** The new **Maykr Core** talks to the server itself, sending checks and delivering items as you play.\r\n- **The shop is part of the randomizer.** Every Shrine purchase is a check, the upgrades come from the room, and so does the money.\r\n- **Your difficulty is yours.** Pick it in the game and change it whenever you want. **Intended Logic Difficulty** only sets how much equipment the logic expects.\r\n\r\n## Known limitations\r\n\r\n- Only the first three chapters are in. Chapter Select still lists all 22 in story order, with the others locked.\r\n- When your room's order differs from the story, open your next chapter from **Chapter Select** after you finish one.\r\n- After replaying a finished chapter, **Continue** points to the game's next chapter, which may still be locked. Use **Chapter Select**. The picture on the save can also show the wrong chapter.\r\n- A trap shows as **Mystery Item** in the game, but its hint in the client shows the real name.\r\n- Most testing so far was in solo rooms. Larger multiworlds, Item Links and incoming DeathLinks need more play.\r\n\r\n## Installation\r\n\r\nFollow the [installation guide](https://github.com/snowzzrra/TheDarkArchipelago/blob/main/docs/INSTALL.md). \r\n\r\nFound a bug? [Open an issue](https://github.com/snowzzrra/TheDarkArchipelago/issues/new/choose) with the relevant lines from `maykr.log`.\r\n\r\nThanks to everyone who played and tested DOOM Eternal Archipelago. This one exists because of you.\r\n",
+      "download_url": "https://github.com/snowzzrra/TheDarkArchipelago/releases/download/v0.1.0/doom_the_dark_ages.apworld",
+      "has_manifest": true,
+      "hash_sha256": "0a59cbce856510a0953c9833145eaa561629ffbc6775bc1818ac9b0c71de7a79",
+      "html_url": "https://github.com/snowzzrra/TheDarkArchipelago/releases/tag/v0.1.0",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 41238,
+      "source_url": "https://api.github.com/repos/snowzzrra/TheDarkArchipelago",
+      "tag": "v0.1.0",
+      "title": "0.1.0 - Pre-Alpha PTB",
+      "version_simple": "0.1.0",
+      "world_version": "0.1.0"
+    }
+  }
+}
