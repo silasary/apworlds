@@ -4,7 +4,7 @@
 
 **New Game (Archipelago)** on the title screen skips the main story and starts you in an open world, on your starting continent with your starting party. A locked continent has no airship landings, bridges or ferry routes until you receive its Unlock item.
 
-These are locations, and what they held goes into the multiworld item pool: chests that hold consumables, equipment, gil or magicite, world-map shinies, Tablet Shard shinies, Sanctum crystals, every boss (story bosses, cave masters, optional bosses and espers), the one-time NPC gifts, the Research Center Ruins' key card spots, and airship radar treasures. Options add side quest rewards, Arena ranks, Chamber of Arms fights, merchant ship sales, Aileen's forge, and every open shop slot. Locations are named after the game's own maps, for example "Village of Kol Chest 1".
+These are locations, and what they held goes into the multiworld item pool: chests that hold consumables, equipment, gil or magicite, world-map shinies, Tablet Shard shinies, Sanctum crystals, every boss (story bosses, cave masters, optional bosses and espers), the one-time NPC gifts, the Research Center Ruins' key card spots, and airship radar treasures. Options add side quest rewards, Arena ranks, Chamber of Arms fights, merchant ship sales, Aileen's forge, every open shop slot, and scanning each enemy with Libra. Locations are named after the game's own maps, for example "Village of Kol Chest 1".
 
 Continent unlocks, the Airship, the Chocobo, party members, visions, key items, esper summons and Progressive Radars can all go in the item pool.
 
