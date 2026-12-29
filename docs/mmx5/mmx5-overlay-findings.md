@@ -1,4 +1,4 @@
-> Research notes mirrored from the mmx5-ap-research workspace (2026-08-13).
+> Research notes mirrored from the mmx5-ap-research workspace (2026-12-29).
 > Working copies live there and are updated as addresses are confirmed;
 > re-sync this mirror when they change. No game data included.
 
@@ -811,6 +811,56 @@ interleave.
 Live observations still to fold in: the parts-count feeder (read of 0x1C4C
 masked 0xCA seen at a re-streamed 0x800FA0C4-phase during the cutscene —
 different module phase than the dump; find its disc home when needed).
+
+### 11.1 CORRECTION 2026-12-29 — the shuttle has its OWN resolver (uncontrolled through 0.7.4)
+
+§11's "single on-disc copy ⇒ Enigma + shuttle likely share the fn" is **wrong**.
+The function above resolves the Enigma only. The shuttle has two copies of
+its own, both vanilla on every AP disc through 0.7.4:
+
+| copy | where | roll (`andi v1,v0,0xf`) | used by |
+|---|---|---|---|
+| hub overlay | sector 24048, fn `0x800EE974` | `0x800EE9EC` | firing from the menu (`0x800F17F4`) |
+| shuttle cutscene | sector 24325 (base `0x800FA000`), fn `0x800FA004` | `0x800FA07C` | the automatic launch |
+
+- **Score = 4 × sum(`0x1CC6..C9`) + `0x1CCA`**, same success bands as §11.
+  `0x1CA9 == 0x0D` forces it to 0.
+- Writes `0x1CCB = 0x10` and `ACT = 5` **whether or not it succeeds**, then
+  ORs `0x80` on success.
+- Accrual: results-overlay fn `0x800EEB30`, table `0x800F4FD0`, 5 bytes per
+  stage = [0 Enigma / 1 shuttle, four increments]. Skipped when the stage's
+  weapon is already live in `0x8009A169`, so an AP-received weapon suppresses it.
+
+**Consequence through 0.7.4.** The client pinned `0x1CC2..C5` and `0x1CCA`,
+never `0x1CC6..C9`. Disc code executed for all 16 rolls, those pins applied:
+
+| state | success |
+|---|---|
+| Enigma, patched, no parts / all parts (control) | 0/16, 16/16 |
+| Shuttle, no parts, no shuttle-holder kills | 2/16 |
+| Shuttle, no parts, any 7 kills | **12/16** |
+| Shuttle, ALL parts | 2/16 to 15/16, never certain |
+| Shuttle with `0x1CC6..C9` = 0 and `0x1CCA` = 0 | 0/16 |
+
+Corroborated by dumps: `ramdump_rematch_*` hold `C2-C5 = 0` (client pinning),
+`C6-C9 = 02020202`, `CA = 0`, `CB = 0x90` (a shuttle success).
+
+**Automatic launches** (results-overlay fn `0x800EFCFC`, skipped when the
+boss's weapon was already live): all four Enigma holders down (mask `0x35`)
+with nothing fired and ACT < 5 queues events 3, 4; all four shuttle holders
+down (mask `0xCA`) with the Enigma already fired queues event 8. The trigger is
+the holder SET, not eight kills. A failed Enigma chains straight into event 8
+if the shuttle set is already down (sector 24322, `0x800FA0CC`). Nothing else
+queues a launch: the hub's own write to the queue (`0x800EF05C`) only clears it.
+
+**The launch prompt** is hub fn `0x800F16BC`: `0x800D1C31` is the selection
+(0 = yes), and yes advances to `0x800F17B8`, which fires the shuttle if
+`0x1CCB & 1` and the Enigma otherwise.
+
+**0.7.5** zeroes both shuttle rolls and the `0x1CA9` veto (`Rom.SHUTTLE_CERTAIN`,
+deterministic odds) and, under the launch goal, removes all three automatic
+launches and makes "yes" act as "no" while `0x1CCA <= 0` (`Rom.LAUNCH_LOCK`).
+Verified by executing the patched code from built images. Not yet played.
 
 ## Tooling added this session (scratchpad)
 

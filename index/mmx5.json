@@ -426,9 +426,25 @@
       "size": 376530,
       "source_url": "https://api.github.com/repos/Shinnuu/Archipelago",
       "tag": "mmx5-v0.7.4",
-      "title": "MMX5 apworld v0.7.4",
+      "title": "MMX5 apworld v0.7.4 (superseded by v0.7.5)",
       "version_simple": "0.7.4",
       "world_version": "0.7.4"
+    },
+    "mmx5-v0.7.5": {
+      "created_at": "2026-12-29T10:43:10Z",
+      "description": "**Update even if you are mid-seed.** Seeds already in progress keep their disc: just replace the apworld. New seeds need a disc patched from that seed's own `.apmmx5`.\n\n## Fixed: launches that ignored your parts\n\n- **The Shuttle could succeed without its parts.** Only the Enigma was under the randomizer's control. The Shuttle still rolled the original game's dice on the Mavericks you had beaten, up to 75% with no parts at all, and it was never certain even with all of them. Both now depend only on your parts.\n- **`launch_odds: vanilla` completed the `launch` goal without the parts.** Any successful launch finished the seed. It now needs all 8 parts whatever the odds.\n\n## Changed: the `launch` goal waits for you\n\nUnder the `launch` goal, nothing launches until you have all 8 parts.\n\n- The original game fires the Enigma and the Shuttle by itself once certain Mavericks are down. Under this goal it no longer does.\n- Choosing \"yes\" at the launch prompt early just closes it.\n- When the last part arrives, launch from the Enigma/Shuttle screen. Zero Space stays shut until then, and logic accounts for it.\n\nThe other goals still launch the way the original game does.\n\n**You can see when you are ready.** The launch screen shows 99 when a launch will succeed and 00 when it will not. Under the `launch` goal the client also tells you each time you return to stage select.\n\n## If your seed is already in progress\n\n- A launch without its parts now always fails.\n- The game can still launch by itself on your disc. If both launches are used up early, the `launch` goal completes when your last part arrives instead of being lost. This does not apply with `launch_odds: vanilla`.\n- With all its parts, the Shuttle has at least a 93.75% chance on an older disc. It is certain on a new one.\n\nThe new launch behaviour was tested by running the patched game code directly, but it has not been played through in an emulator yet. If a launch does something you did not expect, please report it with your client log.\n\n## Assets\n\n| file | what it is |\n| --- | --- |\n| `mmx5.apworld` | the world: drop it in your Archipelago `custom_worlds/` folder |\n| `MMX5-Setup-Guide.pdf` | read this first if you are setting up for the first time |\n| `MMX5-Unpatcher.exe` | returns a patched disc to vanilla. Discs made with this version need this new copy (v1.3) |\n\nRequires Archipelago 0.6.7 or newer.\n",
+      "download_url": "https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.5/mmx5.apworld",
+      "has_manifest": true,
+      "hash_sha256": "252bb607bd2b1d46d3cf5a37cfe8b0ecb5e7835c1f5f8b58cca8fb424bd6135f",
+      "html_url": "https://github.com/Shinnuu/Archipelago/releases/tag/mmx5-v0.7.5",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 382461,
+      "source_url": "https://api.github.com/repos/Shinnuu/Archipelago",
+      "tag": "mmx5-v0.7.5",
+      "title": "MMX5 apworld v0.7.5",
+      "version_simple": "0.7.5",
+      "world_version": "0.7.5"
     }
   }
 }

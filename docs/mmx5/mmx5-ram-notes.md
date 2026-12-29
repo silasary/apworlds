@@ -1,4 +1,4 @@
-> Research notes mirrored from the mmx5-ap-research workspace (2026-09-19).
+> Research notes mirrored from the mmx5-ap-research workspace (2026-12-29).
 > Working copies live there and are updated as addresses are confirmed;
 > re-sync this mirror when they change. No game data included.
 
@@ -142,10 +142,10 @@ Survives death and stage exit; the AP client's primary read/write surface.
 | `0x800D1CB0–B3` | u32? | Clear-time counter (constant tick; logger-muted) | ✅ ticks |
 | `0x800D1CB4` | u8 | Slow event counter, unidentified | ❓ |
 | `0x800D1CB8` | u16 | Damage-taken ranking stat (+dmg per hit; health pickups subtract; reset per level). NOT the health variable — freezing it does not stop HP loss | ✅ |
-| `0x800D1CC2–C5` | s8×4 | **Launch-power accumulators** (bumped at results screens): Enigma/shuttle success score = 2×(their sum) + s8 0x1CCA (overlay-findings §11) | ✅ 2026-07-31 |
-| `0x800D1CCA` | s8 | Launch-score modifier (Dynamo-sortie results adjust by 0x14; zeroed when a launch fires) | ✅ |
-| `0x800D1CCB` | u8 | Launch state: 1 = attempted, bit7 = SUCCESS (Eurasia destroyed) | ✅ |
-| `0x800D1CC7/C9` | u8 | Counters bumped at results/DNA screens, unidentified | ❓ |
+| `0x800D1CC2–C5` | s8×4 | **ENIGMA launch-power accumulators** (bumped at results screens): Enigma score = 2×(their sum) + s8 0x1CCA. **Enigma only - corrected 2026-12-29**, the shuttle has its own set below (overlay-findings §11.1) | ✅ 2026-12-29 |
+| `0x800D1CC6–C9` | s8×4 | **SHUTTLE launch-power accumulators**: shuttle score = 4×(their sum) + s8 0x1CCA. Start at 2,2,2,2; killing Axle/Dizzy/Mattrex/Skiver raises them (table `0x800F4FD0`, results overlay), skipped if that boss's weapon is already live in `0x8009A169`. Pinned to 0 by the client since 0.7.5; before that nothing held them (overlay-findings §11.1) | ✅ code 2026-12-29 |
+| `0x800D1CCA` | s8 | Launch-score modifier, shared by both launchers (Dynamo-sortie results adjust by 0x14; zeroed when the ENIGMA fires). The client decides every launch with this byte. The launch screen prints the score as a two-digit percentage (`0x800F4C74`) | ✅ |
+| `0x800D1CCB` | u8 | Launch state: Enigma fired = `0x01`, shuttle fired = `0x10`, bit7 = SUCCESS (so `0x81` Enigma, `0x90` shuttle) | ✅ 2026-12-29 |
 | `0x800D1CD1` | u8 | bit7 toggles during play — noise? | ❓ |
 | `0x800D1D0F` | u8 | **Story chapter** (not just a sortie tally): hub fn 0x800EEF14 advances it on popcount(0x800D1C4C) — 2 boss kills → chapter 2 (Enigma event), 6 → chapter 4 (shuttle). Endgame gating hangs off this — see overlay-findings §10. **Live 2026-08-01: reads 0x03 while standing in Zero Space 1**, so the endgame does NOT simply continue the 2/4 ladder — the colony resolution sets its own chapter. Do not assume monotonic chapter == progress | ✅ 2026-07-31, endgame value ⚠️ single obs. |
 | `0x800D1C1D` | u8 | **Sub-room / segment id — NOT a boss identifier. CORRECTED 2026-08-08.** The 2026-08-06 reading ("holds the Maverick's stage id during a rematch") is refuted: the SAME Squid Adler rematch read `0x05` on 2026-08-06 and `0x06` on 2026-08-08 (player-confirmed squid both times), and Axle the Red's own-stage boss room ALSO reads `0x06`. It tracks the current sub-room and its arena value is route-dependent: rush corridors read `0x10/0x13/0x14`, post-kill `0x0C/0x0E/0x0F`, Izzy's post-midboss warp stepped `0x00→0x01`. Useful as a "you changed rooms" signal only. Rematch identity comes from the boss-module fingerprint instead (see §Boss rush) | ✅ corrected 2026-08-08 |

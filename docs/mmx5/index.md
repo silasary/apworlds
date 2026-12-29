@@ -6,14 +6,18 @@ and stop the colony drop before Sigma&#x27;s plan comes to fruition.
 
 
 ## Downloads
-- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.4/mmx5.apworld">Latest Version (0.7.4)</a>
+- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.5/mmx5.apworld">Latest Version (0.7.5)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Mega Man X5">English</a>
+- <a href="en_Mega_Man_X5">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to playing Mega Man X5 with Archipelago.
+
+- <a href="setup_en">English by Shinnuu</a>
 
 ## Other Documentation files
 - <a href="mmx5-cheat-archive">mmx5-cheat-archive</a>
