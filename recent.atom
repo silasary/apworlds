@@ -2,237 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-29T00:20:55.918107+00:00</updated>
+  <updated>2026-12-29T06:19:25.641858+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Rhelys/SlimeRancher2-AP/releases/tag/v0.18.0</id>
-    <title>Slime Rancher 2 v0.18.0</title>
-    <updated>2026-12-26T12:14:35+00:00</updated>
-    <author>
-      <name>Rhelys</name>
-    </author>
-    <content>## New Features&#13;
-- New Setting: `progressive_rancher_contact` - Enabling this setting will add 5 new `Progressive Rancher Contact` items into the pool which progressively unlock each of the ranchers to talk with at the CommStation.&#13;
-  - The order is: Viktor &gt; Mochi &gt; Ogden &gt; Thora &gt; BOb&#13;
-  - *This should hopefully fix some more of the bloated Sphere 1 issues with the apworld*&#13;
-- New Setting: `randomize_gigi_conversations` - Enabling this setting adds only Gigi's conversations from the Grey Labyrinth into the pool&#13;
-  - All of Gigi's checks will release if the Prismacore fight is completed so that none can be missed&#13;
-- New Setting: `conversation_wait_time` - Changes the amount of time required to wait between conversations appearing at the CommStation&#13;
-- New Settings: `fabricator_resource_cost` and `fabricator_newbucks_cost` - Allows you to increase or reduce the materials or newbucks required for fabricator crafts&#13;
-  - The special crafting materials (e.g. Tank Liner or Power Chip) are not changed with these settings&#13;
-- In-game map tracker - New tracker in-game for locations that includes logic to show what is or isn't available based on what items you have&#13;
-  - Includes: Treasure Pods, Gordos, Research Drones, Ghostly Drones, Map Nodes&#13;
-  - Does not include: Conversations, Fabricator crafts, Ranch Expansions&#13;
-- In-game text/hint client - The pause menu now has an `Archipelago` item added to it which will let you see messages received while your game is active.&#13;
-  - There are also 2 other tabs - One specific to hints and the other which shows who is currently logged into the game&#13;
-- Auto-hinting has been added for Fabricator and Shop check locations&#13;
-&#13;
-## Setting Changes&#13;
-- Conversations have been refactored&#13;
-  - 24 redundant conversation locations have been removed from the apworld&#13;
-  - Gigi's conversation checks were moved into their own setting and are no longer a part of the main `conversation_checks` setting&#13;
-&#13;
-## Quality of Life Updates&#13;
-- Friendly names have been added for all Map Nodes&#13;
-- Location names have been synced to the mod so that the log entries in-game (upper left) show correctly when checked&#13;
-&#13;
-## Logic Fixes&#13;
-- Mochi's conversations &#13;
-  - All now require the Jetpack and the Drone Access Key (when enabled)&#13;
-- Ogden's conversations&#13;
-  - All now require access to Ember Valley&#13;
-  - `Ogden: Rainbow Story 3` now requires access to Starlight Strand&#13;
-- BOb conversations&#13;
-  - The `exclude_rng_slimes` setting now correctly removes the `BOb: Yolky 1` conversation from the location pool&#13;
-- Gigi's conversations&#13;
-  - Disruption Detector item grant is now suppressed&#13;
-- Radiant Saber Slime check now requires the Jetpack&#13;
-- Nullifiers and Harmonizers are now always classified as `Progression` items when the Grey Labyrinth is in logic&#13;
-&#13;
-## Bug Fixes&#13;
-- Fixed an issue where the `Viktor: Gadget Introduction` conversation location couldn't be checked due to faulty Fabricator handling&#13;
-- Fixed an issue where the goal line on the pause menu wouldn't appear&#13;
-- Fixed an issue where conversations with multiple vanilla items would spam Archipelago items&#13;
-&#13;
-## Performance Improvements&#13;
-- Reduced the scanning interval for Plort Doors and Research Drones to every 120s instead of every 30s&#13;
-- Reduced the scan count for Research Drones to once per cycle instead of twice (Drone + Archive)&#13;
-- Fixed the scan rate for triggers during conversations&#13;
-&#13;
-## Misc Updates&#13;
-- Updated conversations doc with the new rule changes and timing findings&#13;
-- Migrated to Archipelago's Rule Builder for game logic&#13;
-- Updated the AI disclosure to better reflect changes in development&#13;
-&#13;
-&lt;img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/c4070857-f77f-4b2c-8eeb-97b96ca28f91" /&gt;&#13;
-&#13;
-&lt;img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/e528a790-493e-4f39-9bfc-b66858b07a90" /&gt;&#13;
-</content>
-    <link href="https://github.com/Rhelys/SlimeRancher2-AP/releases/tag/v0.18.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.16</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.16</title>
-    <updated>2026-12-26T14:16:54+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Added
-
-- **The launcher says how the run is won.** A line under the Missions heading
-  names the final boss mission, which also carries a Final boss tag in the
-  table, or says how many missions missionsanity asks for and how many the
-  team has played. Players asked which mission was the goal and had nowhere
-  to look: the web tracker marked it, and it cannot read a large room's slot
-  data.
-- **The campaign tracker shows the milestone checks.** With milestone checks
-  on, a Milestones panel has a row for robots destroyed, giants killed and
-  tanks destroyed, with a box per threshold that turns green once the room
-  holds it. Those checks counted toward the checks cleared, but nothing on the
-  page showed them.
-
-### Fixed
-
-- **Servers work on TF2 build 11365273.** Windows and Linux servers load
-  SigMod again on the new game update, so the community missions that need
-  it start at their first wave.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* chore(deps): pin everything keyed to TF2 11365273 by @m-this in https://github.com/m-this/tf2-archipelago/pull/315
-* feat(tracker): show the milestone checks by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/306
-* feat(launcher): say how the run is won by @Zackman6344 in https://github.com/m-this/tf2-archipelago/pull/308
-* chore(release): v1.18.16 by @m-this in https://github.com/m-this/tf2-archipelago/pull/316
-
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.15...v1.18.16
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/YzViODIwMDc5OTFjYzVhZjViMTQ4MjI5ZTZmNjM0ODc6MTc5ODI5NTA2Ng==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/YTZiYjM3OTZlMDEyMjJmNDdhYmVlYzM2MWI0MDNkZGI6MTc5ODI5NTA2OA==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.16"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.2</id>
-    <title>Flipwitch Forbidden Sex Hex v2.0.2</title>
-    <updated>2026-12-26T16:27:25+00:00</updated>
-    <author>
-      <name>Witchybun</name>
-    </author>
-    <content>And another one.&#13;
-&#13;
-*Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found. Or cheat idc.*&#13;
-&#13;
-Bugfix:&#13;
-- Added logical use of Honey Block to block for Mushroom Bridges -&gt; Long Cellar</content>
-    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.2"/>
-  </entry>
   <entry>
     <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.3</id>
     <title>Flipwitch Forbidden Sex Hex v2.0.3</title>
@@ -928,7 +702,7 @@ However, UT might be inaccurate when tracking worlds generated before 0.4.11</co
   </entry>
   <entry>
     <id>https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/tag/26.12.27</id>
-    <title>YARGLEGORockBand v26.9.17.post4</title>
+    <title>YARGRockBand3 v26.10.3.post3</title>
     <updated>2026-12-27T20:54:32+00:00</updated>
     <author>
       <name>Energymaster22</name>
@@ -1039,7 +813,7 @@ SHA-256 of `shape_of_dreams.apworld`: `a7315eef96c0b797348c79c7d3e3bd1d023475e2d
   </entry>
   <entry>
     <id>https://github.com/WritingHusky/Twilight_Princess_apworld/releases/tag/v0.4.2</id>
-    <title>Twilight Princess v0.4.0.post3</title>
+    <title>Twilight Princess v0.4.2.post2</title>
     <updated>2026-12-28T03:59:26+00:00</updated>
     <author>
       <name>Hash</name>
@@ -1308,5 +1082,51 @@ Most of this project's code and docs were written with Claude and tested by hand
 &#13;
 Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
     <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AAces17/EquilinoxAPClient/releases/tag/0.2.3</id>
+    <title>Equilinox v0.2.3</title>
+    <updated>2026-12-29T02:55:54+00:00</updated>
+    <author>
+      <name>AAces</name>
+    </author>
+    <content>## Changelog&#13;
+&#13;
+### Client&#13;
+- Fixed bug where the client could queue the same location check more than once&#13;
+- Update the .bat launch arguments to allow the game to use more memory than it did by default&#13;
+- Update to Java Client 0.2.2&#13;
+&#13;
+### .apworld&#13;
+- Toucan now logically requires the Toad (since it needs the Canopy Tree)&#13;
+&#13;
+## Updating the Mod&#13;
+&#13;
+View the [Setup Guide](https://github.com/AAces17/EquilinoxAPClient#setup-instructions) on the Github repository.&#13;
+&#13;
+This updated client should be compatible with worlds generated on any prior version. Updating the client mid-run is only necessary if you notice issues related to memory use.</content>
+    <link href="https://github.com/AAces17/EquilinoxAPClient/releases/tag/0.2.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/murshies/S3K_Archipelago/releases/tag/v0.3.0</id>
+    <title>Sonic 3 &amp; Knuckles v0.3.0</title>
+    <updated>2026-12-29T03:53:37+00:00</updated>
+    <author>
+      <name>murshies</name>
+    </author>
+    <content>This release contains two new options to the player YAML file. Both options have default values, so existing YAML files are compatible with this new release. These changes also update the PopTracker pack.&#13;
+&#13;
+# Add Option to Disable Invincibility Music&#13;
+&#13;
+There is a new option, `enable_invincibility_music`. When this is set to `false`, invincibility music will not play when the players gets an invincibility item box, or when transforming into a super/hyper state. By default, this is set to `true`, to match the default behavior of the game.&#13;
+&#13;
+# Per-character Act Checks&#13;
+&#13;
+This feature can be toggled with the player YAML option `enable_act_completions_per_character`. When set to `true`, there is an act completion check for each character that is able to enter that act, for example "Angel Island Zone Act 1 - Complete - Sonic". Note that checks that are tied to a goal are forced to have a single act completion check. In practice this only makes a difference for Death Egg Zone goals, since it is the only goal zone which can be reached by two characters.&#13;
+&#13;
+# Fix Item Link&#13;
+&#13;
+Fix a crash in world generation when item link is used.</content>
+    <link href="https://github.com/murshies/S3K_Archipelago/releases/tag/v0.3.0"/>
   </entry>
 </feed>

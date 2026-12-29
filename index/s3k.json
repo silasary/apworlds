@@ -92,6 +92,20 @@
       "title": "v0.2.1",
       "version_simple": "0.2.1",
       "world_version": "0.2.1"
+    },
+    "v0.3.0": {
+      "created_at": "2026-12-29T03:53:37Z",
+      "description": "This release contains two new options to the player YAML file. Both options have default values, so existing YAML files are compatible with this new release. These changes also update the PopTracker pack.\r\n\r\n# Add Option to Disable Invincibility Music\r\n\r\nThere is a new option, `enable_invincibility_music`. When this is set to `false`, invincibility music will not play when the players gets an invincibility item box, or when transforming into a super/hyper state. By default, this is set to `true`, to match the default behavior of the game.\r\n\r\n# Per-character Act Checks\r\n\r\nThis feature can be toggled with the player YAML option `enable_act_completions_per_character`. When set to `true`, there is an act completion check for each character that is able to enter that act, for example \"Angel Island Zone Act 1 - Complete - Sonic\". Note that checks that are tied to a goal are forced to have a single act completion check. In practice this only makes a difference for Death Egg Zone goals, since it is the only goal zone which can be reached by two characters.\r\n\r\n# Fix Item Link\r\n\r\nFix a crash in world generation when item link is used.",
+      "download_url": "https://github.com/murshies/S3K_Archipelago/releases/download/v0.3.0/s3k.apworld",
+      "has_manifest": false,
+      "hash_sha256": "f004a7fe987577222eaa5761bdff8bc92ba5f54d79bc4ba3e726fedab5dceb86",
+      "html_url": "https://github.com/murshies/S3K_Archipelago/releases/tag/v0.3.0",
+      "size": 352784,
+      "source_url": "https://api.github.com/repos/murshies/S3K_Archipelago",
+      "tag": "v0.3.0",
+      "title": "v0.3.0",
+      "version_simple": "0.3.0",
+      "world_version": "0.3.0"
     }
   },
   "webworld_theme": "grass"
