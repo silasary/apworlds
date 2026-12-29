@@ -8,13 +8,16 @@ called Dragoons exist, to fight against evil forces who are threatening to destr
 
 
 ## Downloads
-- <a href="https://github.com/pkolb-dev/Archipelago/releases/download/2.0.0/legend_of_dragoon.apworld">Latest Version (2.0.0)</a>
+- <a href="https://github.com/pkolb-dev/Archipelago/releases/download/2.1.0/legend_of_dragoon.apworld">Latest Version (2.1.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_The Legend of Dragoon">English</a>
+- <a href="en_The_Legend_of_Dragoon">English</a>
 
-## Setup Guide
 
-## Other Documentation files
-- <a href="en_setup">en_setup</a>
+### Multiworld Setup Guide
+
+A guide to setting up ArchiDragoon (Archipelago on Severed Chains)
+
+- <a href="en_setup">English by pkolb-dev</a>
+

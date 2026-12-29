@@ -2,237 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-29T12:16:17.879304+00:00</updated>
+  <updated>2026-12-29T18:21:02.356070+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.2.0</id>
-    <title>Kirby Nightmare in Dream Land v0.2.0.post2</title>
-    <updated>2026-12-26T17:00:33+00:00</updated>
-    <author>
-      <name>VizCount467</name>
-    </author>
-    <content>This release adds two major new features: Level Lock and Level Shuffle options&#13;
-&#13;
-## Level Shuffle&#13;
-- Shuffle the order of all normal levels in the game. Any numbered level door can lead to any other level! &#13;
-- Customize your shuffle experience with Level Plando, allowing you to control where specific levels end up&#13;
-- Forgot where a certain level is? Use the  upgraded /find command, ie `/find 1-1`. Hints also include their shuffled address automatically.&#13;
-- Great for replayability and shaking up typical playthrough routes&#13;
-&#13;
-## Level Lock&#13;
-- Lock numbered levels behind AP Key items. &#13;
-- Adds 39 keys for every level in the game (besides starting level(s)) to the item pool&#13;
-- Makes start more restictive and the game more difficult in the early phase. Really heightens the sense of progression!&#13;
-&#13;
-## Other&#13;
-- New minor option "Kracko Requires Hi-Jump" makes the Hi-Jump ability logically required to beat the World 4 boss. Useful if you're having trouble figuring out the ascent phase of the fight. &#13;
-- Minor logic changes, revise one location name in 4-5&#13;
-- Tighten up client level / world tracking variables for potential auto-tab use by Poptracker&#13;
-&#13;
-## Full Changelog&#13;
-- 12/9/26&#13;
-    - Add hook for level entrance redirection in ASM for level shuffle&#13;
-- 12/14/26&#13;
-    - Add generation logic for level shuffle and level lock options&#13;
-- 12/15/26&#13;
-    - Add coordinates for level doors to patch&#13;
-    - Add client handling for level lock&#13;
-    - Add level shuffle table to spoiler log write&#13;
-    - Add Throw to Advanced Logic for 6-1 Big Switch&#13;
-- 12/16/26&#13;
-    - Debug logic/gen/in-game level shuffle and level lock&#13;
-    - Add "return level" procedure for level shuffle in client&#13;
-- 12/21/26&#13;
-    - Add tests for level lock and level shuffle&#13;
-    - Debug/QA Level Shuffle in-game&#13;
-    - Add "Kracko Requires Hi-Jump" option&#13;
-    - Update 6-1 Metal Blocks and 2-4 Laser Room #2 Advanced Logic&#13;
-    - Upgrade /find command to find levels when level shuffle is on&#13;
-- 12/22/26&#13;
-    - Debug and QA level lock. &#13;
-    - Add procedure for giving more than 1 sphere 0 key with level lock and high required piece count, to prevent fill errors&#13;
-    - Change name of first location in 4-5&#13;
-- 12/23/26&#13;
-    - QA&#13;
-    - Allow /find level to work on any level, regardless of progression status&#13;
-    - Handle extended hint information with level shuffle. &#13;
-- 12/24/26&#13;
-    - Final QA&#13;
-    - Revise Advanced logic for 5-5 cannon/Big Switch&#13;
-- 12/26/26&#13;
-    - Prepare for release</content>
-    <link href="https://github.com/VizCount467/Kirby-NIDL-AP/releases/tag/v0.2.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/nightly</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.16.post2</title>
-    <updated>2026-12-26T17:40:11+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>**This is not a release.** It is the head of `main`, rebuilt on every push,
-and it is replaced without warning. For something that stays put, use the
-[latest release](https://github.com/m-this/tf2-archipelago/releases/latest).
-
-Built from `b0b75f7371997c16ae2752eda57ff21a89e4a8a8`.
-
-## Downloads
-
-- [tf2ap.exe](https://github.com/m-this/tf2-archipelago/releases/download/nightly/tf2ap.exe) for Windows
-- [tf2ap-linux-amd64](https://github.com/m-this/tf2-archipelago/releases/download/nightly/tf2ap-linux-amd64) for Linux
-
-## Since v1.18.17
-
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/nightly"/>
-  </entry>
-  <entry>
-    <id>https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.17</id>
-    <title>Team Fortress 2 Mann vs Machine v1.18.17</title>
-    <updated>2026-12-26T18:50:22+00:00</updated>
-    <author>
-      <name>mathis</name>
-    </author>
-    <content>&lt;p align="center"&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap.exe"&gt;
-    &lt;img alt="Download tf2ap.exe for Windows" src="https://img.shields.io/badge/Download-tf2ap.exe%20for%20Windows-2ea44f?style=for-the-badge&amp;logo=windows&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/m-this/tf2-archipelago/releases/latest/download/tf2ap-linux-amd64"&gt;
-    &lt;img alt="Download tf2ap-linux-amd64 for Linux" src="https://img.shields.io/badge/Download-tf2ap--linux--amd64-1b1f27?style=for-the-badge&amp;logo=linux&amp;logoColor=white"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-## Changes
-
-### Fixed
-
-- **Fewer seeds fail to generate.** A short run, or one with per-class weapon
-  slots or required weapon buffs, sometimes stopped on "No more spots to place
-  items" because the start mission filled up before the ticket to the next one
-  was placed. That ticket now keeps a place. No option changes.
-- **A run no longer starts on a mission too short to open the next one.** With
-  few missions, medals on clears and required weapon buffs, about one seed in
-  thirty could not be generated at all. The draw now swaps one mission for
-  another, or adds one when no swap works, and the generation log names the
-  swap. If nothing in the pool fits, the error lists the options to change.
-  A solo seed that already generated keeps its missions.
-- **Medals on clears no longer leave a run one check short.** The draw counted
-  the checks the medals sit on as free for unlocks, so a run of one or two
-  missions could fail to generate. It now draws one more mission. In a
-  multiworld with medals on clears, some seeds that already generated now draw
-  an extra mission or two.
-
-
-## Windows
-
-Download **`tf2ap.exe`** above. Run it. It installs everything else.
-
-Windows will warn you, and it is a false positive. The exe unpacks archives and
-starts a game server without a code signature, which looks like a virus to a
-scanner. Click **More info**, then **Run anyway**, or check it below first.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-windows.html)
-
-## Linux
-
-Download **`tf2ap-linux-amd64`**. Run it. It installs everything else.
-
-```sh
-chmod +x tf2ap-linux-amd64
-./tf2ap-linux-amd64
-```
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install-linux.html)
-
-## Docker
-
-Download **`compose.yaml`** and **`env.example`**:
-
-```sh
-mkdir mann-vs-archipelago &amp;&amp; cd mann-vs-archipelago
-base=https://github.com/m-this/tf2-archipelago/releases/latest/download
-curl -fsSLO "$base/compose.yaml"
-curl -fsSL -o .env "$base/env.example"
-```
-
-Set `SRCDS_RCONPW` in `.env`, then:
-
-```sh
-docker compose --profile seed run --rm seed   # writes ./seed
-docker compose up -d
-```
-
-Upload the file from `seed/` at
-[archipelago.gg/uploads](https://archipelago.gg/uploads) and put the room's
-port into `AP_PORT`.
-
-[Full guide](https://m-this.github.io/tf2-archipelago/en/setup/install.html)
-
-## Other assets
-
-| File | For |
-| --- | --- |
-| `tf2_mvm.apworld` | The official Archipelago app. |
-| `tf2_archipelago.smx` | A SourceMod server the launcher and compose file don't manage. |
-| `tf2-defender-bots.zip` | The bots for that same server. Unzip into `tf/`. |
-| `meta.json`, `items.json`, `missions.json` | The item and check tables, for reference. |
-
-## Checking what you downloaded
-
-**`SHA256SUMS`** is attached to this release. It holds the hash of every file
-here, computed by the workflow that built them.
-
-```powershell
-Get-FileHash tf2ap.exe -Algorithm SHA256    # Windows
-```
-
-```sh
-sha256sum -c SHA256SUMS --ignore-missing    # Linux
-```
-
-Each binary carries a signed record of the commit and the workflow that built
-it:
-
-```sh
-gh attestation verify tf2ap.exe --repo m-this/tf2-archipelago
-```
-
-The binaries are scanned on VirusTotal, and the reports are linked at the end of
-these notes. Expect a few heuristic detections and no named malware family. The
-source is all in the repository, and `make launcher` rebuilds the exe on your
-own machine.
-
-## Code signing policy
-
-Free code signing for open source projects, provided by
-[SignPath.org](https://signpath.org), with a certificate from the
-[SignPath Foundation](https://signpath.org).
-
-&gt; [!WARNING]
-&gt; The application is open, not granted. Nothing is signed yet: `tf2ap.exe` ships
-&gt; unsigned, and Windows warns about it until that changes.
-
-
-## What's Changed
-* fix(ci): only look at Windows releases when watching for SigMod by @m-this in https://github.com/m-this/tf2-archipelago/pull/317
-* fix(apworld): keep a place for the ticket to the next mission by @m-this in https://github.com/m-this/tf2-archipelago/pull/318
-* fix(apworld): redraw a mission when the start is too short by @m-this in https://github.com/m-this/tf2-archipelago/pull/319
-* fix(apworld): do not count medal checks as room for unlocks by @m-this in https://github.com/m-this/tf2-archipelago/pull/320
-* chore(release): v1.18.17 by @m-this in https://github.com/m-this/tf2-archipelago/pull/321
-
-
-**Full Changelog**: https://github.com/m-this/tf2-archipelago/compare/v1.18.16...v1.18.17
-
-## VirusTotal
-
-- [`tf2ap.exe`](https://www.virustotal.com/gui/file-analysis/ZGJiMjg0ZjgwNTFjNTA4MWMwZTNhYjhhZjgyMzYyNjg6MTc5ODMxMTQ3Ng==/detection)
-- [`tf2ap-linux-amd64`](https://www.virustotal.com/gui/file-analysis/ZTk1NDNiYjlkMzNiM2Y0Mzk1OGI3NTJiYjMxMjJmOGY6MTc5ODMxMTQ3OA==/detection)
-</content>
-    <link href="https://github.com/m-this/tf2-archipelago/releases/tag/v1.18.17"/>
-  </entry>
   <entry>
     <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha2</id>
     <title>Crash Team Racing v0.4.0a2</title>
@@ -1068,6 +842,29 @@ Most of this project's code and docs were written with Claude and tested by hand
     <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.0"/>
   </entry>
   <entry>
+    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha5</id>
+    <title>Crash Team Racing v0.4.0a5</title>
+    <updated>2026-12-29T02:00:50+00:00</updated>
+    <author>
+      <name>Dowlle</name>
+    </author>
+    <content>## Discord | ALPHA 5 • TESTING ONLY
+
+[Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E). Back up your saves and extract the Windows or Linux package into a new folder. Both include Play Solo and the matching APWorld.
+
+Alpha5 updates CTR Expanded. If you saw partially hidden turbo pads, please try Turbo Track, Sewer Speedway or Hot Air Skyway again and tell us which race mode you used. We'd also like to know whether the exhaust turns blue at Blue Fire speed on Dingo Canyon and Cortex Castle.
+
+If generation failed with a FillError, retry your YAML with the bundled APWorld. Existing rooms keep their item placements.
+
+This build also updates custom track finish cameras, local settings after leaving an AP room and song durations in the music catalogue.
+
+The North Bowl finish crash remains open. If the game closes, keep `CTR Archipelago.log`. After one restart, copy `CTR Archipelago.previous.log` before launching again.
+
+[CTR release history on AP-Pie](https://ap-pie.com/ctr/releases/0-4-0)
+</content>
+    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha5"/>
+  </entry>
+  <entry>
     <id>https://github.com/AAces17/EquilinoxAPClient/releases/tag/0.2.3</id>
     <title>Equilinox v0.2.3</title>
     <updated>2026-12-29T02:55:54+00:00</updated>
@@ -1132,5 +929,134 @@ Fix a crash in world generation when item link is used.</content>
     <content>## Mod&#13;
 - Fixed an issue with some festival locations not showing up in the Jojapocalypse shop depending on your DR settings, due to an identifier being wrongly capitalized</content>
     <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/pkolb-dev/Archipelago/releases/tag/2.1.0</id>
+    <title>The Legend of Dragoon v2.1.0</title>
+    <updated>2026-12-29T15:47:36+00:00</updated>
+    <author>
+      <name>pkolb-dev</name>
+    </author>
+    <content>## What's Changed&#13;
+* Legend of Dragoon: Re-enable Goods Locations by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/69&#13;
+* Legend of DragoonUtilize Progressive Spirit instead of separate items by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/72&#13;
+* Bugfix/add divine dragoon to all goals by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/73&#13;
+* Options: Remove "OFF" from options; just use regular Deathlink option by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/74&#13;
+* LoD: rework to use dynamic location IDs by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/75&#13;
+* LoD: Implement CharacterSanity (plus lloyd) by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/77&#13;
+* Legend of Dragoon: Rework determinism by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/78&#13;
+* LoD: Fuzzer Fixes by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/79&#13;
+* LoD: Bugfix/additions and lloyd items by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/80&#13;
+* Locations: Add chest data by @Zdera21 in https://github.com/pkolb-dev/Archipelago/pull/82&#13;
+* Lod: Implement Chests by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/84&#13;
+* Sync to 6.8.0 by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/85&#13;
+* Lod release/2.1 by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/76&#13;
+* Merge pull request #3 from Zdera21/restore/release-2.1 by @Zdera21 in https://github.com/pkolb-dev/Archipelago/pull/90&#13;
+* LoD: Add toggle for phantom ship puzzle chest by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/92&#13;
+* Fixes from playtest round 3 by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/95&#13;
+* Legend of Dragoon: Release 2.1 by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/91&#13;
+&#13;
+## New Contributors&#13;
+* @Zdera21 made their first contribution in https://github.com/pkolb-dev/Archipelago/pull/82&#13;
+&#13;
+**Full Changelog**: https://github.com/pkolb-dev/Archipelago/compare/2.0.0...2.1.0</content>
+    <link href="https://github.com/pkolb-dev/Archipelago/releases/tag/2.1.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.7.0-beta.async</id>
+    <title>Yo-kai Watch 1 v0.7.0b0</title>
+    <updated>2026-12-29T15:56:20+00:00</updated>
+    <author>
+      <name>AntOne147C</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/AntOne147C/YokaiWatch1-Archipelago/compare/v0.6.0-beta...v0.7.0-beta.async&#13;
+&#13;
+### **v0.7.0-beta: daily fights, Swap Everywhere and a Food Shop**&#13;
+&#13;
+&gt; **Every player of a room needs 0.7.0**: update the apworld, restart the Launcher, and generate a new seed. A seed made with 0.6.x plays on, without what is below.&#13;
+&#13;
+---&#13;
+&#13;
+### **New options**&#13;
+- **`swap_everywhere`** (default on): swap the Yo-kai of your team from the menu anywhere, not only at home or by Eyepo. **Swap is never greyed out.**&#13;
+- **`food_shop`** (default off): **Jungle Hunter** (Uptown Springdale) sells every food of the game at its base-game price. Its trading counter becomes a shop (no more bug trades), and both counters sell the same list, Black Syrup and Getaway Plush included.&#13;
+- **`daily_fights_rescue`** (default on): with YSpR, the Yo-kai the shuffle left with **no way at all** go into the daily fights first, so that as many Medallium entries as possible can be filled.&#13;
+&#13;
+---&#13;
+&#13;
+### **The daily fights**&#13;
+- **The nine daily fights are in logic**: Awevil, Corptain, Skreek, Grainpa and the five Orenyan. Each one counts with its own way in:&#13;
+  - **Corptain**: the museum man on 2F by day, and Watch rank S;&#13;
+  - **Skreek**: the two Bird Collection quests and Get the Ball Back (they move Byrd House's bookcase);&#13;
+  - **Awevil**: the Waterway's levers, up to its arena;&#13;
+  - **Grainpa**: Hungry Pass and Watch rank S;&#13;
+  - **The Orenyan**: by day on their map, **while you hold their Bell** (the Museum Ticket too for Dianyan).&#13;
+- **The five Bells are Archipelago items**, progression with Medallium Sanity.&#13;
+- **Their Yo-kai always befriend you**, wherever you meet them.&#13;
+- **With YSpR, they put up other Yo-kai**, drawn for the seed.&#13;
+- **A hint on that Yo-kai's entry gives every condition and the route**. Example: "needs the Ruby Bell (it only stands while the Bell is held)", "talk to the man on the museum's 2F by day", "Watch rank S".&#13;
+&#13;
+---&#13;
+&#13;
+### **Yo-kai**&#13;
+- **Evolved forms carry a ★** before their name in the game ("★Baddinyan"), with `pairs_at_level_20` and `random_targets` alike. A Yo-kai that still evolves has no mark.&#13;
+&#13;
+---&#13;
+&#13;
+### **Boss Randomization**&#13;
+- **Dr. Maddiman's fight takes any boss**: it was held to three bosses before.&#13;
+&#13;
+---&#13;
+&#13;
+### **Randomize Warp**&#13;
+- **The Side House and its attic are one house**: no shuffled door lands in the attic any more, which could drop you outside the map.&#13;
+&#13;
+---&#13;
+&#13;
+### **Items**&#13;
+- **The Ultra Det. Badge is useful, not progression, without Quest Sanity**: no check waits on it then.&#13;
+&#13;
+---&#13;
+&#13;
+### **PopTracker**&#13;
+- **Each daily fight is a square** on its spot, "Skreek (Daily fight)", in logic with its own conditions, ticked when the entry of its Yo-kai is done. Your seed's own pack names that Yo-kai: **"Skreek (Daily fight) : Mochismo"**.&#13;
+- **The Bells** are on the items' quest row.&#13;
+&#13;
+---&#13;
+&#13;
+### **Upgrading**&#13;
+- Drop the new `yokai_watch_1.apworld` on the Launcher and restart it, then generate a new seed.&#13;
+- Each player opens their own `.apyw1` with the client (**Open Patch**), restarts Azahar, and puts their own `..._PopTracker.zip` in PopTracker's packs folder if they got one.&#13;
+</content>
+    <link href="https://github.com/AntOne147C/YokaiWatch1-Archipelago/releases/tag/v0.7.0-beta.async"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.1</id>
+    <title>Kingdom Hearts III v2.3.1</title>
+    <updated>2026-12-29T17:05:29+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>After updating, open **KH3 Config** and run **Patch Game** to get the latest fixes.&#13;
+&#13;
+## KH3 Client&#13;
+&#13;
+- On Linux, you can now use Melody of Memory through the native Epic Games Launcher. Launch MoM once through Epic and close it, then detect **MoM Dir** and click **Install MoM Mod**. You can still select a Heroic install manually.&#13;
+&#13;
+## KH0.2&#13;
+&#13;
+- Fixed a chest behind red thorns in the Forest of Thorns showing as reachable before you unlocked Magic. This applies to newly generated seeds.&#13;
+- You can target the head at half HP or less&#13;
+&#13;
+## Bug fixes&#13;
+&#13;
+- Fixed an issue where swapping characters in the Monstropolis Tank Yard could make the Unversed disappear.&#13;
+- Fixed an issue where DeathLink could miss Sora's Game Over if you picked Retry right away.&#13;
+&#13;
+## Performance&#13;
+&#13;
+- Reduced how much work the game does each frame for the minimap, large map and Garden of Assemblage portals.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.1"/>
   </entry>
 </feed>
