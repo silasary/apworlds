@@ -22,4 +22,4 @@ The chest gives nothing of its own. Its pop-up names the item and the player it 
 
 ## What happens when the player receives an item?
 
-The mod adds it to your game and shows it in its item feed at the bottom right of the screen.
+The mod adds it to your game and shows it in its item feed at the bottom right of the screen. A trap waits for your next battle, where an enemy casts it on your party.

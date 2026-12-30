@@ -10,12 +10,16 @@ he fights off his old foes along the way.
 
 
 ## Downloads
-- <a href="https://github.com/vgm5/Night_Of_100_Frights_ap_world/releases/download/Release_1_4_3/no100f.apworld">Latest Version (1.4.3)</a>
+- <a href="https://github.com/vgm5/Night_Of_100_Frights_ap_world/releases/download/Release_1_5_0/no100f.apworld">Latest Version (1.5.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Scooby-Doo! Night of 100 Frights">English</a>
+- <a href="en_Scooby-Doo_Night_of_100_Frights">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to playing the Scooby-Doo! Night of 100 Frights Randomizer.
+
+- <a href="setup_en">English by vgm5</a>
 

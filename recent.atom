@@ -2,134 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-29T18:21:02.356070+00:00</updated>
+  <updated>2026-12-30T00:18:30.969006+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha2</id>
-    <title>Crash Team Racing v0.4.0a2</title>
-    <updated>2026-12-26T19:13:59+00:00</updated>
-    <author>
-      <name>Dowlle</name>
-    </author>
-    <content>## Discord | ALPHA 2 • TESTING ONLY
-
-**This is an early test build. Bugs may block progression, and saves may stop working in later builds.** [Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E).
-
-Extract into a **new folder**. Both platform downloads include Play Solo and the matching APWorld.
-
-### Fixed since alpha1
-
-- Rooms with a Cortex Vortex Relic Race were refused, even with the bundled track. This also hit most Trophy Hunt seeds. A room you made with alpha1 works in this version.
-- Most seeds that stopped with a FillError now generate. If hardly any check is open at the start, you begin with your first Boost.
-- The track list showed the bundled Cortex Vortex as 1.1.5. It is 1.2.0.
-- Play Solo lists the bundled Cortex Vortex again, and you can make a new seed from a saved room that has it.
-
-### Known issues
-
-- A FillError can still happen, but very rarely. Generate again with a new seed.
-- If Enter closes the Archipelago form and your text is gone, use numpad Enter or a controller.
-- If a track collection you saved in alpha1 shows Cortex Vortex as missing, add the track again.
-- The three new crystal arenas have only had automated test drives. Tell us if a crystal is hard to reach or a time limit feels wrong.
-
-New in 0.4.0? See the [alpha1 notes](https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha1).
-</content>
-    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.6</id>
-    <title>Playrooms v0.4.6.post2</title>
-    <updated>2026-12-26T19:40:07+00:00</updated>
-    <author>
-      <name>IncidiousJacob</name>
-    </author>
-    <content>Version 0.4.6&#13;
-&#13;
-Backwards compatible with older apworlds&#13;
-Requires basegame 1.0.5 or newer&#13;
-&#13;
-Added:&#13;
-- Waiting room hallway locks: Left, Centre, and Right&#13;
-&#13;
-Bugfixes:&#13;
-- Fixed scare traps not triggering correctly&#13;
-- Fixed a bug that made the player lose all items they received in a day if they die. The mod will now resync it's items with the server when  loading back in after dying&#13;
-- Locked the slides in poolroom from being used before centre pool is unlocked, as doing so would trap you in the pool&#13;
-- Added a 3 second grace period to the Susanne Trap, giving the player a chance to stop running before she will start her chase sequence, she will also issue a warning, i recommend not running when she's around.&#13;
-</content>
-    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.4.6"/>
-  </entry>
-  <entry>
-    <id>https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.0</id>
-    <title>Marble It Up! Ultra v0.4.0.post2</title>
-    <updated>2026-12-26T23:50:38+00:00</updated>
-    <author>
-      <name>KitLemonfoot</name>
-    </author>
-    <author>
-      <name>thearst3rd</name>
-    </author>
-    <content>**NOTABLE:** Added Checkpointsanity! You may choose if every level checkpoint is a check. There are three modes to this option:&#13;
-- `locations_only`: Only adds the Checkpoints as locations. Respawning is not affected.&#13;
-- `items_per_chapter`: Adds "Checkpoint Access" useful items that enable respawning at checkpoints across an entire chapter.&#13;
-- `items_per_level`: Adds "Checkpoint Access" useful items that enable respawning at checkpoints from level-to-level.&#13;
-&#13;
-**NOTABLE:** You can now choose how many levels in the final chapter are needed to goal! This can range from just 1 to all 12.&#13;
-- This applies to both arcs; if you play with both simultaneously, you will need to complete that amount of levels in both goal arcs.&#13;
-- You can also choose if you would like the levels to be chosen from the bottom of the list of levels (similar to how it is now), or chosen randomly.&#13;
-- Completion of goal levels is *not* affected by `!collect` or `!send_location`: a goal level will show up as light blue if it has not been completed yet, and grey if it has.&#13;
-- The levels needed to goal will be written to the multiworld's spoiler.&#13;
-&#13;
-**NOTABLE:** Added YAML-less Universal Tracker support.&#13;
-&#13;
-**GENERAL:** `Sugar Rush` no longer requires Boost for base completion.&#13;
-**CLIENT:** Made acquisition of Blast a little less fussy.&#13;
-&#13;
-**NOTE:** If you are upgrading from v0.3.0 or earlier, *you will need to fully reinstall the mod*. You can do this by deleting the ArchipelagoMIUU folder in `Marble It Up!/Mods/` folder, then extracting the contents of `ArchipelagoMIUU_v0.4.0.zip` to the `Mods` folder.</content>
-    <link href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.4-beta</id>
-    <title>Dicey Dungeons v0.8.4b0</title>
-    <updated>2026-12-27T01:46:05+00:00</updated>
-    <author>
-      <name>Fylcoast</name>
-    </author>
-    <content>## What's Changed&#13;
-- Backstage location removed when not needed for goal (prevent world generation warnings with Full accessibility)&#13;
-&#13;
-&#13;
-**Full Changelog**: https://github.com/Fylcoast/AP_diceydungeons/compare/v0.8.3-beta...v0.8.4-beta</content>
-    <link href="https://github.com/Fylcoast/AP_diceydungeons/releases/tag/v0.8.4-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha3</id>
-    <title>Crash Team Racing v0.4.0a3</title>
-    <updated>2026-12-27T02:40:24+00:00</updated>
-    <author>
-      <name>Dowlle</name>
-    </author>
-    <content>## Discord | ALPHA 3 • TESTING ONLY
-
-[Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E). This is an early test build. Bugs can block progress. Keep a backup of your saves.
-
-Extract into a **new folder**. The Windows and Linux downloads include Play Solo and the matching APWorld.
-
-### Changes since alpha2
-
-- Fixed a crash when changing racers or entering another event after Purple Gem Cup.
-- Fixed queued voice lines playing as the previous racer after a switch.
-- Fixed explosions hitting karts on the far side of Cortex Vortex.
-- The client now keeps the previous session log. If you restart after a crash, save `CTR Archipelago.previous.log` before launching again.
-
-Thanks to DeadmenShiro for the crash reports and the Penta voice example. We’re still investigating a separate report at the end of The North Bowl.
-
-[Full release notes](https://beta.ap-pie.com/ctr/releases)
-</content>
-    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha3"/>
-  </entry>
   <entry>
     <id>https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.1</id>
     <title>New Super Mario Bros. DS v0.6.1</title>
@@ -931,6 +808,29 @@ Fix a crash in world generation when item link is used.</content>
     <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.3"/>
   </entry>
   <entry>
+    <id>https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.2</id>
+    <title>Blue Prince v0.2.2</title>
+    <updated>2026-12-29T06:26:13+00:00</updated>
+    <author>
+      <name>deefdragon</name>
+    </author>
+    <author>
+      <name>BatmenzDW</name>
+    </author>
+    <content># Important: this APWorld uses AP 0.6.8, make sure you are on that version or later&#13;
+&#13;
+## Patch Notes:&#13;
+New Features:&#13;
+- Workshop Sanity now implemented: Location checks for picking up the crafted contraptions and Items that are required to do the crafts.&#13;
+- Tracker Map Tab: UT map. Has Directory, The Grounds, and Underground.&#13;
+    - Current Limitations: &#13;
+        - Entrance Hall, Antechamber, and Room 46 will all show greyed out.&#13;
+        - Items will show in grey when not recieved, blue when recieved.&#13;
+&#13;
+As this is an Alpha, expect issues and please report them when you encounter them on GitHub Issues or in the appropriate Discord Channel/Thread.</content>
+    <link href="https://github.com/BatmenzDW/Archipelago/releases/tag/v0.2.2"/>
+  </entry>
+  <entry>
     <id>https://github.com/pkolb-dev/Archipelago/releases/tag/2.1.0</id>
     <title>The Legend of Dragoon v2.1.0</title>
     <updated>2026-12-29T15:47:36+00:00</updated>
@@ -1058,5 +958,136 @@ Fix a crash in world generation when item link is used.</content>
 - Reduced how much work the game does each frame for the minimap, large map and Garden of Assemblage portals.&#13;
 </content>
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.2</id>
+    <title>Kingdom Hearts III v2.3.2</title>
+    <updated>2026-12-29T18:11:01+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## KH3 Client
+
+- **Patch Game** now checks the contents of UE4SS.dll, dwmapi.dll and the Garden of Assemblage pak every time you run it. This fixes an issue where it could miss a damaged file if its size and timestamps stayed the same.
+- The client also checks both DLLs after copying them into the game folder.
+- **Install MoM Mod** now unpacks MelonLoader directly from the copy it verified.&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.1</id>
+    <title>Final Fantasy Resonance v1.2.1</title>
+    <updated>2026-12-29T22:02:32+00:00</updated>
+    <author>
+      <name>wrjones104</name>
+    </author>
+    <content>This is the second tester build on the 1.2 line. v1.1.7 is still the stable version. Traps are in! I've been playing through a seed with them, and they've been a lot of fun. There's also a new page in the menus that shows your level checks (with shuffled skills on), and you can peek into the locked chests in the Oblivion Palace.&#13;
+&#13;
+### Downloads&#13;
+&#13;
+| File | Description |&#13;
+|---|---|&#13;
+| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.2.1, build `75d6c137`) |&#13;
+| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.2.1, build `5848bdbf`) |&#13;
+| `Final Fantasy Resonance.yaml` | Template player YAML with default options (asks for world `1.2.1` and Archipelago `0.6.8`) |&#13;
+| `ffr_poptracker_maps_1.1.6.zip` | PopTracker pack, beta (the same file as in v1.1.6) |&#13;
+&#13;
+### Install and upgrade&#13;
+&#13;
+- Use the mod and the apworld from this release together. The mod logs `version 1.2.1 (build 75d6c137)` to `UE4SS.log` when it loads, and the client prints `world version 1.2.1 (build 5848bdbf)` when it starts.&#13;
+- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
+- You should be able to keep playing the seed you're on. The client will mention that it came from another build. Traps need a new seed.&#13;
+- **Check your yaml before you roll a new seed.** Two defaults changed:&#13;
+&#13;
+  | Option | Was | Now |&#13;
+  |---|---|---|&#13;
+  | `trap_chance` | not in v1.2.0 | 5 |&#13;
+  | `final_boss_fragments` | 25 | 30 |&#13;
+&#13;
+  If you don't want traps, add `trap_chance: 0`.&#13;
+- The new template yaml asks for Archipelago 0.6.8. If you or your host are still on 0.6.7, change `version: 0.6.8` near the top to `0.6.7`. The apworld works with both.&#13;
+- If you already have the v1.1.6 tracker pack, keep it.&#13;
+- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
+&#13;
+### Traps&#13;
+&#13;
+- `trap_chance` is the percent of your filler that turns into traps. At the default of 5 you get about 8 in a normal seed, or about 20 with Librasanity on.&#13;
+- When you receive one, an enemy casts it on your party in your next battle. Bosses do it too. A banner names the trap and who sent it, like "Trap from Alice: Slowga".&#13;
+- You get one trap per battle at most. If you have more, they wait their turn, even if you close the game. Loading an older save doesn't bring back a trap that already went off.&#13;
+- There are twelve: Bad Breath, Berserk, Blind, Confusion, Debrave, Defaith, Deprotect, Deshell, Poison, Silence, Sleep and Slow. `trap_weights` has a line for each one, so you can make some more common or set the ones you hate to 0.&#13;
+- Traps are baked into the seed when you generate it. You can't turn them off later.&#13;
+&#13;
+### Also new&#13;
+&#13;
+- With `shuffle_party_skills` on, a character's skills menu has a new **Checks** entry under Limit Bursts. It lists each level and the item you'll send when you reach it.&#13;
+- Locked chests in the Oblivion Palace show the item they hold when you look at them, like in the base game. They used to say 0 gil.&#13;
+- `exclude_rare_scans` is a new Librasanity option. It's on by default, and keeps filler on the eight enemies that hardly ever show up. Turn it off if you like the hunt, but then one of them could hold something you need.&#13;
+- With DeathLink set to Knockdown, a death you got outside a battle now hits on the first enemy's turn in the next one. Before, it could miss that battle and come in a later one.&#13;
+- I shortened some of the option descriptions in the yaml.&#13;
+&#13;
+### Please test&#13;
+&#13;
+- How do 5% traps feel? Too many, too few? Are any of the twelve too mean, or do any not do much?&#13;
+- Is 30 fragments a good number for the last climb in the Crystal Tower?&#13;
+- Open **Checks** for Nichol, who has the longest list. Is the last row inside the window?&#13;
+- If you play Librasanity, does every enemy show up? If one never shows up, tell me its name and how long you looked.&#13;
+- If you try `exclude_rare_scans: false`, let me know how long the rare ones took you.&#13;
+- Send `UE4SS.log` for anything odd.&#13;
+&#13;
+### Known issues&#13;
+&#13;
+- The tracker pack doesn't know the Librasanity checks yet. They count in its "Done" total, but they aren't on a map or in the "In logic" number. An updated pack comes later on the 1.2 line.&#13;
+- With `librasanity_libra: item`, how long you wait for Libra depends on where the item lands. If you want it early, use Archipelago's `early_items` in your yaml.&#13;
+- The **Checks** page still has the game's "SKILL LIST" heading. It doesn't list the six skills Lid gets from the Mechabo quests, because they have no level.&#13;
+- On a new game that starts at Dirnado, no random battles come on the world map until you walk into a town and back out, or save and load.&#13;
+- If you turn on a lot of shuffles but very few checks, generation can stop with "Turn off a shuffle option". Turn on more checks or turn off a shuffle.&#13;
+- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They're back as soon as you leave the screen.&#13;
+- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
+- The three Mog Tag quests, Aileen's Forge, the merchant ships and the skill checks are in the tracker's lists and have no pin on a map. With an older seed, the tracker may list checks that seed doesn't have.&#13;
+- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
+- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
+- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
+- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
+&#13;
+Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
+    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.2-alpha</id>
+    <title>Sonic Unleashed v0.2.2a0</title>
+    <updated>2026-12-29T22:10:06+00:00</updated>
+    <author>
+      <name>TwinklePillar</name>
+    </author>
+    <content># Changelog&#13;
+- Achievements no longer trigger&#13;
+- Added a toggle for offline item notifications&#13;
+- Added a toggle for offline trap activations&#13;
+- Ice Traps and Electrocution Traps no longer try to activate when one is already active&#13;
+- Traps no longer activate if you aren't controlling Sonic&#13;
+&#13;
+# Bug Fixes&#13;
+- Fixed Yasmine's missions not sending&#13;
+- "Happy Birthday" now requires "Kitchen Lab" to be in logic&#13;
+- "No Appointment" and "Which One?" now require Empire City Dictionary&#13;
+- Fixed the save file not loading properly&#13;
+- The DLC Message no longer appears when connecting&#13;
+&#13;
+Compatible with v0.2.1-alpha and v0.2.0-alpha</content>
+    <link href="https://github.com/TwinklePillar/Unleashed-Archipelago/releases/tag/v0.2.2-alpha"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.56</id>
+    <title>Mental Omega v1.56.0</title>
+    <updated>2026-12-29T22:33:04+00:00</updated>
+    <author>
+      <name>Mental Omega Randomizer contributors</name>
+    </author>
+    <content>- Removed Conscripts and duplicate Flak Troopers from player production in Peace Treaty. The scripted reinforcement drops now use GIs and Knightframes.
+- Fixed Great Beyond so Epsilon Cloning Vats require their own unlock. Soviet Cloning Vats still support two builds once the capacity reward is earned.
+- Fixed Grid Mode’s hide option so unfinished victory targets stay hidden in the grid, search, and mission details. Imported visibility settings now apply immediately.
+- Disabled randomized enemy buffs in Blood Rage.
+</content>
+    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.56"/>
   </entry>
 </feed>
