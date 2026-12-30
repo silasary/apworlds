@@ -1,0 +1,59 @@
+{
+  "authors": [
+    "Yoshi MCF"
+  ],
+  "game": "BATTLETECH",
+  "github": "https://github.com/YoshiMCF/BattleTechArchipelago",
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
+  "versions": {
+    "0.1.0": {
+      "created_at": "2026-12-19T22:04:48Z",
+      "description": "Initial release of BattleTech Archipelago.\r\n\r\nThe intention of this release is primarily to get the release scripts working. This should be playable from start to finish, although several locations and items are still unimplemented.\r\n\r\nSetup instructions and known issues will come later.",
+      "download_url": "https://github.com/YoshiMCF/BattleTechArchipelago/releases/download/0.1.0/battletech.apworld",
+      "has_manifest": true,
+      "hash_sha256": "907e31635b17b22e0a53a25d9e0d26d38128fcb01f8b0fbddb8ca85356d65ecc",
+      "html_url": "https://github.com/YoshiMCF/BattleTechArchipelago/releases/tag/0.1.0",
+      "minimum_ap_version": "0.6.8",
+      "size": 21864,
+      "source_url": "https://api.github.com/repos/YoshiMCF/BattleTechArchipelago",
+      "tag": "0.1.0",
+      "title": "BTAP 0.1.0, APWorld 0.1.0",
+      "version_simple": "0.0.0",
+      "world_version": "0.0.0"
+    },
+    "0.1.1": {
+      "created_at": "2026-12-24T23:12:54Z",
+      "description": "This is the alpha release of BattleTech Archipelago. While I would appreciate any time other people have to help test this mod, feel free to wait until the beta. For that release, all of the known issues below will be resolved. It will also make much more sense to write up feedback concerning how fun the mod is at that point, in addition to testing its functionality.\r\n\r\nPlease read [INSTALL.md](https://github.com/YoshiMCF/BattleTechArchipelago/blob/main/INSTALL.md) for installation instructions.\r\n\r\n# Known Issues\r\n## General\r\n* If you load a non-Archipelago game while the Archipelago mod is active, then save, your save file will be stuck with requiring the Archipelago mod in the future. It will not have any Archipelago items or locations attached to it, so you will lose all of your pilot skills, Argo upgrades, etc. You can fix this using the [BattleTech Save Editor](https://discourse.modsinexile.com/t/battletech-save-editor/710).\r\n* Similarly, you can start a new game without attaching it to an Archipelago server, which will cause similar issues.\r\n* Career mode and Versus mode are also not disabled, though they should be. Don't try those with the mod enabled, either.\r\n* There is currently no way to change your login information including the connection port number.\r\n* The connection window may act weird and stop working if you access other parts of the main menu.\r\n* When setting your Archipelago options, there are no difficulty levels. The default is approximately medium-hard. I would recommend increasing your starting tonnage limits.\r\n* If you choose the random starting mechs option, there's no guarantee you'll get one mech that fits in each slot in terms of tonnage.\r\n* Compatibility with other mods is untested and likely to cause issues.\r\n\r\n## Items\r\n* The following items are not yet implemented and will not show up:\r\n    * High spirits\r\n    * Black market access/discounts\r\n    * Normal and Archipelago shop discounts\r\n    * CASE (All mechs come with free integrated CASE, just like the base game)\r\n    * Bonus resolve per kill\r\n\r\n## Locations\r\n* To make up for currently unimplemented locations and the lack of a tuning pass, there are far more salvage locations than there should be.\r\n* Some locations such as completing a certain number of a certain type of mission have no in-game notification.\r\n* The following locations are not yet implemented:\r\n    * Optional objectives",
+      "download_url": "https://github.com/YoshiMCF/BattleTechArchipelago/releases/download/0.1.1/battletech.apworld",
+      "has_manifest": true,
+      "hash_sha256": "ea3b19aca35aec4470c3186a49b096ff622c2d8d1968af320ab50fc4f65bef45",
+      "html_url": "https://github.com/YoshiMCF/BattleTechArchipelago/releases/tag/0.1.1",
+      "minimum_ap_version": "0.6.7",
+      "size": 21919,
+      "source_url": "https://api.github.com/repos/YoshiMCF/BattleTechArchipelago",
+      "tag": "0.1.1",
+      "title": "BTAP 0.1.1, APWorld 0.1.1",
+      "version_simple": "0.1.1",
+      "world_version": "0.1.1"
+    },
+    "0.2.0": {
+      "created_at": "2026-12-29T02:07:58Z",
+      "description": "This is an alpha release of BattleTech Archipelago. While I would appreciate any time other people have to help test this mod, feel free to wait until the beta. For that release, all of the known issues below will be resolved. It will also make much more sense to write up feedback concerning how fun the mod is at that point, in addition to testing its functionality.\r\n\r\nPlease read [INSTALL.md](https://github.com/YoshiMCF/BattleTechArchipelago/blob/main/INSTALL.md) for installation instructions.\r\n\r\n# Changes since 0.1.1\r\n* Added High Spirits item\r\n* Added secondary objective locations\r\n* Due to the addition of items and locations, this version is not backwards compatible with previous versions.\r\n* Fixed a bug where rare contracts (Attack/Defend, Fire Mission aka place beacons) required completing 5 missions of that type for a reward, rather than 1 or 2\r\n* The connection window is now hidden when accessing other parts of the main menu (mods, load game, etc.)\r\n* The connection port can be changed from the connection notification window\r\n\r\n# Known Issues\r\n## General\r\n* (Newly discovered in 0.2.0) Receiving a weapon cache from completing contracts or secondary objectives may cause a soft lock. Quit and reload your game to continue.\r\n* If you load a non-Archipelago game while the Archipelago mod is active, then save, your save file will be stuck with requiring the Archipelago mod in the future. It will not have any Archipelago items or locations attached to it, so you will lose all of your pilot skills, Argo upgrades, etc. You can fix this using the [BattleTech Save Editor](https://discourse.modsinexile.com/t/battletech-save-editor/710).\r\n* Similarly, you can start a new game without attaching it to an Archipelago server, which will cause similar issues.\r\n* Career mode and Versus mode are also not disabled, though they should be. Don't try those with the mod enabled, either.\r\n* There is currently no way to change your login information including the connection port number.\r\n* The connection window may act weird and stop working if you access other parts of the main menu.\r\n* When setting your Archipelago options, there are no difficulty levels. The default is approximately medium-hard. I would recommend increasing your starting tonnage limits.\r\n* If you choose the random starting mechs option, there's no guarantee you'll get one mech that fits in each slot in terms of tonnage.\r\n* Compatibility with other mods is untested and likely to cause issues.\r\n\r\n## Items\r\n* The following items are not yet implemented and will not show up:\r\n    * Black market access/discounts\r\n    * Normal and Archipelago shop discounts\r\n    * CASE (All mechs come with free integrated CASE, just like the base game)\r\n    * Bonus resolve per kill\r\n\r\n## Locations\r\n* Some locations such as completing a certain number of a certain type of mission have no in-game notification.",
+      "download_url": "https://github.com/YoshiMCF/BattleTechArchipelago/releases/download/0.2.0/battletech.apworld",
+      "has_manifest": true,
+      "hash_sha256": "f4b153834ccd8a1cd8d2e669b979f35c51f3bd8bee1935ba780f1672f17a4d48",
+      "html_url": "https://github.com/YoshiMCF/BattleTechArchipelago/releases/tag/0.2.0",
+      "minimum_ap_version": "0.6.7",
+      "size": 22018,
+      "source_url": "https://api.github.com/repos/YoshiMCF/BattleTechArchipelago",
+      "tag": "0.2.0",
+      "title": "BTAP 0.2.0, APWorld 0.2.0",
+      "version_simple": "0.2.0",
+      "world_version": "0.2.0"
+    }
+  }
+}
