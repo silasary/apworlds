@@ -33,9 +33,24 @@ If you skate into an area you don't have yet, Corn stops you and sends you back 
 - Filler: Spray Can Refill and Health Refill, which top up your cans or health the moment they arrive, and Hint Points
   (10% of the filler by default, Hint Points Items). Each Hint Points item is worth a quarter of a hint (Hint Points
   Value) in the JSRF Unleashed tracker's Hints page, on top of the points Archipelago gives for your checks.
+- Progressive Health and Progressive Spray Cans, if the Upgrades options turn them on (see below).
 - Traps, if the Traps options turn them on: Spray Can Spill, Death's Door, Auto Boost, Leaky Cans, Backwards Day,
   Butterfingers and Speed Limit. A trap waits until you have been skating in an area for a moment. None of them can
   cause a game over or a Death Link.
+
+## Health and spray cans
+
+Every character has the same health (110) and holds the same number of spray cans (30), the game's own amounts, so
+who you play is only a look.
+
+- **Progressive Health** (an option): you start with 10% of your health (11), and 4 Progressive Health items each take
+  you to the next 25%: 28, 55, 83, then 110. The whole health bar is 110: your max is its dark part, and what you
+  haven't unlocked yet shows grey, so the bar grows as you find them. You only count as hurt (the tired moves and the
+  warning) below a fifth of your max. Each one also heals you by what it adds.
+- **Progressive Spray Cans** (an option): you start able to hold 10 cans, and 9 Progressive Spray Cans items each add
+  10: 20, 30, 40 ... 90, then 99, the most the can counter shows.
+
+They are useful items: no check needs them. The tracker shows what you have.
 
 ## What is the goal?
 

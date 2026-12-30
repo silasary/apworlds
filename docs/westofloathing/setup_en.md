@@ -14,9 +14,11 @@ To play West of Loathing with Archipelago, you need:
 The *Reckonin' at Gun Manor* DLC is required only when enabling its associated randomization option.
 
 ## Optional Software
-- Archipelago from the [Archipelago Releases Page](https://github.com/ArchipelagoMW/Archipelago/releases)
+
+Archipelago from the [Archipelago Releases Page](https://github.com/ArchipelagoMW/Archipelago/releases)
     * This provides access to various built-in tools, text client, and local generation and hosting
-- [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker)
+
+[Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases?q=Tracker)
     * If you installed Archipelago, you can use the Universal Tracker to see what you checks you still have!
 
 ## Installing the Archipelago mod

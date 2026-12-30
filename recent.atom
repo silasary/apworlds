@@ -2,52 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-30T06:20:10.892311+00:00</updated>
+  <updated>2026-12-30T12:16:27.245675+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.9</id>
-    <title>HoloCure v0.2.9</title>
-    <updated>2026-12-27T08:02:06+00:00</updated>
-    <author>
-      <name>PippleCultist</name>
-    </author>
-    <content># Improvements&#13;
-&#13;
-- Added randomization of main weapon/skills/special&#13;
-- Prevented the same popup from showing more than once&#13;
-- Added an option to hide completed locations&#13;
-- Fixed issue with not being able to connect if item level locations is disabled&#13;
-- Fixed issue with weapons/items not able to level up if there's not enough&#13;
-&#13;
-# Latest Holocure Version Tested: 0.7.1746645739</content>
-    <link href="https://github.com/PippleCultist/HoloCureArchipelagoMod/releases/tag/v0.2.9"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.6</id>
-    <title>Pokemon Black 2 and White 2 v0.2.0rc6</title>
-    <updated>2026-12-27T10:49:10+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Fixed `low_hp_music` and `gym_final_mon_music` silencing battle music instead of keeping the original track playing when disabled
-- Fixed PopTracker event tracking and switched DataStorage updates to additive update/or merges so reloads/crashes don't wipe tracker state
-- Fixed Zekrom/Reshiram flag collision with Drayden/Marlon
-- Fixed Iron/Iceberg Key flag collision with TM/HM Hunt and added reconnect resync
-- Fixed leaving the P2 Laboratory Plasma Frigate warping to Route 21 after beating Colress
-- Allowed APtransceiver Teleport to be used indoors and in caves
-- Moved item-based level-cap gating from gym entrances to Gym Leaders only, made `sphere_cap_milestones` monotonically non-decreasing, and fixed live level-cap sync crash
-- Added generation-logic Archipelago Events for future stuff and cleanliness
-- Pruned strictly post-Hall-of-Fame checks for Champion goals when `extra_logic` is `post_game_included` or `all`
-- Removed unnecessary Flash requirement from the Regis
-- Fixed bridge runner quest logic
-- Renamed Humilau couple location
-- Made set-based option ordering and skip_intro_gender deterministic and removed a duplicate key in location_rules.py
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.6"/>
-  </entry>
   <entry>
     <id>https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.2</id>
     <title>Cut the Rope v0.1.2</title>
@@ -1134,5 +1093,92 @@ Changed&#13;
 - Robot Vacuum Count 0 now removes the robot skills' checks and items.&#13;
 - The Centre Pool's walls are taller, so you can't jump over them.</content>
     <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.5.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.3</id>
+    <title>West of Loathing v1.0.3</title>
+    <updated>2026-12-30T08:36:40+00:00</updated>
+    <author>
+      <name>Xylen</name>
+    </author>
+    <author>
+      <name>TylerJG92</name>
+    </author>
+    <content># v1.0.3&#13;
+&gt; V1.0.3 of both the APWorld and Client are compatable with worlds generated with v1.0.0 and later. &#13;
+&gt;&#13;
+&gt; NOTE: This version of the APWorld does change how generation is handled. Please make sure to update your yaml template.&#13;
+&#13;
+## Client Changes:&#13;
+* Fixed a typo bug where `Tea Service (With Tea)` was not sending&#13;
+&#13;
+## APWorld Changes:&#13;
+* Removed UT Interpret Slot Data Implamentation as it was not needed.&#13;
+* Added item `Glass Eye` to DLC Only List:&#13;
+    * Was causing an item to fill that could not send to games without the DLC enabled leading to a "recieved item" popup that was empty.&#13;
+* Removed Items that are only needed on the Runaway Train quest from the pool unless the `Honey Jelly Bean` Is selected as a Norton Method.&#13;
+* Updated Yaml options for `Bridge Method` and `Norton Method` to now be a Set Option instead of multiple toggles.&#13;
+    * By default all options are selected and can be removed. &#13;
+    * `Random (Single)` and `Random (Multiple)` are also options for the methods that will choose either a single method or multiple methods (1 included).&#13;
+        * If no option is selected it will now default to selecting `Random (Single)` for that method&#13;
+        * If Either Random Option is selected they will override selected options. `Random (Multiple)` will be used if both random options are selected.</content>
+    <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.11a</id>
+    <title>Jet Set Radio Future v1.0.0.post12</title>
+    <updated>2026-12-30T10:59:49+00:00</updated>
+    <author>
+      <name>rvanmatre50</name>
+    </author>
+    <content>## JSRF Unleashed + Archipelago v1.11a&#13;
+&#13;
+A new **`jsrf.apworld`** and a new **JSRF Unleashed + Archipelago**, both **v1.11a**, now for **Windows and Android**: Play Offline, health and spray can upgrades, and the Android app. Update both. From this release on, the downloads carry the same version name as the apworld.&#13;
+&#13;
+### New: Android&#13;
+JSRF Unleashed with the Archipelago client built in now comes as an Android app: **JSRF-Unleashed-Archipelago-v1.11a.apk**.&#13;
+- It's the app **JSRF Archipelago**, for Android 10 or newer on a 64-bit (arm64) phone or tablet with OpenGL ES 3.0. It installs beside JSRF Unleashed if you have that too.&#13;
+- On the first start, pick your disc image (`.iso`), which it unpacks once, or copy the game's unpacked folder over USB to `Android/data/com.jumatt.jsrfunleashed.archipelago/files` and name it `game`.&#13;
+- The Connect screen opens by itself the first time. After that, everything is under the settings gear › **Archipelago**: Connect, Play offline, the tracker and Custom Graffiti (both full-screen over the game, which keeps running), Use this save and Disconnect.&#13;
+- Secure (`wss://`) connections use Android's own trusted certificates.&#13;
+&#13;
+### New: Play Offline&#13;
+**Archipelago › Play Offline…** (Android: settings gear › Archipelago › Play offline…) makes a seed for JSRF alone, right in the game: no server and no other players.&#13;
+- It has every option of the apworld (each one set, or left to Random) and its rules. The items are shuffled in your world only, and the seed is checked to be beatable before you get it.&#13;
+- **Make Seed and Play** starts it; **Continue** plays your last offline seed again. The spoiler log is in the `offline` folder beside `archipelago.txt`.&#13;
+- The tracker works as it does online, hints included: each check earns 1 point, a hint costs 10% of the seed's locations, and Hint Points items add their share.&#13;
+&#13;
+### New: health and spray cans as upgrades&#13;
+Every character now has the same max health (110) and holds the same number of spray cans (30), the game's own, so who you play is only a look. Two new options in an **Upgrades** panel, both off by default:&#13;
+&#13;
+| Option | You start with | Items | Steps |&#13;
+| --- | --- | --- | --- |&#13;
+| Progressive Health | 11 health (10%) | 4 | 28, 55, 83, 110 |&#13;
+| Progressive Spray Cans | room for 10 cans | 9 | 20, 30 … 90, 99 |&#13;
+&#13;
+- The whole health bar is 110: your max is its dark part, and what you haven't unlocked yet shows grey. You only count as hurt (the tired moves and the warning) below a fifth of your max.&#13;
+- A Progressive Health also heals you by what it adds. The spray can icon turns green at your new max as soon as an upgrade arrives.&#13;
+- Both are useful items, out of logic. The tracker's header shows your capacity and how many upgrades you have.&#13;
+&#13;
+### Other changes&#13;
+- **The old JSRF Client is gone** from the apworld (it was in the Archipelago Launcher). The client built into JSRF Unleashed is the one to use.&#13;
+- The Graffiti Soul is smaller: about the size of the game's own soul without its antennas.&#13;
+- The app's icon is blue: the same art, with a blue background.&#13;
+&#13;
+### Fixed&#13;
+- A recruit you had beaten (Rhyth, Boogie, Cube, Jazz, Soda) came back to their area after a game over, if you hadn't saved since the win. The client now keeps every recruit whose check is done marked as beaten, including ones from before this release.&#13;
+&#13;
+### Updating&#13;
+1. **The apworld:** download **jsrf.apworld** below and put it in Archipelago's `custom_worlds` folder, replacing the old one, or use **Install APWorld** in the Launcher. The Launcher no longer lists a JSRF Client.&#13;
+2. **The game:**&#13;
+   - Windows: download **JSRF-Unleashed-Archipelago-v1.11a.zip** and unzip it to a new folder, or over your old one. Your settings, saves and graffiti pictures aren't in the download, so they're kept.&#13;
+   - Android: download **JSRF-Unleashed-Archipelago-v1.11a.apk** on your phone and open it. Android asks you to allow installing apps from your browser or file manager the first time.&#13;
+3. Connect: **Archipelago › Connect…** on Windows, the settings gear › **Archipelago › Connect…** on Android.&#13;
+&#13;
+Seeds made with v1.10a still play on the new downloads: the client warns that the release differs, and those seeds have no upgrades.&#13;
+&#13;
+This is an alpha. The download is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed). Please report problems in this repository's Issues, and not to JSRF Unleashed.&#13;
+</content>
+    <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.11a"/>
   </entry>
 </feed>
