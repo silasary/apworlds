@@ -2,38 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-30T12:16:27.245675+00:00</updated>
+  <updated>2026-12-30T18:18:32.526119+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.2</id>
-    <title>Cut the Rope v0.1.2</title>
-    <updated>2026-12-27T15:21:21+00:00</updated>
-    <author>
-      <name>soopercool101</name>
-    </author>
-    <content>[Setup Guide](https://github.com/soopercool101/Archipelago/blob/5d470acf748270779e9cd946d25b5f3519020c76/worlds/cuttherope/docs/setup_en.md)&#13;
-&#13;
-## v0.1.2&#13;
-- Fix star mapping and logic for 2-4 individual starsanity&#13;
-&#13;
-Client is unchanged from v0.1.0</content>
-    <link href="https://github.com/soopercool101/Archipelago/releases/tag/CTRAP.v0.1.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0a</id>
-    <title>Refunct v2.2.0a0</title>
-    <updated>2026-12-27T16:30:03+00:00</updated>
-    <author>
-      <name>Spineraks</name>
-    </author>
-    <content># Refunct 2.2.0a&#13;
-- Fix: data packages are now only requested once.&#13;
-- Same apworld &amp; yaml as 2.2.0.</content>
-    <link href="https://github.com/spinerak/refunct-tas-archipelago/releases/tag/v2.2.0a"/>
-  </entry>
   <entry>
     <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7</id>
     <title>Pokemon Black 2 and White 2 v0.2.0rc7</title>
@@ -653,6 +626,45 @@ Fix a crash in world generation when item link is used.</content>
     <link href="https://github.com/murshies/S3K_Archipelago/releases/tag/v0.3.0"/>
   </entry>
   <entry>
+    <id>https://github.com/Emerassi/CrystalProjectAPWorld/releases/tag/CrystalProject-v0.20.0</id>
+    <title>Crystal Project v0.20.0</title>
+    <updated>2026-12-29T05:10:10+00:00</updated>
+    <author>
+      <name>Dragons but also Rabbits, FabulaFey, Emerassi</name>
+    </author>
+    <content>### **Crystal Project v. 0.20.0 is out!** :tada:&#13;
+&lt;https://github.com/Emerassi/CrystalProjectAPWorld/releases&gt;&#13;
+&#13;
+### Setup Guide&#13;
+&lt;https://github.com/Emerassi/CrystalProjectAPWorld/blob/main/worlds/crystal_project/docs/setup_en.md&gt;&#13;
+&#13;
+### Find a Bug? Have a Suggestion?&#13;
+- Check if it's in here: &lt;https://github.com/Emerassi/CrystalProjectAPWorld/issues&gt;&#13;
+- If not, please add it! :&gt; Thanks!&#13;
+&#13;
+### Upgrades&#13;
+- Modern Mods:  Decompiled version 1.7.1 of Crystal Project so we can now support mods with up to mod editor version 36.&#13;
+- Not Today, Satan:  Tired of your friends (or enemies?) dying an infinite number of times?  You can now opt out of Death Link in the in-game menu.  This is not reversible unless you load your save or start a new game!  It uses the same confirmation system as overwriting a save, so don't worry about triggering it accidentally.&#13;
+- Disable Sparks Expanded:  You can now disable sparks and boss sparks separately.  By default, both are disabled unless Kill Bosses is on.  If Kill Bosses is on, then boss sparks will be enabled on first connect.&#13;
+- A New Bis:  The boss of the Ancient Labyrinth now logically requires a new accessory - the Rebirth Earrings! - that will allow you to survive his extremely rude Meteor.  You're welcome to beat it without this accessory, but it will be considered out of logic!&#13;
+&#13;
+### Bug Fixes&#13;
+ - Fixed crash when interacting with a shop that had a Regionsanity timer boost in it.  If you see a new crash with a shop, please let us know!&#13;
+ - Fixed the Shopsanity 'vanilla' options which worked 2 releases ago but broke last release.  Oops!&#13;
+ - Teleport traps and Death Links should no longer trigger at inappropriate times (i.e., you beat the Goal boss but the Goal has not yet sent, or after completing the boss in the Ibek Cave but before the bell spawns).&#13;
+ - Ibek Bell spawn was moved up in the sequence after beating the boss of the Ibek Cave to reduce the chance of something going wrong (i.e. trap or Death Link or disconnect, etc.) and preventing the item from being collectible. You'd think we wouldn't need this given the prior bullet but we're paranoid at this point.&#13;
+ - Passives just work now! Your max passive points should show correctly without having to equip or un-equip a passive.  It should work if you're connected or not.  It should never un-equip a passive if you fail to connect.&#13;
+ - Fixed crash when viewing the goal screen while disconnected.&#13;
+ - The Archipelago Stone and the shops from the Archipelago Menu were previously not working correctly if mods were used, due to a change to the way the base game loaded mods.  This has been corrected, and now mods should all play nice together without stomping on each others' data again. &#13;
+ - Apparently your Disable Sparks settings weren't being saved before and just set back to your yaml value every time you loaded game!  Any changes made are now stored locally in your save file.&#13;
+&#13;
+### KNOWN ISSUES&#13;
+- Only works on the Steam version&#13;
+- Mods that change the text scrolls (such as the intro in Spawning Meadows) may result in unexpected behavior.&#13;
+- Mods are only supported up to Mod Editor Version 36 (which is the latest as of this release).  If a newer version comes out we'll need a new release for freshly updated mods to work again.</content>
+    <link href="https://github.com/Emerassi/CrystalProjectAPWorld/releases/tag/CrystalProject-v0.20.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.3</id>
     <title>Stardew Valley v8.2.0.post4</title>
     <updated>2026-12-29T06:16:14+00:00</updated>
@@ -1180,5 +1192,65 @@ Seeds made with v1.10a still play on the new downloads: the client warns that th
 This is an alpha. The download is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed). Please report problems in this repository's Issues, and not to JSRF Unleashed.&#13;
 </content>
     <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.11a"/>
+  </entry>
+  <entry>
+    <id>https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.1</id>
+    <title>DOOM Eternal v0.9.1</title>
+    <updated>2026-12-30T12:30:29+00:00</updated>
+    <author>
+      <name>snowzzrra</name>
+    </author>
+    <content># DOOM Eternal Archipelago v0.9.1&#13;
+&#13;
+This version is about stability. Every fix here comes from a report sent after 0.9.0.&#13;
+&#13;
+Use **Mod 0.9.1** with **Sentinel Core 2.1.1** and **APWorld 0.9.1**.&#13;
+&#13;
+## Compatibility&#13;
+&#13;
+- Rooms generated with APWorld 0.8.0 through 0.9.0 still work, no new room needed. Your campaigns and saves carry over.&#13;
+- Sentinel Core 2.1.1 also works with Mod 0.9.0, and the launcher can update it on its own.&#13;
+&#13;
+## Saves&#13;
+&#13;
+- If the save files of a room change outside the game, your last confirmed checkpoint is restored and a copy of the changed files is kept. Before, the game refused that save on every start and nothing in the launcher could fix it. Progress made after that checkpoint may be lost.&#13;
+- If you play the same room on two PCs, each one only knows its own checkpoints. Opening the room on the PC that is behind takes the save back to that PC's last checkpoint.&#13;
+- Fixed "This room's AP save couldn't be prepared" after opening the game in a new room and closing it before starting the campaign.&#13;
+- When a save is still refused, the launcher says why and what to do.&#13;
+&#13;
+## Items&#13;
+&#13;
+- Fixed items no longer arriving after the server's item list changed, which can happen when a room is restored or hosted again. Items you already got stay as they are, and the missing ones are delivered. Rooms that are already stuck fix themselves when you connect.&#13;
+&#13;
+## Enemies&#13;
+&#13;
+- Fixed arenas that never ended because a special enemy was refused over and over. A dead enemy no longer counts towards the limit, and an enemy picked for the room always has at least one slot, even with its limit set to 0. This also fixes rooms you already generated.&#13;
+- If an arena is empty and still waiting for an enemy that the limits refuse, it is let in after 15 seconds. This doesn't apply to boss fights.&#13;
+- Fixed enemies not being randomized in the session that recovers an interrupted save.&#13;
+- Newly generated rooms no longer pick special enemies when `combined_special` is 0.&#13;
+&#13;
+## Starting the game&#13;
+&#13;
+- The game reaches the menu faster on Windows. Sentinel Core used to spend around 30 seconds checking the game, which looked like it was stuck on "Connecting to Bethesda".&#13;
+- Sentinel Core now finds the launcher even when Steam starts the game with a different user folder. This was the likely cause of the game never connecting on some Windows PCs.&#13;
+- If another program or an earlier start of the game used up the room setup, the launcher prepares it again by itself.&#13;
+- If the game has been open for 3 minutes and the mod hasn't connected, the launcher tells you.&#13;
+- Fixed the launcher no longer preparing the room by itself after a file in the game folder was locked by another program.&#13;
+&#13;
+## Room mod setup&#13;
+&#13;
+- Fixed setup failing forever after the installer window was closed while it was still finishing. The launcher waits for it, and setups that are already stuck are fixed when you install again or use Repair. Closing the launcher or restarting the PC in the middle of a setup doesn't block the next one either.&#13;
+- Fixed setup on Linux failing with "EternalModInjector failed with exit code 1" after installing rooms a few times. The original game files are now restored before each install, like on Windows, so setup on Linux takes longer than before.&#13;
+- If an antivirus removes or blocks a game connection file, the launcher names the file and tells you what to do. Repair can also restore `msimg32.dll` from the copy it already has, even when the file was removed in the middle of an update.&#13;
+- Opening the game too early shows the real problem when the room setup failed.&#13;
+&#13;
+## Support report&#13;
+&#13;
+- Includes game starts where Sentinel Core couldn't find the room, with the reason.&#13;
+&#13;
+## Sentinel Core 2.1.1&#13;
+&#13;
+- Fixed two unprotected memory accesses that could happen while a mission loads, and made the most used hooks lighter. I'm still looking into a freeze when entering Exultia or the Fortress on one Linux setup, and this may or may not fix it.</content>
+    <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.1"/>
   </entry>
 </feed>

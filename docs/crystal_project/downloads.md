@@ -1,9 +1,12 @@
 # Crystal Project
 
 ## Latest
-- <a href="https://github.com/Emerassi/CrystalProjectAPWorld/releases/download/CrystalProject-v0.19.0/crystal_project.apworld">Latest Version (0.19.0)</a>
+- <a href="https://github.com/Emerassi/CrystalProjectAPWorld/releases/download/CrystalProject-v0.20.0/crystal_project.apworld">Latest Version (0.20.0)</a>
 
 ## All Versions
+
+#### v0.20.0
+- <a href="https://github.com/Emerassi/CrystalProjectAPWorld/releases/download/CrystalProject-v0.20.0/crystal_project.apworld">https://github.com/Emerassi/CrystalProjectAPWorld/releases/download/CrystalProject-v0.20.0/crystal_project.apworld</a>
 
 #### v0.19.0
 - <a href="https://github.com/Emerassi/CrystalProjectAPWorld/releases/download/CrystalProject-v0.19.0/crystal_project.apworld">https://github.com/Emerassi/CrystalProjectAPWorld/releases/download/CrystalProject-v0.19.0/crystal_project.apworld</a>
