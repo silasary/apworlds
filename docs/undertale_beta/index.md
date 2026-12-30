@@ -6,13 +6,17 @@ from their underground prison.
 
 
 ## Downloads
-- <a href="https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-3.2-fix/undertale_beta.apworld">Latest Version (2.0.0.post12)</a>
+- <a href="https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-4/undertale_beta.apworld">Latest Version (2.0.0.post13)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to setting up the Archipelago Undertale software on your computer. This guide covers single-player, multiworld, and related software.
+
+- <a href="setup_en">English by Mewlif</a>
 
 ## Other Documentation files
 - <a href="en_Undertale">en_Undertale</a>

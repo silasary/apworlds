@@ -12,7 +12,7 @@ Every purchase and milestone sends a check instead of giving its vanilla reward:
 - **shop.exe:** every tool purchase (Flashlight, Push Broom, 3 Ball Vacuums, Hand Vacuum, Scanner, 3 Charging Stations, 8 Robot Vacuums).
 - **skills.exe:** every level of every skill, except the four coffee and fruit skills (Coffee Strong Brew, Coffee
   Special Blend, Fruit Fresh Picked, Fruit Mixed Basket), which have no checks. Skills come back as *Progressive* items;
-  the coffee and fruit ones are still in the item pool.
+  the coffee and fruit ones are still in the item pool. With *Robot Vacuum Count* 0, the robot skills have no checks or items.
 - **Rooms are items:** each door opens with its room's *Access* item (e.g. *Waiting Area Access*). The key board in
   the Playroom sells nothing; access only comes from the multiworld.
 - **Ball vents and day clocks:** unlocking each of the 9 vents and 9 clocks. Each is its own item.
@@ -118,6 +118,26 @@ The in-game computer gets an **archipelago.exe** program (desktop icon and Start
 AP save. Its tabs show your progress toward the goal, which rooms you have access to (and how much of each is
 cleaned), the equipment and upgrades you've received, and every randomized skill's levels.
 
+## Entrance Rando
+
+With *Entrance Rando* on (off by default), the Playroom's six side doors lead to different rooms than usual, and a
+room's own door leads back to the door you came through. The big front door isn't shuffled. Each door's key is named
+after the door instead of a room (*1st Door on the Right Unlock*, *2nd Door on the Left Unlock* and so on), and logic
+follows where each door leads.
+
+## Multiplayer
+
+Up to four people can play one Archipelago slot together over Steam. They need to be Steam friends of the host, own
+the game, and have the same version of the game and of this mod.
+
+1. The host connects to Archipelago, loads their AP save and presses **F7**, then **Host a game**.
+2. Everyone else starts Playrooms, presses **F7** at the main menu and picks **Join**. They don't connect to Archipelago.
+
+Everyone shares the host's world: balls, ball pits, cash, items, checks, days, robots, charging stations and ball
+vacuums. When someone starts a new day, everyone moves to it. Most traps hit one random player; the Lights Out Trap and
+incoming Death Links hit everyone. If anyone is caught in normal mode, everyone goes back to the host's last save and
+one Death Link is sent.
+
 ## Hotel Room Locks
 
 With *Hotel Room Locks* on (default), each of the Hotel's 56 rooms has a locked door. Its key is an item named after
@@ -136,7 +156,7 @@ what they hold need the keys of classrooms holding enough balls. Sparrow 15 sits
 
 ## Office areas
 
-Invisible walls also close off three parts of the Office:
+With *Office Locks* on (default), invisible walls also close off three parts of the Office:
 
 - **Office: Front Cubicles Unlock** opens the doorway to most of the Office (26,920 balls, the Feeding Bowl, Desk
   Plant and Sparrows 7 and 8). The other two areas are past it, so they need it too.
@@ -146,6 +166,23 @@ Invisible walls also close off three parts of the Office:
 The open strip by the entrance holds 7,558 balls. Lexi has two checks: *Find Lexi the cat* (get close to her) and
 *Pet Lexi the cat*.
 
+## Robo Rave and Photosensitive Mode
+
+Once you have all 8 Robot Vacuums, leave them all out in the same room, close together and with open floor around
+them, when the day ends. The next morning they stand in a circle, and scatter when they notice you. Do it again and
+on a later morning they take you to their disco, which sends *Robo Rave*. The location is only in seeds with a Robot
+Vacuum Count of 8, and logic only asks for the 8 robots.
+
+The disco has flashing coloured lights. *Photosensitive Mode* (off by default) stops the robots from ever gathering
+and leaves *Robo Rave* out of the seed. It doesn't change any other lights or effects.
+
+## Robot Slot Names
+
+With *Robot Slot Names* on (off by default), the Robot Vacuums carry the names of other slots in the multiworld, picked
+at random for the seed, on their status display and in their speech bubbles. With fewer than 8 other slots, the last
+robots keep their own names. Their voices are recordings, so lines that say a renamed robot's name are shown without
+sound; everything else they say is still spoken.
+
 ## Susanne Trap
 
 Susanne appears behind you and follows you for 20–30 seconds. For the first 3 seconds she only tells you to stop
@@ -153,9 +190,15 @@ running. After that, walk and she keeps her distance; sprint and she rushes
 you and catches you (a normal death, which sends a Death Link if that's on). In cozy mode she only follows, keeping up
 with you.
 
+## Weeping Puppet Trap
+
+The Weeping Puppet (the one the Office phone sends when nobody answers it) appears in front of you, in whatever room
+you're in, for 20–30 seconds. It never appears closer than 7 m and stands still for its first 2 seconds. It only moves while you're not looking at it, and if it reaches you it catches you (a
+normal death, which sends a Death Link if that's on). In cozy mode it follows you but never catches you.
+
 ## Poolroom pools
 
-Invisible walls close off three parts of the Poolroom until their item arrives:
+With *Poolroom Locks* on (default), invisible walls close off three parts of the Poolroom until their item arrives:
 
 - **Poolroom: Left Pool Unlock** opens the left pool (5,066 balls and the Telescope).
 - **Poolroom: Centre Pool Unlock** opens the centre pool (2,843 balls).
@@ -166,9 +209,22 @@ from the open part plus the unlocked areas. The walls stop balls too, Ball Pick 
 area, and the Poolroom Rainbow Ball never lands in one. The slides don't work while the centre pool is closed,
 so you can't slide into it and get stuck.
 
+## Backroom vent area and doors
+
+With *Backroom Locks* on (default), an invisible wall and two locked doors close off parts of the Backroom until their item arrives:
+
+- **Backroom: Vent Area Unlock** opens everything past the wall to the east (6,159 balls, the Ball Vent, the Day Clock, the
+  Coffee Table and Sparrow 10).
+- **Backroom: 1st Door Unlock** opens the door nearest that wall (12,401 balls, Sparrow 11 and the crawl space to the
+  Three-Seat Couch, which also needs Crouch).
+- **Backroom: 2nd Door Unlock** opens the door past the 1st one (8,982 balls and Sparrow 18), so it needs both.
+
+The rest of the Backroom (7,458 balls) only needs Backroom Access. The Backroom Door Behind and Backroom Door Fingers scares are
+in logic with the 1st Door Unlock.
+
 ## Waiting Area hallways
 
-Invisible walls close off three hallways of the Waiting Area until their item arrives:
+With *Waiting Area Locks* on (default), invisible walls close off three hallways of the Waiting Area until their item arrives:
 
 - **Waiting Area: Left Hallway Unlock** opens the left hallway (2,379 balls and Sparrow 16).
 - **Waiting Area: Centre Hallway Unlock** opens the centre hallway (2,626 balls, Sparrow 3 and the Gramophone).
@@ -185,7 +241,7 @@ out of the office at night and sent back (at most once per night).
 ## Dying in normal mode
 
 A death sends you back to your last save. Any items that arrived after that save are given to you again when you
-respawn.
+respawn. Traps that arrived after the save aren't repeated.
 
 ## Logic notes
 
@@ -193,7 +249,7 @@ respawn.
 - Every collectable needs its room: the Gramophone (hidden room in the Waiting Area), the Coffee Table and Three-Seat
   Couch (Backroom), and the Wall Clock, Copper Icosahedron, Sparrow 15 and Sparrow 21 (School).
 - With Hotel Room Locks, the Abstract Sculpture needs every hotel key, since the room it's in changes.
-- Sparrow 4 sits over Ball Pit 6 and needs that pit filled (it leaves the seed when Ball Pit 6 does).
+- Sparrow 4 sits over Ball Pit 6 but can be grabbed from the start, so it has no requirements.
 - A room's 100% check needs every Ball Vent in that room (Waiting Area 1, Backroom 1, Poolroom 1, School 1, Office 1, Hotel 4). The Playroom has none.
 - Money is one per ball. Purchases are in logic once the rooms you can open hold enough balls to pay for that purchase and every cheaper one.
 - Skill slots need money, their tool and earlier levels (no room requirements). Shop slots keep their vanilla unlock rules (room access, tools, full pits), except room requirements for removed rooms.

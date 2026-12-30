@@ -16,11 +16,11 @@
 
 ## Installing the apworld
 
-Download `mmzero3.apworld` from the latest release and double-click it. Archipelago will install it into your `custom_worlds` folder. You can also copy it there yourself
+Download `mmzero3.apworld` from the latest release and double-click it. Archipelago will install it into your `custom_worlds` folder. You can also copy it there yourself.
 
 ## Legacy Stages
 
-The `legacy_stages` option adds stages from Mega Man Zero 2. Most of the game information is pulledfrom your own Zero 2 ROM when you patch, so one must be provided:
+The `legacy_stages` option adds stages from Mega Man Zero 2. Most of the game information is pulled from your own Zero 2 ROM when you patch, so one must be provided:
 
 1. Name your Mega Man Zero 2 (USA) ROM `Mega Man Zero 2 (USA).gba` and put it in your root Archipelago folder (next to
    `host.yaml`).

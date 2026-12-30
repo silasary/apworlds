@@ -154,9 +154,25 @@
       "size": 242205,
       "source_url": "https://api.github.com/repos/Shinnuu/Archipelago",
       "tag": "mmx6-v0.4.1",
-      "title": "MMX6 apworld v0.4.1",
+      "title": "MMX6 apworld v0.4.1 (superseded by v0.5.0)",
       "version_simple": "0.4.1",
       "world_version": "0.4.1"
+    },
+    "mmx6-v0.5.0": {
+      "created_at": "2026-12-30T06:07:30Z",
+      "description": "**Re-patch your disc for this release:**\n\n1. Update the apworld.\n2. Delete the patched `.bin` and `.cue` you made before. The patcher does nothing while they are there.\n3. Open your seed's `.apmmx6` again. The new disc has the same name, so your memory card carries over.\n4. Load your in-game save, not a savestate. An old savestate brings the old disc's code back.\n\n## Fixed: the game no longer hands out Archipelago's items\n\nUntil now the game still gave you its own rewards underneath Archipelago. Opening an armor capsule gave you that armor piece, picking up a tank gave you the tank, and so on, long before the item arrived.\n\nNow each of these sends its check and gives nothing itself:\n\n- armor capsules\n- Sub Tanks, the W Tank and the EX Tank\n- Heart Tanks\n- the Life Ups, Energy Ups and Parts that rescued Reploids carry\n\nEverything you own comes from the multiworld. The pickups still animate and the capsule dialogue still plays. With `parts_in_pool` off, Parts are not items, so Reploids still hand them over as in the original game.\n\n**`zero_unlock` now holds.** Beating the Zero Nightmare no longer unlocks Zero by itself. He becomes selectable when his item arrives.\n\n## If your seed is already in progress\n\n- **Re-patching covers everything except Parts and Zero.** Those two need a seed generated with this version. On an older seed the game keeps handing them out as before.\n- An old disc still works with the new client, which tells you when you are on one.\n- Nothing you already have is taken away.\n\n## Reusing one disc for several seeds\n\n`parts_in_pool` and `zero_unlock` now change the disc, so a disc is only safe to reuse when they match. When in doubt, patch from the seed's own file.\n\n## What was tested\n\nThe capsules, the Heart Tanks, one Sub Tank, the EX Tank and the Mission Report rewards were checked in the running game against the original disc, and with a live server. That was done as X, by script. Not yet seen in the game: Zero staying locked after the Zero Nightmare, and the W Tank.\n\n## Assets\n\n| file | what it is |\n| --- | --- |\n| `mmx6.apworld` | the world: drop it in your Archipelago `custom_worlds/` folder |\n| `MMX6-Setup-Guide.pdf` | read this first if you are setting up for the first time |\n| `MMX6-Unpatcher.exe` | returns a patched disc to the original. Discs made with this version need this new copy (v1.5) |\n\nRequires Archipelago 0.6.7 or newer.\n",
+      "download_url": "https://github.com/Shinnuu/Archipelago/releases/download/mmx6-v0.5.0/mmx6.apworld",
+      "has_manifest": true,
+      "hash_sha256": "00187752e8ce733add34310c2c21486284c8d6015e09ac221f68fd402abde2d5",
+      "html_url": "https://github.com/Shinnuu/Archipelago/releases/tag/mmx6-v0.5.0",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 256249,
+      "source_url": "https://api.github.com/repos/Shinnuu/Archipelago",
+      "tag": "mmx6-v0.5.0",
+      "title": "MMX6 apworld v0.5.0",
+      "version_simple": "0.5.0",
+      "world_version": "0.5.0"
     }
   }
 }

@@ -1,4 +1,4 @@
-# None
+# Pronoun Palace
 
 
 
@@ -8,10 +8,12 @@
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-
-## Setup Guide
-- <a href="setup_en">English</a>
+- <a href="en_Pronoun_Palace">English</a>
 
 
-## Other Documentation files
-- <a href="en_Pronoun_Palace">en_Pronoun_Palace</a>
+### Setup
+
+Setting up Pronoun Palace for Archipelago.
+
+- <a href="setup_en">English by Pronoun Palace AP</a>
+

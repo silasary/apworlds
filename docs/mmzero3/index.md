@@ -4,7 +4,7 @@ Play as Zero and fight through Neo Arcadia&#x27;s Mutos Reploids to defeat Omega
 
 
 ## Downloads
-- <a href="https://github.com/brodieberger/MMZero3Archipelago/releases/download/v0.5.0/mmzero3.apworld">Latest Version (0.5.0)</a>
+- <a href="https://github.com/brodieberger/MMZero3Archipelago/releases/download/v0.5.1/mmzero3.apworld">Latest Version (0.5.1)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

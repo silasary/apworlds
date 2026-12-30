@@ -1,9 +1,12 @@
 # Undertale Beta
 
 ## Latest
-- <a href="https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-3.2-fix/undertale_beta.apworld">Latest Version (2.0.0.post12)</a>
+- <a href="https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-4/undertale_beta.apworld">Latest Version (2.0.0.post13)</a>
 
 ## All Versions
+
+#### v2.0.0.post13
+- <a href="https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-4/undertale_beta.apworld">https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-4/undertale_beta.apworld</a>
 
 #### v2.0.0.post12
 - <a href="https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-3.2-fix/undertale_beta.apworld">https://github.com/jonloveslegos/Archipelago/releases/download/undertale-beta-2.0.0-3.2-fix/undertale_beta.apworld</a>

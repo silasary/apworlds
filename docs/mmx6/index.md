@@ -7,12 +7,16 @@ trapped in them before the Nightmare gets there first.
 
 
 ## Downloads
-- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx6-v0.4.1/mmx6.apworld">Latest Version (0.4.1)</a>
+- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx6-v0.5.0/mmx6.apworld">Latest Version (0.5.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Mega Man X6">English</a>
+- <a href="en_Mega_Man_X6">English</a>
 
-## Setup Guide
-- <a href="setup_en">English</a>
+
+### Multiworld Setup Guide
+
+A guide to playing Mega Man X6 with Archipelago.
+
+- <a href="setup_en">English by Shinnuu</a>
 
