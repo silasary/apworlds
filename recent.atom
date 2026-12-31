@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-31T00:26:26.481056+00:00</updated>
+  <updated>2026-12-31T06:24:15.552594+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
@@ -941,6 +941,34 @@ Changed&#13;
     <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.5.0"/>
   </entry>
   <entry>
+    <id>https://github.com/chikakoo/Turok-2-AP-World/releases/tag/v0.6.3</id>
+    <title>Turok 2 v0.6.3</title>
+    <updated>2026-12-30T04:48:25+00:00</updated>
+    <author>
+      <name>Chikakoo</name>
+    </author>
+    <content>Alpha of the Turok 2 Randomizer with [Archipelago](https://archipelago.gg/) support. Expect general instability. &#13;
+&#13;
+_(optional)_ [Poptracker pack.](https://github.com/chikakoo/Turok-2-Poptracker/releases)&#13;
+_(optional)_ [Hue shifter script (version agnostic)](https://github.com/chikakoo/Turok-2-Randomizer/blob/main/hue_shifter.py). [_Read about it here!_](https://github.com/chikakoo/Turok-2-AP-World/blob/main/worlds/turok2/docs/hue_shifter.md)&#13;
+See the [documentation](https://github.com/chikakoo/Turok-2-AP-World/tree/main/worlds/turok2/docs) for more details _(including the setup guide and changelog)_!&#13;
+Linux needs [additional setup](https://github.com/chikakoo/Turok-2-AP-World/blob/main/worlds/turok2/docs/setup_en.md#linux-setup)&#13;
+Link to the [randomizer repo](https://github.com/chikakoo/Turok-2-Randomizer) for reference.&#13;
+&#13;
+This is a client fix to prevent a rare case where locations may not send in the event that the server goes down. It is compatible with previous 0.6.X worlds.&#13;
+&#13;
+**Expected mod version is _(still)_ 0.6.2.**&#13;
+- Fixed potentially not sending checks when disconnected from the server by not sending the next check until the server has processed the previous one&#13;
+&#13;
+**tl;dr setup (see the guide for details):**&#13;
+1. Install the AP world.&#13;
+2. Download the mod, unzip into the "mods" folder **(case-sensitive)** of your Turok 2 install (create it if it doesn't exist; overwrite all existing files).&#13;
+3. Generate the seed.&#13;
+4. Get your patch file, **unzip it**, and place **rando.kpf** into the mods folder as well.&#13;
+5. You're good to go! If solo, no need to run AP. Otherwise, you can connect the client and open the game in any order.</content>
+    <link href="https://github.com/chikakoo/Turok-2-AP-World/releases/tag/v0.6.3"/>
+  </entry>
+  <entry>
     <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.3</id>
     <title>West of Loathing v1.0.3</title>
     <updated>2026-12-30T08:36:40+00:00</updated>
@@ -1265,5 +1293,26 @@ As usual, instructions for this APWorld are in the [setup guide](https://github.
 &#13;
 *nb: When reporting an issue or asking for help, it is very appreciated if you can log as much version hashes as possible. You can find the APWorld version hash in the client window's title, the patcher version hash either in game on the title screen, at the bottom right corner or in the patcher itself, in the title of the app, and you can also find the APWorld Helper version hash in the plugins menu settings. This is all helpful to debug.*</content>
     <link href="https://github.com/Teotia444/twwhd-apworld/releases/tag/v1.1.2-beta"/>
+  </entry>
+  <entry>
+    <id>https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.4</id>
+    <title>West of Loathing v1.0.3.post2</title>
+    <updated>2026-12-31T02:52:09+00:00</updated>
+    <author>
+      <name>Xylen</name>
+    </author>
+    <author>
+      <name>TylerJG92</name>
+    </author>
+    <content># v1.0.4&#13;
+&gt; V1.0.4 of the Client is compatable with worlds generated with v1.0.0 and later.&#13;
+&gt; NOTE: There is no update to the APWorld with this update, continue using APWorld v1.0.3&#13;
+&#13;
+## Client Changes:&#13;
+* Fixed the check location `Dirtwater Band - Watch The Aristocrats Play (Ring The Bell)` from being able to be collected prematurely.&#13;
+&#13;
+## APWorld Changes:&#13;
+No changes to the APWorld were made in this version, continue using APWorld version 1.0.3</content>
+    <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.4"/>
   </entry>
 </feed>

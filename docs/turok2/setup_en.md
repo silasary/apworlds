@@ -1,5 +1,19 @@
 # Turok 2 Randomizer Setup Guide
 
+## IMPORTANT - PLEASE READ BEFORE PLAYING
+
+### Use the Randomizer UI for Fast Travel, etc
+The mod adds a UI to quickly warp back to the hub to restock on health/ammo and access the checkpoint station. To open it, press the **zoom out** button while not scoping. See [the documentation](en_Turok2.md#inventory-and-warp-ui) for more info.
+
+### Enable Infinite Lives
+This game has a life system, which is not great for Archipelago. Modding this is limited, so you can game over and lose progress. Because of this, it is highly recommended to **turn on the infinite lives cheat** if you are running out of lives!
+
+For reference, you can enable all cheats from the Enter Cheat menu by entering:
+`bewareoblivionisathand`
+
+### Disable Auto-Switch New Weapon
+If "Auto-Switch New Weapon" is on and you receive a new weapon while on the Riding Gun in Level 2, you will be softlocked! **Turn off that setting for this map!** If you DO get softlocked in this way, press "_~_" to open the console, then type "_warp 125_" to reload the map.
+
 ## Required Software
 
 - [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases/latest)
@@ -38,7 +52,7 @@ _Note that if you are using a mod version that is not compatible with the AP Wor
 
 If you are starting a new seed, you will need to **close your game completely before installing the patch.**
 
-The client shoudn't need to be restarted, but be sure that you disconnect and reconnect to the appropriate slot.
+The client shouldn't need to be restarted, but be sure that you disconnect and reconnect to the appropriate slot.
 
 ## But I want to play solo!
 

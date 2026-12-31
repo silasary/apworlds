@@ -38,9 +38,15 @@ This includes changes in both the mod and AP world, in reverse order of releases
 
 ## v0.6.X
 
+### v0.6.3
+- Fixed potentially not sending checks when disconnected from the server by not sending the next check until the server has processed the previous one
+
+### v0.6.2
+- Fixed a rare crash when killing certain enemies when they are about to throw a rock
+
 ### v0.6.1
 - Fixed the 4-V2 vent mission objective not logically requiring the Satchel Charge
-- Fixed the wrong items being affected by the "Prevent Collection" setting (in the mod) for lava jump trick in 5-E3
+- Fixed some incorrect pickups being affected/not affected by the "Prevent Collection" setting for lava items in 5-E3
 
 ### v0.6.0
 - Background changes to support the poptracker and auto tabbing

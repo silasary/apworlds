@@ -1,9 +1,5 @@
 # Turok 2: Seeds of Evil Remastered
 
-## IMPORTANT
-
-**If "Auto-Switch New Weapon" is on and you receive a new weapon while on the Riding Gun in Level 2, you will be softlocked! Turn off that setting for this map! If you DO get softlocked in this way, press "_~_" to open the console, then type "_warp 125_" to reload the map.**
-
 ## Where is the options page?
 
 Archipelago uses yaml files for game options. You will need to get and edit the yaml with your desired options. Either download from [the release](https://github.com/chikakoo/Turok-2-Randomizer/releases), or generate it from the Archipelago Launcher.
@@ -49,7 +45,7 @@ Enemies have various randomization options to make the game more varied, includi
 
 #### Hub changes
 
-When starting a new game, you will be immediately dropped off by the hub's checkpoint station. You will start with a set (or sets, depending on settings) of level keys for the levels that start unlocked. Press **zoom out** to view a UI where you can see what keys you start with (see the **Inventory and Warp UI** section).
+When starting a new game, you will be immediately dropped off by the hub's checkpoint station. You will start with a set (or sets, depending on settings) of level keys for the levels that start unlocked. Press **zoom out** to view a UI where you can see what keys you start with (see the [Inventory and Warp UI](#inventory-and-warp-ui) section).
 
 There is a set of ammo and health respawns by the checkpoint station for convenience, and to prevent potential softlocks due to lack of resources.
 
@@ -129,7 +125,7 @@ Note that **this is not optimized for speed**, and will take a bit to run (it wi
 
 ## Help! I'm softlocked!
 
-If you are stick in the geometry or something similar, see if you can open the UI by pressing your **zoom out** key. Then, click the "Warp to Hub" button. If this doesn't work, opening the console with the tilde "_~_" key and entering "_warp 60_" will also warp you back to the hub.
+If you are stuck in the geometry or something similar, see if you can open the UI by pressing your **zoom out** key. Then, click the "Warp to Hub" button. If this doesn't work, opening the console with the tilde "_~_" key and entering "_warp 60_" will also warp you back to the hub.
 
 If something is messed up with the randomizer/Archipelago and you didn't get an item you were supposed to, please post on Discord so it can be fixed. All debug console commands are included with the mod, so you should be able to give yourself any item you need to get yourself unstuck. To see the list of commands, do the following:
 - Press "_~_" to open the console.
