@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0-pre.9
+- Fixed Dragonspiral Tower entrance Cedric gift showing an Old Gateau textbox instead of the AP check message
+- Patched Dragonspiral Tower Top's floating-stone release cutscene to display the Light Stone or Dark Stone matching the item used instead of the ROM's hardcoded version
+- Fixed West side Route 5 Heartbreaker Charles cutscene NPC positioning and freeze when talking to him from the left
+- Added in-ROM version watermark on the Title Screen and overworld bottom screens (when prerelease)
+
 ## 0.2.0-pre.8
 - Added Morty to the World Leaders PopTracker bitmap and added intermediate Skyarrow Bridge runner stop events to `TRACKED_EVENTS`
 

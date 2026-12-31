@@ -2,14 +2,14 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-31T12:18:36.890335+00:00</updated>
+  <updated>2026-12-31T18:18:51.830552+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <entry>
     <id>https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/tag/26.12.27</id>
-    <title>YARGLEGORockBand v26.9.17.post4</title>
+    <title>YARGRockBand3 v26.10.3.post3</title>
     <updated>2026-12-27T20:54:32+00:00</updated>
     <author>
       <name>Energymaster22</name>
@@ -686,6 +686,41 @@ As this is an Alpha, expect issues and please report them when you encounter the
     <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.2"/>
   </entry>
   <entry>
+    <id>https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.1.0</id>
+    <title>Pokemon BW Extra Logic Plugin v2.1.0</title>
+    <updated>2026-12-29T20:43:01+00:00</updated>
+    <author>
+      <name>RadisNoir</name>
+    </author>
+    <content>## Changelog&#13;
+### Updates&#13;
+- Updated several patches to support v0.4.12 of the main BW apworld&#13;
+- `true`/`false` options now support `'true'`, `"TrUe"` and other variants @BlastSlimey&#13;
+- Renamed the `'Post-Ghetsis'` requirement for Cynthia to `'Ghetsis'`&#13;
+- Added `badge_gates_requirement` and `pokemon_league_requirement` options&#13;
+- Added `'HMs'` and `'TMs'` modifiers for the `_requirement` options&#13;
+- Imported new patches from the QoL plugin&#13;
+  - The Badge Gates cutscenes are removed and the guards moved to make their trigger work from both sides&#13;
+  - The Pokémon League NPC gating the Elite 4 and the Delete 4 NPC now check for the requirement(s) in the `pokemon_league_requirement` option&#13;
+  - The Pokémon League Center will always have the `better_marts` selection&#13;
+  - `Go Home (Beta)`&#13;
+&#13;
+### Bug Fixes&#13;
+- Fixed the Nimbasa City patch being outdated&#13;
+- Wrong settings for the `true`/`false` options will now raise an error instead of silently activating them @BlastSlimey&#13;
+&#13;
+### Backwards Compatibility&#13;
+- This version is only compatible with v0.4.12 of the main apworld&#13;
+- This version is compatible with v2.1.0 of the QoL plugin&#13;
+&#13;
+### Special Thanks&#13;
+- Slimey for the boolean option fix&#13;
+- Pain_Seer for helping me with testing&#13;
+&#13;
+**Full Changelog**: https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/compare/2.0.2...2.1.0</content>
+    <link href="https://github.com/Radis7Noir/pokemon_bw_extra_logic_plugin/releases/tag/2.1.0"/>
+  </entry>
+  <entry>
     <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.1</id>
     <title>Final Fantasy Resonance v1.2.1</title>
     <updated>2026-12-29T22:02:32+00:00</updated>
@@ -1314,5 +1349,45 @@ As usual, instructions for this APWorld are in the [setup guide](https://github.
 ## APWorld Changes:&#13;
 * Fixed a bug with the BridgeMethod and NortonMethod selector that set the slot data to True instead of 1.</content>
     <link href="https://github.com/TylerJG92/WOLAP/releases/tag/v1.0.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.9</id>
+    <title>Pokemon Black 2 and White 2 v0.2.0rc9</title>
+    <updated>2026-12-31T12:24:05+00:00</updated>
+    <author>
+      <name>Voltar1a</name>
+    </author>
+    <content>- Fixed Dragonspiral Tower entrance Cedric gift showing an Old Gateau textbox instead of the AP check message
+- Patched Dragonspiral Tower Top's floating-stone release cutscene to display the Light Stone or Dark Stone matching the item used instead of the ROM's hardcoded version
+- Fixed West side Route 5 Heartbreaker Charles cutscene NPC positioning and freeze when talking to him from the left
+- Added in-ROM version watermark on the Title Screen and overworld bottom screens (when prerelease)
+</content>
+    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.9"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Lizardman175/DC1AP/releases/tag/v0.6.1a</id>
+    <title>Dark Cloud 1 v0.6.0.post3</title>
+    <updated>2026-12-31T14:30:27+00:00</updated>
+    <author>
+      <name>Lizardman175</name>
+    </author>
+    <content>## Client&#13;
+ - Quick patch to fix the Factory crash for real this time</content>
+    <link href="https://github.com/Lizardman175/DC1AP/releases/tag/v0.6.1a"/>
+  </entry>
+  <entry>
+    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.3</id>
+    <title>Kingdom Hearts III v2.3.3</title>
+    <updated>2026-12-31T15:15:02+00:00</updated>
+    <author>
+      <name>Aesais</name>
+    </author>
+    <content>## Bug fixes&#13;
+&#13;
+- Fixed an issue where swapping characters could break camera sequences and scripted events in several fights, including Rock Titan, Grim Guardianess and Data Xigbar.&#13;
+- King Mickey Trap now waits until cutscenes are over after the hero rescue in San Fransokyo&#13;
+&#13;
+</content>
+    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.3"/>
   </entry>
 </feed>
