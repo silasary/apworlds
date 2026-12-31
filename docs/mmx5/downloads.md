@@ -1,9 +1,12 @@
 # Mega Man X5
 
 ## Latest
-- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.5/mmx5.apworld">Latest Version (0.7.5)</a>
+- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.6/mmx5.apworld">Latest Version (0.7.6)</a>
 
 ## All Versions
+
+#### v0.7.6
+- <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.6/mmx5.apworld">https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.6/mmx5.apworld</a>
 
 #### v0.7.5
 - <a href="https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.5/mmx5.apworld">https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.5/mmx5.apworld</a>

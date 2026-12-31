@@ -24,5 +24,5 @@ Assuming you have either the Stock Charge or Plasma Shot Upgrade or both, you ca
 ## Known Issues
 
 * Black Zero does not work
-* Visiting the title screen after connecting will send a Deathlink
-* Energy Link may cause stutters
+* DeathLink is sent only on a game over
+* Buster Upgrade cycling might be a bit quick

@@ -442,9 +442,25 @@
       "size": 382461,
       "source_url": "https://api.github.com/repos/Shinnuu/Archipelago",
       "tag": "mmx5-v0.7.5",
-      "title": "MMX5 apworld v0.7.5",
+      "title": "MMX5 apworld v0.7.5 (superseded by v0.7.6)",
       "version_simple": "0.7.5",
       "world_version": "0.7.5"
+    },
+    "mmx5-v0.7.6": {
+      "created_at": "2026-12-30T22:50:06Z",
+      "description": "**Seeds already in progress are unaffected.** You only need this version if you want the new goal, or if you are still on 0.7.4 or older.\n\n## New goal: `mavericks_launch_sigma`\n\n```yaml\ngoal: mavericks_launch_sigma\n```\n\nThe `launch` goal ends the seed at the launch. This one carries on to the end of the game:\n\n1. Defeat all 8 Mavericks and collect all 8 Enigma/Shuttle Parts, in any order. Both launches stay locked until you have done both.\n2. Launch, which opens Zero Space.\n3. Defeat Sigma. That is what finishes the seed.\n\nEach time you return to stage select, the client tells you what is still missing.\n\n**Leave `launch_odds` on its default, `deterministic`,** and the launch is certain once you have everything. With `vanilla` it is a gamble, but this goal cannot be lost to bad luck, because even a failed Shuttle opens Zero Space.\n\n## To play the new goal\n\n- Generate a new seed with this version and patch a disc from that seed's own `.apmmx5`.\n- Run the client from this version too. An older client does not know the goal and would never complete it.\n\nThe new goal has been tested with generated seeds and by running the patched game code directly, but it has not been played from start to finish yet. If something looks wrong, please report it with your client log.\n\n## Coming from 0.7.4 or older?\n\n0.7.5 fixed launches that ignored your parts. See the [0.7.5 notes](https://github.com/Shinnuu/Archipelago/releases/tag/mmx5-v0.7.5).\n\n## Assets\n\n| file | what it is |\n| --- | --- |\n| `mmx5.apworld` | the world: drop it in your Archipelago `custom_worlds/` folder |\n| `MMX5-Setup-Guide.pdf` | read this first if you are setting up for the first time |\n| `MMX5-Unpatcher.exe` | returns a patched disc to vanilla. Still v1.3, so the copy from 0.7.5 works too |\n\nRequires Archipelago 0.6.7 or newer.\n",
+      "download_url": "https://github.com/Shinnuu/Archipelago/releases/download/mmx5-v0.7.6/mmx5.apworld",
+      "has_manifest": true,
+      "hash_sha256": "7a14fcb30e99d759d620d4fe3cfb9babd0cf504abca7c80091e1570cf5b5071c",
+      "html_url": "https://github.com/Shinnuu/Archipelago/releases/tag/mmx5-v0.7.6",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 385677,
+      "source_url": "https://api.github.com/repos/Shinnuu/Archipelago",
+      "tag": "mmx5-v0.7.6",
+      "title": "MMX5 apworld v0.7.6",
+      "version_simple": "0.7.6",
+      "world_version": "0.7.6"
     }
   }
 }

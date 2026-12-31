@@ -11,8 +11,9 @@ The run is shaped like the base campaign - a scrolling filmstrip of cards -
 but it has no chapters, and most of the puzzles in it are **procedurally
 generated**. Sixteen of the game's puzzles build a fresh layout from a seed, so
 they are new even if you have finished the game. They are mixed with the
-seasonal event puzzles from the Archive, and with hand-made campaign puzzles
-where those are the only source of a mechanic.
+seasonal event puzzles from the Archive, and with hand-made campaign puzzles,
+drawn by their own weight and reserved where they are the only source of a
+mechanic.
 
 Two things gate your progress:
 
@@ -36,11 +37,13 @@ arrangement over, costing you time but never progress.
 
 **Background Change Trap** recolours every backdrop at once - the puzzle, the
 pause screen and the level select track - drawing from the ten background
-colours the game itself uses. It is the run's filler, and unlike most filler it
+colours the game itself uses. It is one of the run's filler items, and it
 does something you can see the moment it arrives. It is called a trap because
-the colour it lands on is chosen by how many you hold rather than by what is on
-screen, so a puzzle can end up with pieces that are hard to pick out against
-their own background.
+the colour it lands on is set by how many you have been sent since your last
+Background Reset Token, not by the game's own colour scheme for the puzzle. The
+mod skips colours too close to the pieces on screen, but when none in the
+palette clears them a puzzle can still end up with pieces that are hard to pick
+out against their own background.
 
 A **Background Reset Token** undoes that, when you choose: the pause menu's
 **Reset Background** entry spends one and puts every backdrop back to the
@@ -50,18 +53,16 @@ each set their trap's share of the filler, 15% by default; whatever filler is
 left after the traps and the Hint Pages below is split evenly between more
 Hint Pages and Background Reset Tokens.
 
-Every puzzle in the game has a hint, and a default seed holds about 90 pages
-across them. **Hint Coverage** decides how many are sure to get an item, and
+Nearly every puzzle in the game has a hint (Seeing Stars' Ghost Cat has
+none), and a default seed holds about 90 pages across them. **Hint Coverage** decides how many are sure to get an item, and
 defaults to 50%; half the leftover filler is Hint Pages too, so a seed usually
 holds more. Turn it up if you would rather know every notepad in the run can
 be opened.
 
 A **Hint Page** uncovers one page of one puzzle's hint notepad. Most puzzles
 have a one-page hint, but some run to five, and each page costs its own item.
-At the default 50% coverage the seed is sure of an item for half the pages it
-contains, and the leftover filler usually adds more - turn **Hint Coverage** up
-to 100 if you want every hint in the run to be openable. Without the item the notepad still
-opens; you just cannot erase the scribble covering the page.
+Without the item the notepad still opens; you just cannot erase the scribble
+covering the page.
 
 ## What is considered a location check?
 
@@ -74,8 +75,9 @@ Three kinds, and a fourth if you ask for it:
 - **Parts.** On a puzzle made of several independent groups of objects, each
   group is its own check, collected as soon as that group is tidy - except a
   group that is an ending on its own (stacking the spoons), which is that
-  ending's check. Medicine Cabinet's groups go by colour; Mirror's big items
-  are a check and its little things are part of the Solution.
+  ending's check. Medicine Cabinet's red things are one check together (Red
+  Items), beside its Blue Bottles and Green Bottles; Mirror's big items are a
+  check and its little things are part of the Solution.
 - **The credits.**
 - **Achievements**, with the **Achievements** option on (off by default).
   The game's puzzle achievements - Exacting Eggs on Eggs, Draw Me A Rainbow
@@ -110,9 +112,9 @@ again for nothing. You are only charged once you actually erase the scribble,
 and a page you have paid for stays free for the rest of the run.
 
 A Background Change Trap repaints straight away, and the colour you end up
-with depends only on how many you have been sent since your last Background
-Reset Token - so it survives a reconnect rather than jumping to a new one every
-time you log in. Tokens wait in the pause menu, beside **Reset Background**,
+with is set by how many you have been sent since your last Background Reset
+Token (moved on only when it is too close to the pieces) - so it survives a
+reconnect rather than jumping to a new one every time you log in. Tokens wait in the pause menu, beside **Reset Background**,
 until you spend them.
 
 ## What is the victory condition?

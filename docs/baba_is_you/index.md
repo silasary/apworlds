@@ -6,10 +6,10 @@ By manipulating them, you can change how the game works, repurpose things you fi
 
 
 ## Downloads
-- <a href="https://github.com/EmilyEmmi/Babapelago/releases/download/b3.5h/baba_is_you.apworld">Latest Version (0.3.5.post2)</a>
+- <a href="https://github.com/EmilyEmmi/Babapelago/releases/download/b3.6/baba_is_you.apworld">Latest Version (0.3.6)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
 
-## Setup Guide
+
 

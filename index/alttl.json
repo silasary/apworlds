@@ -252,6 +252,21 @@
       "title": "1.0.2 - Two quiet fixes and the rest of the cleanup",
       "version_simple": "1.0.2",
       "world_version": "1.0.2"
+    },
+    "v1.0.3": {
+      "created_at": "2026-12-30T22:21:17Z",
+      "description": "**Update if clicking Archipelago does nothing.** A game update (v3.7.5) broke that window in\n1.0.2; this release fixes it. 1.0.2 seeds: regenerate, because the mod refuses a seed made by a\ndifferent version.\n\n## Install\n\n**With a mod manager (recommended):** in r2modman or Thunderstore Mod\nManager, choose A Little to the Left, search the Online tab for\n**A Little to the Left Archipelago**, press Download, then Start modded.\nBepInEx comes with it. The package is the same build as these files, on\n[its Thunderstore page](https://thunderstore.io/c/a-little-to-the-left/p/drohack/A_Little_to_the_Left_Archipelago/).\n\n**By hand:** three files, and they carry the same version on purpose. See\n[docs/installation.md](https://github.com/drohack/alttl-archipelago/blob/v1.0.3/docs/installation.md).\n\n- `ALTTLArchipelago-1.0.3.zip` - the mod. Extract into the game folder. **You\n  need [BepInEx 6 for Unity IL2CPP](https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip)\n  (be.755) installed first** - it is not included.\n- `alttl.apworld` - only whoever generates the seed needs it. Goes in\n  Archipelago's `custom_worlds/`. Requires Archipelago 0.6.7 or newer.\n- `A Little to the Left.yaml` - your settings. Edit the name and hand it to\n  whoever generates.\n\nEvery player needs the yaml and whoever generates needs the apworld, from\nthis release whichever way you install the mod.\n\n## What a player will notice\n\n- **The Archipelago window opens again** on the updated game.\n- **[Universal Tracker](https://github.com/drohack/alttl-archipelago/blob/v1.0.3/docs/installation.md#universal-tracker)\n  is supported.** It lists the checks you can do now, in track order, and the credits only once\n  you have really beaten enough puzzles or collected enough stars. Tested with v0.3.10.\n- **The ability icons no longer turn into white squares** after several puzzles in a row.\n- **Hints for achievement checks now say where the puzzle is.**\n- **A connection you cancelled no longer takes over the run** if it finishes late.\n\n## Tested\n\nOn game v3.7.5: the release gate and the same gate with only DLC puzzles, both played to the\ncredits, and the game, a server and Universal Tracker together for both goals. Not re-run: the\nby-hand solve of the levels the gate cannot force, as nothing it covers changed. Not tested: the\ntracker in a room with other players.\n",
+      "download_url": "https://github.com/drohack/alttl-archipelago/releases/download/v1.0.3/alttl.apworld",
+      "has_manifest": true,
+      "hash_sha256": "8ba9cf92b911af88405ceb840f9339409389fe32c04bdf830f368e2a4f793049",
+      "html_url": "https://github.com/drohack/alttl-archipelago/releases/tag/v1.0.3",
+      "minimum_ap_version": "0.6.7",
+      "size": 72248,
+      "source_url": "https://api.github.com/repos/drohack/alttl-archipelago",
+      "tag": "v1.0.3",
+      "title": "1.0.3 - The Archipelago window works again, and Universal Tracker",
+      "version_simple": "1.0.3",
+      "world_version": "1.0.3"
     }
   }
 }

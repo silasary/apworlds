@@ -30,7 +30,10 @@ Three options:
   launcher can fire until you have every part: the game's automatic launches
   are gone, and choosing "yes" early just closes the prompt. Zero Space stays
   shut until you launch. With every part in hand the launch is certain, unless
-  you chose to gamble with `launch_odds`.
+  you chose to gamble with `launch_odds`. The seed ends at the launch.
+- **mavericks_launch_sigma** — all of it, in order: defeat all 8 Mavericks and
+  collect all 8 Enigma/Shuttle Parts, launch, then reach and defeat Sigma. The
+  launch is locked until you have done both, and the seed ends at Sigma.
 
 ## What items and locations get shuffled?
 
@@ -82,7 +85,8 @@ X wears as the stage loads. **Black Zero** applies on the spot.
 
 ## Which options change the disc?
 
-Ten: **`goal`** (only `launch` does), **`text_skip`**, **`launch_odds`**,
+Ten: **`goal`** (only `launch` and `mavericks_launch_sigma` do),
+**`text_skip`**, **`launch_odds`**,
 **`pickupsanity`**,
 **`exit_stage_anytime`**, **`water_stage_speed`**, **`weapon_damage`**,
 **`boss_damage`**, **`stage_music`** and — only when you set it **below 32** —
@@ -124,7 +128,8 @@ override it when the patch is opened — the setup guide explains how.
   seed unbeatable.
 - **`launch_odds` decides whether a launch is a sure thing.** By default it
   succeeds exactly when you hold all 4 of that launcher's parts and fails
-  otherwise. The launch screen shows 99 when it is ready and 00 when it is
+  otherwise. Leave it there whatever your goal, unless you want the gamble.
+  The launch screen shows 99 when it is ready and 00 when it is
   not. Set it to **vanilla** and the original game's gamble comes back:
   the Enigma is 6.25% with no parts and 12.5% with any (extra Enigma parts do
   nothing in the original either), and the Shuttle is 12.5% / 37.5% / 75% for
@@ -133,7 +138,9 @@ override it when the patch is opened — the setup guide explains how.
   goal needs a successful launch, you get two attempts, and even with all 8
   parts they are 12.5% and 75%. Fail both and the colony falls with no third
   chance. The
-  combination is allowed on purpose and warns at generation. Under
+  combination is allowed on purpose and warns at generation.
+  `mavericks_launch_sigma` cannot be lost this way: even a failed Shuttle opens
+  Zero Space. Under
   `all_mavericks`, no launch can succeed before all 8 Mavericks are down
   whatever this is set to, or an early success would open the endgame ahead of
   the goal.
@@ -299,8 +306,8 @@ override it when the patch is opened — the setup guide explains how.
   Only the parts you actually received count toward the **launch** goal. From
   0.7.3 the client prints your real count in its log **every time you return
   to stage select** (`Enigma Parts 2/4, Shuttle Parts 1/4`), so you never have
-  to scroll back through the run to find it. Under the launch goal it also
-  tells you whether you can launch yet. Under the other goals the game still
+  to scroll back through the run to find it. Under the two launch goals it
+  also tells you whether you can launch yet. Under the others the game still
   launches by itself: the Enigma once Grizzly Slash, Squid Adler, Izzy Glow and
   Duff McWhalen are down, and the Shuttle once Axle the Red, Dark Dizzy,
   Mattrex and The Skiver are down and the Enigma has been used.

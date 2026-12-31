@@ -2,177 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2026-12-30T18:18:32.526119+00:00</updated>
+  <updated>2026-12-31T00:26:26.481056+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7</id>
-    <title>Pokemon Black 2 and White 2 v0.2.0rc7</title>
-    <updated>2026-12-27T16:40:47+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Fixed swapped Caitlin/Marshal tracker flags and narrowed `event_defeat_colress` to P2 Laboratory flag
-- Moved Black 2 Route 21 Plasma Frigate switches off legendary flags, Regi chamber off catch-rate decimal var, and `starting_money` marker off `fast_level_up`
-- Reset per-slot client caches on disconnect/setup, guarded infinite Rare Candy/Repel bag writes, and flushed `RECEIVED_ITEMS_VAR` in a `finally:` block in `receive_items`
-- Made Ranger gift and Virbank Gym script patches label-independent
-- Fixed disassembler range typo, `ModifyLevels.__init__` `NameError`, silent Black 2 fallback on corrupt `slot_data.json`, `"One per pokemon"` covering hidden abilities, `Trainersanity` max being too high, and added `prevent_sweep=True` on helper collections during generation
-- Renamed `test/` modules to `test_*.py` for unittest discovery and removed unnecessary tests
-- Removed silent `except Exception: pass` wrappers across ROM patchers/randomisers, tightened client/ROM exception handlers, and fixed `script_editing.py` bounds/recursion bugs on script `1258` that previously aborted `patch_scripted_trainer_battles` early
-- Separated Gym Leader Badge checks (`2414..2421`, set at the badge dialogue alongside the badge popup) from Trainersanity checks (`1673..1680`, including Challenge Mode battles) so both send and display in order; also added Trainersanity popups for variable-ID trainers in Virbank Gym and Opelucid Gym
-- Added `silent` mode to `randomise_music` and APtransceiver to disable all BGM while keeping SFX
-- Relocated and renamed the Humilau City couple's Celestial Tower bell gift check and quest start event to `Aspertia City - Gift from couple in southeast house after ringing Celestial Tower bell` when starting in Humilau City
-- Thanks palex
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.1</id>
-    <title>Marble It Up! Ultra v0.4.1</title>
-    <updated>2026-12-27T17:07:22+00:00</updated>
-    <author>
-      <name>KitLemonfoot</name>
-    </author>
-    <author>
-      <name>thearst3rd</name>
-    </author>
-    <content>**APWORLD:** Fixed a duplicate checkpoint in Medieval Machinations.&#13;
-**APWORLD:** Fixed a bug where Ultra Arc victory rule would request Gold Completion Medals.&#13;
-**APWORLD:** Made random goal level selection code suck less.</content>
-    <link href="https://github.com/KitLemonfoot/ArchipelagoMIUU/releases/tag/v0.4.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8</id>
-    <title>Pokemon Black 2 and White 2 v0.2.0rc8</title>
-    <updated>2026-12-27T17:16:58+00:00</updated>
-    <author>
-      <name>Voltar1a</name>
-    </author>
-    <content>- Added Morty to the World Leaders PopTracker bitmap and added intermediate Skyarrow Bridge runner stop events to `TRACKED_EVENTS`
-</content>
-    <link href="https://github.com/Voltar1a/B2W2-Archipelago/releases/tag/v0.2.0-pre.8"/>
-  </entry>
-  <entry>
-    <id>https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.2</id>
-    <title>New Super Mario Bros. DS v0.6.2</title>
-    <updated>2026-12-27T17:55:40+00:00</updated>
-    <author>
-      <name>Lemix028</name>
-    </author>
-    <content>Compatible with 0.6.0 and 0.6.1 APWorld and Seeds&#13;
-&#13;
-This update only contains fixes related to seed generation and Ionium compatibility.&#13;
-&#13;
-### Fixes&#13;
-- Fixed rare generation errors.&#13;
-- Improved minigame option validation.&#13;
-- Improved generation stability.</content>
-    <link href="https://github.com/Lemix028/Archipelago-NewSuperMarioBrosDS/releases/tag/nsmbds-v0.6.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.10a</id>
-    <title>Jet Set Radio Future v1.0.0.post11</title>
-    <updated>2026-12-27T18:24:13+00:00</updated>
-    <author>
-      <name>rvanmatre50</name>
-    </author>
-    <content>## JSRF Archipelago v1.10a: hints, Hint Points, and Archipelago souls and tapes&#13;
-&#13;
-A new **`jsrf.apworld` (v1.10a)** and a new **JSRF Unleashed download (0.6.11-ap5)**. Update both: the hints page, Hint Points and the new souls and tapes need the 0.6.11-ap5 download.&#13;
-&#13;
-### New: hints in the tracker&#13;
-The tracker (**F4**) has a **Hints** page, at the top of its left list. You don't need the Text Client for hints any more.&#13;
-- Its entry shows your hint points and what a hint costs.&#13;
-- Your **Gouji's Tower Unlock, Area Unlocks, Mystery Tapes and characters** each have their own section, with where the item was hinted or a **Hint** button. The tracker asks with Archipelago's own `!hint`, so a hint costs what it costs in the Text Client.&#13;
-- It lists every hint about your world or your items, whoever asked for it, other games' players included. It stays up to date while the game is paused.&#13;
-- Every section folds (click its header), and the tracker remembers which are folded.&#13;
-- On the left, the Hints entry and each area count their hinted places: yellow **N for you** for your own items, blue **N for others** for other players'.&#13;
-&#13;
-### New: Hint Points&#13;
-A new filler item that takes the place of some refills, so the number of filler items stays the same.&#13;
-- Each one adds a share of a hint to your hint points in the tracker, on top of the points the server gives for your checks.&#13;
-- When the server's points alone can't pay for a hint on one of your own items, the tracker pays the rest from your Hint Points. It needs no host rights, and what it has spent is kept on the server, so it carries over between sessions and computers.&#13;
-- Two new options in a **Multiworld** panel:&#13;
-&#13;
-| Option | What it does | Default |&#13;
-| --- | --- | --- |&#13;
-| Hint Points Items | percent of the filler left after traps that is Hint Points | 10 |&#13;
-| Hint Points Value | percent of a hint that one item is worth | 25 (four items pay for a hint) |&#13;
-&#13;
-### New: hints in the game&#13;
-- A tag spot whose place holds a hinted item shows green spinning markers in the level.&#13;
-- On the pause map, hinted tag spots, Graffiti Souls and characters are drawn in green.&#13;
-&#13;
-### New: Graffiti Souls and Mystery Tapes look like Archipelago items&#13;
-- Every Graffiti Soul lying in a level is drawn as the Archipelago logo: six balls in a ring, as see-through as the game's soul and spinning the way it does.&#13;
-- Once you're connected, a soul's glow shows what it holds: **plum** for a progression item, **blue** for a useful one, and the game's **white** for anything else (traps aren't given away) or once it has been found.&#13;
-- Mystery Tapes carry the Archipelago logo in place of their red question mark, on both faces.&#13;
-- Your game files stay as they are: the client hands the game a changed copy of `Media\Misc\Misc.dat` as it reads it.&#13;
-- The Archipelago logo is (c) 2022 Krista Corkos and Christopher Wilson, CC BY-NC 4.0 (its licence is in the download's `licences` folder).&#13;
-&#13;
-### Fixed&#13;
-- **Custom Graffiti:** clicking a design in the window did nothing, so you couldn't pick one to change. Clicking, double-clicking and dropping a picture onto a design all work now. This was in v1.9a too.&#13;
-&#13;
-### Updating&#13;
-1. **The apworld:** download **jsrf.apworld** below and put it in Archipelago's `custom_worlds` folder, replacing the old one. Or use **Install APWorld** in the Launcher.&#13;
-2. **The game:** download **JSRF-Unleashed-Archipelago-0.6.11-ap5-windows-x86_64.zip** below and unzip it to a new folder, or over your old one. Your settings, saves and graffiti pictures aren't in the download, so they're kept.&#13;
-3. Run **JSRF Unleashed.exe**, then **Archipelago › Connect…**.&#13;
-&#13;
-Seeds you made with v1.9a still play on the new download: the client warns that the release differs, and those seeds have no Hint Points items. Older downloads ignore Hint Points items, so update both.&#13;
-&#13;
-This is an alpha, played on Windows only. The download is an unofficial build of [JSRF Unleashed](https://github.com/JuMatt/JetSetRadioFuture-Unleashed). Please report problems in this repository's Issues, and not to JSRF Unleashed.&#13;
-</content>
-    <link href="https://github.com/rvanmatre50/JSRF-Archipelago-Randomizer/releases/tag/v1.10a"/>
-  </entry>
-  <entry>
-    <id>https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.12</id>
-    <title>Pokemon Black and White v0.4.12</title>
-    <updated>2026-12-27T18:24:47+00:00</updated>
-    <author>
-      <name>BlastSlimey</name>
-    </author>
-    <content># Changelog&#13;
-&#13;
-- Removed the badge gates cutscenes&#13;
-- Fixed the route 4 worker and the parcel man pushing you in the incorrect direction if you don't have the required item&#13;
-- Fixed the Shadow Triad member always letting you pass regardless of whether you have the item&#13;
-&#13;
-### Is this version compatible with older multiworld slots and save files?&#13;
-Yes, back to 0.4.0&#13;
-However, UT might be inaccurate when tracking worlds generated before 0.4.11</content>
-    <link href="https://github.com/BlastSlimey/PokemonBWAP/releases/tag/0.4.12"/>
-  </entry>
-  <entry>
-    <id>https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.0</id>
-    <title>Kingdom Hearts III v2.3.0</title>
-    <updated>2026-12-27T19:48:32+00:00</updated>
-    <author>
-      <name>Aesais</name>
-    </author>
-    <content>**Start a new seed for 2.3.0.** After updating, open KH3 Config and run **Patch Game** before launching KH3. Old saves in Documents stay where they are.&#13;
-&#13;
-## KH3 Client&#13;
-&#13;
-- Each seed and player slot gets its own save folder.&#13;
-- On Linux, the client checks the native Epic Games Launcher first. You can still select Heroic or Steam in **KH3 Dir**.&#13;
-&#13;
-## Randomizer&#13;
-&#13;
-- Checks set to Junk now give local consumables like Potions and stay out of the AP check total.&#13;
-- Ingredientsanity now respects your Junk world settings. Pickups in those worlds won't count toward randomized ingredient checks.&#13;
-&#13;
-## Data Battles&#13;
-&#13;
-- You can enter the Garden of Assemblage in Radiant Garden without Oathkeeper. Each Data Battle unlocks separately, and locked portals show what you need.&#13;
-&#13;
-## Bug fixes&#13;
-&#13;
-- Fixed a Linux launch issue with Melody of Memory when KH3 is running through Wine.&#13;
-- Fixed lava titan when randomized</content>
-    <link href="https://github.com/ashandarei/KH3APWorld/releases/tag/2.3.0"/>
-  </entry>
   <entry>
     <id>https://github.com/GirlWithoutAFairy/YARGArchipelago-GH-and-RB-forks/releases/tag/26.12.27</id>
     <title>YARGRockBand3 v26.10.3.post3</title>
@@ -1252,5 +1086,184 @@ Use **Mod 0.9.1** with **Sentinel Core 2.1.1** and **APWorld 0.9.1**.&#13;
 &#13;
 - Fixed two unprotected memory accesses that could happen while a mission loads, and made the most used hooks lighter. I'm still looking into a freeze when entering Exultia or the Fortress on one Linux setup, and this may or may not fix it.</content>
     <link href="https://github.com/snowzzrra/DoomEternal-AP-Mod/releases/tag/0.9.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/EmilyEmmi/Babapelago/releases/tag/b3.6</id>
+    <title>Baba Is You v0.3.6</title>
+    <updated>2026-12-30T21:37:02+00:00</updated>
+    <author>
+      <name>EmilyEmmi</name>
+    </author>
+    <content>Sorry everyone, this isn't the Meta update. This is just a logic fix for Depths, and I also threw in a logic change for Hostile Environment.&#13;
+&#13;
+NOTE: v0.6.7 or higher of Archipelago is required due to the use of Rule Builder. Not compatible with worlds generated prior to this version.&#13;
+&#13;
+## Adjustments/fixes:&#13;
+- (APWorld) Fixed a major logic error where Depths-3 was considered accessible without winning Depths-2 (same for Depths-4 -&gt; Depths-5)&#13;
+- (APWorld) Updated advanced logic for Hostile Environment (discovered by Spearmaster on the AP Discord!)&#13;
+&#13;
+This contains the Baba Is You APWorld, the Babapelago levelpack, and extraslot.lua. ONLY THE APWORLD IS REQUIRED! It contains the levelpack as well and will automatically install the pack when starting. The levelpack is included in case this feature doesn't work for whatever reason, and extraslot.lua is a global mod needed to play more than three slots at once, if you wish to do so. The host only needs the APWorld no matter what.&#13;
+&#13;
+For installation instructions and other information about this mod, PLEASE check out the [explanation page](worlds/baba_is_you/BABAPELAGO_README.md). Very important!&#13;
+&#13;
+KNOWN ISSUES:&#13;
+- I think this is fixed by now (have not encountered this in quite some time), but the client may suddenly stop sending checks in some situations. Closing and re-opening the client should fix the issue.&#13;
+- There may be issues on Mac and Linux, since I haven't been able to test those myself. Please report any issues you experience.&#13;
+- Logic has been well tested, although It was not feasible to test every possible combination of items. Please report any issues. In particular, Ultimate Maze's transforms are a complicated case.</content>
+    <link href="https://github.com/EmilyEmmi/Babapelago/releases/tag/b3.6"/>
+  </entry>
+  <entry>
+    <id>https://github.com/drohack/alttl-archipelago/releases/tag/v1.0.3</id>
+    <title>A Little to the Left v1.0.3</title>
+    <updated>2026-12-30T22:21:17+00:00</updated>
+    <author>
+      <name>droha</name>
+    </author>
+    <content>**Update if clicking Archipelago does nothing.** A game update (v3.7.5) broke that window in
+1.0.2; this release fixes it. 1.0.2 seeds: regenerate, because the mod refuses a seed made by a
+different version.
+
+## Install
+
+**With a mod manager (recommended):** in r2modman or Thunderstore Mod
+Manager, choose A Little to the Left, search the Online tab for
+**A Little to the Left Archipelago**, press Download, then Start modded.
+BepInEx comes with it. The package is the same build as these files, on
+[its Thunderstore page](https://thunderstore.io/c/a-little-to-the-left/p/drohack/A_Little_to_the_Left_Archipelago/).
+
+**By hand:** three files, and they carry the same version on purpose. See
+[docs/installation.md](https://github.com/drohack/alttl-archipelago/blob/v1.0.3/docs/installation.md).
+
+- `ALTTLArchipelago-1.0.3.zip` - the mod. Extract into the game folder. **You
+  need [BepInEx 6 for Unity IL2CPP](https://builds.bepinex.dev/projects/bepinex_be/755/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.755%2B3fab71a.zip)
+  (be.755) installed first** - it is not included.
+- `alttl.apworld` - only whoever generates the seed needs it. Goes in
+  Archipelago's `custom_worlds/`. Requires Archipelago 0.6.7 or newer.
+- `A Little to the Left.yaml` - your settings. Edit the name and hand it to
+  whoever generates.
+
+Every player needs the yaml and whoever generates needs the apworld, from
+this release whichever way you install the mod.
+
+## What a player will notice
+
+- **The Archipelago window opens again** on the updated game.
+- **[Universal Tracker](https://github.com/drohack/alttl-archipelago/blob/v1.0.3/docs/installation.md#universal-tracker)
+  is supported.** It lists the checks you can do now, in track order, and the credits only once
+  you have really beaten enough puzzles or collected enough stars. Tested with v0.3.10.
+- **The ability icons no longer turn into white squares** after several puzzles in a row.
+- **Hints for achievement checks now say where the puzzle is.**
+- **A connection you cancelled no longer takes over the run** if it finishes late.
+
+## Tested
+
+On game v3.7.5: the release gate and the same gate with only DLC puzzles, both played to the
+credits, and the game, a server and Universal Tracker together for both goals. Not re-run: the
+by-hand solve of the levels the gate cannot force, as nothing it covers changed. Not tested: the
+tracker in a room with other players.
+</content>
+    <link href="https://github.com/drohack/alttl-archipelago/releases/tag/v1.0.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.7</id>
+    <title>Monster Hunter Rise v0.5.7</title>
+    <updated>2026-12-30T22:53:37+00:00</updated>
+    <author>
+      <name>SolomonW</name>
+    </author>
+    <author>
+      <name>LittleLudroth</name>
+    </author>
+    <content>**Full Changelog**: https://github.com/LittleLudroth/MHRise-APWorld/compare/v0.5.6...v0.5.7</content>
+    <link href="https://github.com/LittleLudroth/MHRise-APWorld/releases/tag/v0.5.7"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.5.1</id>
+    <title>Playrooms v0.5.1</title>
+    <updated>2026-12-30T23:15:07+00:00</updated>
+    <author>
+      <name>IncidiousJacob</name>
+    </author>
+    <content>Version 0.5.1&#13;
+&#13;
+Compatible with all earlier apworlds&#13;
+Requires basegame version 1.0.5 or newer&#13;
+&#13;
+Fixed&#13;
+&#13;
+- Joining a multiplayer game now works even when Steam doesn't show your friend as playing Playrooms.&#13;
+If you can't join, the multiplayer window now says why, and the log has the details.&#13;
+- Compatibility with Basegame Version 1.0.11&#13;
+&#13;
+Changed&#13;
+&#13;
+- Hotel's sparrows and the abstract statue now decide their hotel room based on the ap seed, and logic will now only reqiire you  to have the key for the room they were placed in, instead of requiring all 56&#13;
+- The four Hotel sparrows are checks again with Hotel Room Locks on.</content>
+    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.5.1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.3</id>
+    <title>GLYPHS v2.0.3</title>
+    <updated>2026-12-30T23:16:00+00:00</updated>
+    <author>
+      <name>BuffYoda21</name>
+    </author>
+    <content># Hotfix&#13;
+## Mod Changes&#13;
+- Fixed a number of issues with the shop #9 &#13;
+- Fixed `Fatal Error in GC: Collecting from unknown thread` crash #10 &#13;
+- Fixed an off by one error in the completion condition #11 &#13;
+- Light general code cleanup</content>
+    <link href="https://github.com/BuffYoda21/ap-glyphs/releases/tag/v2.0.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Daxtear/ArchipelagoMMX4/releases/tag/0.2.0</id>
+    <title>Mega Man X4 v0.2.0</title>
+    <updated>2026-12-30T23:24:07+00:00</updated>
+    <author>
+      <name>Daxtear</name>
+    </author>
+    <content>- Emulator switch from Bizhawk to Duckstation&#13;
+  - This may massively improve performance on select configurations that had issues before&#13;
+- Deathlink now sends on a Game Over screen, once&#13;
+- Damagelink works&#13;
+- Energylink balancing is adjusted to align with the other Mega Man X games&#13;
+- The Mega Man X4 window in the client has been cleaned up and moved to its own tab&#13;
+- Patching no longer requires external software and a separate patch file&#13;
+  - Both patcher and patch have been integrated into the apworld&#13;
+&#13;
+all changes courtesy of @OnlyLeafeon</content>
+    <link href="https://github.com/Daxtear/ArchipelagoMMX4/releases/tag/0.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Teotia444/twwhd-apworld/releases/tag/v1.1.2-beta</id>
+    <title>The Wind Waker HD v1.1.2b0</title>
+    <updated>2026-12-30T23:36:55+00:00</updated>
+    <author>
+      <name>Teotia444</name>
+    </author>
+    <content># 1.1.2 Release&#13;
+&#13;
+## Fixes&#13;
+- Fixed an issue where seeds could not generate under the `Vanilla` setting for small keys in dungeons&#13;
+- Fixed various issues related to typos&#13;
+- Some few logic fixes here and there, to align more with the base rando's logic&#13;
+- Fixed Wii U still receiving Fathers letter, bloating the Delivery Bag&#13;
+- The client will now block players attempting to launch the base randomizer as opposed to the AP patched one&#13;
+- Fixed some rough translations for Spanish&#13;
+- The tracker no longer tracks the Lenzo firefly check as it is disabled&#13;
+- The map no longer shows random dungeons being required when said option is disabled&#13;
+- Hopefully finally fixed entrance randomizer for good &#13;
+&#13;
+## Additions&#13;
+- Added the aption to auto scout some hints under the `text_hints` option. Those include: Beedle shop items, the auction sign, the salvage labyrinth stone, and all of KorL's hints. More may be added in the future. Incidentally, this also makes KorL hints better!&#13;
+- Added default presets for this APWorld. When generating the template options, a `Presets` folder appears alongside the YAMLs. In it, you will find 3 presets for WWHD based on the 3 race settings for the base randomizer. Those include the Miniblins preset (shortest), as well as the S1/S2 preset.&#13;
+- The file/controller select screen now displays your seed and your slot name.&#13;
+- The tracker finally support autosaves. This means entrance rando data is now saved.&#13;
+&#13;
+As usual, instructions for this APWorld are in the [setup guide](https://github.com/Teotia444/twwhd-apworld/blob/main/docs/setup_en.md).&#13;
+&#13;
+*nb: When reporting an issue or asking for help, it is very appreciated if you can log as much version hashes as possible. You can find the APWorld version hash in the client window's title, the patcher version hash either in game on the title screen, at the bottom right corner or in the patcher itself, in the title of the app, and you can also find the APWorld Helper version hash in the plugins menu settings. This is all helpful to debug.*</content>
+    <link href="https://github.com/Teotia444/twwhd-apworld/releases/tag/v1.1.2-beta"/>
   </entry>
 </feed>

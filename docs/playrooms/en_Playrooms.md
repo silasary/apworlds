@@ -16,8 +16,7 @@ Every purchase and milestone sends a check instead of giving its vanilla reward:
 - **Rooms are items:** each door opens with its room's *Access* item (e.g. *Waiting Area Access*). The key board in
   the Playroom sells nothing; access only comes from the multiworld.
 - **Ball vents and day clocks:** unlocking each of the 9 vents and 9 clocks. Each is its own item.
-- **Finds:** picking up each of the 14 furniture collectables (furniture becomes filler). Optional: the 20 sparrows
-  (with *Hotel Room Locks* on, the 4 Hotel sparrows have no checks, since which rooms hold them changes).
+- **Finds:** picking up each of the 14 furniture collectables (furniture becomes filler). Optional: the 20 sparrows.
 - **Scares (optional, *Scaresanity*):** the first time each horror event happens to you. *jumpscares* covers being
   caught by the night monster (Grip, Fall, Behind), the Weeping Puppet and Susanne (hall monitor, office): 6 locations.
   *horror_cues* covers 81 smaller horror events plus the 8 ball pit watchers: 89 locations. Off by default, and
@@ -147,6 +146,9 @@ locked door rattles and tells you which key it needs. The hallways and lobby onl
 of the Hotel's balls are reachable without any room key; Hotel % checks above that need the keys of rooms holding
 enough balls. Room 16 holds the Television, so cleaning it (and the Television itself) also needs Crouch.
 
+Every seed puts the Abstract Sculpture and Sparrows 1, 5, 9 and 20 in five hotel rooms of its own, with or without
+the locks. They stay in that room when the Hotel swaps its rooms, and the spoiler log lists the room numbers.
+
 ## School Classroom Locks
 
 With *School Classroom Locks* on (default), the doors of the School's three classrooms stay shut until their key
@@ -248,7 +250,7 @@ respawn. Traps that arrived after the save aren't repeated.
 - The Television collectable (Hotel) needs Crouch. The Three-Seat Couch (Backroom) needs Crouch too.
 - Every collectable needs its room: the Gramophone (hidden room in the Waiting Area), the Coffee Table and Three-Seat
   Couch (Backroom), and the Wall Clock, Copper Icosahedron, Sparrow 15 and Sparrow 21 (School).
-- With Hotel Room Locks, the Abstract Sculpture needs every hotel key, since the room it's in changes.
+- With Hotel Room Locks, the Abstract Sculpture and Sparrows 1, 5, 9 and 20 each need the key of the room they're in.
 - Sparrow 4 sits over Ball Pit 6 but can be grabbed from the start, so it has no requirements.
 - A room's 100% check needs every Ball Vent in that room (Waiting Area 1, Backroom 1, Poolroom 1, School 1, Office 1, Hotel 4). The Playroom has none.
 - Money is one per ball. Purchases are in logic once the rooms you can open hold enough balls to pay for that purchase and every cheaper one.

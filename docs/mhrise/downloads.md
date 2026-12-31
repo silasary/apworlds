@@ -1,9 +1,12 @@
 # Monster Hunter Rise
 
 ## Latest
-- <a href="https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.6/mhrise.apworld">Latest Version (0.5.6)</a>
+- <a href="https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.7/mhrise.apworld">Latest Version (0.5.7)</a>
 
 ## All Versions
+
+#### v0.5.7
+- <a href="https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.7/mhrise.apworld">https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.7/mhrise.apworld</a>
 
 #### v0.5.6
 - <a href="https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.6/mhrise.apworld">https://github.com/LittleLudroth/MHRise-APWorld/releases/download/v0.5.6/mhrise.apworld</a>

@@ -1,4 +1,4 @@
-> Research notes mirrored from the mmx5-ap-research workspace (2026-12-29).
+> Research notes mirrored from the mmx5-ap-research workspace (2026-12-30).
 > Working copies live there and are updated as addresses are confirmed;
 > re-sync this mirror when they change. No game data included.
 
@@ -695,10 +695,10 @@ the controller pointer (reg = 0x800D1C00, field offsets), not absolute EAs.
   effect - `06000224` -> `08000224` is a clean one-word edit. Shipped as a
   GOAL-CONDITIONAL seed edit (all_mavericks only; the launch goal needs the
   shuttle at 6, and the sigma goal deliberately permits finishing short).
-  Caveat, pre-existing and NOT introduced by that edit: the ladder needs the
-  Enigma actually fired to reach chapter 3, and the countdown is pinned so it
-  never forces a resolution - a player who declines the Enigma forever cannot
-  reach the shuttle under any goal.
+  Caveat, pre-existing and NOT introduced by that edit: the countdown is pinned
+  so it never forces a resolution, and the shuttle is only offered once the
+  Enigma has been used. (This used to say chapter 3 needs the Enigma fired. It
+  does not: entering any stage moves 2 to 3, hub `0x800F1060`.)
 
   > **RETRACTED 2026-08-04 — THIS EDIT DID NOT GATE ANYTHING AND HAS BEEN
   > REMOVED FROM THE WORLD.** Everything below is accurate: the threshold
