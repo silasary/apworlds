@@ -2,26 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2027-01-01T06:19:08.764166+00:00</updated>
+  <updated>2027-01-01T12:19:51.197914+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.4</id>
-    <title>Flipwitch Forbidden Sex Hex v2.0.4</title>
-    <updated>2026-12-27T21:54:29+00:00</updated>
-    <author>
-      <name>Witchybun</name>
-    </author>
-    <content>Logic problems abound and why you wait.&#13;
-&#13;
-*Note that the first few releases are more prone to bugs, so avoid asyncs until updates become more sparse and be willing to release certain locations if a logic bug is found. Or cheat idc.*&#13;
-&#13;
-Bugfix:&#13;
-- Split Vertical Junction up to force generation to take the mini-bridge -&gt; puzzle path.</content>
-    <link href="https://github.com/Witchybun/FlipwitchAPClient/releases/tag/2.0.4"/>
-  </entry>
   <entry>
     <id>https://github.com/vyneras/Archipelago/releases/tag/1.1.6</id>
     <title>Pokemon FireRed and LeafGreen v1.1.6</title>
@@ -1498,5 +1483,31 @@ This updated client should be compatible with worlds generated on any previous v
 - Updated the options to allow for choosing the goal world where you must complete all courses and trials to complete your game&#13;
 - Added items for Wind Tunnels and Trampolines as ability unlocks</content>
     <link href="https://github.com/Bongo9911/HotLavaAPWorld/releases/tag/0.2.0"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Nichologeam/StrayAP/releases/tag/v0.0.5</id>
+    <title>Stray v0.0.5</title>
+    <updated>2027-01-01T06:21:47+00:00</updated>
+    <author>
+      <name>Nichologeam</name>
+    </author>
+    <content>### Stray Archipelago v0.0.5&#13;
+This update is compatible with worlds generated on all previous versions.&#13;
+&#13;
+For instructions on how to set up and play this mod, check the [README](https://github.com/Nichologeam/StrayAP/blob/master/README.md).&#13;
+&#13;
+# Changes:&#13;
+- Resyncs are now manual only. If you've gotten a key item you need but it isn't in the backpack, try running `apresync`.&#13;
+# Fixes:&#13;
+- Fixed overwriting the world's `options` value on world load. This didn't cause any visible issues, but still isn't normal behavior [APWorld Change]&#13;
+- Fixed (most) inventory corruption and the game crashes that came with it&#13;
+- Fixed the B-12 Flat keys being able to be placed on the Postcard, causing an impossible seed [APWorld Change]&#13;
+- Fixed "Scratching Spot - Inside The Wall Tree" never being added to the location pool [APWorld Change]&#13;
+# Known Issues:&#13;
+- Items received for later chapters are not added to the backpack. They will be placed there when the chapter they are needed in is reached.&#13;
+- If you receive an item after an ITEM GET textbox is opened but before it is closed, the game will delete the received item from the inventory instead of the vanilla item. Running `apresync` will fix this.&#13;
+&#13;
+**Full Changelog**: https://github.com/Nichologeam/StrayAP/compare/v0.0.4...v0.0.5</content>
+    <link href="https://github.com/Nichologeam/StrayAP/releases/tag/v0.0.5"/>
   </entry>
 </feed>
