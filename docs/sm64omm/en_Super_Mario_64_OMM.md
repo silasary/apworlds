@@ -37,10 +37,14 @@ OMM has no lives, so these items take the place of 1Up Mushrooms first. If there
 the total number of Power Stars is reduced to make room, and a warning is printed when the multiworld is generated.
 Use `start_inventory_from_pool` to start with some of them.
 
+## Sign-sanity
+With **Sign-sanity** on, the first time you read each sign is a check: 91 new locations, on wooden signposts and on the
+castle walls.
+
 ## Capture-sanity
 With **Capture-sanity** on, the first time you capture each enemy type is a check: 40 new locations.
-Yoshi has none, since the game only lets you capture Yoshi after every other capture, with 120 stars. MIPS stays in the
-basement until you have captured them. As a temporary measure, captures that cannot simply be walked to require every
+Yoshi has none and is never randomized, since the game only lets you capture Yoshi after every other capture. MIPS
+stays in the basement until you have captured them. As a temporary measure, captures that cannot simply be walked to require every
 randomized vanilla move in the logic.
 
 ## Blocks and coins

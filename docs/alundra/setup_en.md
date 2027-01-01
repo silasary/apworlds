@@ -56,7 +56,7 @@ Archipelago includes the Lua connector at `data/lua/connector_bizhawk_generic.lu
 1. Open the patched disc in BizHawk with the Nymashock core. In Config > Customize, enable "Run in background" so the client stays connected when the window is not focused. On BizHawk 2.7 and 2.8, set the Lua core to Lua+LuaInterface under Config > Customize > Advanced, then restart BizHawk.
 2. In EmuHawk, open Tools > Lua Console and leave that window open. Choose Script > Open Script and open `connector_bizhawk_generic.lua`.
 3. In the Launcher, open BizHawk Client. The first time, it asks you to locate EmuHawk.
-4. When the log says `Running handler for Alundra`, enter the room address, for example `archipelago.gg:38281`, and connect. The title screen stays unrecognized until you start the game and it loads.
+4. When the log says `Running handler for Alundra`, enter the room address, for example `archipelago.gg:38281`, and connect. On the title screen the log says `Start a new game or load a save to connect.` The client claims Alundra then, and it logs in after a saved or new game loads. (Note: version 0.3.0 doesn't recognize game on title screen)
 
 The client reads the slot name from the disc. The log says `Logged in as <slot name>.` when the room accepts it. A vanilla disc, or a disc patched by a different release, never starts the handler. A disc patched for a different seed disconnects after login.
 

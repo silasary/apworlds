@@ -5,7 +5,7 @@ which you can create and nurture your own ecosystems.
 
 
 ## Downloads
-- <a href="https://github.com/AAces17/EquilinoxAPClient/releases/download/0.2.3/equilinox.apworld">Latest Version (0.2.3)</a>
+- <a href="https://github.com/AAces17/EquilinoxAPClient/releases/download/0.3.0/equilinox.apworld">Latest Version (0.3.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information

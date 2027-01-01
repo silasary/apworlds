@@ -11,19 +11,22 @@ many chapters you play and how they open.
 
 **Linear** follows the original order. **Random Order** shuffles it.
 **Chapter Access** opens chapters when you find their Access items. Finish
-**Barrier Core** to win. With Chapter Access, it opens after you finish the
+**Hellbreaker** to win. With Chapter Access, it opens after you finish the
 other chapters or find its Access item if **Goal Chapter as Item** is enabled.
 
-**Chapter Pool** lists eligible chapters by name or number. Keep Hebeth (2)
-for the Shrine. Barrier Core (3) always closes the route. **Chapter Count**
-counts both. Use `chapter_pool: [2]` to skip Khalim or `required_chapters: [1]`
-to keep it even at count two. Required chapters must be in the pool.
-**Route Balance** spaces out long and vehicle chapters in Random Order.
-Only Barrier Core fits either group in this release.
+This version has the first 11 chapters: Village of Khalim, Hebeth, Barrier Core,
+Sentinel Barracks, The Holy City of Aratum, Siege - Part 1, Siege - Part 2, Abyssal Forest,
+Ancestral Forge, The Forsaken Plains and Hellbreaker.
 
-**Intended Logic Difficulty** sets the Combat Rating for Slayer chapter clears and the Hebeth commander.
+**Chapter Count** goes from 6 to 11 and includes Hellbreaker, which always closes the route.
+**Chapter Pool** lists eligible chapters by name or number. **Required Chapters** must be
+in the pool. Your first chapter is always on foot.
+**Route Balance** spaces out long chapters (Siege - Part 1 and The Forsaken Plains) and
+vehicle chapters (Barrier Core and Aratum) in Random Order.
+
+**Intended Logic Difficulty** sets the Combat Rating for chapter clears and Demonic Essences.
 Starting equipment scores 23, or 15 with **Split Shield Saw Capabilities** enabled.
-Ultra-Violence, the default, expects 15 for Village of Khalim and 19 for Hebeth.
+Ultra-Violence, the default, expects 15 for Village of Khalim and rises to 39 for Hellbreaker.
 Hurt Me Plenty adds 4 and Aspiring Slayer adds 8. All three add 4 outside your starting
 chapters. Nightmare skips the rating check.
 Shield Block, each capacity level and each additional weapon class give 4 points.
@@ -44,17 +47,18 @@ Saw and Recall Slam need Throw Damage.
 
 ## Find rewards
 
-**Add Secret Keys to Pool** is off by default. Pick up the Secret Key in Khalim
-to open its door. With the option on, the pickup sends a check and you need
-the key from the room to reach the life sigil behind the door. Story keys stay local.
-
-Gold, life sigils, demonic essences, toys,
-codex pages, weapon skins, Sentinel Shrine purchases and Weapon Mastery Challenges
-send checks to the server. Their rewards may belong to any player.
+Gold, Rubies, Wraithstones, weapon pods, life sigils, toys, codex pages, weapon skins,
+Demonic Essence leaders, Mission Challenges, Sentinel Shrine purchases and Weapon Mastery
+Challenges send checks to the server. Their rewards may belong to any player.
+A trail of small gold piles is a single pickup.
 The automap marks each Archipelago pickup with a `?` until you collect it.
 
-The Hebeth commander sends a check. Progressive Health Upgrade, Progressive Armor
-Upgrade and Progressive Ammo Upgrade each have two levels.
+**Add Secret Keys to Pool** is off by default. Pick up a Secret Key to open the secret door
+in the same chapter. With the option on, the pickup sends a check and the key comes
+from the room. Story keys stay local.
+
+Progressive Health Upgrade and Progressive Armor Upgrade have five levels each. Each of the
+six ammo types has its own upgrade with two levels, such as Progressive Shell Ammo.
 
 Spend Gold, Rubies and Wraithstones from the room at the Sentinel Shrine. Purchases and
 challenges show the item and its recipient. You receive upgrades separately.
@@ -91,7 +95,7 @@ Use **Filler Weights** and **Trap Weights** to adjust frequency. Zero excludes a
 
 **DeathLink** shares deaths while you control the Slayer on regular difficulties.
 Soft lets a life sigil protect you. Hardcore bypasses life sigils.
-DeathLink stays off in Pandemonium, Ultra-Nightmare and the Atlan.
+DeathLink stays off in Pandemonium and Ultra-Nightmare, and while you pilot the Atlan or the dragon.
 **Deaths Before Sending** sends one DeathLink every so many local deaths. The default is one.
 Use `/deaths_before_sending 3` in the client to change it during play. The HUD shows
 checks found in your chapter and deaths left before the next send.
@@ -101,4 +105,5 @@ checks found in your chapter and deaths left before the next send.
 Read the [setup guide](setup/en) for requirements, installation and connection.
 Connect with **DOOM The Dark Ages Client** from the Archipelago Launcher.
 
-This is an early version. Game updates may need a matching mod update.
+Each room only works with the version that generated it. Finish your current rooms before
+updating. Game updates may need a matching mod update.

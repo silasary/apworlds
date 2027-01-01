@@ -29,7 +29,9 @@ On Linux, also set the game's Steam launch options to `WINEDLLOVERRIDES="winmm=n
 3. Open **Campaign**. Select the Archipelago slot and choose your difficulty.
    Maykr links the save to your room automatically. Use **Continue** or
    **Chapter Select** on the same slot when you return.
-4. In Random Order, open your next chapter from **Chapter Select** after you finish one.
+4. After you finish a chapter, continue from the end screen or pick an open chapter in
+   **Chapter Select**. The first time you pick a chapter there, your saved chapter loads
+   for a few seconds before the one you picked.
 
 If you start the game first, connect the client and reopen **Campaign** when
 Maykr confirms the connection. To switch rooms, connect the client to the other room
@@ -41,6 +43,15 @@ Your regular campaign saves stay hidden while you play and come back when you re
 the mod. Deleting a save in the game is permanent. Your Archipelago progress cannot restore the game save.
 Back up the save and `%LOCALAPPDATA%\TheDarkArchipelago\campaigns` together.
 If Maykr reports a missing `campaign.json`, restore the matching history before playing.
+
+## Updating
+
+Finish your current rooms first. Each room only works with the version that generated it.
+If you connect to a room from another version, Maykr tells you which ZIP to install.
+Your save stays as it was.
+
+To update, install the new `doom_the_dark_ages.apworld`, copy the files from the new ZIP
+and run `Apply Mods.cmd` again. Then generate a new room.
 
 ## Uninstall
 

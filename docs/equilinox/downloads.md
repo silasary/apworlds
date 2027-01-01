@@ -1,9 +1,12 @@
 # Equilinox
 
 ## Latest
-- <a href="https://github.com/AAces17/EquilinoxAPClient/releases/download/0.2.3/equilinox.apworld">Latest Version (0.2.3)</a>
+- <a href="https://github.com/AAces17/EquilinoxAPClient/releases/download/0.3.0/equilinox.apworld">Latest Version (0.3.0)</a>
 
 ## All Versions
+
+#### v0.3.0
+- <a href="https://github.com/AAces17/EquilinoxAPClient/releases/download/0.3.0/equilinox.apworld">https://github.com/AAces17/EquilinoxAPClient/releases/download/0.3.0/equilinox.apworld</a>
 
 #### v0.2.3
 - <a href="https://github.com/AAces17/EquilinoxAPClient/releases/download/0.2.3/equilinox.apworld">https://github.com/AAces17/EquilinoxAPClient/releases/download/0.2.3/equilinox.apworld</a>
