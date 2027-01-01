@@ -2,27 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2027-01-01T12:19:51.197914+00:00</updated>
+  <updated>2027-01-01T18:18:23.234288+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/vyneras/Archipelago/releases/tag/1.1.6</id>
-    <title>Pokemon FireRed and LeafGreen v1.1.6</title>
-    <updated>2026-12-28T00:23:48+00:00</updated>
-    <author>
-      <name>Vyneras</name>
-    </author>
-    <content>ROM CHECKSUM: `00939B09`&#13;
-&#13;
-[Setup Guide](https://github.com/vyneras/Archipelago/blob/1.1.6/worlds/pokemon_frlg/docs/setup_en.md)&#13;
-[Rom Changes](https://github.com/vyneras/Archipelago/blob/1.1.6/worlds/pokemon_frlg/docs/rom%20changes.md)&#13;
-&#13;
-**Bug Fixes**&#13;
-- Fixed a logic issue with the `Kindle Road - Crush Girl Tanya Rematch Reward (8 Badges/Gyms)` location</content>
-    <link href="https://github.com/vyneras/Archipelago/releases/tag/1.1.6"/>
-  </entry>
   <entry>
     <id>https://github.com/FruityShuffles/SoDArchipelago/releases/tag/v0.6.3</id>
     <title>Shape of Dreams v0.6.3</title>
@@ -1509,5 +1493,90 @@ For instructions on how to set up and play this mod, check the [README](https://
 &#13;
 **Full Changelog**: https://github.com/Nichologeam/StrayAP/compare/v0.0.4...v0.0.5</content>
     <link href="https://github.com/Nichologeam/StrayAP/releases/tag/v0.0.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/WeddingWitchMod/releases/tag/v0.1.2</id>
+    <title>Wedding Witch v0.1.0.post4</title>
+    <updated>2027-01-01T17:42:55+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content>## Changes since 0.1.1
+
+- The connection panel keeps the mouse cursor visible while it is open.
+- The panel works without a mouse: Enter connects, and the arrow keys and Tab reach every field and button. The selected button is highlighted.
+- Setup guide: direct BepInEx download links and corrected mod install path.
+
+Archipelago randomizer for **Wedding Witch**. The witch's upgrade shop stops selling
+upgrades — all 73 levels become Archipelago items — and its shelves are restocked with
+checks instead, which is what Love Coins buy now.
+
+A default seed is 82 checks: the three potions offered after every stage, the boss beaten
+in each of the six witch forms on Nightmare (once in any form on the lower difficulties),
+and 20 shop shelves.
+
+## What's in this release
+
+| File | Where it goes |
+|---|---|
+| `WeddingWitchArchipelago-0.1.2.zip` | unzips into the game folder |
+| `wedding_witch.apworld` | your Archipelago install's `custom_worlds/` |
+| `WeddingWitch.yaml` | your Archipelago install's `Players/`, after editing |
+
+## 1. Install BepInEx
+
+Download the file for your platform:
+
+- **Windows**: [BepInEx-Unity.Mono-win-x64-6.0.0-be.785](https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.Mono-win-x64-6.0.0-be.785%2B6abdba4.zip)
+- **Linux**: [BepInEx-Unity.Mono-linux-x64-6.0.0-be.785](https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.Mono-linux-x64-6.0.0-be.785%2B6abdba4.zip)
+
+BepInEx 5 (the "stable" release on GitHub) and the IL2CPP builds do not work with this mod.
+
+Unzip it into the game folder, the one holding `Wedding Witch.exe` on Windows or
+`Wedding Witch.x86_64` on Linux. Steam's *Manage → Browse local files* opens it.
+
+**Linux only**: run `chmod +x run_bepinex.sh` in the game folder, then set the game's Steam
+launch options to `./run_bepinex.sh %command%`.
+
+Launch the game once and quit. That first run creates `BepInEx/plugins`.
+
+## 2. Install the mod
+
+Unzip `WeddingWitchArchipelago-0.1.2.zip` into the same game folder, not into
+`BepInEx/plugins`: the zip already contains that path. You should end up with:
+
+```
+Wedding Witch/BepInEx/plugins/WeddingWitchArchipelago/WeddingWitchArchipelago.dll
+```
+
+## 3. Install the apworld
+
+Put `wedding_witch.apworld` in `custom_worlds/` in your Archipelago install, then edit
+`WeddingWitch.yaml` and put it in `Players/`. Both the host generating the seed and anyone
+tracking it need the apworld.
+
+## 4. Connect
+
+Launch the game. The Archipelago panel opens by itself on the main menu; &lt;kbd&gt;F1&lt;/kbd&gt;
+toggles it. Fill in the server address, port, your slot name and the room password if there
+is one, then press Connect or &lt;kbd&gt;Enter&lt;/kbd&gt;. The arrow keys and &lt;kbd&gt;Tab&lt;/kbd&gt; move between
+the fields and buttons.
+
+The details are remembered for next launch. You can also set them in the `[Connection]`
+section of `BepInEx/config/com.jpn.weddingwitch.archipelago.cfg`, where `ConnectOnStart = true`
+connects on launch without the panel.
+
+The main menu gains a **Shop** button beside **Upgrades**: Upgrades lists the levels the
+multiworld has sent you, unbuyable, and Shop sells Archipelago checks for Love Coins.
+
+Your upgrade levels, coins and stats are kept per room, separate from your normal save.
+
+## Notes
+
+Universal Tracker is supported and needs no YAML of its own.
+
+Hard and Nightmare are unlocked by Archipelago items.
+</content>
+    <link href="https://github.com/chickentuna/WeddingWitchMod/releases/tag/v0.1.2"/>
   </entry>
 </feed>

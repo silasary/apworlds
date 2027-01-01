@@ -3,38 +3,53 @@
 ## Required software
 
 - Wedding Witch on Steam
-- [BepInEx 6 bleeding edge](https://builds.bepinex.dev/projects/bepinex_be), the
-  **Unity.Mono** x64 build
+- BepInEx 6 (Unity.Mono, x64), linked below
 - The Wedding Witch Archipelago mod, from
-  [its releases page](https://github.com/chickentuna/WeddingWitchMod/releases/latest) —
+  [its releases page](https://github.com/chickentuna/WeddingWitchMod/releases/latest),
   which also carries this world's `.apworld` and a template YAML
 
-## Installing BepInEx
+## 1. Install BepInEx
 
-Wedding Witch is a Unity **Mono** build, so it needs the Mono flavour of BepInEx:
-`BepInEx-Unity.Mono-win-x64` on Windows, `BepInEx-Unity.Mono-linux-x64` on Linux.
-The IL2CPP builds will not load. The mod itself is the same file on both.
+Download the file for your platform:
 
-Unzip it into the game folder, next to `Wedding Witch.exe` (or
-`Wedding Witch.x86_64`), then launch the game once and quit. That first run creates
-`BepInEx/plugins`.
+- **Windows**: [BepInEx-Unity.Mono-win-x64-6.0.0-be.785](https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.Mono-win-x64-6.0.0-be.785%2B6abdba4.zip)
+- **Linux**: [BepInEx-Unity.Mono-linux-x64-6.0.0-be.785](https://builds.bepinex.dev/projects/bepinex_be/785/BepInEx-Unity.Mono-linux-x64-6.0.0-be.785%2B6abdba4.zip)
 
-On Linux, set the game's Steam launch options to `./run_bepinex.sh %command%`.
+BepInEx 5 (the "stable" release on GitHub) and the IL2CPP builds do not work with this mod.
 
-## Installing the mod
+Unzip it into the game folder, the one holding `Wedding Witch.exe` on Windows or
+`Wedding Witch.x86_64` on Linux. Steam's *Manage → Browse local files* opens it.
 
-Unzip the mod into `BepInEx/plugins`, so you end up with
-`BepInEx/plugins/WeddingWitchArchipelago/WeddingWitchArchipelago.dll`.
+**Linux only**: run `chmod +x run_bepinex.sh` in the game folder, then set the game's Steam
+launch options to `./run_bepinex.sh %command%`.
 
-## Connecting
+Launch the game once and quit. That first run creates `BepInEx/plugins`.
 
-Launch the game. The Archipelago panel opens by itself when there is no session;
-press <kbd>F1</kbd> to bring it back. Fill in the server address, port, your slot
-name and the room password if there is one, then press Connect.
+## 2. Install the mod
 
-The details are remembered for next launch, and
-`BepInEx/config/com.jpn.weddingwitch.archipelago.cfg` has a `ConnectOnStart` setting
-if you would rather skip the panel entirely.
+Unzip `WeddingWitchArchipelago-<version>.zip` into the same game folder, not into
+`BepInEx/plugins`: the zip already contains that path. You should end up with:
+
+```
+Wedding Witch/BepInEx/plugins/WeddingWitchArchipelago/WeddingWitchArchipelago.dll
+```
+
+## 3. Install the apworld
+
+Put `wedding_witch.apworld` in `custom_worlds/` in your Archipelago install, then edit
+`WeddingWitch.yaml` and put it in `Players/`. Both the host generating the seed and anyone
+tracking it need the apworld.
+
+## 4. Connect
+
+Launch the game. The Archipelago panel opens by itself on the main menu; <kbd>F1</kbd>
+toggles it. Fill in the server address, port, your slot name and the room password if there
+is one, then press Connect or <kbd>Enter</kbd>. The arrow keys and <kbd>Tab</kbd> move between
+the fields and buttons.
+
+The details are remembered for next launch. You can also set them in the `[Connection]`
+section of `BepInEx/config/com.jpn.weddingwitch.archipelago.cfg`, where `ConnectOnStart = true`
+connects on launch without the panel.
 
 ## Playing
 
