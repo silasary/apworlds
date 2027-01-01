@@ -239,6 +239,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.5.6",
       "version_simple": "0.5.6",
       "world_version": "0.5.6"
+    },
+    "v0.5.7": {
+      "created_at": "2026-12-31T20:09:28-07:00",
+      "description": "## [0.5.7] - 2026-12-31\r\n\r\n### Added\r\n- **Achievement suppression while connected**: Added a Harmony prefix on `SteamUserStats.SetAchievement` so AP runs don't pop Steam achievements you'd rather earn normally. **On by default** (behavior change from earlier builds): set `suppress_achievements` to opt out. Suppressed calls are logged.\r\n- **Check-drop diagnostics**: `EnqueueCheck` now logs why a check got dropped (`disconnected`, `already-checked`, or `not-missing`), deduplicated per reason/name. Should make \"nothing sent until job finish\" / name-mismatch reports much easier to read from logs instead of hiding behind the 100% failsafe.\r\n\r\n### Fixed\r\n- **APWorld item/location groups**: Moved group generation to run *after* the Barbie-DLC shop filter so groups stop referencing items that got filtered out of the world.\r\n- **Self-healing `levels_completed`**: Older cached entries (like raw `UniqueNames`) now resolve to canonical AP display names once the job index is ready, fixing Hide Completed Jobs and goal tracking across upgrades. Unresolvable entries log once.\r\n\r\n### Notes\r\n- Still looking into the Bowling Alley showing up in the menu without its unlock. If you hit it, send a log. The new drop/heal lines plus `Unlocked job:` and `Level complete ignored:` should tell us whether the unlock actually came through or the job started out of logic.",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.7/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "faaf05d94e53ee2335412550b7d756627fa68790e7c200ad4dfa9b90dc16a9c4",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.7",
+      "minimum_ap_version": "0.6.7",
+      "size": 77407,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.7",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.7",
+      "version_simple": "0.5.7",
+      "world_version": "0.5.7"
     }
   },
   "webworld_theme": "grass"

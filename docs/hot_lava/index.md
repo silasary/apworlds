@@ -4,12 +4,13 @@ Hot Lava is 3D parkour-platformer game developed by Klei Entertainment inspired 
 
 
 ## Downloads
-- <a href="https://github.com/Bongo9911/HotLavaAPWorld/releases/download/0.1.0/hot_lava.apworld">Latest Version (0.1.0)</a>
+- <a href="https://github.com/Bongo9911/HotLavaAPWorld/releases/download/0.2.0/hot_lava.apworld">Latest Version (0.2.0)</a>
 - <a href="downloads.html">View all versions</a>
 
 ## Game Information
-- <a href="en_Hot Lava">English</a>
+- <a href="en_Hot_Lava">English</a>
 
 ## Setup Guide
 - <a href="setup_en">English</a>
+
 
