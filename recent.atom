@@ -2,155 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2027-01-01T18:18:23.234288+00:00</updated>
+  <updated>2027-01-02T00:18:43.162177+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/FruityShuffles/SoDArchipelago/releases/tag/v0.6.3</id>
-    <title>Shape of Dreams v0.6.3</title>
-    <updated>2026-12-28T00:42:53+00:00</updated>
-    <author>
-      <name>Chainfire</name>
-    </author>
-    <content>### New in 0.6.3
-- **No checks above your goal difficulty.** World clears on harder difficulties are left out of the seed, and so is "Vivid Dream" unless your goal is Nightmare. By default that leaves 256 checks for an Ominous Dream goal and 211 for Deep Sleep. Winning on a harder difficulty still counts for your goal and still sends the easier clears.
-- **Mastery packs adjust to fit.** If a goal below Nightmare leaves too few checks for your Mastery packs, you get fewer packs that each give more levels, adding up to at least the same total.
-- **In-run items and traps** scale down with the smaller number of checks. Nightmare goals are unchanged.
-
-### Compatibility
-An apworld-only release: the mod stays at **0.6.1** and needs no update (same data format and `data_hash`). Seeds generated with 0.6.0, 0.6.1 or 0.6.2 keep working. If you use Universal Tracker on one of those seeds with a goal below Nightmare, keep the older apworld until you finish: this one doesn't list the harder clears.
-
-### Download
-- `shape_of_dreams.apworld`: the Archipelago world, for generating seeds. Install it by double-clicking it, or copy it into Archipelago's `custom_worlds` folder. Needs Archipelago 0.6.4 or newer.
-- `Shape.of.Dreams.yaml`: the example player YAML. Change `name`, then put it in Archipelago's `Players` folder.
-- The client mod: subscribe to [Archipelago Randomizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3809735647) on the Steam Workshop (version 0.6.1).
-
-See the [game info page](https://github.com/FruityShuffles/SoDArchipelago/blob/main/apworld/shape_of_dreams/docs/en_Shape%20of%20Dreams.md) and the [setup guide](https://github.com/FruityShuffles/SoDArchipelago/blob/main/apworld/shape_of_dreams/docs/setup_en.md).
-
-SHA-256 of `shape_of_dreams.apworld`: `a7315eef96c0b797348c79c7d3e3bd1d023475e2dc2cd4d1cb40575d79d4091d`
-</content>
-    <link href="https://github.com/FruityShuffles/SoDArchipelago/releases/tag/v0.6.3"/>
-  </entry>
-  <entry>
-    <id>https://github.com/AWildWooloo/ArchipelagoPalace/releases/tag/v0.3.0</id>
-    <title>Pronoun Palace v0.3.0</title>
-    <updated>2026-12-28T02:12:03+00:00</updated>
-    <author>
-      <name>AWildWooloo</name>
-    </author>
-    <content/>
-    <link href="https://github.com/AWildWooloo/ArchipelagoPalace/releases/tag/v0.3.0"/>
-  </entry>
-  <entry>
-    <id>https://github.com/silasary/APxiv/releases/tag/0.32.1</id>
-    <title>Final Fantasy XIV v0.32.1</title>
-    <updated>2026-12-28T02:33:51+00:00</updated>
-    <author>
-      <name>silasary</name>
-    </author>
-    <content>* Fixed missing import in launcher component.
-* More goals.</content>
-    <link href="https://github.com/silasary/APxiv/releases/tag/0.32.1"/>
-  </entry>
-  <entry>
-    <id>https://github.com/WritingHusky/Twilight_Princess_apworld/releases/tag/v0.4.2</id>
-    <title>Twilight Princess v0.4.2.post2</title>
-    <updated>2026-12-28T03:59:26+00:00</updated>
-    <author>
-      <name>Hash</name>
-    </author>
-    <content># Remove previous versions of this apworld from your custom worlds folder&#13;
-&#13;
-# Twilight Princess v0.4.2&#13;
-&#13;
-## What's new&#13;
-### v0.4.2&#13;
-- Fixed Some locations not being correctly according to the settings&#13;
-- Fixed a logic bug to account for all monkeys&#13;
-- Docs Fixing / Cleanup&#13;
-- Update filler item weights to slightly lower rupee total &#13;
-    - Use the "Automatically Fill Wallets" if you need money&#13;
-- Fixed logic bug for Cats Hide and seek&#13;
-- Client now checks world version using semver properly.&#13;
-&#13;
-### v0.4.1&#13;
-- Fixed data for multiple locations to send correctly&#13;
-- Improved wording for TPClient messages&#13;
-- Added Template yaml to release&#13;
-&#13;
-### v0.4.0&#13;
-- Seed patcher&#13;
-    - The `.aptp` file is uploaded to https://ap.tprandomizer.com to create a custom seed.&#13;
-    - Green Rupees are replaced with correct items.&#13;
-    - ISO patching option available &#13;
-- Client:&#13;
-    - every 10s the client will check to make sure you have all the important items you are supposed to have.&#13;
-    - `/name` is no longer needed as that info is part of the loaded seed. &#13;
-- Settings:&#13;
-    - Options have been updated and added to replicate the v1.3 settings of the base rando.&#13;
-        - Hyrule Castle Boss Key requirements, Ilia quest shuffle, extended Hyrule castle entrance requirements, and more&#13;
-- Locations&#13;
-    - Rupee, Hidden Rupees, Goron Shop (and more) locations have been added to match v1.3 base randomizer.&#13;
-&#13;
-## Bug fixes&#13;
-Too many fixes to name, I will just mention a few notable.&#13;
-&#13;
-- Deathlink no longer hardlocks the game when teleporting&#13;
-- Removed possible loop when connecting to server causing a spam of packets&#13;
-- Generation now gives an OptionError if name is not possible for TP to handle (Latin encoding)&#13;
-&#13;
-**Full Changelog**: https://github.com/WritingHusky/Twilight_Princess_apworld/compare/v0.3.0...v0.4.2&#13;
-### [AI Usage Disclaimer](https://github.com/WritingHusky/Twilight_Princess_apworld/blob/main/docs/AI%20Usage%20Disclaimer.md)&#13;
-&#13;
-# Remove previous versions of this apworld from your custom worlds folder</content>
-    <link href="https://github.com/WritingHusky/Twilight_Princess_apworld/releases/tag/v0.4.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha4</id>
-    <title>Crash Team Racing v0.4.0a4</title>
-    <updated>2026-12-28T08:07:42+00:00</updated>
-    <author>
-      <name>Dowlle</name>
-    </author>
-    <content>## Discord | ALPHA 4 • TESTING ONLY
-
-[Report issues in Appie's Games](https://discord.com/invite/HxXy4mKQ5E). Back up your saves before testing. Extract the Windows or Linux download into a new folder. Both include Play Solo and the matching APWorld.
-
-### Gem Stone Valley
-
-Fixed a crash that could happen when driving into Gem Stone Valley, using Travel or loading a profile saved there. With some combinations of unlocked pads and rewards, the game ran out of space to create the Valley door.
-
-If your profile crashes on startup, keep your save and try loading it with alpha4. A copy of the affected test profile loaded successfully without a reset.
-
-We also tested returns from Slide Coliseum after CTR and perfect relic wins. If you still see a crash, please share the race mode and keep `CTR Archipelago.log`. If you already restarted, save `CTR Archipelago.previous.log` before opening the game again.
-
-Thanks to Sora, BEXUS, Hypnoshark and DeadmenShiro for the reports. The separate North Bowl finish report remains open.
-</content>
-    <link href="https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha4"/>
-  </entry>
-  <entry>
-    <id>https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.1</id>
-    <title>Fire Emblem Engage v1.0.1</title>
-    <updated>2026-12-28T15:15:24+00:00</updated>
-    <author>
-      <name>khajisertan</name>
-    </author>
-    <content>**Already playing 1.0.0?** Keep your room, save and client. No reinstall is needed. This update fixes room generation and tracker logic. It does not move items in existing rooms.
-
-**Starting a new campaign?** Hosts should use the 1.0.1 `fe_engage.apworld`. The included example YAML is ready to customize, and 1.0.0 player YAMLs still work. The included `Cobalt.zip` is identical to the 1.0.0 client for Engage 2.0.0 with Cobalt 1.31.0. If you're finishing a beta campaign, keep using the client that came with it.
-
-### What's fixed
-
-- **Regional keys.** Some rooms failed to generate when no filler remained in the right part of the campaign. The generator can now swap a key with equipment belonging to the same player, using a seal only as a last resort. Key timing stays the same.
-- **Item availability.** Archipelago tools can inspect all 211 items. Generation still rejects starting items, forced placements and shared rewards that a recipient can't use because of DLC or EngageLink settings.
-- **Shopsanity.** Universal Tracker and the spoiler log now agree on when stock unlocks. The generator checks that there's a route without replaying missions for gold. If a purchase appears in the spoiler log before you can afford it, you may need to buy checks in a different order.
-
-[Installation guide](https://github.com/khajisertan/ap-fe-engage/blob/v1.0.1/docs/INSTALL.md) · [Player guide](https://github.com/khajisertan/ap-fe-engage/blob/v1.0.1/docs/PLAYER_GUIDE.md) · [Full changelog](https://github.com/khajisertan/ap-fe-engage/compare/v1.0.0...v1.0.1)
-</content>
-    <link href="https://github.com/khajisertan/ap-fe-engage/releases/tag/v1.0.1"/>
-  </entry>
   <entry>
     <id>https://github.com/rubys37/StrawberryJamArchipelago/releases/tag/v0.7.3-beta</id>
     <title>Celeste: Strawberry Jam v0.7.3b0</title>
@@ -1578,5 +1434,190 @@ Universal Tracker is supported and needs no YAML of its own.
 Hard and Nightmare are unlocked by Archipelago items.
 </content>
     <link href="https://github.com/chickentuna/WeddingWitchMod/releases/tag/v0.1.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/Archipelago-Zoominoes/releases/tag/v0.1.3</id>
+    <title>Zoominoes v0.1.3</title>
+    <updated>2027-01-01T18:14:38+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content>## Changes since 0.1.2
+
+- Lovebirds are locked and unlocked correctly again after the game renamed the Lovebirds souvenir.
+- Saved runs containing an Armadillo can be resumed.
+- Maze is listed as Rare, matching the game.
+- The apworld's setup guide links to the mod's releases page.
+
+Game version: 1.0.10
+
+Mod downloads and install guide: https://github.com/chickentuna/ZoominoesArchipelago/releases/tag/v0.1.3
+</content>
+    <link href="https://github.com/chickentuna/Archipelago-Zoominoes/releases/tag/v0.1.3"/>
+  </entry>
+  <entry>
+    <id>https://github.com/pkolb-dev/Archipelago/releases/tag/2.1.2</id>
+    <title>The Legend of Dragoon v2.1.2</title>
+    <updated>2027-01-01T19:25:51+00:00</updated>
+    <author>
+      <name>pkolb-dev</name>
+    </author>
+    <content>## What's Changed&#13;
+* Legend of Dragoon: Fix Magic Oil logic by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/96&#13;
+* Legend of Dragoon: Update archipelago.json by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/97&#13;
+* Legend of Dragoon: update manifest again by @pkolb-dev in https://github.com/pkolb-dev/Archipelago/pull/98&#13;
+&#13;
+&#13;
+**Full Changelog**: https://github.com/pkolb-dev/Archipelago/compare/2.1.0...2.1.2</content>
+    <link href="https://github.com/pkolb-dev/Archipelago/releases/tag/2.1.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.4</id>
+    <title>Ratchet &amp; Clank 3 v0.8.4</title>
+    <updated>2027-01-01T20:26:36+00:00</updated>
+    <author>
+      <name>Taoshi</name>
+    </author>
+    <author>
+      <name>1theory</name>
+    </author>
+    <author>
+      <name>AmondoVagyok</name>
+    </author>
+    <author>
+      <name>Myth197</name>
+    </author>
+    <author>
+      <name>Yuxia228</name>
+    </author>
+    <content>## RaC3 APWorld v0.8.4
+
+**Branch:** staging  
+**Date:** 2027-01-01 22:05 UTC
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📜 Summary (53 changes since v0.8.3)&lt;/strong&gt;&lt;/summary&gt;
+
+- RAC3: Fix VR, Arena and Marcadia Ranger locations not registering after an even number of wins (65de4c0af)
+- RAC3: Fix Annihilation Nation not counting towards planet completion after replaying Grand Prize Bout or Scorpio (195b79504)
+- RAC3: Update remote location test to cover final bosses (3f6a80c3d)
+- RAC3: Prevent !collect and /send_location from completing the Nefarious and Biobliterator goals (2ef34f951)
+- RAC3: Add reversed progressive Clank packs and update logic and shortcut requirements (3434b5b59)
+- RAC3: Fix gadgets sometimes not respawning (0583838ca)
+- RAC3: Dont include the long term nation trophy if qwarktastic goal is off (66bf2f3a6)
+- Update wrench test (62e031988)
+- RAC3: Fix missed Save Veldin checks, VR weapon trials triggering vendor checks and crouch throws without a wrench. Thanks Radu (e58c8e74b)
+
+&lt;/details&gt;
+
+**Full changelog and compare**: https://github.com/Taoshix/Archipelago-RaC3/compare/v0.8.3...v0.8.4
+
+### [Setup Guide](https://github.com/Taoshix/Archipelago-RaC3/blob/staging/worlds/rac3/docs/setup_en.md)
+
+### Notes
+This release was automatically generated from the **staging** branch.  
+Latest (main) releases are recommended, as pre-releases (staging) may contain experimental or in-progress changes.
+
+### If a location is broken and does not get sent out
+Go to the server console (locally or via the Archipelago room page) and run:  
+`/send_location &lt;player_name&gt; &lt;location&gt;` Example: `/send_location TaoshiRaC3 "Crash Site: Infobot: Aridia"`
+</content>
+    <link href="https://github.com/Taoshix/Archipelago-RaC3/releases/tag/v0.8.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.57</id>
+    <title>Mental Omega v1.57.0</title>
+    <updated>2027-01-01T20:29:49+00:00</updated>
+    <author>
+      <name>Mental Omega Randomizer contributors</name>
+    </author>
+    <content>- Fixed Conscript fire-rate upgrades when special ammunition is active.&#13;
+- Extended psychic, EMP, and radiation protection to eligible alternate forms. Libra Clone drops can now inherit earned EMP and radiation protection.&#13;
+- Shared Grid Mode settings now keep the missions you included or excluded.&#13;
+- Fixed remaining places where locked victory missions were revealed with the hide option on.&#13;
+- Added new unit buffs.&#13;
+  - **Psychic Resistance** — Blocks ordinary mind control and berserk attacks. Vulnerable alternate forms can inherit the protection.&#13;
+  - **EMP Shielding** — Protects eligible units and structures from EMP.&#13;
+  - **Unstoppable Infantry** — Prevents infantry from being crushed by ordinary crushers and OmniCrushers. Engineers can earn it too.&#13;
+  - **Toxic Adaptation** — Grants radiation immunity.&#13;
+  - **Suppressive Fire** — Briefly reduces enemy firepower on hit.&#13;
+  - **Armor Shredder** — Briefly weakens enemy armor on hit.&#13;
+  - **EMP Ammunition** — Applies a short EMP effect on hit.&#13;
+  - **Cryogenic Ammunition** and **Cryogenic Ammunition Upgrade** — Briefly slow enemies on hit, with a stronger slow at the second tier.&#13;
+  - **Necromancy** — Eligible infantry kills raise a basic friendly infantry unit from your faction.&#13;
+- Added seven Shop Mode modifiers.&#13;
+  - **Mystery Box** — After a victory that continues the run, gain a random eligible buff for a unit or building you can already use.&#13;
+  - **Faction Loyalty** — Get a discount on offers from your chosen faction.&#13;
+  - **Specialization Bonus** — Pay less for another stack of a unit or power buff you already own.&#13;
+  - **Flash Sale** — Get discounted offers from a category that changes each stage.&#13;
+  - **Risk Investment** — Start with less Ore and earn extra Ore for winning Challenge missions.&#13;
+  - **Emergency Loan** — Start with extra Ore and repay it from your first two victories.&#13;
+  - **Black Market** — Get discounted offers and an extra Challenge on the selected mission where supported.&#13;
+</content>
+    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.57"/>
+  </entry>
+  <entry>
+    <id>https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.5</id>
+    <title>MONOMOON v0.2.5</title>
+    <updated>2027-01-01T20:52:13+00:00</updated>
+    <author>
+      <name>chickentuna</name>
+    </author>
+    <content>Fixes:&#13;
+&#13;
+- Fixed description of goals&#13;
+&#13;
+Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with versions 0.2.x)&#13;
+&#13;
+</content>
+    <link href="https://github.com/chickentuna/MonomoonApworld/releases/tag/v0.2.5"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.58</id>
+    <title>Mental Omega v1.58.0</title>
+    <updated>2027-01-01T22:33:18+00:00</updated>
+    <author>
+      <name>Mental Omega Randomizer contributors</name>
+    </author>
+    <content>- Fixed Grid Mode victory so releasing the remaining rewards respects **Limit Units/Powers**. Affected saves can recover their original capped rewards on load.
+- Fixed the Unlocks grid so units missing from the seed stay blacked out and earned buffs appear on hover once the unit is unlocked.
+- Fixed new seeds awarding unit buffs for units you could never use.
+- Added a **VET** badge and tooltip entry for units that start at Veteran rank.
+- Fixed Grid Mode skirmish map selection and restored support for saved skirmish maps across Windows and Linux.
+</content>
+    <link href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/tag/V1.58"/>
+  </entry>
+  <entry>
+    <id>https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.14</id>
+    <title>Donkey Kong 64 v2.0.14</title>
+    <updated>2027-01-02T00:16:08+00:00</updated>
+    <author>
+      <name>2dos</name>
+    </author>
+    <author>
+      <name>AlmostSeagull</name>
+    </author>
+    <author>
+      <name>Ballaam</name>
+    </author>
+    <author>
+      <name>Green Bean</name>
+    </author>
+    <author>
+      <name>Killklli</name>
+    </author>
+    <author>
+      <name>Lrauq</name>
+    </author>
+    <author>
+      <name>PoryGone</name>
+    </author>
+    <author>
+      <name>Umed</name>
+    </author>
+    <content>DK64 Randomizer APWorld file for Archipelago version 2.0.14
+
+This release contains the dk64.apworld file that can be used with the Archipelago multiworld randomizer.</content>
+    <link href="https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.14"/>
   </entry>
 </feed>

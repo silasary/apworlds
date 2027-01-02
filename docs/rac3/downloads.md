@@ -1,9 +1,12 @@
 # Ratchet &amp; Clank 3
 
 ## Latest
-- <a href="https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.3/rac3.apworld">Latest Version (0.8.3)</a>
+- <a href="https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.4/rac3.apworld">Latest Version (0.8.4)</a>
 
 ## All Versions
+
+#### v0.8.4
+- <a href="https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.4/rac3.apworld">https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.4/rac3.apworld</a>
 
 #### v0.8.3
 - <a href="https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.3/rac3.apworld">https://github.com/Taoshix/Archipelago-RaC3/releases/download/v0.8.3/rac3.apworld</a>

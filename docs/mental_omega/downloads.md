@@ -1,9 +1,15 @@
 # Mental Omega
 
 ## Latest
-- <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.56/mental_omega.apworld">Latest Version (1.56.0)</a>
+- <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.58/mental_omega.apworld">Latest Version (1.58.0)</a>
 
 ## All Versions
+
+#### v1.58.0
+- <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.58/mental_omega.apworld">https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.58/mental_omega.apworld</a>
+
+#### v1.57.0
+- <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.57/mental_omega.apworld">https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.57/mental_omega.apworld</a>
 
 #### v1.56.0
 - <a href="https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.56/mental_omega.apworld">https://github.com/Heinki/Mental-Omega-Randomizer/releases/download/V1.56/mental_omega.apworld</a>
