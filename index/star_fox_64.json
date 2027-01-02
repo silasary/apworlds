@@ -1,9 +1,16 @@
 {
+  "authors": [
+    "Austin"
+  ],
   "description": "Star Fox 64 is a 3D rail shooter game in which the player controls one of the vehicles piloted by Fox McCloud, usually an Arwing.",
   "game": "Star Fox 64",
   "github": "https://github.com/Auztin/AP-Star-Fox-64",
   "license": "MIT",
-  "manifest_fields": [],
+  "manifest_fields": [
+    "authors",
+    "minimum_ap_version",
+    "world_version"
+  ],
   "setup_guide_url": "https://github.com/Auztin/AP-Star-Fox-64/blob/v0.4.1/ap/docs/setup_en.md",
   "sheet_disclosure": "Unknown",
   "sheet_stability": "Stable",
@@ -103,6 +110,22 @@
       "title": "v0.4.1",
       "version_simple": "0.4.1",
       "world_version": "0.4.1"
+    },
+    "v0.5.0rc1": {
+      "created_at": "2027-01-02T03:34:14Z",
+      "description": "# Changes since v0.4.1\r\n* Replaced previous emulator support with [EmuLoader](<https://github.com/Killklli/EmuLoader/#supported-emulators>):\r\n  * This means you are no longer stuck with just Bizhawk or Project64, any emulator listed under their supported section should be compatible.\r\n  * This also means you don't have to bother with a connector script at all. Just load the patched ROM in a supported emulator, and the Star Fox 64 Client should find it.\r\n* Replaced previous flashcart support with [N64Flashcart](<https://github.com/Auztin/AP-N64-Flashcart#cart-support>)\r\n  * This means that cart support has been expanded to the following:\r\n    * EverDrive 64 X7\r\n    * EverDrive 64 Pro\r\n    * SummerCart 64\r\n    * 64 Drive\r\n  * This also means that you don't have to bother with a connector program at all. Just connect your cart via USB and open the client, it'll detect and automatically upload the patched ROM for you.\r\n    * Note: You can still copy the patched ROM to your SD card and load it manually. The client waits about 2 seconds for any communication from the game, resorting to upload if nothing came through.\r\n* Universal Tracker integration:\r\n  * If the UT apworld is installed, the client will optionally (enabled by default) integrate UT into its layout, replacing the built-in tracker.\r\n  * This can be toggled with the new command: `/integrate_ut`\r\n  * Additionally, this apworld is now YAML-less, meaning you don't need to put your YAML in the players folder for UT to work.\r\n* The game should be more save-state resilient.\r\n  * The game and client should detect when a save state is loaded and resync automatically.\r\n  * You can also manually resync by using the new Star Fox 64 Client command `/resync`:\r\n  * Save states are still unsupported. :)\r\n* YAML option rename:\r\n  * `deathlink` -> `death_link`:\r\n    * Apparently `death_link` is the more common version... \u00af\\\\\\_(\u30c4)\\_/\u00af\r\n  * Also renamed `ringlink` -> `ring_link` to match `death_link`\r\n\r\n# Fixes\r\n* On console, there was a rare random crash that would happen. This should be fixed now.\r\n* Made required changes for Archipelago 0.7.0. (No more \"Invalid or missing manifest file\" error)\r\n\r\nHere is a link to [the YAML template](https://github.com/Auztin/AP-Star-Fox-64/blob/v0.5.0/ap/template.yaml) for this version.\r\n",
+      "download_url": "https://github.com/Auztin/AP-Star-Fox-64/releases/download/v0.5.0rc1/star_fox_64.apworld",
+      "has_manifest": true,
+      "hash_sha256": "935a55d66bd85716d2b2b8bf04662503fecd63a75737d054a108d8ab19306f6c",
+      "html_url": "https://github.com/Auztin/AP-Star-Fox-64/releases/tag/v0.5.0rc1",
+      "minimum_ap_version": "0.6.7",
+      "prerelease": true,
+      "size": 436795,
+      "source_url": "https://api.github.com/repos/Auztin/AP-Star-Fox-64",
+      "tag": "v0.5.0rc1",
+      "title": "v0.5.0rc1",
+      "version_simple": "0.5.0",
+      "world_version": "0.5.0rc1"
     }
   }
 }

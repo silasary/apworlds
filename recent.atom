@@ -2,186 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://raw.githubusercontent.com/silasary/apworlds/refs/heads/main/recent.atom</id>
   <title>Recent APWorlds</title>
-  <updated>2027-01-02T00:18:43.162177+00:00</updated>
+  <updated>2027-01-02T06:21:48.940843+00:00</updated>
   <author>
     <name>Silasary</name>
   </author>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://github.com/rubys37/StrawberryJamArchipelago/releases/tag/v0.7.3-beta</id>
-    <title>Celeste: Strawberry Jam v0.7.3b0</title>
-    <updated>2026-12-28T15:16:43+00:00</updated>
-    <author>
-      <name>rubys37</name>
-    </author>
-    <content>**Fixes**&#13;
-* Fixed an error with Raspberry Roots logic.&#13;
-&#13;
-**Compatibility**&#13;
-Multiworlds generated with the previous APWorlds back to v0.5.0 are compatible with the client in this release, You will need to use the /c-old command in order to connect to multiworlds generated with an APWorld older than v0.6.0 when using the new client. &#13;
-However, using the APWorld for universal tracker WILL NOT work with multiworlds generated using an APWorld before v0.6.0. Be aware that there may be logic differences that exist between this APWorld and older versions.&#13;
-&#13;
-**Installation/Connection:** &#13;
-Please check the [README](https://github.com/rubys37/StrawberryJamArchipelago#installation) for information regarding installation and connecting!&#13;
-&#13;
-**Known Issues:**&#13;
-See [README](https://github.com/rubys37/StrawberryJamArchipelago#known-issues) for more information.</content>
-    <link href="https://github.com/rubys37/StrawberryJamArchipelago/releases/tag/v0.7.3-beta"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.7</id>
-    <title>Final Fantasy Resonance v1.1.7</title>
-    <updated>2026-12-28T17:02:11+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is a small patch for v1.1.6. Bosses are less HP-spongey, magic like Lux's Banish follows the scaling now, DeathLinks don't show up in the in-game log (warnings are for wieners!), and the Archipelago save slot labels carry over to other devices. Thanks to everyone who sent boss reports and logs!&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.1.7, build `be001d79`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.1.7, build `f3b49dfb`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options (asks for world `1.1.7`) |&#13;
-| `ffr_poptracker_maps_1.1.6.zip` | PopTracker pack, beta (the same file as in v1.1.6) |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Coming from v1.1.6, you only need to replace the `FFRArchipelago` folder in `ue4ss\Mods`. You can keep playing your current seed. The mod logs `version 1.1.7 (build be001d79)` to `UE4SS.log` when it loads.&#13;
-- Nothing in the apworld changed except its version number. If you want to use the new template yaml, put the new apworld in `custom_worlds` too, because the template asks for 1.1.7. Your old yamls still work.&#13;
-- If you already have the v1.1.6 tracker pack, keep it.&#13;
-- Coming from v1.0.1 or older, read the [v1.1.6 release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6) first. That's where the big changes are.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### What's changed since v1.1.6&#13;
-&#13;
-- Scaled bosses have a lot less HP as your party levels up. On Normal it took me ten minutes to beat Lux at level 29, and at level 30 she now has about 45% less HP. Boss level and power come down a little too. The first bosses are the same as before, and the change grows until party level 25.&#13;
-&#13;
-  | Strength | Boss HP at level 25 and up | Boss power | Boss level |&#13;
-  |---|---|---|---|&#13;
-  | Casual | 65% (was 105%) | 90% (was 105%) | 100% (was 103%) |&#13;
-  | Normal | 75% (was 115%) | 100% (was 112%) | 103% (was 112%) |&#13;
-  | Expert | 95% (was 125%) | 110% (was 118%) | 110% (was 115%) |&#13;
-&#13;
-- If you have **AP: Custom scaling** on, your sliders stay as they are, so your bosses keep their old HP. Lower the boss HP slider yourself, or turn Custom off and on again to start over from the new numbers.&#13;
-- Boss power now covers Sanctity, the stat behind Light magic. It used to skip that stat, so spells like Lux's Banish didn't get weaker when boss power went down.&#13;
-- A DeathLink you receive doesn't show a message in the game anymore. You find out when the enemy casts it. The client and `UE4SS.log` still say who it came from.&#13;
-- The gold line on the Load and Save screens, with your slot name and server, now goes along with Steam Cloud. If you play on two computers, update the mod on both and save once on each. Let Steam finish syncing before you switch.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- How do bosses feel on your strength, mostly from party level 20 up? If one is still a slog, or falls over too fast, send me its `battle: won` line from `UE4SS.log`.&#13;
-- How hard do Lux and other bosses with Light magic hit compared to their other attacks?&#13;
-- Do you still take a beating from bosses on Expert? I only played this on Normal.&#13;
-- If you play in a language besides English, open a shop with shopsanity on. The slots should show Archipelago items.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-Same as v1.1.6, see its [release notes](https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.6).&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.&#13;
-</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.1.7"/>
-  </entry>
-  <entry>
-    <id>https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.2</id>
-    <title>Stardew Valley v8.2.0.post3</title>
-    <updated>2026-12-28T18:48:50+00:00</updated>
-    <author>
-      <name>Kaito Kid</name>
-    </author>
-    <author>
-      <name>Jouramie</name>
-    </author>
-    <author>
-      <name>Witchybun (Mod Support)</name>
-    </author>
-    <author>
-      <name>Noa (Entrance Randomizer)</name>
-    </author>
-    <content>## Mod&#13;
-- Big technical rewrite of all the features that interact with server hints, to drastically increase their performance&#13;
-- Most of the new code is in ArchipelagoUtilities, so I updated the library&#13;
-- Various code cleanups and performance improvements</content>
-    <link href="https://github.com/agilbert1412/StardewArchipelago/releases/tag/8.2.2"/>
-  </entry>
-  <entry>
-    <id>https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.0</id>
-    <title>Final Fantasy Resonance v1.2.0</title>
-    <updated>2026-12-28T20:44:59+00:00</updated>
-    <author>
-      <name>wrjones104</name>
-    </author>
-    <content>This is the first tester build on the 1.2 line. v1.1.7 is still the stable version. This version brings Librasanity, probably the most requested feature so far (though not sure if all of the requests were actually genuine ha...). I also added MRP to the item pool, since a lot of you asked for it.&#13;
-&#13;
-### Downloads&#13;
-&#13;
-| File | Description |&#13;
-|---|---|&#13;
-| `FFRArchipelago.zip` | UE4SS Lua game mod (v1.2.0, build `4f142edc`) |&#13;
-| `ff_resonance.apworld` | Archipelago world and Final Fantasy Resonance Client (v1.2.0, build `b81a02b1`) |&#13;
-| `Final Fantasy Resonance.yaml` | Template player YAML with default options (asks for world `1.2.0`) |&#13;
-| `ffr_poptracker_maps_1.1.6.zip` | PopTracker pack, beta (the same file as in v1.1.6) |&#13;
-&#13;
-### Install and upgrade&#13;
-&#13;
-- Use the mod and the apworld from this release together. The mod logs `version 1.2.0 (build 4f142edc)` to `UE4SS.log` when it loads, and the client prints `world version 1.2.0 (build b81a02b1)` when it starts.&#13;
-- Replace the whole `FFRArchipelago` folder in `ue4ss\Mods`, and put the new apworld in `custom_worlds`. Close the Launcher and every client window first.&#13;
-- You should be able to keep playing the seed you're on. The client will mention that it came from another build. Librasanity and the new filler need a new seed.&#13;
-- Your old yamls still work, but they don't have the new options. Librasanity is off unless you turn it on.&#13;
-- If you already have the v1.1.6 tracker pack, keep it.&#13;
-- Install steps are in the [README](https://github.com/wrjones104/ffresonance-archipelago#installation).&#13;
-&#13;
-### Librasanity&#13;
-&#13;
-- Set `librasanity: true` to get 246 more checks, one for each enemy you can meet in random battles. Cast Libra on an enemy, then win or run. The check goes out when you're back on the field. If you lose the battle, you have to scan that enemy again.&#13;
-- Bosses don't count (for now), so you can't miss a check for good by beating one without scanning it.&#13;
-- An enemy that shows up in fewer than one battle in ten only holds filler, so nobody's stuck waiting on a rare spawn.&#13;
-- `librasanity_libra` picks who can cast Libra:&#13;
-&#13;
-  | Setting | Who has Libra |&#13;
-  |---|---|&#13;
-  | `everyone` (default) | the whole party, from the start |&#13;
-  | `item` | nobody until you get the Libra item, not even Nichol or the Visions that normally have it. Then everyone |&#13;
-  | `vanilla` | only Nichol and the five Visions that have it in the game |&#13;
-&#13;
-- To see what you have left, type `ffrap_libra` in the UE4SS console. It lists the enemies by area in `UE4SS.log`. The FFR Bestiary mod shows which enemies you've scanned too.&#13;
-&#13;
-### Also new&#13;
-&#13;
-- There are 50, 150 and 400 MRP items in the filler, in every new seed. Each party member gets the MRP for the Vision they're wearing when it arrives. If nobody's wearing one, you get gil instead.&#13;
-- Filler is a mix of gil, useful consumables and MRP now. You get more gil if shopsanity is on. I left Magicite out on purpose, so you still have to choose what to spend yours on.&#13;
-- `start_with_enemies_scanned` shows every enemy's HP and weaknesses from the start, bosses too. It does nothing if Librasanity is on.&#13;
-- If you start at Dirnado, a message tells you to change maps to get random battles going.&#13;
-&#13;
-### Please test&#13;
-&#13;
-- Play a seed with `librasanity: true`. Is every enemy where `ffrap_libra` says it is? If one never shows up, tell me its name and how long you looked.&#13;
-- Does a check go out for each new enemy you scan, after winning and after running?&#13;
-- Try `librasanity_libra: item`, especially with shuffled skills. Nobody should have Libra before the item, and everyone should after it.&#13;
-- With `item`, `shuffle_party_skills: vanilla` and `party_skill_items: progressive`, Nichol's second progressive skill should teach Water.&#13;
-- With `item` and `mixed_skill_chaos: true`, no party member, Vision or Mastery Rank should show Libra before the item. I haven't played this one or the one above in game yet.&#13;
-- Is 246 checks fun or a slog? How do the gil and MRP amounts feel, with and without shopsanity?&#13;
-- Send `UE4SS.log` for anything odd.&#13;
-&#13;
-### Known issues&#13;
-&#13;
-- The tracker pack doesn't know the Librasanity checks yet. They count in its "Done" total, but they aren't on a map or in the "In logic" number. An updated pack comes later on the 1.2 line.&#13;
-- With `librasanity_libra: item`, how long you wait for Libra depends on where the item lands. If you want it early, use Archipelago's `early_items` in your yaml.&#13;
-- On a new game that starts at Dirnado, no random battles come on the world map until you walk into a town and back out, or save and load.&#13;
-- If you turn on a lot of shuffles but very few checks, generation can stop with "Turn off a shuffle option". Turn on more checks or turn off a shuffle.&#13;
-- While the moogle's awakening screen is open, levels you haven't awakened show locked even if you have their item. They're back as soon as you leave the screen.&#13;
-- Some story event themes are in the music shuffle's map pool, so a town can end up with one of the tense event tracks.&#13;
-- The three Mog Tag quests, Aileen's Forge, the merchant ships and the skill checks are in the tracker's lists and have no pin on a map. With an older seed, the tracker may list checks that seed doesn't have.&#13;
-- Character quests' stat bonuses (like "Attribute Bonus: Fina") aren't items yet. The quest gives them as in the base game.&#13;
-- A place you only passed through for a few seconds can show grey on the Map screen even though fast travel goes there. Walk in and stand there for a moment.&#13;
-- The `ModSettings` Lua mod (from FFR Modding Tools) can crash the game a second or two after a map change, with or without this mod. To avoid it, turn off **Hint on map load** in its panel (F10), or set `ModSettings : 0` in `Mods\mods.txt`.&#13;
-- If you crash, send `Mods/FFRArchipelago/ap_trace.txt`, the crash folder in `%LOCALAPPDATA%\FFRS\Saved\Crashes`, and `UE4SS.log` before you start the game again.&#13;
-&#13;
-Most of this project's code and docs were written with Claude and tested by hand; see [DISCLOSURE.md](https://github.com/wrjones104/ffresonance-archipelago/blob/main/DISCLOSURE.md) for details.</content>
-    <link href="https://github.com/wrjones104/ffresonance-archipelago/releases/tag/1.2.0"/>
-  </entry>
   <entry>
     <id>https://github.com/dowlle/ctr-native-ap/releases/tag/v0.4.0-alpha5</id>
     <title>Crash Team Racing v0.4.0a5</title>
@@ -1619,5 +1444,128 @@ Mod link https://github.com/XuaTheGrate/MONOMOONAP/releases (compatible with ver
 
 This release contains the dk64.apworld file that can be used with the Archipelago multiworld randomizer.</content>
     <link href="https://github.com/2dos/DK64-Randomizer-Dev/releases/tag/v2.0.14"/>
+  </entry>
+  <entry>
+    <id>https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.5.2</id>
+    <title>Playrooms v0.5.2</title>
+    <updated>2027-01-02T01:09:14+00:00</updated>
+    <author>
+      <name>IncidiousJacob</name>
+    </author>
+    <content>Playrooms Version 0.5.2&#13;
+&#13;
+Backwards compatible with all older apworlds, as always&#13;
+Requires Basegame 1.0.5&#13;
+&#13;
+Changelog:&#13;
+- added weights for traps in the yaml settings&#13;
+- Fixed Universal Tracker not showing the correct rooms in logic when entrancerando was turned on&#13;
+- Corrected logic for shop.exe purchases when entrance rando is on&#13;
+- Added the lights out keybind (Press P) it will trigger the lights out sequence as if you received a lights out trap so you can end a day early&#13;
+&#13;
+Playrooms Christmas Version 0.1.2&#13;
+&#13;
+Changelog:&#13;
+- moved upgrades that naturally unlock on reset 9, to unlock on reset 8 and added checks to them (added 47 items)&#13;
+- Capped max goal % at 95% attempting to gen a seed at any higher will cause generation to fail</content>
+    <link href="https://github.com/IncidiousJacob/Playrooms-AP/releases/tag/0.5.2"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Auztin/AP-Star-Fox-64/releases/tag/v0.5.0rc1</id>
+    <title>Star Fox 64 v0.5.0rc1</title>
+    <updated>2027-01-02T03:34:14+00:00</updated>
+    <author>
+      <name>Austin</name>
+    </author>
+    <content># Changes since v0.4.1&#13;
+* Replaced previous emulator support with [EmuLoader](&lt;https://github.com/Killklli/EmuLoader/#supported-emulators&gt;):&#13;
+  * This means you are no longer stuck with just Bizhawk or Project64, any emulator listed under their supported section should be compatible.&#13;
+  * This also means you don't have to bother with a connector script at all. Just load the patched ROM in a supported emulator, and the Star Fox 64 Client should find it.&#13;
+* Replaced previous flashcart support with [N64Flashcart](&lt;https://github.com/Auztin/AP-N64-Flashcart#cart-support&gt;)&#13;
+  * This means that cart support has been expanded to the following:&#13;
+    * EverDrive 64 X7&#13;
+    * EverDrive 64 Pro&#13;
+    * SummerCart 64&#13;
+    * 64 Drive&#13;
+  * This also means that you don't have to bother with a connector program at all. Just connect your cart via USB and open the client, it'll detect and automatically upload the patched ROM for you.&#13;
+    * Note: You can still copy the patched ROM to your SD card and load it manually. The client waits about 2 seconds for any communication from the game, resorting to upload if nothing came through.&#13;
+* Universal Tracker integration:&#13;
+  * If the UT apworld is installed, the client will optionally (enabled by default) integrate UT into its layout, replacing the built-in tracker.&#13;
+  * This can be toggled with the new command: `/integrate_ut`&#13;
+  * Additionally, this apworld is now YAML-less, meaning you don't need to put your YAML in the players folder for UT to work.&#13;
+* The game should be more save-state resilient.&#13;
+  * The game and client should detect when a save state is loaded and resync automatically.&#13;
+  * You can also manually resync by using the new Star Fox 64 Client command `/resync`:&#13;
+  * Save states are still unsupported. :)&#13;
+* YAML option rename:&#13;
+  * `deathlink` -&gt; `death_link`:&#13;
+    * Apparently `death_link` is the more common version... ¯\\\_(ツ)\_/¯&#13;
+  * Also renamed `ringlink` -&gt; `ring_link` to match `death_link`&#13;
+&#13;
+# Fixes&#13;
+* On console, there was a rare random crash that would happen. This should be fixed now.&#13;
+* Made required changes for Archipelago 0.7.0. (No more "Invalid or missing manifest file" error)&#13;
+&#13;
+Here is a link to [the YAML template](https://github.com/Auztin/AP-Star-Fox-64/blob/v0.5.0/ap/template.yaml) for this version.&#13;
+</content>
+    <link href="https://github.com/Auztin/AP-Star-Fox-64/releases/tag/v0.5.0rc1"/>
+  </entry>
+  <entry>
+    <id>https://github.com/tathxo/DSAP/releases/tag/v0.3.4</id>
+    <title>Dark Souls Remastered v0.3.4</title>
+    <updated>2027-01-02T04:11:05+00:00</updated>
+    <author>
+      <name>Noka</name>
+    </author>
+    <author>
+      <name>ArsonAssassin</name>
+    </author>
+    <content># Version 0.3.4 - Normal Enemy Loot Shuffle&#13;
+[Setup Guide](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/setup_en.md)&#13;
+[Game Info](https://github.com/tathxo/DSAP/blob/main/apworld/dsr/docs/en_Dark%20Souls%20Remastered.md)&#13;
+&#13;
+### Version update -&gt; 0.3.4. **Client is compatible with all 0.3.x generated apworlds**. &#13;
+**Make sure your host generates with a v0.3.x apworld, or v0.3.4 apworld if you want the new client functionality.**.&#13;
+&#13;
+### Features&#13;
+* Add `normal_enemy_loot_shuffle` yaml option (on by default), to shuffle normal enemy loot/drop tables amongst themselves (not into the multiworld pool). Requires generating with v0.3.4+ apworld and using v0.3.4+ of the client.&#13;
+&#13;
+### Fixes&#13;
+* Update Domhnall rule to not require Depths access if player can ring both bells (which puts him at Firelink Shrine even if you didn't meet him at the Depths).&#13;
+&#13;
+The `.apdsr` Patch files are unchanged from v0.3.3.</content>
+    <link href="https://github.com/tathxo/DSAP/releases/tag/v0.3.4"/>
+  </entry>
+  <entry>
+    <id>https://github.com/Nichologeam/CUAP/releases/tag/v0.14.2</id>
+    <title>Casualties: Unknown v0.14.2</title>
+    <updated>2027-01-02T05:55:37+00:00</updated>
+    <author>
+      <name>Nichologeam</name>
+    </author>
+    <content>### Casualties: Unknown Archipelago v0.14.2&#13;
+This update is compatible with worlds generated on versions 0.14.0 and above!&#13;
+&#13;
+For instructions on how to set up and play this mod, check the [README](https://github.com/Nichologeam/CUAP/blob/master/README.md).&#13;
+Development on the Itch.io version of Casualties: Unknown has stopped. To play this mod on the Itch.io version, use CUAP v0.8.0.&#13;
+Development on the Steam Demo version of Casualties: Unknown has stopped. To play this mod on the Steam Demo version, use CUAP v0.12.3.&#13;
+&#13;
+# Additions&#13;
+- A message box now appears on first startup for Windows users, explaining the MonoBehaviour workaround. It will only appear once, even if the mod is deleted and reinstalled later.&#13;
+# Changes&#13;
+- Glass Shards no longer drop Archipelago Items&#13;
+- Updated APWorld docs [APWorld Change]&#13;
+# Fixes&#13;
+- Fixed the drill in WHERE WE MUST REACH sending the player to a different level than WWMR if not enough Progressive Layers were received (#52)&#13;
+- Fixed the APWorld reporting the incorrect version [APWorld Change]&#13;
+- Fixed Universal Tracker not working [APWorld Change]&#13;
+- Fixed logic for the Bright Idea achievement not considering that Dune cannot break lightbulbs [APWorld Change]&#13;
+# Known Issues&#13;
+- A NullReferenceException is sometimes thrown when the Layer Selector opens. This seems to be an issue with how Harmony interacts with Prefix patches on IEnumerators&#13;
+- If more than one Archipelago Item exists, they will all share the same sprite and description. This is a limitation of the original game&#13;
+- Craftsanity locations will still be checked if crafting fails due to low INT. This is a bug in the original game&#13;
+&#13;
+**Full Changelog**: https://github.com/Nichologeam/CUAP/compare/v0.14.1...v0.14.2</content>
+    <link href="https://github.com/Nichologeam/CUAP/releases/tag/v0.14.2"/>
   </entry>
 </feed>

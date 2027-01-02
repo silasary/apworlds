@@ -254,6 +254,21 @@
       "title": "PowerWash Simulator 2 Archipelago Version 0.5.7",
       "version_simple": "0.5.7",
       "world_version": "0.5.7"
+    },
+    "v0.5.8": {
+      "created_at": "2027-01-01T18:24:11-07:00",
+      "description": "## [0.5.8] - 2027-01-01\r\n\r\n### Fixed\r\n- **Concurrent in-progress Free Play / Bonus jobs (AP):** starting another Free Play (or Bonus) job no longer triggers the vanilla \"clear other jobs in progress\" flow or wipes the whole mode's save data during an AP session. Partially washed jobs keep their progress so you can switch jobs and come back later (useful when level equipment shuffle blocks a job mid-way).\r\n- **Same-mode switch no longer drops progress (AP):** vanilla skipped saving the outgoing job when switching Free Play -> Free Play / Bonus -> Bonus; the mod now preserves that outgoing save while AP is active.\r\n- **APWorld item/location groups:** fixed item/location group code so groups work properly.\r\n\r\n### Changed\r\n- **Free Play menu shows real progress:** the job list now reads saved wash progress / completion instead of showing every job as 0%.\r\n\r\n### Notes\r\n- Scoped to Free Play and Bonus Job modes while connected to Archipelago; Career and normal non-AP behavior are unchanged.\r\n- The explicit Restart/Replay action still resets only the selected job (mode-wide wipe is suppressed).",
+      "download_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/download/v0.5.8/powerwashsimulator2.apworld",
+      "has_manifest": true,
+      "hash_sha256": "17e7e0934d4ec7a5785104e45ab2d96d138fed96e162fb7ce6b7a93674c30a72",
+      "html_url": "https://git.dreamly.ca/bennydreamly/PWS2AP/releases/tag/v0.5.8",
+      "minimum_ap_version": "0.6.7",
+      "size": 77223,
+      "source_url": "https://git.dreamly.ca/api/v1/repos/bennydreamly/PWS2AP",
+      "tag": "v0.5.8",
+      "title": "PowerWash Simulator 2 Archipelago Version 0.5.8",
+      "version_simple": "0.5.8",
+      "world_version": "0.5.8"
     }
   },
   "webworld_theme": "grass"

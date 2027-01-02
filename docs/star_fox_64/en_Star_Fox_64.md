@@ -53,13 +53,16 @@ certain items to your own world.
 
 The following commands are only available when using the Star Fox 64 Client to play with Archipelago.
 
-* `/autostart` - Toggle `autostart`. This feature allows you to automatically start a program (such as Bizhawk) with the patched ROM.
+* `/autostart` - Toggle `autostart`. This feature allows you to automatically start a program (such as BizHawk) with the patched ROM.
 * `/patch` - Reruns the patcher.
 * `/rom_path` - Sets (or unsets) the file path of the vanilla ROM used for patching.
 * `/patch_path` - Sets (or unsets) the folder path of where to save the patched ROM.
-* `/program_args` - Sets (or unsets) the arguments to pass to the automatically run program. Defaults to passing the lua to Bizhawk.
+* `/program_args` - Sets (or unsets) the arguments to pass to the automatically run program. The path to the patched ROM is passed automatically.
 * `/deathlink` - Toggles Death Link.
 * `/ringlink` - Toggles Ring Link. Currency collection in other games translates to Hit count in Star Fox 64.
+* `/tracker` - Toggles the built in logic Tracker. Not available when Universal Tracker integration is enabled.
+* `/integrate_ut` - Toggles Universal Tracker integration. You must restart the client to see changes.
+* `/resync` - Forces a resync with the connected game.
 
 ## Vanilla Medal Requirements
 

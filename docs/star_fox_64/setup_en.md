@@ -6,82 +6,52 @@ You will need the Star Fox 64 v1.1 ROM. MD5s of supported files:
 * `741a94eee093c4c8684e66b89f8685e8`
 * `ef9a76901153f66123dafccb0c13cd94`
 
-You can play either on Bizhawk, on Project 64 4.0 or on a real n64 console using an EverDrive64 (either v3.0 or X7)
-* [Bizhawk](https://tasvideos.org/BizHawk/ReleaseHistory)
-  * Version 2.10 and later is supported.
-  * Detailed installation instructions for BizHawk can be found at the above link.
-  * Windows users must run the prereq installer first, which can also be found at the above link.
-* [Project 64 4.0](https://www.pj64-emu.com/nightly-builds)
-  * Project 64 4.0 is currently in developement, however Dev-4.0.0-6555-9034bc6 was tested and no issues were found.
-  * You can either use the installer, or the zip, both of which can be found at the above link.
-* EverDrive 64
-  * You will need to install the USB driver for your OS.
-    * [Windows](https://ftdichip.com/wp-content/uploads/2021/08/CDM212364_Setup.zip)
-    * [Linux](https://ftdichip.com/wp-content/uploads/2022/07/libftd2xx-x86_64-1.4.27.tgz)
-  * For EverDrive v3.0, the OS version needs to be 3.06 to be compatible. The X7 can use the latest OS version.
-  * The Nintendo 64 Expansion Pak is required
+You can play on an emulator or on a real Nintendo 64 console using a flashcart.
 
-# Configuration & Playing
+* Emulators: any emulator supported by [EmuLoader](https://github.com/Killklli/EmuLoader/#supported-emulators) should work. The client connects to the running emulator automatically.
+* Flashcarts: any flashcart supported by [N64Flashcart](https://github.com/Auztin/AP-N64-Flashcart#cart-support) should work. The client connects to the game automatically, uploading the patched ROM when needed.
+  * The EverDrive 64 X7, SummerCart 64 and 64 Drive use an FTDI USB driver. Windows usually installs it automatically; if your computer does not recognise the cart, the driver can be found [here](https://ftdichip.com/drivers/d2xx-drivers/).
+  * The EverDrive 64 Pro is a standard serial device and needs no extra driver.
+  * The EverDrive 64 v3.0 also works if it runs OS 3.06; it then acts like an X7.
+  * The Nintendo 64 Expansion Pak is required.
 
-## In development
+## Configuration & Playing
 
-This world is currently in development, which means you must manually place some files in certain locations. The [releases](https://github.com/Auztin/AP-Star-Fox-64/releases/latest) page has all of the files you need. Use the Archipelago Launcher's `Browse Files` button to find the Archipelago directory.
-* `star_fox_64.apworld` - This needs to go in the `Archipelago/custom_worlds/` folder. You can also double click this file to have Archipelago do this for you.
-* `connector_sf64_bizhawk.lua` - If you will be using Bizhawk, this needs to go in the `Archipelago/data/lua/` folder. The `/autostart` command can do this for you.
+### In development
 
-## Patched ROM
+This world is currently in development, which means it is only available as a custom world in `.apworld` format. The [releases](https://github.com/Auztin/AP-Star-Fox-64/releases/latest) page has the file you need (`star_fox_64.apworld`). If you've installed Archipelago, you can double click this file to have Archipelago install the `.apworld` file for you. If you don't, or if that doesn't work, use the Archipelago Launcher's `Browse Files` button to find the Archipelago directory and manually place the `.apworld` file in the `Archipelago/custom_worlds/` folder. The .apworld includes everything the client needs, including its dependencies.
 
-Once `star_fox_64.apworld` is in the correct location, you will find the `Star Fox 64 Client` in the Archipelago Launcher. When you start this client for the first time, it will ask you to provide the original `Star Fox 64 v1.1` ROM. Once provided, the client will then generate a patched ROM in the Archipelago folder. This patched ROM can be used for all generated seeds of the same version. The location of the original ROM will be saved and automatically used to patch new versions.
+### Patched ROM
 
-## Generic instructions
+Once `star_fox_64.apworld` is in the correct location and you've restarted the launcher, you will find the `Star Fox 64 Client` in the Archipelago Launcher. When you start this client for the first time, it will ask you to provide the original `Star Fox 64 v1.1` ROM. Once provided, the client will then generate a patched ROM in the Archipelago folder. This patched ROM can be used for all generated seeds of the same version. The location of the original ROM will be saved and automatically used to patch new versions.
+
+### Generic instructions
 
 * Open the `Star Fox 64 Client` using the Archipelago Launcher.
 * If prompted, provide the original `Star Fox 64 v1.1` ROM.
-* If you will be using Bizhawk and want the client to start Bizhawk for you, type the command `/autostart`.
-  * This will ask you to provide the location of `EmuHawk.exe`.
-  * It will then start Bizhawk with the patched ROM and lua automatically loaded for you.
-  * The client will remember the location of `EmuHawk.exe` and automatically start it in the future.
-* If you are not using Bizhawk, or prefer not to use `/autostart`:
-  * Open the [patched ROM](#patched-rom) on your platform of choice.
-  * Load the connector for your platform of choice.
-* With the game running (not paused in the emulator), you should see it successfully connected in the `Star Fox 64 Client`.
+* Start the game:
+  * If you are using an emulator, start the emulator with the [patched ROM](#patched-rom). The client will find the running emulator and connect to it automatically. No connector scripts are needed.
+    * BizHawk users: it is recommended to enable AutoSaveRAM. Every 5s is fine.
+  * If you are using a flashcart, plug it into a USB port. The client will find the cart and upload the patched ROM for you. If the game doesn't automatically start, you may need to power on or reset the console.
+    * The game's save file can be found next to the patched ROM. It is automatically backed up and reuploaded over USB.
+    * Alternatively (with the exception of 64 Drive), you can copy the patched ROM to your SD card and boot the game manually. This can save time as the game won't need to be uploaded to the flashcart every cold boot (particularly as the EverDrive 64 X7 has slow USB speeds).
+      * This disables the USB-based save transfer and uses only the save on your SD card (like the flashcart normally would).
+    * If the client does not find your cart, check the driver notes in [Prerequisites](#prerequisites).
+* The client keeps searching for the game, so you can start the emulator or plug in the cart at any time.
 * Once you have a room hosted, connect the `Star Fox 64 Client` to the room.
 * You are now ready to play!
 
-It's worth noting that `/autostart` can also work for other platforms. You just need to provide the location of the executable.
-* Project64 - It can launch the emulator with the game loaded, but it can't load the script automatically.
-* EverDrive64 - It can automatically launch the connector, but you must load the game manually.
+It's worth noting that the `/autostart` command can automatically start the emulator for you with the patched ROM. It will ask you to provide the location of the emulator executable (such as `EmuHawk.exe`) the first time, and then remember it. `/autostart` can also work for other platforms. You just need to provide the location of the executable. The path to the patched ROM is passed to the program automatically.
 
-The configuration for `/autostart` is located in the `host.yaml` file in your Archipelago folder.
+The configuration for `/autostart` is located in the `host.yaml` file in your Archipelago folder (you can also use the `Open host.yaml` launcher entry).
 
-## Platform specific instructions
+### Universal Tracker (optional)
 
-* [Bizhawk](#bizhawk)
-* [Project 64](#project-64)
-* [EverDrive 64](#everdrive-64)
+[Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases) (UT) is an alternative to the client's built in logic Tracker.
 
-## Bizhawk
+To use it:
 
-No specific configuration is necessary for Bizhawk. However, it is recommended to enable AutoSaveRAM. Every 5s is fine.
+* Download `tracker.apworld` from the releases page linked above and install it the same way as `star_fox_64.apworld` (see [In development](#in-development)).
+* Restart the `Star Fox 64 Client`.
 
-Either use the `/autostart` command or load the [patched ROM](#patched-rom), and then load `Archipelago/data/lua/connector_sf64_bizhawk.lua`. Use the Archipelago Launcher's `Browse Files` button to find the Archipelago folder.
-
-## Project 64
-
-* Click `Options` -> `Configuration`
-* Under `General settings`:
-  * Uncheck `Pause emulation when window is not active`
-  * Uncheck `Hide advanced settings`
-* Under `General settings` -> `Advanced`:
-  * Check `Enable debugger`
-* Click OK
-* Click `Debugger` -> `Scripts...`
-* Click the `...` button. This will open the scripts folder. Place the `connector_sf64_pj64.js` file here
-
-Load the [patched ROM](#patched-rom), and then load the connector script.
-
-## EverDrive 64
-
-No specific configuration is necessary for EverDrive 64.
-
-Load the [patched ROM](#patched-rom), and then run the `connector_sf64_ed64` executable.
+The client will then use UT automatically. No further configuration is needed, and you do not need a yaml in the Players folder for it. UT replaces the built in logic Tracker and its `/tracker` command. UT integration is enabled by default; use `/integrate_ut` to turn it off (or back on), then restart the client.
